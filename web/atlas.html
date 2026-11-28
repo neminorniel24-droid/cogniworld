@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Environment atlas · CogniWorld</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 "Segoe UI",sans-serif;color:#edf5ed;background:#101a18}
+*{box-sizing:border-box}body{max-width:1080px;margin:auto;padding:clamp(16px,4vw,48px)}
+header,nav,.toolbar,.legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,.legend{justify-content:space-between}header{border-bottom:1px solid #395049;padding-bottom:14px}
+a{color:#a4e7ce}h1,h2{font-family:Georgia,serif;font-weight:500}h1{font-size:clamp(32px,5vw,54px);margin:.4em 0}h2{margin:0}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(220px,1fr);gap:24px}
+section,aside{background:#182522;border:1px solid #374b44;padding:18px;border-radius:14px;align-self:start}
+select,button{font:inherit;background:#21362f;color:inherit;border:1px solid #69887c;border-radius:6px;padding:6px 10px}
+.map{position:relative;margin-top:16px;background:#101a18}.map canvas{display:block;width:100%;aspect-ratio:1;image-rendering:pixelated;cursor:crosshair}
+#pin{display:none;position:absolute;width:12px;height:12px;transform:translate(-50%,-50%);border:2px solid white;border-radius:50%;box-shadow:0 0 0 2px #101a18;pointer-events:none}
+.legend{font-variant-numeric:tabular-nums}.scale{height:8px;flex:1;background:linear-gradient(90deg,#152a45,#25928e,#f4d77a)}
+output{font-variant-numeric:tabular-nums}#value{display:block;font-size:36px}#trend{width:100%;height:72px;border-bottom:1px solid #425950}small,p{color:#bfcec7}button{cursor:pointer}
+@media(max-width:700px){main{grid-template-columns:1fr}}
+</style></head><body>
+<header><strong>CogniWorld</strong><nav><a href="/">Field station</a><a href="/3d">3D world</a></nav></header>
+<h1>Environment atlas</h1><main><section aria-label="Environment map">
+<div class="toolbar"><label>Layer <select id="field">
+<option value="humidity">Humidity</option><option value="cloud">Cloud cover</option><option value="rain">Rain</option>
+<option value="soil_moisture">Soil moisture</option><option value="surface_water">Surface water</option>
+<option value="vegetation">Vegetation</option><option value="temperature">Temperature</option><option value="food">Food</option>
+</select></label><button id="freeze">Freeze view</button></div>
+<div class="map"><canvas id="grid" width="128" height="128" tabindex="0" aria-label="Tile map. Click or use arrow keys to inspect a tile."></canvas><span id="pin"></span></div>
+<div class="legend"><output id="low">—</output><span class="scale"></span><output id="high">—</output></div>
+<small>Colors span the current layer’s minimum and maximum. Gray tiles have no finite value.</small></section>
+<aside><h2>Tile inspector</h2><p id="tile">Click the map to select a tile. Use arrow keys to move.</p>
+<output id="value">—</output><small id="units">Simulation units</small><p>Recent samples</p><canvas id="trend" width="320" height="72" aria-label="Selected tile value across recent snapshots"></canvas>
+<p id="status" role="status">Waiting for the world…</p></aside></main>
+<script type="module" src="/web/atlas.mjs"></script></body></html>
