@@ -16,7 +16,7 @@ import time
 import yaml
 import torch
 from fastapi import FastAPI, HTTPException, Body
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -57,6 +57,38 @@ def terrain_payload(world) -> dict:
     }
 
 STATE_LOCK = threading.Lock()
+ENVIRONMENT_FIELDS = ("humidity", "cloud", "rain", "soil_moisture", "surface_water", "vegetation", "temperature", "food")
+environment_snapshot = None
+
+
+def publish_environment(step, world):
+    global environment_snapshot
+    grids = torch.stack([getattr(world, name) for name in ENVIRONMENT_FIELDS])
+    # Publish complete, immutable CPU frames. No request handler reads live GPU data.
+    data = grids.detach().cpu().numpy().astype("<f4", copy=False)
+    layers = {name: grid.tobytes() for name, grid in zip(ENVIRONMENT_FIELDS, data)}
+    with STATE_LOCK:
+        environment_snapshot = (step, world.size, layers)
+
+
+@app.get("/environment/{field}")
+def get_environment(field: str):
+    if field not in ENVIRONMENT_FIELDS:
+        raise HTTPException(status_code=404, detail="unknown field")
+    with STATE_LOCK:
+        snapshot = environment_snapshot
+    if snapshot is None:
+        raise HTTPException(status_code=503, detail="world is starting")
+    step, size, layers = snapshot
+    return Response(layers[field], media_type="application/octet-stream", headers={
+        "X-World-Step": str(step), "X-World-Size": str(size), "Cache-Control": "no-store"
+    })
+
+
+@app.get("/atlas")
+def atlas():
+    return FileResponse(os.path.join(WEB_DIR, "atlas.html"))
+
 STATE = {"step": 0, "alive": 0, "agents": [], "biome": None, "terrain": None,
          "disease": {"susceptible": 0, "infected": 0, "recovered": 0},
          "controls": {"paused": False, "speed": 1.0, "queued_commands": 0},
@@ -128,6 +160,7 @@ def sim_loop():
         STATE["terrain"] = terrain_payload(world)
 
     step = 0
+    publish_environment(step, world)
     while step < config["max_steps"]:
         ctl = GOD.snapshot()
 
@@ -146,6 +179,7 @@ def sim_loop():
                 # show up in /state until you resume -- caught by manually
                 # exercising every /control/* endpoint against a live server
                 publish_snapshot(step, agents, world, brain, emotions, disease)
+                publish_environment(step, world)
             time.sleep(0.05)
             continue
 
@@ -180,6 +214,7 @@ def sim_loop():
         # publish a lightweight snapshot every few steps (avoid locking every tick)
         if step % 2 == 0:
             publish_snapshot(step, agents, world, brain, emotions, disease)
+            publish_environment(step + 1, world)
 
         step += 1
         time.sleep(max(0.005, 0.03 / ctl["speed"]))  # cap sim rate; speed adjusts it
