@@ -3,7 +3,18 @@ const grid = el('grid');
 const ctx = grid.getContext('2d');
 const field = el('field');
 const format = value => Number.isFinite(value) ? Number(value.toPrecision(5)).toString() : '—';
-const stops = [[21,42,69],[37,146,142],[244,215,122]];
+const palettes = {
+  water:[[17,47,64],[53,140,153],[207,236,219]],
+  vegetation:[[49,54,31],[108,139,67],[222,231,154]],
+  heat:[[45,58,96],[177,113,83],[253,223,148]],
+  cloud:[[49,63,78],[134,157,171],[246,245,230]],
+};
+function paletteFor(layer) {
+  if(layer==='temperature') return palettes.heat;
+  if(layer==='vegetation'||layer==='food') return palettes.vegetation;
+  if(layer==='cloud') return palettes.cloud;
+  return palettes.water;
+}
 let frame, point, history = [], frozen = false, timer, generation = 0;
 
 function inspect() {
@@ -22,7 +33,7 @@ function inspect() {
   if (history.length > 60) history.shift();
   const finite = history.map(sample => sample.value).filter(Number.isFinite);
   const lo = Math.min(...finite), hi = Math.max(...finite);
-  pen.strokeStyle = '#a4e7ce';
+  pen.strokeStyle = '#327257';
   pen.beginPath();
   let connected = false;
   history.forEach((sample,i) => {
@@ -39,6 +50,8 @@ function inspect() {
 
 function render() {
   const {size,values} = frame;
+  const stops=paletteFor(field.value);
+  document.querySelector('.scale').style.background='linear-gradient(90deg,'+stops.map(c=>'rgb('+c.join(',')+')').join(',')+')';
   if (grid.width !== size) grid.width = grid.height = size;
   let lo = Infinity, hi = -Infinity;
   for (const v of values) if (Number.isFinite(v)) { lo = Math.min(lo,v); hi = Math.max(hi,v); }
@@ -107,6 +120,7 @@ field.onchange = () => {
 };
 el('freeze').onclick = () => {
   frozen=!frozen;
+  el('freeze').setAttribute('aria-pressed',String(frozen));
   clearTimeout(timer);
   generation++;
   el('freeze').textContent=frozen?'Resume updates':'Freeze view';
