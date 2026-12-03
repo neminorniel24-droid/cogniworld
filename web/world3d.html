@@ -41,6 +41,13 @@
   .bar > div { height: 100%; border-radius: 3px; background: #5a7be0; }
   #status { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
             font-size: 15px; color: #8a97b8; pointer-events: none; }
+  body{font-family:"Segoe UI",system-ui,sans-serif;color:#eff3eb}.panel{background:rgba(20,34,31,.94);border:1px solid #52695d;border-radius:13px;box-shadow:0 8px 40px #16262035;backdrop-filter:blur(14px);z-index:2}
+  #hud h1,#inspector h2{font:500 22px/1.15 Georgia,serif}#hud{width:224px}#chart{height:46px;width:100%}.row{gap:10px;padding:2px 0}
+  #inspector{max-height:64vh;overflow:auto;width:min(304px,calc(100vw - 52px))}#inspector h3{font-size:13px;color:#e9c889;margin:10px 0 5px}#inspector p{margin:7px 0}
+  #modes button,#god button,.navbtn{border:1px solid #61796c;background:#253c34;color:#eff3eb;border-radius:6px;padding:5px 8px;cursor:pointer}
+  #modes button.active,#god button.active{background:#526e60;border-color:#abbea9}#observe{width:100%;margin:8px 0}#god summary{cursor:pointer;color:#e9c889;font-weight:650}
+  #closeInspector{float:right}#activation{width:100%;accent-color:#d8b87b}.bar>div{background:#92b4a0}.bar{background:#30453e}
+  @media(max-width:700px){#hud{width:145px;top:5px;left:5px;padding:8px}#chart,#hint,#legend{display:none}#god{width:auto;max-width:40vw;top:5px;right:5px}#inspector{right:5px;bottom:5px;max-height:48vh}#hud h1{font-size:17px}}
 </style>
 <script type="importmap">
 { "imports": {
@@ -53,21 +60,26 @@
 <div id="status">Waiting for the simulation to build the world…</div>
 
 <div id="hud" class="panel">
-  <h1>CogniWorld 3D</h1>
+  <h1>CogniWorld Observatory</h1>
   <a href="/atlas" style="color:#93dfbd">Environment atlas</a>
   <div class="row"><span>step</span><b id="step">–</b></div>
   <div class="row"><span>alive</span><b id="alive">–</b></div>
   <div class="row"><span><i class="dot" style="background:#eaf5ff"></i>susceptible</span><b id="cS">–</b></div>
   <div class="row"><span><i class="dot" style="background:#ff3b3b"></i>infected</span><b id="cI">–</b></div>
   <div class="row"><span><i class="dot" style="background:#b388ff"></i>recovered</span><b id="cR">–</b></div>
-  <div id="modes"></div>
+  <button class="navbtn" id="observe">Observe a resident</button><div id="modes"></div>
   <div id="legend"></div>
   <canvas id="chart" width="226" height="70"></canvas>
   <div id="hint">drag = orbit · right-drag = pan · scroll = zoom · click an agent · keys 1-4 = color mode</div>
 </div>
 
 <div id="inspector" class="panel">
-  <h2 id="iTitle"></h2>
+  <button class="navbtn" id="closeInspector" aria-label="Close inspector">×</button><h2 id="iTitle"></h2>
+  <small id="avatarStatus"></small><p><button class="navbtn" id="follow">Follow in 3D</button> <button class="navbtn" id="nextResident">Next resident</button></p>
+  <h3>Last decision</h3><p id="activity"></p><h3>Neural activation</h3>
+  <div class="row"><b id="level"></b><span id="architecture" title="Sensors → hidden units → action outputs"></span></div>
+  <progress id="activation" max="1" aria-label="Mean hidden-layer activation"></progress>
+  <small>Mean absolute hidden response · low below ⅓, high from ⅔.</small><h3>Current state</h3>
   <div class="row"><span>goal</span><b id="iGoal"></b></div>
   <div class="row"><span>infection</span><b id="iInf"></b></div>
   <div class="row"><span>energy</span><b id="iEnergy"></b></div>
@@ -76,7 +88,7 @@
 </div>
 
 <div id="god" class="panel">
-  <h1>Powers (global)</h1>
+  <details><summary>World controls</summary>
   <div class="row2">
     <button id="god-pause">⏸ pause</button>
     <button id="god-resume" class="active">▶ resume</button>
@@ -101,11 +113,12 @@
   </div>
   <button id="god-kill-selected" class="danger" style="width:100%">☠ kill selected agent</button>
   <div class="hint2">region targeting is on the 2D dashboard — here powers act on the whole world (except "kill selected", which needs a clicked agent)</div>
-  <div id="god-log"></div>
+  <div id="god-log"></div></details>
 </div>
 
 <script type="module">
 import * as THREE from 'three';
+import { appearance, createCrowd, createCloseup, wardrobe } from '/web/humans.mjs';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import {
   buildTerrain, agentColor, agentScale, MODES, EMOTION_NAMES, stepToward,
@@ -141,10 +154,11 @@ renderer.setSize(window.innerWidth, window.innerHeight);
 document.body.prepend(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0b1020);
-scene.fog = new THREE.Fog(0x0b1020, N * 1.4, N * 4);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+scene.background = new THREE.Color(0xbacbc9);
+scene.fog = new THREE.FogExp2(0xbacbc9, .0045);
 
-const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.5, N * 10);
+const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.05, N * 10);
 camera.position.set(N * 0.5, N * 0.7, N * 1.15);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(N / 2, 3, N / 2);
@@ -172,17 +186,11 @@ scene.add(sun);
   scene.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true })));
 }
 
-// agents: one InstancedMesh, one draw call for everybody
-const mesh = new THREE.InstancedMesh(
-  new THREE.SphereGeometry(0.42, 10, 8),
-  new THREE.MeshStandardMaterial({ roughness: 0.5 }),
-  MAX_AGENTS,
-);
-mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-mesh.frustumCulled = false;
-mesh.count = 0;
-mesh.setColorAt(0, new THREE.Color());
-scene.add(mesh);
+const crowd = createCrowd(scene, MAX_AGENTS);
+const closeup = createCloseup(scene, message => { $('avatarStatus').textContent=message; });
+const clock = new THREE.Clock();
+let following = false, network = null, paused = false;
+const focusPoint = new THREE.Vector3(), cameraShift = new THREE.Vector3();
 
 const ring = new THREE.Mesh(
   new THREE.TorusGeometry(0.95, 0.09, 8, 28),
@@ -193,25 +201,29 @@ ring.visible = false;
 scene.add(ring);
 
 // ---- state -----------------------------------------------------------
-let mode = 'infection';
+let mode = 'appearance';
 let agents = [];
 let selectedId = null;
 const positions = new Map(); // agent id -> rendered {x, z, t:{x,z}}
 const history = { S: [], I: [], R: [] };
 const dummy = new THREE.Object3D();
-const col = new THREE.Color();
+const col = new THREE.Color(), white = new THREE.Color(0xffffff);
 
 function recolor() {
-  for (let i = 0; i < agents.length; i++) {
-    const c = agentColor(mode, agents[i]);
-    col.setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace);
-    mesh.setColorAt(i, col);
+  const counts=[0,0];
+  for(const a of agents) {
+    const p=positions.get(a.id), look=p.look, group=crowd.groups[look.body];
+    p.instance=counts[look.body]++;
+    if(mode==='appearance') col.setHex(wardrobe(look.dye)).lerp(white,.43);
+    else col.setRGB(...agentColor(mode,a),THREE.SRGBColorSpace);
+    group.mesh.setColorAt(p.instance,col);
   }
-  if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  crowd.groups.forEach((g,i)=>{g.mesh.count=counts[i];g.mesh.instanceColor.needsUpdate=true;});
 }
 
 function legendEntries() {
   switch (mode) {
+    case 'appearance': return [];
     case 'infection':
       return ['susceptible', 'infected', 'recovered'].map((k) => [k, agentColor('infection', { infection: k })]);
     case 'goal':
@@ -249,7 +261,7 @@ function setMode(m) {
   recolor();
 }
 
-for (const m of MODES) {
+for (const m of ['appearance', ...MODES]) {
   const b = document.createElement('button');
   b.textContent = m;
   b.dataset.mode = m;
@@ -281,9 +293,18 @@ function updateInspector() {
   if (selectedId === null) { panel.style.display = 'none'; ring.visible = false; return; }
   const a = agents.find((x) => x.id === selectedId);
   panel.style.display = 'block';
-  if (!a) { $('iTitle').textContent = `agent #${selectedId} is gone`; ring.visible = false; return; }
+  if (!a) { selectResident(null); return; }
   ring.visible = true;
-  $('iTitle').textContent = `agent #${a.id}`;
+  $('iTitle').textContent = `Resident ${a.id}`;
+  const d = a.decision;
+  $('activity').textContent = d ? [
+    d.moved ? 'Moved '+d.move+'.' : 'Tried to move '+d.move+' and stayed on this tile.',
+    d.strategy ? 'Strategy selected: '+d.strategy+'.' : '',
+    'Food collected: '+d.food+'.', 'Energy change from acting: '+(d.energy_change>0?'+':'')+d.energy_change+'.'
+  ].filter(Boolean).join(' ') : 'Waiting for a decision from this resident.';
+  $('level').textContent = d ? ((d.activation < 1/3 ? 'Low' : d.activation < 2/3 ? 'Medium' : 'High')+' · '+Math.round(d.activation*100)+'%') : 'Awaiting sample';
+  $('activation').value=d?.activation ?? 0;
+  $('architecture').textContent=network ? network.join(' → ') : '';
   $('iGoal').textContent = a.goal;
   $('iInf').textContent = a.infection;
   $('iEnergy').textContent = a.energy;
@@ -303,17 +324,43 @@ function updateInspector() {
   });
 }
 
+function selectResident(id) {
+  following=false; selectedId=id;
+  $('follow').textContent='Follow in 3D';
+  closeup.select(id); updateInspector();
+}
+function nextResident() {
+  if(!agents.length) return;
+  const i=agents.findIndex(a=>a.id===selectedId);
+  selectResident(agents[(i+1)%agents.length].id);
+  follow();
+}
+function follow() {
+  const p=positions.get(selectedId);
+  if(!p) return;
+  following=!following;
+  $('follow').textContent=following?'Release camera':'Follow in 3D';
+  if(following){
+    controls.target.set(p.x,terrain.heightAt(p.x,p.z)+.95,p.z);
+    camera.position.copy(controls.target).add(new THREE.Vector3(2.25,1.15,2.6));
+    controls.update();
+  }
+}
+$('observe').onclick=$('nextResident').onclick=nextResident;
+$('closeInspector').onclick=()=>selectResident(null);
+$('follow').onclick=follow;
+
 function onState(s) {
+  network=s.network; paused=Boolean(s.controls?.paused);
   agents = s.agents.slice(0, MAX_AGENTS);
   const seen = new Set();
   for (const a of agents) {
     seen.add(a.id);
     let e = positions.get(a.id);
-    if (!e) { e = { x: a.x, z: a.y, t: { x: a.x, z: a.y } }; positions.set(a.id, e); }
+    if (!e) { e = { x: a.x, z: a.y, look:appearance(a.id), heading:0, t: { x: a.x, z: a.y } }; positions.set(a.id, e); }
     e.t.x = a.x; e.t.z = a.y;
   }
   for (const id of positions.keys()) if (!seen.has(id)) positions.delete(id);
-  mesh.count = agents.length;
   recolor();
 
   $('step').textContent = s.step;
@@ -383,8 +430,7 @@ renderer.domElement.addEventListener('pointerup', (e) => {
     const dist = Math.hypot(sx - e.clientX, sy - e.clientY);
     if (dist < bestDist) { bestDist = dist; best = a.id; }
   }
-  selectedId = best;
-  updateInspector();
+  selectResident(best);
 });
 
 window.addEventListener('resize', () => {
@@ -395,23 +441,38 @@ window.addEventListener('resize', () => {
 
 function frame() {
   requestAnimationFrame(frame);
-  for (let i = 0; i < agents.length; i++) {
-    const a = agents[i], e = positions.get(a.id);
-    if (!e) continue;
-    stepToward(e, e.t, 0.25, 4);
-    dummy.position.set(e.x, terrain.heightAt(e.x, e.z) + 0.55, e.z);
-    const s = agentScale(a);
-    dummy.scale.set(s, s, s);
-    dummy.updateMatrix();
-    mesh.setMatrixAt(i, dummy.matrix);
-    if (a.id === selectedId) ring.position.copy(dummy.position);
+  const dt=Math.min(.1,clock.getDelta());
+  if(!paused) crowd.clock.value+=dt;
+  for (const a of agents) {
+    const e=positions.get(a.id);
+    const dx=e.t.x-e.x, dz=e.t.z-e.z;
+    const moving=!paused && Math.abs(dx)+Math.abs(dz)>.045;
+    if(moving) e.heading=Math.atan2(dx,dz);
+    stepToward(e,e.t,1-Math.exp(-9*dt),4);
+    const y=terrain.heightAt(e.x,e.z), group=crowd.groups[e.look.body];
+    const detailed=a.id===selectedId && closeup.draw(a.id,e.x,y,e.z,e.heading,moving,a.goal==='fleeing danger',paused?0:dt);
+    dummy.position.set(e.x,y,e.z); dummy.rotation.y=e.heading;
+    const s=detailed?0:e.look.height;
+    dummy.scale.set(s*e.look.width,s,s*e.look.width);
+    dummy.updateMatrix(); group.mesh.setMatrixAt(e.instance,dummy.matrix);
+    group.strides.setX(e.instance,moving?1:0);
+    if(a.id===selectedId) {
+      ring.position.set(e.x,y+.035,e.z);
+      if(following){
+        focusPoint.set(e.x,y+.95,e.z);
+        cameraShift.subVectors(focusPoint,controls.target);
+        camera.position.add(cameraShift); controls.target.copy(focusPoint);
+      }
+    }
   }
-  mesh.instanceMatrix.needsUpdate = true;
+  for(const group of crowd.groups) {
+    group.mesh.instanceMatrix.needsUpdate=true; group.strides.needsUpdate=true;
+  }
   controls.update();
   renderer.render(scene, camera);
 }
 
-setMode('infection');
+setMode('appearance');
 poll();
 frame();
 </script>
