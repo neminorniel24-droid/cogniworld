@@ -55,13 +55,14 @@
     "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
 } }
 </script>
-</head>
-<body>
+<link rel="stylesheet" href="/web/field.css"></head>
+<body class="viewer">
+<nav class="cw-nav" aria-label="CogniWorld navigation"><a class="cw-brand" href="/">CogniWorld</a><div class="cw-links"><a href="/">Field station</a><a href="/atlas">Atlas</a><a href="/3d" aria-current="page">3D world</a></div></nav>
 <div id="status">Waiting for the simulation to build the world…</div>
 
 <div id="hud" class="panel">
   <h1>CogniWorld Observatory</h1>
-  <a href="/atlas" style="color:#93dfbd">Environment atlas</a>
+  <label id="detail-control"><input id="habitat" type="checkbox" checked> Show habitat detail</label>
   <div class="row"><span>step</span><b id="step">–</b></div>
   <div class="row"><span>alive</span><b id="alive">–</b></div>
   <div class="row"><span><i class="dot" style="background:#eaf5ff"></i>susceptible</span><b id="cS">–</b></div>
@@ -118,6 +119,7 @@
 
 <script type="module">
 import * as THREE from 'three';
+import { addLandscape } from '/web/landscape.mjs';
 import { appearance, createCrowd, createCloseup, wardrobe } from '/web/humans.mjs';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import {
@@ -170,6 +172,7 @@ const sun = new THREE.DirectionalLight(0xfff2d6, 1.6);
 sun.position.set(N * 0.2, N, N * 0.3);
 scene.add(sun);
 
+let landscape;
 // terrain (palette values are authored in sRGB; convert to the renderer's linear space)
 {
   const c = new THREE.Color();
@@ -183,7 +186,10 @@ scene.add(sun);
   geo.setAttribute('color', new THREE.BufferAttribute(lin, 3));
   geo.setIndex(new THREE.BufferAttribute(terrain.indices, 1));
   geo.computeVertexNormals();
-  scene.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true })));
+  const ground=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.86}));
+  scene.add(ground);
+  landscape=addLandscape(scene,terrain,data.biome,ground,sun);
+  $('habitat').onchange=event=>landscape.setDetail(event.target.checked);
 }
 
 const crowd = createCrowd(scene, MAX_AGENTS);
@@ -469,6 +475,7 @@ function frame() {
     group.mesh.instanceMatrix.needsUpdate=true; group.strides.needsUpdate=true;
   }
   controls.update();
+  landscape.update(paused?0:dt);
   renderer.render(scene, camera);
 }
 
