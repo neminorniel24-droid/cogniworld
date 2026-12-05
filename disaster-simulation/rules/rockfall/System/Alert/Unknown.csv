@@ -189,3 +189,13 @@ rockfall,System,Alert,Unknown,Minor,Unlikely,severity_label,Minor
 rockfall,System,Alert,Unknown,Minor,Unlikely,certainty_label,Unlikely
 rockfall,System,Alert,Unknown,Minor,Unlikely,reference_check,optional
 rockfall,System,Alert,Unknown,Minor,Unlikely,display_lane,system
+rockfall,System,Alert,Unknown,Minor,Unknown,delivery,offline_only
+rockfall,System,Alert,Unknown,Minor,Unknown,authority_verification,unverified
+rockfall,System,Alert,Unknown,Minor,Unknown,human_review,required
+rockfall,System,Alert,Unknown,Minor,Unknown,status_label,System
+rockfall,System,Alert,Unknown,Minor,Unknown,message_label,Alert
+rockfall,System,Alert,Unknown,Minor,Unknown,urgency_label,Unknown
+rockfall,System,Alert,Unknown,Minor,Unknown,severity_label,Minor
+rockfall,System,Alert,Unknown,Minor,Unknown,certainty_label,Unknown
+rockfall,System,Alert,Unknown,Minor,Unknown,reference_check,optional
+rockfall,System,Alert,Unknown,Minor,Unknown,display_lane,system
