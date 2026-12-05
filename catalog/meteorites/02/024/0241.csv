@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160075,Frontier Mountain 10069,54878,Valid,Ureilite,11.4,Found,2011,-72.953300,160.446030,"(-72.9533, 160.44603)"
 160076,Frontier Mountain 10074,54809,Valid,H6,3.9,Found,2011,-72.952120,160.464580,"(-72.95212, 160.46458)"
 160077,Frontier Mountain 10075,54810,Valid,H6,2.1,Found,2011,-72.952120,160.464580,"(-72.95212, 160.46458)"
+160078,Frontier Mountain 10076,54811,Valid,H4,2.5,Found,2011,-72.966630,160.527620,"(-72.96663, 160.52762)"
