@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155468,Dhofar 1664,55582,Valid,H6,"2,266",Found,2011,19.179000,54.932670,"(19.179, 54.93267)"
 155469,Dhofar 1665,56380,Valid,L3,"3,687",Found,2011,19.172770,54.922330,"(19.17277, 54.92233)"
 155470,Dhofar 1666,56381,Valid,L4,"1,300",Found,2011,19.180850,54.924700,"(19.18085, 54.9247)"
+155471,Dhofar 1668,55603,Valid,Martian (shergottite),6.1,Found,2011,18.322000,54.148000,"(18.322, 54.148)"
