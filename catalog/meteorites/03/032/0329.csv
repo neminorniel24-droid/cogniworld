@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164492,Ilafegh 004,12009,Valid,H5,450,Found,1989,21.550000,1.533330,"(21.55, 1.53333)"
 164493,Ilafegh 005,12010,Valid,H5,474,Found,1989,21.550000,1.683330,"(21.55, 1.68333)"
 164494,Ilafegh 006,12011,Valid,L4,179,Found,1989,21.600000,1.333330,"(21.6, 1.33333)"
+164495,Ilafegh 007,12012,Valid,H5,615,Found,1989,21.600000,1.450000,"(21.6, 1.45)"
