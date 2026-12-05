@@ -139,3 +139,13 @@ lightning,System,Update,Unknown,Moderate,Unlikely,severity_label,Moderate
 lightning,System,Update,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 lightning,System,Update,Unknown,Moderate,Unlikely,reference_check,required
 lightning,System,Update,Unknown,Moderate,Unlikely,display_lane,system
+lightning,System,Update,Unknown,Moderate,Unknown,delivery,offline_only
+lightning,System,Update,Unknown,Moderate,Unknown,authority_verification,unverified
+lightning,System,Update,Unknown,Moderate,Unknown,human_review,required
+lightning,System,Update,Unknown,Moderate,Unknown,status_label,System
+lightning,System,Update,Unknown,Moderate,Unknown,message_label,Update
+lightning,System,Update,Unknown,Moderate,Unknown,urgency_label,Unknown
+lightning,System,Update,Unknown,Moderate,Unknown,severity_label,Moderate
+lightning,System,Update,Unknown,Moderate,Unknown,certainty_label,Unknown
+lightning,System,Update,Unknown,Moderate,Unknown,reference_check,required
+lightning,System,Update,Unknown,Moderate,Unknown,display_lane,system
