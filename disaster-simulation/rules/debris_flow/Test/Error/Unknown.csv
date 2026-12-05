@@ -149,3 +149,13 @@ debris_flow,Test,Error,Unknown,Moderate,Unknown,severity_label,Moderate
 debris_flow,Test,Error,Unknown,Moderate,Unknown,certainty_label,Unknown
 debris_flow,Test,Error,Unknown,Moderate,Unknown,reference_check,required
 debris_flow,Test,Error,Unknown,Moderate,Unknown,display_lane,test
+debris_flow,Test,Error,Unknown,Minor,Observed,delivery,offline_only
+debris_flow,Test,Error,Unknown,Minor,Observed,authority_verification,unverified
+debris_flow,Test,Error,Unknown,Minor,Observed,human_review,required
+debris_flow,Test,Error,Unknown,Minor,Observed,status_label,Test
+debris_flow,Test,Error,Unknown,Minor,Observed,message_label,Error
+debris_flow,Test,Error,Unknown,Minor,Observed,urgency_label,Unknown
+debris_flow,Test,Error,Unknown,Minor,Observed,severity_label,Minor
+debris_flow,Test,Error,Unknown,Minor,Observed,certainty_label,Observed
+debris_flow,Test,Error,Unknown,Minor,Observed,reference_check,required
+debris_flow,Test,Error,Unknown,Minor,Observed,display_lane,test
