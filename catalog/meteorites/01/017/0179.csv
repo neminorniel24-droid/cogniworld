@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156997,Dominion Range 10103,54143,Valid,Eucrite-br,73.599999999999994,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 156998,Dominion Range 10104,54144,Valid,CO3,201,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 156999,Dominion Range 10105,54145,Valid,Howardite,40.9,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+157000,Dominion Range 10120,54146,Valid,Howardite,65.7,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
