@@ -199,3 +199,13 @@ mudflow,Test,Alert,Immediate,Minor,Unknown,severity_label,Minor
 mudflow,Test,Alert,Immediate,Minor,Unknown,certainty_label,Unknown
 mudflow,Test,Alert,Immediate,Minor,Unknown,reference_check,optional
 mudflow,Test,Alert,Immediate,Minor,Unknown,display_lane,test
+mudflow,Test,Alert,Immediate,Unknown,Observed,delivery,offline_only
+mudflow,Test,Alert,Immediate,Unknown,Observed,authority_verification,unverified
+mudflow,Test,Alert,Immediate,Unknown,Observed,human_review,required
+mudflow,Test,Alert,Immediate,Unknown,Observed,status_label,Test
+mudflow,Test,Alert,Immediate,Unknown,Observed,message_label,Alert
+mudflow,Test,Alert,Immediate,Unknown,Observed,urgency_label,Immediate
+mudflow,Test,Alert,Immediate,Unknown,Observed,severity_label,Unknown
+mudflow,Test,Alert,Immediate,Unknown,Observed,certainty_label,Observed
+mudflow,Test,Alert,Immediate,Unknown,Observed,reference_check,optional
+mudflow,Test,Alert,Immediate,Unknown,Observed,display_lane,test
