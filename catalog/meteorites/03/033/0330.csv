@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164526,Iron Creek,12047,Valid,"Iron, IIIAB","175,000",Found,1869,53.000000,-112.000000,"(53.0, -112.0)"
 164527,Iron River,12048,Valid,"Iron, IVA","1,420",Found,1889,46.079440,-88.559720,"(46.07944, -88.55972)"
 164528,Ischgl,56431,Valid,LL6,724,Found,1976,47.026330,10.273330,"(47.02633, 10.27333)"
+164529,Isheyevo,30726,Valid,CH/CBb,"16,000",Found,2003,53.616670,56.333330,"(53.61667, 56.33333)"
