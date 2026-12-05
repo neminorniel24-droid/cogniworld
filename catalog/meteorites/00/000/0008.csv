@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148434,Kadonah,12221,Valid,H6,89,Fell,1822,27.083330,78.333330,"(27.08333, 78.33333)"
 148435,Kaee,12222,Valid,H5,230,Fell,1838,27.250000,79.966670,"(27.25, 79.96667)"
 148436,Kagarlyk,12227,Valid,L6,"1,900",Fell,1908,49.866670,30.833330,"(49.86667, 30.83333)"
+148437,Kaidun,12228,Valid,CR2,"2,000",Fell,1980,15.000000,48.300000,"(15.0, 48.3)"
