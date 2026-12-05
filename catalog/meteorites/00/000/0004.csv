@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148220,Crumlin,5477,Valid,L5,"4,255",Fell,1902,54.616670,-6.216670,"(54.61667, -6.21667)"
 148221,Cumberland Falls,5496,Valid,Aubrite,"17,000",Fell,1919,36.833330,-84.350000,"(36.83333, -84.35)"
 148222,Cynthiana,5500,Valid,L/LL4,"6,000",Fell,1877,38.400000,-84.250000,"(38.4, -84.25)"
+148223,Dahmani,5504,Valid,LL6,"18,000",Fell,1981,35.616670,8.833330,"(35.61667, 8.83333)"
