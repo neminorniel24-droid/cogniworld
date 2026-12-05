@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164189,Hammadah al Hamra 212,11695,Valid,L5,565,Found,1997,28.482170,13.239170,"(28.48217, 13.23917)"
 164190,Hammadah al Hamra 213,11696,Valid,L3-6,"1,209",Found,1997,28.482000,13.318670,"(28.482, 13.31867)"
 164191,Hammadah al Hamra 214,11697,Valid,H6,"1,637",Found,1997,28.502670,13.231330,"(28.50267, 13.23133)"
+164192,LaPaz Icefield 031120,35789,Valid,L5,6.2,Found,2003,,,
