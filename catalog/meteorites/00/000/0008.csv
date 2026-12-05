@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148440,Kakowa,12231,Valid,L6,577,Fell,1858,45.133330,21.666670,"(45.13333, 21.66667)"
 148441,Kalaba,12232,Valid,H4,950,Fell,1951,-6.833330,29.500000,"(-6.83333, 29.5)"
 148442,Kalumbi,12236,Valid,L6,"4,500",Fell,1879,17.833330,73.983330,"(17.83333, 73.98333)"
+148443,Kamalpur,12238,Valid,L6,"2,770",Fell,1942,26.033330,81.466670,"(26.03333, 81.46667)"
