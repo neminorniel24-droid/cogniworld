@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153221,Bruno,5158,Valid,"Iron, IIAB","13,000",Found,1931,52.266670,-105.350000,"(52.26667, -105.35)"
 153222,Buck Mountain Wash,30446,Valid,H3-5,798,Found,2004,34.724530,-114.208830,"(34.72453, -114.20883)"
 153223,Buck Mountains 001,35488,Valid,H6,50,Found,2004,34.732450,-114.222570,"(34.73245, -114.22257)"
+153224,Buck Mountains 002,35489,Valid,L6,18.399999999999999,Found,2004,34.719330,-114.207830,"(34.71933, -114.20783)"
