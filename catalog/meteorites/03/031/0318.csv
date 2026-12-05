@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163904,Grove Mountains 98001,11394,Valid,OC,13.5,Found,1999,-72.971110,75.294720,"(-72.97111, 75.29472)"
 163905,Grove Mountains 98002,11395,Valid,L5,76.400000000000006,Found,1999,-72.821110,75.426390,"(-72.82111, 75.42639)"
 163906,Grove Mountains 98003,11396,Valid,"Iron, IAB-ung",282.2,Found,1999,-72.821110,75.421670,"(-72.82111, 75.42167)"
+163907,Grove Mountains 98004,11397,Valid,H5,154.80000000000001,Found,1999,-72.834720,75.421110,"(-72.83472, 75.42111)"
