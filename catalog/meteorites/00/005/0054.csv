@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150701,Allan Hills A77265,1576,Valid,H5,18.3,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150702,Allan Hills A77266,1577,Valid,H5,108.4,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150703,Cumulus Hills 04049,32515,Valid,Eucrite-unbr,90.2,Found,2003,,,
+150704,Allan Hills A77267,1578,Valid,L5,103.5,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
