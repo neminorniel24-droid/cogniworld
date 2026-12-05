@@ -119,3 +119,13 @@ tornado,Actual,Alert,Past,Moderate,Likely,severity_label,Moderate
 tornado,Actual,Alert,Past,Moderate,Likely,certainty_label,Likely
 tornado,Actual,Alert,Past,Moderate,Likely,reference_check,optional
 tornado,Actual,Alert,Past,Moderate,Likely,display_lane,simulation_inbox
+tornado,Actual,Alert,Past,Moderate,Possible,delivery,offline_only
+tornado,Actual,Alert,Past,Moderate,Possible,authority_verification,unverified
+tornado,Actual,Alert,Past,Moderate,Possible,human_review,required
+tornado,Actual,Alert,Past,Moderate,Possible,status_label,Actual
+tornado,Actual,Alert,Past,Moderate,Possible,message_label,Alert
+tornado,Actual,Alert,Past,Moderate,Possible,urgency_label,Past
+tornado,Actual,Alert,Past,Moderate,Possible,severity_label,Moderate
+tornado,Actual,Alert,Past,Moderate,Possible,certainty_label,Possible
+tornado,Actual,Alert,Past,Moderate,Possible,reference_check,optional
+tornado,Actual,Alert,Past,Moderate,Possible,display_lane,simulation_inbox
