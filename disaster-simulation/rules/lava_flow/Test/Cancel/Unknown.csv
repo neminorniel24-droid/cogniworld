@@ -29,3 +29,13 @@ lava_flow,Test,Cancel,Unknown,Extreme,Possible,severity_label,Extreme
 lava_flow,Test,Cancel,Unknown,Extreme,Possible,certainty_label,Possible
 lava_flow,Test,Cancel,Unknown,Extreme,Possible,reference_check,required
 lava_flow,Test,Cancel,Unknown,Extreme,Possible,display_lane,test
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,delivery,offline_only
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,authority_verification,unverified
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,human_review,required
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,status_label,Test
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,message_label,Cancel
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,urgency_label,Unknown
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,severity_label,Extreme
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,reference_check,required
+lava_flow,Test,Cancel,Unknown,Extreme,Unlikely,display_lane,test
