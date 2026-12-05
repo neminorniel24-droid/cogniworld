@@ -159,3 +159,13 @@ storm_surge,System,Error,Past,Minor,Observed,severity_label,Minor
 storm_surge,System,Error,Past,Minor,Observed,certainty_label,Observed
 storm_surge,System,Error,Past,Minor,Observed,reference_check,required
 storm_surge,System,Error,Past,Minor,Observed,display_lane,system
+storm_surge,System,Error,Past,Minor,Likely,delivery,offline_only
+storm_surge,System,Error,Past,Minor,Likely,authority_verification,unverified
+storm_surge,System,Error,Past,Minor,Likely,human_review,required
+storm_surge,System,Error,Past,Minor,Likely,status_label,System
+storm_surge,System,Error,Past,Minor,Likely,message_label,Error
+storm_surge,System,Error,Past,Minor,Likely,urgency_label,Past
+storm_surge,System,Error,Past,Minor,Likely,severity_label,Minor
+storm_surge,System,Error,Past,Minor,Likely,certainty_label,Likely
+storm_surge,System,Error,Past,Minor,Likely,reference_check,required
+storm_surge,System,Error,Past,Minor,Likely,display_lane,system
