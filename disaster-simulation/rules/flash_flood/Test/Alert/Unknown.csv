@@ -129,3 +129,13 @@ flash_flood,Test,Alert,Unknown,Moderate,Possible,severity_label,Moderate
 flash_flood,Test,Alert,Unknown,Moderate,Possible,certainty_label,Possible
 flash_flood,Test,Alert,Unknown,Moderate,Possible,reference_check,optional
 flash_flood,Test,Alert,Unknown,Moderate,Possible,display_lane,test
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,delivery,offline_only
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,authority_verification,unverified
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,human_review,required
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,status_label,Test
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,message_label,Alert
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,urgency_label,Unknown
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,severity_label,Moderate
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,certainty_label,Unlikely
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,reference_check,optional
+flash_flood,Test,Alert,Unknown,Moderate,Unlikely,display_lane,test
