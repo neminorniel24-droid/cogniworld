@@ -99,3 +99,13 @@ landslide,System,Error,Unknown,Severe,Unknown,severity_label,Severe
 landslide,System,Error,Unknown,Severe,Unknown,certainty_label,Unknown
 landslide,System,Error,Unknown,Severe,Unknown,reference_check,required
 landslide,System,Error,Unknown,Severe,Unknown,display_lane,system
+landslide,System,Error,Unknown,Moderate,Observed,delivery,offline_only
+landslide,System,Error,Unknown,Moderate,Observed,authority_verification,unverified
+landslide,System,Error,Unknown,Moderate,Observed,human_review,required
+landslide,System,Error,Unknown,Moderate,Observed,status_label,System
+landslide,System,Error,Unknown,Moderate,Observed,message_label,Error
+landslide,System,Error,Unknown,Moderate,Observed,urgency_label,Unknown
+landslide,System,Error,Unknown,Moderate,Observed,severity_label,Moderate
+landslide,System,Error,Unknown,Moderate,Observed,certainty_label,Observed
+landslide,System,Error,Unknown,Moderate,Observed,reference_check,required
+landslide,System,Error,Unknown,Moderate,Observed,display_lane,system
