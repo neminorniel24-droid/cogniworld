@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159645,Elton,10029,Valid,"Iron, ungrouped","1,900",Found,1936,33.716670,-100.833330,"(33.71667, -100.83333)"
 159646,Elyria,10030,Valid,"Iron, IIIAB","10,900",Found,1971,38.280000,-97.365000,"(38.28, -97.365)"
 159647,Emery,10031,Valid,Mesosiderite-A3,"16,700",Found,1962,43.563330,-97.583330,"(43.56333, -97.58333)"
+159648,Emmitsburg,10034,Valid,"Iron, IIIAB?",450,Found,1854,39.716670,-77.300000,"(39.71667, -77.3)"
