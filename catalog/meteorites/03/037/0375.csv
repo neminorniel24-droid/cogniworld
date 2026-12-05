@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166769,LaPaz Icefield 04642,34997,Valid,H-imp melt,1.2,Found,2004,,,
 166770,LaPaz Icefield 04643,34998,Valid,L5,0.67,Found,2004,,,
 166771,LaPaz Icefield 04644,34999,Relict,Chondrite-fusion crust,0.63,Found,2004,,,
+166772,LaPaz Icefield 04645,35000,Valid,LL5,0.35,Found,2004,,,
