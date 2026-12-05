@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153351,Camel Donga 044,50977,Valid,H6,15.29,Found,1993,-30.119670,126.866830,"(-30.11967, 126.86683)"
 153352,Camel Donga 045,50978,Valid,H4,26.9,Found,1993,-30.107000,126.842170,"(-30.107, 126.84217)"
+153353,Camel Donga 046,50979,Valid,LL6,9.09,Found,1993,-30.119000,126.838000,"(-30.119, 126.838)"
