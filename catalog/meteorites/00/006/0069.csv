@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151474,Assamakka,53892,Valid,"Iron, IVA-an","4,400",Found,2002,19.266670,5.916670,"(19.26667, 5.91667)"
 151475,as-Sanam,2352,Valid,Stone-uncl,,Found,1954,22.750000,51.166670,"(22.75, 51.16667)"
 151476,as-Su'aydan,2354,Valid,L5,"5,855",Found,1960,21.254170,55.305000,"(21.25417, 55.305)"
+151477,Asuka 8601,2355,Valid,H6,46.42,Found,1986,-72.833330,24.500000,"(-72.83333, 24.5)"
