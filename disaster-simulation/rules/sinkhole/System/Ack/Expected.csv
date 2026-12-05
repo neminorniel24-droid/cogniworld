@@ -229,3 +229,13 @@ sinkhole,System,Ack,Expected,Unknown,Possible,severity_label,Unknown
 sinkhole,System,Ack,Expected,Unknown,Possible,certainty_label,Possible
 sinkhole,System,Ack,Expected,Unknown,Possible,reference_check,required
 sinkhole,System,Ack,Expected,Unknown,Possible,display_lane,system
+sinkhole,System,Ack,Expected,Unknown,Unlikely,delivery,offline_only
+sinkhole,System,Ack,Expected,Unknown,Unlikely,authority_verification,unverified
+sinkhole,System,Ack,Expected,Unknown,Unlikely,human_review,required
+sinkhole,System,Ack,Expected,Unknown,Unlikely,status_label,System
+sinkhole,System,Ack,Expected,Unknown,Unlikely,message_label,Ack
+sinkhole,System,Ack,Expected,Unknown,Unlikely,urgency_label,Expected
+sinkhole,System,Ack,Expected,Unknown,Unlikely,severity_label,Unknown
+sinkhole,System,Ack,Expected,Unknown,Unlikely,certainty_label,Unlikely
+sinkhole,System,Ack,Expected,Unknown,Unlikely,reference_check,required
+sinkhole,System,Ack,Expected,Unknown,Unlikely,display_lane,system
