@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 172401,Miller Range 07018,51081,Valid,LL6,"1,665.7",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+172402,Miller Range 07019,51082,Valid,L5,"1,669.2",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
