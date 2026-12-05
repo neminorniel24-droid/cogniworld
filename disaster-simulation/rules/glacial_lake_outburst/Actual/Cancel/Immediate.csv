@@ -109,3 +109,13 @@ glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Observed,severity_label,M
 glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Observed,certainty_label,Observed
 glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Observed,reference_check,required
 glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Observed,display_lane,simulation_inbox
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,delivery,offline_only
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,authority_verification,unverified
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,human_review,required
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,status_label,Actual
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,message_label,Cancel
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,urgency_label,Immediate
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,severity_label,Moderate
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,certainty_label,Likely
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,reference_check,required
+glacial_lake_outburst,Actual,Cancel,Immediate,Moderate,Likely,display_lane,simulation_inbox
