@@ -79,3 +79,13 @@ drought,Actual,Update,Future,Severe,Possible,severity_label,Severe
 drought,Actual,Update,Future,Severe,Possible,certainty_label,Possible
 drought,Actual,Update,Future,Severe,Possible,reference_check,required
 drought,Actual,Update,Future,Severe,Possible,display_lane,simulation_inbox
+drought,Actual,Update,Future,Severe,Unlikely,delivery,offline_only
+drought,Actual,Update,Future,Severe,Unlikely,authority_verification,unverified
+drought,Actual,Update,Future,Severe,Unlikely,human_review,required
+drought,Actual,Update,Future,Severe,Unlikely,status_label,Actual
+drought,Actual,Update,Future,Severe,Unlikely,message_label,Update
+drought,Actual,Update,Future,Severe,Unlikely,urgency_label,Future
+drought,Actual,Update,Future,Severe,Unlikely,severity_label,Severe
+drought,Actual,Update,Future,Severe,Unlikely,certainty_label,Unlikely
+drought,Actual,Update,Future,Severe,Unlikely,reference_check,required
+drought,Actual,Update,Future,Severe,Unlikely,display_lane,simulation_inbox
