@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148762,Parambu,18102,Valid,LL5,"2,000",Fell,1967,-6.233330,-40.700000,"(-6.23333, -40.7)"
 148763,Paranaiba,18103,Valid,L6,"100,000",Fell,1956,-19.133330,-51.666670,"(-19.13333, -51.66667)"
 148764,Park Forest,18106,Valid,L5,"18,000",Fell,2003,41.484720,-87.679170,"(41.48472, -87.67917)"
+148765,Parnallee,18108,Valid,LL3.6,"77,600",Fell,1857,9.233330,78.350000,"(9.23333, 78.35)"
