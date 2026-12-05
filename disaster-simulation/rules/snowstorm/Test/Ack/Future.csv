@@ -109,3 +109,13 @@ snowstorm,Test,Ack,Future,Moderate,Observed,severity_label,Moderate
 snowstorm,Test,Ack,Future,Moderate,Observed,certainty_label,Observed
 snowstorm,Test,Ack,Future,Moderate,Observed,reference_check,required
 snowstorm,Test,Ack,Future,Moderate,Observed,display_lane,test
+snowstorm,Test,Ack,Future,Moderate,Likely,delivery,offline_only
+snowstorm,Test,Ack,Future,Moderate,Likely,authority_verification,unverified
+snowstorm,Test,Ack,Future,Moderate,Likely,human_review,required
+snowstorm,Test,Ack,Future,Moderate,Likely,status_label,Test
+snowstorm,Test,Ack,Future,Moderate,Likely,message_label,Ack
+snowstorm,Test,Ack,Future,Moderate,Likely,urgency_label,Future
+snowstorm,Test,Ack,Future,Moderate,Likely,severity_label,Moderate
+snowstorm,Test,Ack,Future,Moderate,Likely,certainty_label,Likely
+snowstorm,Test,Ack,Future,Moderate,Likely,reference_check,required
+snowstorm,Test,Ack,Future,Moderate,Likely,display_lane,test
