@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155406,Dhofar 1592,52598,Valid,H5,274,Found,2004,18.918000,54.353830,"(18.918, 54.35383)"
 155407,Dhofar 1593,52599,Valid,H5,"1,254",Found,2004,18.935830,54.319500,"(18.93583, 54.3195)"
 155408,Dhofar 1594,52600,Valid,H6-melt breccia,176,Found,2004,18.989500,54.434170,"(18.9895, 54.43417)"
+155409,Dhofar 1595,52601,Valid,L5,130,Found,2004,19.323000,54.537170,"(19.323, 54.53717)"
