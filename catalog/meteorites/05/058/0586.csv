@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177322,Northwest Africa 5336,49066,Valid,H6,"1,853",Found,2002,0.000000,0.000000,"(0.0, 0.0)"
 177323,Northwest Africa 5337,49067,Valid,H5,507.3,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 177324,Northwest Africa 5338,49068,Valid,H6,60.8,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+177325,Northwest Africa 534,17781,Valid,LL6,29,Found,2000,,,
