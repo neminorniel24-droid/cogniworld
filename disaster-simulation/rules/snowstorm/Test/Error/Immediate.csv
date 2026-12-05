@@ -139,3 +139,13 @@ snowstorm,Test,Error,Immediate,Moderate,Unlikely,severity_label,Moderate
 snowstorm,Test,Error,Immediate,Moderate,Unlikely,certainty_label,Unlikely
 snowstorm,Test,Error,Immediate,Moderate,Unlikely,reference_check,required
 snowstorm,Test,Error,Immediate,Moderate,Unlikely,display_lane,test
+snowstorm,Test,Error,Immediate,Moderate,Unknown,delivery,offline_only
+snowstorm,Test,Error,Immediate,Moderate,Unknown,authority_verification,unverified
+snowstorm,Test,Error,Immediate,Moderate,Unknown,human_review,required
+snowstorm,Test,Error,Immediate,Moderate,Unknown,status_label,Test
+snowstorm,Test,Error,Immediate,Moderate,Unknown,message_label,Error
+snowstorm,Test,Error,Immediate,Moderate,Unknown,urgency_label,Immediate
+snowstorm,Test,Error,Immediate,Moderate,Unknown,severity_label,Moderate
+snowstorm,Test,Error,Immediate,Moderate,Unknown,certainty_label,Unknown
+snowstorm,Test,Error,Immediate,Moderate,Unknown,reference_check,required
+snowstorm,Test,Error,Immediate,Moderate,Unknown,display_lane,test
