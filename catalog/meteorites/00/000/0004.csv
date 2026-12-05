@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148213,Collescipoli,5403,Valid,H5,"5,000",Fell,1890,42.533330,12.616670,"(42.53333, 12.61667)"
 148214,Conquista,5418,Valid,H4,"20,350",Fell,1965,-19.850000,-47.550000,"(-19.85, -47.55)"
 148215,Cosina,5451,Valid,H5,"1,200",Fell,1844,21.166670,-100.866670,"(21.16667, -100.86667)"
+148216,Cranganore,5465,Valid,L6,"1,460",Fell,1917,10.200000,76.266670,"(10.2, 76.26667)"
