@@ -79,3 +79,13 @@ avalanche,Draft,Alert,Past,Severe,Possible,severity_label,Severe
 avalanche,Draft,Alert,Past,Severe,Possible,certainty_label,Possible
 avalanche,Draft,Alert,Past,Severe,Possible,reference_check,optional
 avalanche,Draft,Alert,Past,Severe,Possible,display_lane,draft
+avalanche,Draft,Alert,Past,Severe,Unlikely,delivery,offline_only
+avalanche,Draft,Alert,Past,Severe,Unlikely,authority_verification,unverified
+avalanche,Draft,Alert,Past,Severe,Unlikely,human_review,required
+avalanche,Draft,Alert,Past,Severe,Unlikely,status_label,Draft
+avalanche,Draft,Alert,Past,Severe,Unlikely,message_label,Alert
+avalanche,Draft,Alert,Past,Severe,Unlikely,urgency_label,Past
+avalanche,Draft,Alert,Past,Severe,Unlikely,severity_label,Severe
+avalanche,Draft,Alert,Past,Severe,Unlikely,certainty_label,Unlikely
+avalanche,Draft,Alert,Past,Severe,Unlikely,reference_check,optional
+avalanche,Draft,Alert,Past,Severe,Unlikely,display_lane,draft
