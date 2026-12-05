@@ -219,3 +219,13 @@ sandstorm,Actual,Update,Immediate,Unknown,Likely,severity_label,Unknown
 sandstorm,Actual,Update,Immediate,Unknown,Likely,certainty_label,Likely
 sandstorm,Actual,Update,Immediate,Unknown,Likely,reference_check,required
 sandstorm,Actual,Update,Immediate,Unknown,Likely,display_lane,simulation_inbox
+sandstorm,Actual,Update,Immediate,Unknown,Possible,delivery,offline_only
+sandstorm,Actual,Update,Immediate,Unknown,Possible,authority_verification,unverified
+sandstorm,Actual,Update,Immediate,Unknown,Possible,human_review,required
+sandstorm,Actual,Update,Immediate,Unknown,Possible,status_label,Actual
+sandstorm,Actual,Update,Immediate,Unknown,Possible,message_label,Update
+sandstorm,Actual,Update,Immediate,Unknown,Possible,urgency_label,Immediate
+sandstorm,Actual,Update,Immediate,Unknown,Possible,severity_label,Unknown
+sandstorm,Actual,Update,Immediate,Unknown,Possible,certainty_label,Possible
+sandstorm,Actual,Update,Immediate,Unknown,Possible,reference_check,required
+sandstorm,Actual,Update,Immediate,Unknown,Possible,display_lane,simulation_inbox
