@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159640,El-Oued,47729,Valid,H4,"2,305",Found,1952,31.533333,8.883333,"(31.533333, 8.883333)"
 159641,Elqui,10025,Valid,"Iron, IIAB",260,Found,1990,,,
 159642,El-Quss Abu Said,10026,Valid,CM2,53.1,Found,1999,27.314170,27.964670,"(27.31417, 27.96467)"
+159643,Elsinora,10027,Valid,H5,"1,797",Found,1922,-29.450000,143.600000,"(-29.45, 143.6)"
