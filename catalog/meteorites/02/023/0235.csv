@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159765,Frenchman Bay,10182,Valid,H3.5,"8,800",Found,1964,-30.608330,115.166670,"(-30.60833, 115.16667)"
 159766,Friona,10184,Valid,L5,"21,900",Found,1981,34.540000,-102.568330,"(34.54, -102.56833)"
 159767,Frontier Mountain 01001,10185,Valid,H5/6,3.2,Found,2001,-72.951940,160.500560,"(-72.95194, 160.50056)"
+159768,Frontier Mountain 01002,10186,Valid,H3,13.6,Found,2001,-72.952500,160.505280,"(-72.9525, 160.50528)"
