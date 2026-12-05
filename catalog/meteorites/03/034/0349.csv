@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165454,Lahmada 017,12430,Valid,H5,85,Found,1998,27.226500,-9.741170,"(27.2265, -9.74117)"
 165455,Lahmada 018,12431,Valid,H5,226,Found,1998,27.285000,-9.590170,"(27.285, -9.59017)"
 165456,Lahoma,12432,Valid,L5,"21,800",Found,1963,36.383330,-98.083330,"(36.38333, -98.08333)"
+165457,Lake Bonney,12436,Valid,L6,"2,750",Found,1961,-37.750000,140.300000,"(-37.75, 140.3)"
