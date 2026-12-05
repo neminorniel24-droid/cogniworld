@@ -29,3 +29,13 @@ landslide,Exercise,Update,Immediate,Extreme,Possible,severity_label,Extreme
 landslide,Exercise,Update,Immediate,Extreme,Possible,certainty_label,Possible
 landslide,Exercise,Update,Immediate,Extreme,Possible,reference_check,required
 landslide,Exercise,Update,Immediate,Extreme,Possible,display_lane,exercise
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,delivery,offline_only
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,authority_verification,unverified
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,human_review,required
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,status_label,Exercise
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,message_label,Update
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,urgency_label,Immediate
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,severity_label,Extreme
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,certainty_label,Unlikely
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,reference_check,required
+landslide,Exercise,Update,Immediate,Extreme,Unlikely,display_lane,exercise
