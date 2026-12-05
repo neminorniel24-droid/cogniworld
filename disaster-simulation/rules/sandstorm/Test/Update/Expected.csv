@@ -69,3 +69,13 @@ sandstorm,Test,Update,Expected,Severe,Likely,severity_label,Severe
 sandstorm,Test,Update,Expected,Severe,Likely,certainty_label,Likely
 sandstorm,Test,Update,Expected,Severe,Likely,reference_check,required
 sandstorm,Test,Update,Expected,Severe,Likely,display_lane,test
+sandstorm,Test,Update,Expected,Severe,Possible,delivery,offline_only
+sandstorm,Test,Update,Expected,Severe,Possible,authority_verification,unverified
+sandstorm,Test,Update,Expected,Severe,Possible,human_review,required
+sandstorm,Test,Update,Expected,Severe,Possible,status_label,Test
+sandstorm,Test,Update,Expected,Severe,Possible,message_label,Update
+sandstorm,Test,Update,Expected,Severe,Possible,urgency_label,Expected
+sandstorm,Test,Update,Expected,Severe,Possible,severity_label,Severe
+sandstorm,Test,Update,Expected,Severe,Possible,certainty_label,Possible
+sandstorm,Test,Update,Expected,Severe,Possible,reference_check,required
+sandstorm,Test,Update,Expected,Severe,Possible,display_lane,test
