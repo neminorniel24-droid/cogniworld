@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174403,North Portugal,17005,Valid,Iron,,Found,1931,41.000000,-8.000000,"(41.0, -8.0)"
 174404,North Reid,17006,Valid,LL5,308.7,Found,1969,-30.000000,128.916670,"(-30.0, 128.91667)"
 174405,North West Forrest (E6),17007,Valid,EL6,"4,400",Found,1971,-30.600000,127.816670,"(-30.6, 127.81667)"
+174406,North West Forrest (H),17008,Valid,H4,238.4,Found,1969,-30.766670,128.016670,"(-30.76667, 128.01667)"
