@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160639,Goronyo,34019,Valid,H4,"11,000",Found,2001,13.266670,5.400000,"(13.26667, 5.4)"
 160640,Gourara,30665,Valid,H6,"1,272",Found,2002,29.758830,1.884670,"(29.75883, 1.88467)"
 160641,Gove,52859,Relict,Relict iron,0,Found,1979,-12.263330,136.838330,"(-12.26333, 136.83833)"
+160642,Governador Valadares,10950,Valid,Martian (nakhlite),158,Found,1958,-18.850000,-41.950000,"(-18.85, -41.95)"
