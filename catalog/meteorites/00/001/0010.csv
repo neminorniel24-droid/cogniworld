@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148512,Kuznetzovo,12385,Valid,L6,"4,047",Fell,1932,55.200000,75.333330,"(55.2, 75.33333)"
 148513,Kyushu,12390,Valid,L6,"45,000",Fell,1886,32.033330,130.633330,"(32.03333, 130.63333)"
 148514,La Bécasse,12392,Valid,L6,"2,800",Fell,1879,47.083330,1.750000,"(47.08333, 1.75)"
+148515,La Charca,12394,Valid,OC,399,Fell,1878,20.666670,-101.283330,"(20.66667, -101.28333)"
