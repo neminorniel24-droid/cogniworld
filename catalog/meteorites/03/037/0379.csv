@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166979,LaPaz Icefield 10023,56964,Valid,LL5,378.5,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 166980,LaPaz Icefield 10024,56965,Valid,LL5,177.2,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 166981,LaPaz Icefield 10030,54156,Valid,CK5,50.8,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+166982,LaPaz Icefield 10031,54157,Valid,R6,12.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
