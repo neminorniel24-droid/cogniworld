@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165266,Joe Wright Mountain,12174,Valid,"Iron, IIIAB","42,600",Found,1884,35.766670,-91.500000,"(35.76667, -91.5)"
 165267,Joel's Iron,12175,Valid,"Iron, IIIAB","1,300",Found,1858,-24.000000,-69.000000,"(-24.0, -69.0)"
 165268,Johannesburg,55765,Valid,H4,63,Found,2012,35.377880,-117.637280,"(35.37788, -117.63728)"
+165269,Johannessen Nunataks 01001,12176,Valid,H5,"1,058.7",Found,2001,-72.858330,161.136110,"(-72.85833, 161.13611)"
