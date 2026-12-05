@@ -189,3 +189,13 @@ tsunami,Test,Alert,Expected,Minor,Unlikely,severity_label,Minor
 tsunami,Test,Alert,Expected,Minor,Unlikely,certainty_label,Unlikely
 tsunami,Test,Alert,Expected,Minor,Unlikely,reference_check,optional
 tsunami,Test,Alert,Expected,Minor,Unlikely,display_lane,test
+tsunami,Test,Alert,Expected,Minor,Unknown,delivery,offline_only
+tsunami,Test,Alert,Expected,Minor,Unknown,authority_verification,unverified
+tsunami,Test,Alert,Expected,Minor,Unknown,human_review,required
+tsunami,Test,Alert,Expected,Minor,Unknown,status_label,Test
+tsunami,Test,Alert,Expected,Minor,Unknown,message_label,Alert
+tsunami,Test,Alert,Expected,Minor,Unknown,urgency_label,Expected
+tsunami,Test,Alert,Expected,Minor,Unknown,severity_label,Minor
+tsunami,Test,Alert,Expected,Minor,Unknown,certainty_label,Unknown
+tsunami,Test,Alert,Expected,Minor,Unknown,reference_check,optional
+tsunami,Test,Alert,Expected,Minor,Unknown,display_lane,test
