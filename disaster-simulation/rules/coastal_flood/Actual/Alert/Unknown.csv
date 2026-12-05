@@ -69,3 +69,13 @@ coastal_flood,Actual,Alert,Unknown,Severe,Likely,severity_label,Severe
 coastal_flood,Actual,Alert,Unknown,Severe,Likely,certainty_label,Likely
 coastal_flood,Actual,Alert,Unknown,Severe,Likely,reference_check,optional
 coastal_flood,Actual,Alert,Unknown,Severe,Likely,display_lane,simulation_inbox
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,delivery,offline_only
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,authority_verification,unverified
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,human_review,required
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,status_label,Actual
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,message_label,Alert
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,urgency_label,Unknown
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,severity_label,Severe
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,certainty_label,Possible
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,reference_check,optional
+coastal_flood,Actual,Alert,Unknown,Severe,Possible,display_lane,simulation_inbox
