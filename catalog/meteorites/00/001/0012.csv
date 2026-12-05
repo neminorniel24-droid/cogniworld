@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148645,Montlivault,16729,Valid,L6,500,Fell,1838,47.633330,1.583330,"(47.63333, 1.58333)"
 148646,Monze,16733,Valid,L6,,Fell,1950,-15.966670,27.350000,"(-15.96667, 27.35)"
 148647,Moore County,16736,Valid,Eucrite-cm,"1,880",Fell,1913,35.416670,-79.383330,"(35.41667, -79.38333)"
+148648,Mooresfort,16737,Valid,H5,"3,520",Fell,1810,52.450000,-8.333330,"(52.45, -8.33333)"
