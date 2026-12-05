@@ -199,3 +199,13 @@ earthquake,System,Ack,Expected,Minor,Unknown,severity_label,Minor
 earthquake,System,Ack,Expected,Minor,Unknown,certainty_label,Unknown
 earthquake,System,Ack,Expected,Minor,Unknown,reference_check,required
 earthquake,System,Ack,Expected,Minor,Unknown,display_lane,system
+earthquake,System,Ack,Expected,Unknown,Observed,delivery,offline_only
+earthquake,System,Ack,Expected,Unknown,Observed,authority_verification,unverified
+earthquake,System,Ack,Expected,Unknown,Observed,human_review,required
+earthquake,System,Ack,Expected,Unknown,Observed,status_label,System
+earthquake,System,Ack,Expected,Unknown,Observed,message_label,Ack
+earthquake,System,Ack,Expected,Unknown,Observed,urgency_label,Expected
+earthquake,System,Ack,Expected,Unknown,Observed,severity_label,Unknown
+earthquake,System,Ack,Expected,Unknown,Observed,certainty_label,Observed
+earthquake,System,Ack,Expected,Unknown,Observed,reference_check,required
+earthquake,System,Ack,Expected,Unknown,Observed,display_lane,system
