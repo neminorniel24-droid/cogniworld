@@ -199,3 +199,13 @@ lightning,Actual,Update,Past,Minor,Unknown,severity_label,Minor
 lightning,Actual,Update,Past,Minor,Unknown,certainty_label,Unknown
 lightning,Actual,Update,Past,Minor,Unknown,reference_check,required
 lightning,Actual,Update,Past,Minor,Unknown,display_lane,simulation_inbox
+lightning,Actual,Update,Past,Unknown,Observed,delivery,offline_only
+lightning,Actual,Update,Past,Unknown,Observed,authority_verification,unverified
+lightning,Actual,Update,Past,Unknown,Observed,human_review,required
+lightning,Actual,Update,Past,Unknown,Observed,status_label,Actual
+lightning,Actual,Update,Past,Unknown,Observed,message_label,Update
+lightning,Actual,Update,Past,Unknown,Observed,urgency_label,Past
+lightning,Actual,Update,Past,Unknown,Observed,severity_label,Unknown
+lightning,Actual,Update,Past,Unknown,Observed,certainty_label,Observed
+lightning,Actual,Update,Past,Unknown,Observed,reference_check,required
+lightning,Actual,Update,Past,Unknown,Observed,display_lane,simulation_inbox
