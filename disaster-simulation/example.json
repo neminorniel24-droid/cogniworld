@@ -1,0 +1,20 @@
+{
+  "hazard": "flash_flood",
+  "status": "Exercise",
+  "msgType": "Update",
+  "urgency": "Immediate",
+  "severity": "Severe",
+  "certainty": "Likely",
+  "output": {
+    "delivery": "offline_only",
+    "authority_verification": "unverified",
+    "human_review": "required",
+    "status_label": "Exercise",
+    "message_label": "Update",
+    "urgency_label": "Immediate",
+    "severity_label": "Severe",
+    "certainty_label": "Likely",
+    "reference_check": "required",
+    "display_lane": "exercise"
+  }
+}
