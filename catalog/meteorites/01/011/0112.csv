@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153619,Cricket Mountains,5472,Valid,H6,10.6,Found,1985,38.903060,-112.821110,"(38.90306, -112.82111)"
 153620,Crocker's Well,5473,Valid,LL7,3.8,Found,1956,-32.016670,139.783330,"(-32.01667, 139.78333)"
 153621,Crosbyton,5475,Valid,H,,Found,1963,33.666670,-101.266670,"(33.66667, -101.26667)"
+153622,Crow Peak,44709,Valid,"Iron, IIAB","6,320",Found,1958,44.477330,-103.972000,"(44.47733, -103.972)"
