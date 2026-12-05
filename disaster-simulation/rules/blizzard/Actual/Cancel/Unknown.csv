@@ -239,3 +239,13 @@ blizzard,Actual,Cancel,Unknown,Unknown,Unlikely,severity_label,Unknown
 blizzard,Actual,Cancel,Unknown,Unknown,Unlikely,certainty_label,Unlikely
 blizzard,Actual,Cancel,Unknown,Unknown,Unlikely,reference_check,required
 blizzard,Actual,Cancel,Unknown,Unknown,Unlikely,display_lane,simulation_inbox
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,delivery,offline_only
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,authority_verification,unverified
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,human_review,required
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,status_label,Actual
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,message_label,Cancel
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,urgency_label,Unknown
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,severity_label,Unknown
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,certainty_label,Unknown
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,reference_check,required
+blizzard,Actual,Cancel,Unknown,Unknown,Unknown,display_lane,simulation_inbox
