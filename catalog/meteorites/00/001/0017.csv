@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148851,Rich Mountain,22597,Valid,L6,668,Fell,1903,35.033330,-83.033330,"(35.03333, -83.03333)"
 148852,Uzcudun,24140,Valid,L,"20,000",Fell,1948,-44.116670,-66.150000,"(-44.11667, -66.15)"
+148853,Richardton,22599,Valid,H5,"90,000",Fell,1918,46.883330,-102.316670,"(46.88333, -102.31667)"
