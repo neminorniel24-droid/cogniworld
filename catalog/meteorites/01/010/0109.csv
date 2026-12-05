@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153452,Chaunskij,5333,Valid,Mesosiderite-an,"1,990",Found,1985,69.100000,172.600000,"(69.1, 172.6)"
 153453,Chebankol,5335,Valid,"Iron, IAB-sHL","127,760",Found,1938,53.666670,88.000000,"(53.66667, 88.0)"
 153454,Cheder,5336,Valid,"Iron, IID","5,390",Found,2003,51.533330,94.600000,"(51.53333, 94.6)"
+153455,Chesterville,5343,Valid,"Iron, IIAB","16,500",Found,1849,34.700000,-81.200000,"(34.7, -81.2)"
