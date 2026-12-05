@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164340,Harper Dry Lake 003,11834,Valid,L6,95,Found,1999,35.042500,-117.308370,"(35.0425, -117.30837)"
 164341,Harper Dry Lake 004,11835,Valid,LL3,37,Found,1999,35.055230,-117.302570,"(35.05523, -117.30257)"
 164342,Harper Dry Lake 005,11836,Valid,H6,24,Found,1999,35.050630,-117.301880,"(35.05063, -117.30188)"
+164343,Harper Dry Lake 006,11837,Valid,H6,26,Found,1999,35.047220,-117.307520,"(35.04722, -117.30752)"
