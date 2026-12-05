@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 154851,Deming,55792,Valid,H5,784,Found,2009,32.225480,-107.904590,"(32.22548, -107.90459)"
+154852,Dengli,6650,Valid,H3.8,243.5,Found,1976,39.066670,58.866670,"(39.06667, 58.86667)"
