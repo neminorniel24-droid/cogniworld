@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156313,Dingo Pup Donga,7647,Valid,Ureilite,122.7,Found,1965,-30.433330,126.100000,"(-30.43333, 126.1)"
 156314,Dispatch,7648,Valid,H,220,Found,1956,39.500000,-98.533330,"(39.5, -98.53333)"
 156315,Divnoe,7650,Valid,Achondrite-ung,"12,700",Found,1981,45.700000,43.700000,"(45.7, 43.7)"
+156316,Dix,7651,Valid,L6,"44,000",Found,1927,41.233330,-103.483330,"(41.23333, -103.48333)"
