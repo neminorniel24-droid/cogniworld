@@ -179,3 +179,13 @@ sandstorm,Draft,Alert,Future,Minor,Possible,severity_label,Minor
 sandstorm,Draft,Alert,Future,Minor,Possible,certainty_label,Possible
 sandstorm,Draft,Alert,Future,Minor,Possible,reference_check,optional
 sandstorm,Draft,Alert,Future,Minor,Possible,display_lane,draft
+sandstorm,Draft,Alert,Future,Minor,Unlikely,delivery,offline_only
+sandstorm,Draft,Alert,Future,Minor,Unlikely,authority_verification,unverified
+sandstorm,Draft,Alert,Future,Minor,Unlikely,human_review,required
+sandstorm,Draft,Alert,Future,Minor,Unlikely,status_label,Draft
+sandstorm,Draft,Alert,Future,Minor,Unlikely,message_label,Alert
+sandstorm,Draft,Alert,Future,Minor,Unlikely,urgency_label,Future
+sandstorm,Draft,Alert,Future,Minor,Unlikely,severity_label,Minor
+sandstorm,Draft,Alert,Future,Minor,Unlikely,certainty_label,Unlikely
+sandstorm,Draft,Alert,Future,Minor,Unlikely,reference_check,optional
+sandstorm,Draft,Alert,Future,Minor,Unlikely,display_lane,draft
