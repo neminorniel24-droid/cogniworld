@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165315,Kalahari 006,30735,Valid,H5,157,Found,,,,
 165316,Kalahari 007,30736,Valid,H4,72,Found,,,,
 165317,Kalahari 008,30737,Valid,Lunar (anorth),585,Found,1999,-20.981800,22.976600,"(-20.9818, 22.9766)"
+165318,Kalahari 009,30738,Valid,Lunar (basalt),"13,500",Found,1999,-20.981800,22.976600,"(-20.9818, 22.9766)"
