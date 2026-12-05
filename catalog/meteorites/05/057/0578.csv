@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176918,Northwest Africa 474,17742,Valid,H6,28.8,Found,1999,32.021670,-4.138330,"(32.02167, -4.13833)"
 176919,Northwest Africa 4741,45667,Valid,Achondrite-ung,20,Found,2005,0.000000,0.000000,"(0.0, 0.0)"
 176920,Northwest Africa 4742,45668,Valid,Ureilite-pmict,376,Found,2007,,,
+176921,Northwest Africa 4747,45004,Valid,Mesosiderite,"1,200",Found,2001,,,
