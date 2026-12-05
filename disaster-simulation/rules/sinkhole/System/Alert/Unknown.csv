@@ -39,3 +39,13 @@ sinkhole,System,Alert,Unknown,Extreme,Unlikely,severity_label,Extreme
 sinkhole,System,Alert,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 sinkhole,System,Alert,Unknown,Extreme,Unlikely,reference_check,optional
 sinkhole,System,Alert,Unknown,Extreme,Unlikely,display_lane,system
+sinkhole,System,Alert,Unknown,Extreme,Unknown,delivery,offline_only
+sinkhole,System,Alert,Unknown,Extreme,Unknown,authority_verification,unverified
+sinkhole,System,Alert,Unknown,Extreme,Unknown,human_review,required
+sinkhole,System,Alert,Unknown,Extreme,Unknown,status_label,System
+sinkhole,System,Alert,Unknown,Extreme,Unknown,message_label,Alert
+sinkhole,System,Alert,Unknown,Extreme,Unknown,urgency_label,Unknown
+sinkhole,System,Alert,Unknown,Extreme,Unknown,severity_label,Extreme
+sinkhole,System,Alert,Unknown,Extreme,Unknown,certainty_label,Unknown
+sinkhole,System,Alert,Unknown,Extreme,Unknown,reference_check,optional
+sinkhole,System,Alert,Unknown,Extreme,Unknown,display_lane,system
