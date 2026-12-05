@@ -149,3 +149,13 @@ cyclone,Actual,Error,Immediate,Moderate,Unknown,severity_label,Moderate
 cyclone,Actual,Error,Immediate,Moderate,Unknown,certainty_label,Unknown
 cyclone,Actual,Error,Immediate,Moderate,Unknown,reference_check,required
 cyclone,Actual,Error,Immediate,Moderate,Unknown,display_lane,simulation_inbox
+cyclone,Actual,Error,Immediate,Minor,Observed,delivery,offline_only
+cyclone,Actual,Error,Immediate,Minor,Observed,authority_verification,unverified
+cyclone,Actual,Error,Immediate,Minor,Observed,human_review,required
+cyclone,Actual,Error,Immediate,Minor,Observed,status_label,Actual
+cyclone,Actual,Error,Immediate,Minor,Observed,message_label,Error
+cyclone,Actual,Error,Immediate,Minor,Observed,urgency_label,Immediate
+cyclone,Actual,Error,Immediate,Minor,Observed,severity_label,Minor
+cyclone,Actual,Error,Immediate,Minor,Observed,certainty_label,Observed
+cyclone,Actual,Error,Immediate,Minor,Observed,reference_check,required
+cyclone,Actual,Error,Immediate,Minor,Observed,display_lane,simulation_inbox
