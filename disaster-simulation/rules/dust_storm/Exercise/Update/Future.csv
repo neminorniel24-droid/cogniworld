@@ -219,3 +219,13 @@ dust_storm,Exercise,Update,Future,Unknown,Likely,severity_label,Unknown
 dust_storm,Exercise,Update,Future,Unknown,Likely,certainty_label,Likely
 dust_storm,Exercise,Update,Future,Unknown,Likely,reference_check,required
 dust_storm,Exercise,Update,Future,Unknown,Likely,display_lane,exercise
+dust_storm,Exercise,Update,Future,Unknown,Possible,delivery,offline_only
+dust_storm,Exercise,Update,Future,Unknown,Possible,authority_verification,unverified
+dust_storm,Exercise,Update,Future,Unknown,Possible,human_review,required
+dust_storm,Exercise,Update,Future,Unknown,Possible,status_label,Exercise
+dust_storm,Exercise,Update,Future,Unknown,Possible,message_label,Update
+dust_storm,Exercise,Update,Future,Unknown,Possible,urgency_label,Future
+dust_storm,Exercise,Update,Future,Unknown,Possible,severity_label,Unknown
+dust_storm,Exercise,Update,Future,Unknown,Possible,certainty_label,Possible
+dust_storm,Exercise,Update,Future,Unknown,Possible,reference_check,required
+dust_storm,Exercise,Update,Future,Unknown,Possible,display_lane,exercise
