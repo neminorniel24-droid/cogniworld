@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170887,Majuba 007,54684,Valid,H4,"1,823.3",Found,2007,40.616670,-118.384720,"(40.61667, -118.38472)"
 170888,Makarewa,15392,Valid,L6,"2,300",Found,1879,-46.316670,168.400000,"(-46.31667, 168.4)"
 170889,Maldyak,15396,Valid,"Iron, IIIAB",992,Found,1939,63.333330,148.166670,"(63.33333, 148.16667)"
+170890,Maltahöhe,15399,Valid,"Iron, IAB-sLM","22,270",Found,1991,-24.916670,16.983330,"(-24.91667, 16.98333)"
