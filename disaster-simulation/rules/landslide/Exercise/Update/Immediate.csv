@@ -199,3 +199,13 @@ landslide,Exercise,Update,Immediate,Minor,Unknown,severity_label,Minor
 landslide,Exercise,Update,Immediate,Minor,Unknown,certainty_label,Unknown
 landslide,Exercise,Update,Immediate,Minor,Unknown,reference_check,required
 landslide,Exercise,Update,Immediate,Minor,Unknown,display_lane,exercise
+landslide,Exercise,Update,Immediate,Unknown,Observed,delivery,offline_only
+landslide,Exercise,Update,Immediate,Unknown,Observed,authority_verification,unverified
+landslide,Exercise,Update,Immediate,Unknown,Observed,human_review,required
+landslide,Exercise,Update,Immediate,Unknown,Observed,status_label,Exercise
+landslide,Exercise,Update,Immediate,Unknown,Observed,message_label,Update
+landslide,Exercise,Update,Immediate,Unknown,Observed,urgency_label,Immediate
+landslide,Exercise,Update,Immediate,Unknown,Observed,severity_label,Unknown
+landslide,Exercise,Update,Immediate,Unknown,Observed,certainty_label,Observed
+landslide,Exercise,Update,Immediate,Unknown,Observed,reference_check,required
+landslide,Exercise,Update,Immediate,Unknown,Observed,display_lane,exercise
