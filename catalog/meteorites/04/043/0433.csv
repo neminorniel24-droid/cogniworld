@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169697,Los Vientos 006,57191,Valid,H4,230,Found,2009,-24.683330,-69.766670,"(-24.68333, -69.76667)"
 169698,Los Vientos 007,57192,Valid,H5/6,701,Found,2010,-24.683330,-69.766670,"(-24.68333, -69.76667)"
 169699,Los Vientos 008,57193,Valid,H5,"1,617",Found,2010,-24.683330,-69.766670,"(-24.68333, -69.76667)"
+169700,Los Vientos 009,57194,Valid,H5,85,Found,2010,-24.683330,-69.766670,"(-24.68333, -69.76667)"
