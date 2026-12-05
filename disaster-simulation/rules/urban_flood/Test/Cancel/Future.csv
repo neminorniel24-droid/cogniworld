@@ -79,3 +79,13 @@ urban_flood,Test,Cancel,Future,Severe,Possible,severity_label,Severe
 urban_flood,Test,Cancel,Future,Severe,Possible,certainty_label,Possible
 urban_flood,Test,Cancel,Future,Severe,Possible,reference_check,required
 urban_flood,Test,Cancel,Future,Severe,Possible,display_lane,test
+urban_flood,Test,Cancel,Future,Severe,Unlikely,delivery,offline_only
+urban_flood,Test,Cancel,Future,Severe,Unlikely,authority_verification,unverified
+urban_flood,Test,Cancel,Future,Severe,Unlikely,human_review,required
+urban_flood,Test,Cancel,Future,Severe,Unlikely,status_label,Test
+urban_flood,Test,Cancel,Future,Severe,Unlikely,message_label,Cancel
+urban_flood,Test,Cancel,Future,Severe,Unlikely,urgency_label,Future
+urban_flood,Test,Cancel,Future,Severe,Unlikely,severity_label,Severe
+urban_flood,Test,Cancel,Future,Severe,Unlikely,certainty_label,Unlikely
+urban_flood,Test,Cancel,Future,Severe,Unlikely,reference_check,required
+urban_flood,Test,Cancel,Future,Severe,Unlikely,display_lane,test
