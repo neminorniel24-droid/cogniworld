@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153111,Binya,5052,Valid,"Iron, IIIF","11,300",Found,1981,-34.225000,146.381670,"(-34.225, 146.38167)"
 153112,Bir Hadi,5053,Valid,H5,855,Found,1958,19.416670,51.033330,"(19.41667, 51.03333)"
 153113,Bir Rebaa,5054,Valid,H6,"7,200",Found,1993,31.666670,8.416670,"(31.66667, 8.41667)"
+153114,Bi'r Tazit,48983,Valid,CK6,46,Found,1998,25.571170,12.371170,"(25.57117, 12.37117)"
