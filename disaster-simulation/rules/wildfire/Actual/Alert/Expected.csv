@@ -19,3 +19,13 @@ wildfire,Actual,Alert,Expected,Extreme,Likely,severity_label,Extreme
 wildfire,Actual,Alert,Expected,Extreme,Likely,certainty_label,Likely
 wildfire,Actual,Alert,Expected,Extreme,Likely,reference_check,optional
 wildfire,Actual,Alert,Expected,Extreme,Likely,display_lane,simulation_inbox
+wildfire,Actual,Alert,Expected,Extreme,Possible,delivery,offline_only
+wildfire,Actual,Alert,Expected,Extreme,Possible,authority_verification,unverified
+wildfire,Actual,Alert,Expected,Extreme,Possible,human_review,required
+wildfire,Actual,Alert,Expected,Extreme,Possible,status_label,Actual
+wildfire,Actual,Alert,Expected,Extreme,Possible,message_label,Alert
+wildfire,Actual,Alert,Expected,Extreme,Possible,urgency_label,Expected
+wildfire,Actual,Alert,Expected,Extreme,Possible,severity_label,Extreme
+wildfire,Actual,Alert,Expected,Extreme,Possible,certainty_label,Possible
+wildfire,Actual,Alert,Expected,Extreme,Possible,reference_check,optional
+wildfire,Actual,Alert,Expected,Extreme,Possible,display_lane,simulation_inbox
