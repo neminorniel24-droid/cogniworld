@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149056,Vilna,24183,Valid,L5,0.1,Fell,1967,54.225000,-111.691670,"(54.225, -111.69167)"
 149057,Virba,24185,Valid,L6,"3,600",Fell,1873,43.533330,22.633330,"(43.53333, 22.63333)"
 149058,Vishnupur,24187,Valid,LL4-6,"2,437",Fell,1906,23.100000,87.433330,"(23.1, 87.43333)"
+149059,Vissannapeta,24188,Valid,Eucrite-cm,"1,303.8",Fell,1997,16.833330,80.750000,"(16.83333, 80.75)"
