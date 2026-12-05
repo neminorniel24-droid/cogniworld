@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154816,David Glacier 92305,6611,Valid,L6,0.9,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
 154817,David Glacier 92306,6612,Valid,LL3.6,1.6,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
 154818,David Glacier 92307,6613,Valid,L6,5,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
+154819,David Glacier 92308,6614,Relict,Chondrite-fusion crust,1.7,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
