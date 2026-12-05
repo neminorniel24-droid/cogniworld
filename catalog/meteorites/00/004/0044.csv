@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 150201,Allan Hills 85138,1003,Valid,LL6,18,Found,1985,-76.835230,156.447480,"(-76.83523, 156.44748)"
 150202,Allan Hills 85139,1004,Valid,H6,26,Found,1985,-76.907050,156.668180,"(-76.90705, 156.66818)"
+150203,Allan Hills 85140,1005,Valid,H6,9.1,Found,1985,-76.908330,156.962020,"(-76.90833, 156.96202)"
