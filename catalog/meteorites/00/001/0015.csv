@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148751,Padvarninkai,18069,Valid,Eucrite-mmict,"3,858",Fell,1929,55.666670,25.000000,"(55.66667, 25.0)"
 148752,Paitan,18072,Valid,H6,515,Fell,1910,17.743330,120.455830,"(17.74333, 120.45583)"
+148753,Palahatchie,18073,Valid,OC,,Fell,1910,32.316670,-89.716670,"(32.31667, -89.71667)"
