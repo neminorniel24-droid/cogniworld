@@ -59,3 +59,13 @@ volcanic_ash,Exercise,Update,Future,Severe,Observed,severity_label,Severe
 volcanic_ash,Exercise,Update,Future,Severe,Observed,certainty_label,Observed
 volcanic_ash,Exercise,Update,Future,Severe,Observed,reference_check,required
 volcanic_ash,Exercise,Update,Future,Severe,Observed,display_lane,exercise
+volcanic_ash,Exercise,Update,Future,Severe,Likely,delivery,offline_only
+volcanic_ash,Exercise,Update,Future,Severe,Likely,authority_verification,unverified
+volcanic_ash,Exercise,Update,Future,Severe,Likely,human_review,required
+volcanic_ash,Exercise,Update,Future,Severe,Likely,status_label,Exercise
+volcanic_ash,Exercise,Update,Future,Severe,Likely,message_label,Update
+volcanic_ash,Exercise,Update,Future,Severe,Likely,urgency_label,Future
+volcanic_ash,Exercise,Update,Future,Severe,Likely,severity_label,Severe
+volcanic_ash,Exercise,Update,Future,Severe,Likely,certainty_label,Likely
+volcanic_ash,Exercise,Update,Future,Severe,Likely,reference_check,required
+volcanic_ash,Exercise,Update,Future,Severe,Likely,display_lane,exercise
