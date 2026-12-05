@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164371,Haxtun,11863,Valid,H/L4,"15,500",Found,1975,40.456670,-102.578340,"(40.45667, -102.57834)"
 164372,Hayden Creek,11864,Valid,"Iron, IIIAB",270,Found,1895,45.000000,-114.000000,"(45.0, -114.0)"
 164373,Hayes Center,11865,Valid,L6,"4,500",Found,1941,40.516670,-101.033330,"(40.51667, -101.03333)"
+164374,Hayy 001,55517,Valid,H5,"4,208",Found,2010,20.841320,57.629950,"(20.84132, 57.62995)"
