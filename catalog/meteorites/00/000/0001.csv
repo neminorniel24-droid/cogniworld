@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148069,Baldwyn,4926,Valid,L6,345,Fell,1922,34.500000,-88.666670,"(34.5, -88.66667)"
 148070,Bali,4928,Valid,CV3,"1,000",Fell,1907,5.383330,16.383330,"(5.38333, 16.38333)"
 148071,Ban Rong Du,4934,Valid,"Iron, ungrouped","16,700",Fell,1993,16.666670,101.183330,"(16.66667, 101.18333)"
+148072,Bandong,4935,Valid,LL6,"11,500",Fell,1871,-6.916670,107.600000,"(-6.91667, 107.6)"
