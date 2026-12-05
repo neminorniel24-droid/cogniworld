@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148816,Puerto Lápice,45984,Valid,Eucrite-br,500,Fell,2007,39.350000,-3.516670,"(39.35, -3.51667)"
 148817,Pulsora,18899,Valid,H5,560,Fell,1863,23.366670,75.183330,"(23.36667, 75.18333)"
 148818,Pultusk,18901,Valid,H5,"250,000",Fell,1868,52.766670,21.266670,"(52.76667, 21.26667)"
+148819,Punganaru,18902,Valid,Stone-uncl,100,Fell,1811,13.333330,78.950000,"(13.33333, 78.95)"
