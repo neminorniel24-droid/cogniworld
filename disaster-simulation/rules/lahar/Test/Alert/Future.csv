@@ -179,3 +179,13 @@ lahar,Test,Alert,Future,Minor,Possible,severity_label,Minor
 lahar,Test,Alert,Future,Minor,Possible,certainty_label,Possible
 lahar,Test,Alert,Future,Minor,Possible,reference_check,optional
 lahar,Test,Alert,Future,Minor,Possible,display_lane,test
+lahar,Test,Alert,Future,Minor,Unlikely,delivery,offline_only
+lahar,Test,Alert,Future,Minor,Unlikely,authority_verification,unverified
+lahar,Test,Alert,Future,Minor,Unlikely,human_review,required
+lahar,Test,Alert,Future,Minor,Unlikely,status_label,Test
+lahar,Test,Alert,Future,Minor,Unlikely,message_label,Alert
+lahar,Test,Alert,Future,Minor,Unlikely,urgency_label,Future
+lahar,Test,Alert,Future,Minor,Unlikely,severity_label,Minor
+lahar,Test,Alert,Future,Minor,Unlikely,certainty_label,Unlikely
+lahar,Test,Alert,Future,Minor,Unlikely,reference_check,optional
+lahar,Test,Alert,Future,Minor,Unlikely,display_lane,test
