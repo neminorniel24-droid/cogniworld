@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148465,Kendleton,12275,Valid,L4,"6,937",Fell,1939,29.450000,-96.000000,"(29.45, -96.0)"
 148466,Kendrapara,12276,Valid,H4-5,"6,669.2",Fell,2003,20.462500,86.702780,"(20.4625, 86.70278)"
 148467,Kerilis,12282,Valid,H5,"5,000",Fell,1874,48.400000,-3.300000,"(48.4, -3.3)"
+148468,Kernouve,12284,Valid,H6,"80,000",Fell,1869,48.116670,-3.083330,"(48.11667, -3.08333)"
