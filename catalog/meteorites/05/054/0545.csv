@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175294,Northwest Africa 2226,30908,Valid,Howardite,"1,004",Found,,,,
 175295,Northwest Africa 2227,30909,Valid,Eucrite,302,Found,,,,
 175296,Northwest Africa 2233,30910,Valid,Ureilite,167,Found,2003,,,
+175297,Northwest Africa 2234,17629,Valid,Ureilite,422,Found,2000,30.916670,-4.900000,"(30.91667, -4.9)"
