@@ -1,6 +1,8 @@
 > A GPU-accelerated artificial life simulation where evolution, cognition, emotion, and survival emerge from simple rules.
 # CogniWorld
 
+[Explore CogniWorld Laboratory in your browser](https://cogniworld-research-lab.mightypheasant32.chatgpt.site)
+
 A GPU-accelerated artificial life simulation: agents with small evolving neural
 "brains" live, forage, reproduce, and die across a procedurally generated
 world of plains, rivers, mountains, deserts, and caves. No scripted behavior —
