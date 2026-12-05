@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155682,Dhofar 296,7079,Valid,L5,"1,412",Found,2000,19.328330,54.700000,"(19.32833, 54.7)"
 155683,Dhofar 297,7080,Valid,L6,698,Found,2001,18.471670,54.153330,"(18.47167, 54.15333)"
 155684,Dhofar 298,7081,Valid,H6,677,Found,2001,18.176670,54.263330,"(18.17667, 54.26333)"
+155685,Dhofar 299,7082,Valid,L3.9,410,Found,2001,18.546670,54.310000,"(18.54667, 54.31)"
