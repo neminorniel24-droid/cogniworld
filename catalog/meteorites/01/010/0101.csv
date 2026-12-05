@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153060,Bear Lodge,4983,Valid,"Iron, IIIAB","48,500",Found,1931,44.500000,-104.200000,"(44.5, -104.2)"
 153061,Beaver,4985,Valid,L5,"25,628",Found,1940,36.800000,-100.533330,"(36.8, -100.53333)"
 153062,Beaver-Harrison,4987,Valid,L6,925,Found,1979,38.484170,-113.136390,"(38.48417, -113.13639)"
+153063,Bechar 001,4988,Valid,L6,"39,000",Found,1998,30.833330,-3.333330,"(30.83333, -3.33333)"
