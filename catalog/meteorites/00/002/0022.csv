@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149105,Zhaodong,30404,Valid,L4,"42,000",Fell,1984,45.816670,125.916670,"(45.81667, 125.91667)"
 149106,Zhovtnevyi,30407,Valid,H6,"107,000",Fell,1938,47.583330,37.250000,"(47.58333, 37.25)"
 149107,Zhuanghe,30408,Valid,H5,"2,900",Fell,1976,39.666670,122.983330,"(39.66667, 122.98333)"
+149108,Zmenj,30411,Valid,Howardite,246,Fell,1858,51.833330,26.833330,"(51.83333, 26.83333)"
