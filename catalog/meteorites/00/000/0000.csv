@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148036,Andreevka,2296,Valid,L3,600,Fell,1969,48.700000,37.500000,"(48.7, 37.5)"
 148037,Andura,2298,Valid,H6,"17,900",Fell,1939,20.883330,76.866670,"(20.88333, 76.86667)"
 148038,Northwest Africa 5815,50693,Valid,L5,256.8,Found,,0.000000,0.000000,"(0.0, 0.0)"
+148039,Angers,2301,Valid,L6,,Fell,1822,47.466670,-0.550000,"(47.46667, -0.55)"
