@@ -89,3 +89,13 @@ ice_storm,Exercise,Alert,Unknown,Severe,Unlikely,severity_label,Severe
 ice_storm,Exercise,Alert,Unknown,Severe,Unlikely,certainty_label,Unlikely
 ice_storm,Exercise,Alert,Unknown,Severe,Unlikely,reference_check,optional
 ice_storm,Exercise,Alert,Unknown,Severe,Unlikely,display_lane,exercise
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,delivery,offline_only
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,authority_verification,unverified
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,human_review,required
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,status_label,Exercise
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,message_label,Alert
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,urgency_label,Unknown
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,severity_label,Severe
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,certainty_label,Unknown
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,reference_check,optional
+ice_storm,Exercise,Alert,Unknown,Severe,Unknown,display_lane,exercise
