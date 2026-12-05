@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160777,Graves Nunataks 95203,10963,Valid,L5,"1,205.9000000000001",Found,1995,-86.716670,-141.500000,"(-86.71667, -141.5)"
 160778,Graves Nunataks 95204,10964,Valid,H5,"1,173.7",Found,1995,-86.716670,-141.500000,"(-86.71667, -141.5)"
 160779,Graves Nunataks 95205,10965,Valid,Ureilite,"1,459.8",Found,1995,-86.716670,-141.500000,"(-86.71667, -141.5)"
+160780,Graves Nunataks 95206,10966,Valid,L6,933.2,Found,1995,-86.716670,-141.500000,"(-86.71667, -141.5)"
