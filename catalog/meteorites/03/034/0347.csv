@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165352,Kifkakhsyagan,12304,Valid,"Iron, IIIAB","18,800",Found,1972,64.400000,172.700000,"(64.4, 172.7)"
 165353,Kimba,12310,Valid,H4,"1,492",Found,1997,-33.216670,136.416670,"(-33.21667, 136.41667)"
 165354,Kimble County,12311,Valid,H6,"153,800",Found,1918,30.416670,-99.400000,"(30.41667, -99.4)"
+165355,Kimbolton,12312,Valid,H4,"7,500",Found,1976,-40.071390,175.730280,"(-40.07139, 175.73028)"
