@@ -79,3 +79,13 @@ wildfire,System,Error,Past,Severe,Possible,severity_label,Severe
 wildfire,System,Error,Past,Severe,Possible,certainty_label,Possible
 wildfire,System,Error,Past,Severe,Possible,reference_check,required
 wildfire,System,Error,Past,Severe,Possible,display_lane,system
+wildfire,System,Error,Past,Severe,Unlikely,delivery,offline_only
+wildfire,System,Error,Past,Severe,Unlikely,authority_verification,unverified
+wildfire,System,Error,Past,Severe,Unlikely,human_review,required
+wildfire,System,Error,Past,Severe,Unlikely,status_label,System
+wildfire,System,Error,Past,Severe,Unlikely,message_label,Error
+wildfire,System,Error,Past,Severe,Unlikely,urgency_label,Past
+wildfire,System,Error,Past,Severe,Unlikely,severity_label,Severe
+wildfire,System,Error,Past,Severe,Unlikely,certainty_label,Unlikely
+wildfire,System,Error,Past,Severe,Unlikely,reference_check,required
+wildfire,System,Error,Past,Severe,Unlikely,display_lane,system
