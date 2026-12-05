@@ -9,3 +9,13 @@ wildfire,Test,Error,Unknown,Extreme,Observed,severity_label,Extreme
 wildfire,Test,Error,Unknown,Extreme,Observed,certainty_label,Observed
 wildfire,Test,Error,Unknown,Extreme,Observed,reference_check,required
 wildfire,Test,Error,Unknown,Extreme,Observed,display_lane,test
+wildfire,Test,Error,Unknown,Extreme,Likely,delivery,offline_only
+wildfire,Test,Error,Unknown,Extreme,Likely,authority_verification,unverified
+wildfire,Test,Error,Unknown,Extreme,Likely,human_review,required
+wildfire,Test,Error,Unknown,Extreme,Likely,status_label,Test
+wildfire,Test,Error,Unknown,Extreme,Likely,message_label,Error
+wildfire,Test,Error,Unknown,Extreme,Likely,urgency_label,Unknown
+wildfire,Test,Error,Unknown,Extreme,Likely,severity_label,Extreme
+wildfire,Test,Error,Unknown,Extreme,Likely,certainty_label,Likely
+wildfire,Test,Error,Unknown,Extreme,Likely,reference_check,required
+wildfire,Test,Error,Unknown,Extreme,Likely,display_lane,test
