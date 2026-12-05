@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 149351,Acfer 234,242,Valid,"Iron, IAB-ung",621,Found,1991,27.501110,4.098610,"(27.50111, 4.09861)"
 149352,Acfer 235,243,Valid,H5,461,Found,1991,27.518890,4.016670,"(27.51889, 4.01667)"
+149353,Acfer 236,244,Valid,LL6,81,Found,1991,27.510560,3.891110,"(27.51056, 3.89111)"
