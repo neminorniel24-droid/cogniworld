@@ -119,3 +119,13 @@ tsunami,System,Update,Unknown,Moderate,Likely,severity_label,Moderate
 tsunami,System,Update,Unknown,Moderate,Likely,certainty_label,Likely
 tsunami,System,Update,Unknown,Moderate,Likely,reference_check,required
 tsunami,System,Update,Unknown,Moderate,Likely,display_lane,system
+tsunami,System,Update,Unknown,Moderate,Possible,delivery,offline_only
+tsunami,System,Update,Unknown,Moderate,Possible,authority_verification,unverified
+tsunami,System,Update,Unknown,Moderate,Possible,human_review,required
+tsunami,System,Update,Unknown,Moderate,Possible,status_label,System
+tsunami,System,Update,Unknown,Moderate,Possible,message_label,Update
+tsunami,System,Update,Unknown,Moderate,Possible,urgency_label,Unknown
+tsunami,System,Update,Unknown,Moderate,Possible,severity_label,Moderate
+tsunami,System,Update,Unknown,Moderate,Possible,certainty_label,Possible
+tsunami,System,Update,Unknown,Moderate,Possible,reference_check,required
+tsunami,System,Update,Unknown,Moderate,Possible,display_lane,system
