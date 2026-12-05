@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149097,Zagami,30386,Valid,Martian (shergottite),"18,000",Fell,1962,11.733330,7.083330,"(11.73333, 7.08333)"
 149098,Zaisan,30388,Valid,H5,463,Fell,1963,47.500000,83.000000,"(47.5, 83.0)"
 149099,Zaisho,30389,Valid,"Pallasite, PMG-an",330,Fell,1898,33.700000,133.800000,"(33.7, 133.8)"
+149100,Zaoyang,30391,Valid,H5,"14,250",Fell,1984,32.300000,112.750000,"(32.3, 112.75)"
