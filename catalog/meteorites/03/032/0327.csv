@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164365,Havana,11857,Valid,"Iron, IAB complex",,Found,,40.333330,-90.050000,"(40.33333, -90.05)"
 164366,Haven,11858,Valid,H6,"6,100",Found,1950,37.964170,-97.755830,"(37.96417, -97.75583)"
 164367,Haviland (a),11860,Valid,H5,"1,035",Found,1937,37.616670,-99.100000,"(37.61667, -99.1)"
+164368,Haviland (b),11861,Valid,H5,"2,092",Found,1976,37.596670,-99.125000,"(37.59667, -99.125)"
