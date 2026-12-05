@@ -179,3 +179,13 @@ windstorm,System,Alert,Expected,Minor,Possible,severity_label,Minor
 windstorm,System,Alert,Expected,Minor,Possible,certainty_label,Possible
 windstorm,System,Alert,Expected,Minor,Possible,reference_check,optional
 windstorm,System,Alert,Expected,Minor,Possible,display_lane,system
+windstorm,System,Alert,Expected,Minor,Unlikely,delivery,offline_only
+windstorm,System,Alert,Expected,Minor,Unlikely,authority_verification,unverified
+windstorm,System,Alert,Expected,Minor,Unlikely,human_review,required
+windstorm,System,Alert,Expected,Minor,Unlikely,status_label,System
+windstorm,System,Alert,Expected,Minor,Unlikely,message_label,Alert
+windstorm,System,Alert,Expected,Minor,Unlikely,urgency_label,Expected
+windstorm,System,Alert,Expected,Minor,Unlikely,severity_label,Minor
+windstorm,System,Alert,Expected,Minor,Unlikely,certainty_label,Unlikely
+windstorm,System,Alert,Expected,Minor,Unlikely,reference_check,optional
+windstorm,System,Alert,Expected,Minor,Unlikely,display_lane,system
