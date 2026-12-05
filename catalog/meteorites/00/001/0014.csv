@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148709,Noventa Vicentina,17930,Valid,H4,177,Fell,1971,45.291670,11.527220,"(45.29167, 11.52722)"
 148710,Novo-Urei,17933,Valid,Ureilite,"1,900",Fell,1886,54.816670,46.000000,"(54.81667, 46.0)"
 148711,Novy-Ergi,17934,Valid,Stone-uncl,,Fell,1662,58.550000,31.333330,"(58.55, 31.33333)"
+148712,Novy-Projekt,17935,Valid,OC,"1,001",Fell,1908,56.000000,22.000000,"(56.0, 22.0)"
