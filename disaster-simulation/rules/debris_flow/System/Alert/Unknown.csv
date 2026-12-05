@@ -29,3 +29,13 @@ debris_flow,System,Alert,Unknown,Extreme,Possible,severity_label,Extreme
 debris_flow,System,Alert,Unknown,Extreme,Possible,certainty_label,Possible
 debris_flow,System,Alert,Unknown,Extreme,Possible,reference_check,optional
 debris_flow,System,Alert,Unknown,Extreme,Possible,display_lane,system
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,delivery,offline_only
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,authority_verification,unverified
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,human_review,required
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,status_label,System
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,message_label,Alert
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,urgency_label,Unknown
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,severity_label,Extreme
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,reference_check,optional
+debris_flow,System,Alert,Unknown,Extreme,Unlikely,display_lane,system
