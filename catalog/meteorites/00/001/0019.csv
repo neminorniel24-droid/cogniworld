@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148994,Tillaberi,23999,Valid,L6,"3,000",Fell,1970,14.250000,1.533330,"(14.25, 1.53333)"
 148995,Timochin,24004,Valid,H5,"65,500",Fell,1807,54.500000,35.200000,"(54.5, 35.2)"
 148996,Tirupati,24009,Valid,H6,230,Fell,1934,13.633330,79.416670,"(13.63333, 79.41667)"
+148997,Tissint,54823,Valid,Martian (shergottite),"7,000",Fell,2011,29.481950,-7.611230,"(29.48195, -7.61123)"
