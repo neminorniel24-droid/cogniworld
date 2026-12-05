@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163863,Grove Mountains 090298,57372,Valid,L4,12.3,Found,2010,-72.911470,75.106860,"(-72.91147, 75.10686)"
 163864,Grove Mountains 090306,57373,Valid,L3,67.19,Found,2010,-72.934500,75.317030,"(-72.9345, 75.31703)"
 163865,Grove Mountains 090312,57374,Valid,Ureilite,13.3,Found,2010,-72.934500,75.317030,"(-72.9345, 75.31703)"
+163866,Grove Mountains 090325,57375,Valid,H4,28.25,Found,2010,-72.825310,75.355440,"(-72.82531, 75.35544)"
