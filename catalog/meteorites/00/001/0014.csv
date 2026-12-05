@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148742,Ottawa,18046,Valid,LL6,840,Fell,1896,38.600000,-95.216670,"(38.6, -95.21667)"
 148743,Ouadangou,56729,Valid,L5,"4,440",Fell,2003,12.900000,0.080000,"(12.9, 0.08)"
 148744,Oued el Hadjar,18050,Valid,LL6,"1,215.5",Fell,1986,30.180000,-6.577170,"(30.18, -6.57717)"
+148745,Oum Dreyga,31282,Valid,H3-5,"17,000",Fell,2003,24.300000,-13.100000,"(24.3, -13.1)"
