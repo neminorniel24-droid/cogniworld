@@ -109,3 +109,13 @@ lightning,Actual,Cancel,Immediate,Moderate,Observed,severity_label,Moderate
 lightning,Actual,Cancel,Immediate,Moderate,Observed,certainty_label,Observed
 lightning,Actual,Cancel,Immediate,Moderate,Observed,reference_check,required
 lightning,Actual,Cancel,Immediate,Moderate,Observed,display_lane,simulation_inbox
+lightning,Actual,Cancel,Immediate,Moderate,Likely,delivery,offline_only
+lightning,Actual,Cancel,Immediate,Moderate,Likely,authority_verification,unverified
+lightning,Actual,Cancel,Immediate,Moderate,Likely,human_review,required
+lightning,Actual,Cancel,Immediate,Moderate,Likely,status_label,Actual
+lightning,Actual,Cancel,Immediate,Moderate,Likely,message_label,Cancel
+lightning,Actual,Cancel,Immediate,Moderate,Likely,urgency_label,Immediate
+lightning,Actual,Cancel,Immediate,Moderate,Likely,severity_label,Moderate
+lightning,Actual,Cancel,Immediate,Moderate,Likely,certainty_label,Likely
+lightning,Actual,Cancel,Immediate,Moderate,Likely,reference_check,required
+lightning,Actual,Cancel,Immediate,Moderate,Likely,display_lane,simulation_inbox
