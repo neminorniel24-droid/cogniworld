@@ -139,3 +139,13 @@ windstorm,Exercise,Update,Unknown,Moderate,Unlikely,severity_label,Moderate
 windstorm,Exercise,Update,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 windstorm,Exercise,Update,Unknown,Moderate,Unlikely,reference_check,required
 windstorm,Exercise,Update,Unknown,Moderate,Unlikely,display_lane,exercise
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,delivery,offline_only
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,authority_verification,unverified
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,human_review,required
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,status_label,Exercise
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,message_label,Update
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,urgency_label,Unknown
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,severity_label,Moderate
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,certainty_label,Unknown
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,reference_check,required
+windstorm,Exercise,Update,Unknown,Moderate,Unknown,display_lane,exercise
