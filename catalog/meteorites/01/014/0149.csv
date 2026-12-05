@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155480,Dhofar 1675,56312,Valid,Eucrite-pmict,168,Found,2004,18.259000,54.029470,"(18.259, 54.02947)"
 155481,Dhofar 1676,56182,Valid,H4,13.23,Found,2011,19.433820,54.690430,"(19.43382, 54.69043)"
 155482,Dhofar 1677,56183,Valid,H5,"4,388",Found,2011,19.365180,54.515650,"(19.36518, 54.51565)"
+155483,Dhofar 1678,56184,Valid,H6,13.02,Found,2011,19.362220,54.518930,"(19.36222, 54.51893)"
