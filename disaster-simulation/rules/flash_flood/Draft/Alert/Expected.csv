@@ -49,3 +49,13 @@ flash_flood,Draft,Alert,Expected,Extreme,Unknown,severity_label,Extreme
 flash_flood,Draft,Alert,Expected,Extreme,Unknown,certainty_label,Unknown
 flash_flood,Draft,Alert,Expected,Extreme,Unknown,reference_check,optional
 flash_flood,Draft,Alert,Expected,Extreme,Unknown,display_lane,draft
+flash_flood,Draft,Alert,Expected,Severe,Observed,delivery,offline_only
+flash_flood,Draft,Alert,Expected,Severe,Observed,authority_verification,unverified
+flash_flood,Draft,Alert,Expected,Severe,Observed,human_review,required
+flash_flood,Draft,Alert,Expected,Severe,Observed,status_label,Draft
+flash_flood,Draft,Alert,Expected,Severe,Observed,message_label,Alert
+flash_flood,Draft,Alert,Expected,Severe,Observed,urgency_label,Expected
+flash_flood,Draft,Alert,Expected,Severe,Observed,severity_label,Severe
+flash_flood,Draft,Alert,Expected,Severe,Observed,certainty_label,Observed
+flash_flood,Draft,Alert,Expected,Severe,Observed,reference_check,optional
+flash_flood,Draft,Alert,Expected,Severe,Observed,display_lane,draft
