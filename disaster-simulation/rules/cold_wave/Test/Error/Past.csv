@@ -149,3 +149,13 @@ cold_wave,Test,Error,Past,Moderate,Unknown,severity_label,Moderate
 cold_wave,Test,Error,Past,Moderate,Unknown,certainty_label,Unknown
 cold_wave,Test,Error,Past,Moderate,Unknown,reference_check,required
 cold_wave,Test,Error,Past,Moderate,Unknown,display_lane,test
+cold_wave,Test,Error,Past,Minor,Observed,delivery,offline_only
+cold_wave,Test,Error,Past,Minor,Observed,authority_verification,unverified
+cold_wave,Test,Error,Past,Minor,Observed,human_review,required
+cold_wave,Test,Error,Past,Minor,Observed,status_label,Test
+cold_wave,Test,Error,Past,Minor,Observed,message_label,Error
+cold_wave,Test,Error,Past,Minor,Observed,urgency_label,Past
+cold_wave,Test,Error,Past,Minor,Observed,severity_label,Minor
+cold_wave,Test,Error,Past,Minor,Observed,certainty_label,Observed
+cold_wave,Test,Error,Past,Minor,Observed,reference_check,required
+cold_wave,Test,Error,Past,Minor,Observed,display_lane,test
