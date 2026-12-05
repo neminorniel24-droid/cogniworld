@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176729,Northwest Africa 4533,44964,Valid,H4,"1,245",Found,2005,,,
 176730,Northwest Africa 4535,44965,Valid,H5,"1,490",Found,2005,,,
 176731,Northwest Africa 4536,45500,Valid,Eucrite,283.10000000000002,Found,2006,,,
+176732,Northwest Africa 4537,45501,Valid,Aubrite,261,Found,2005,,,
