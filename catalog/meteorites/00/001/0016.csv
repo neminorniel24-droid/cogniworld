@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148827,Quincay,22363,Valid,L6,65,Fell,1851,46.600000,0.250000,"(46.6, 0.25)"
 148828,Raco,22368,Valid,H5,"5,000",Fell,1957,-26.666670,-65.450000,"(-26.66667, -65.45)"
 148829,Raghunathpura,22371,Valid,"Iron, IIAB","10,200",Fell,1986,27.725280,76.465000,"(27.72528, 76.465)"
+148830,Rahimyar Khan,31302,Valid,L5,"67,225",Fell,1983,28.225000,70.200000,"(28.225, 70.2)"
