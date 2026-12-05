@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+debris_flow,Test,Ack,Past,Extreme,Observed,delivery,offline_only
+debris_flow,Test,Ack,Past,Extreme,Observed,authority_verification,unverified
+debris_flow,Test,Ack,Past,Extreme,Observed,human_review,required
+debris_flow,Test,Ack,Past,Extreme,Observed,status_label,Test
+debris_flow,Test,Ack,Past,Extreme,Observed,message_label,Ack
+debris_flow,Test,Ack,Past,Extreme,Observed,urgency_label,Past
+debris_flow,Test,Ack,Past,Extreme,Observed,severity_label,Extreme
+debris_flow,Test,Ack,Past,Extreme,Observed,certainty_label,Observed
+debris_flow,Test,Ack,Past,Extreme,Observed,reference_check,required
+debris_flow,Test,Ack,Past,Extreme,Observed,display_lane,test
