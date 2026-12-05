@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148417,Jhung,12085,Valid,L5,"5,900",Fell,1873,31.300000,72.383330,"(31.3, 72.38333)"
 148418,Jiange,12086,Valid,H5,222,Fell,1964,31.916670,104.916670,"(31.91667, 104.91667)"
 148419,Jianshi,12087,Valid,"Iron, IIIAB","600,000",Fell,1890,30.808330,109.500000,"(30.80833, 109.5)"
+148420,Jilin,12171,Valid,H5,"4,000,000",Fell,1976,44.050000,126.166670,"(44.05, 126.16667)"
