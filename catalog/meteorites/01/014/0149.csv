@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155471,Dhofar 1668,55603,Valid,Martian (shergottite),6.1,Found,2011,18.322000,54.148000,"(18.322, 54.148)"
 155472,Dhofar 1669,55753,Valid,Lunar (feldsp. breccia),3.3,Found,2010,18.425000,54.158000,"(18.425, 54.158)"
 155473,Dhofar 167,6952,Valid,H6,"3,636",Found,2000,19.058890,54.615000,"(19.05889, 54.615)"
+155474,Dhofar 1670,56096,Valid,H4,590.1,Found,2011,18.539580,54.573580,"(18.53958, 54.57358)"
