@@ -59,3 +59,13 @@ sinkhole,Exercise,Update,Immediate,Severe,Observed,severity_label,Severe
 sinkhole,Exercise,Update,Immediate,Severe,Observed,certainty_label,Observed
 sinkhole,Exercise,Update,Immediate,Severe,Observed,reference_check,required
 sinkhole,Exercise,Update,Immediate,Severe,Observed,display_lane,exercise
+sinkhole,Exercise,Update,Immediate,Severe,Likely,delivery,offline_only
+sinkhole,Exercise,Update,Immediate,Severe,Likely,authority_verification,unverified
+sinkhole,Exercise,Update,Immediate,Severe,Likely,human_review,required
+sinkhole,Exercise,Update,Immediate,Severe,Likely,status_label,Exercise
+sinkhole,Exercise,Update,Immediate,Severe,Likely,message_label,Update
+sinkhole,Exercise,Update,Immediate,Severe,Likely,urgency_label,Immediate
+sinkhole,Exercise,Update,Immediate,Severe,Likely,severity_label,Severe
+sinkhole,Exercise,Update,Immediate,Severe,Likely,certainty_label,Likely
+sinkhole,Exercise,Update,Immediate,Severe,Likely,reference_check,required
+sinkhole,Exercise,Update,Immediate,Severe,Likely,display_lane,exercise
