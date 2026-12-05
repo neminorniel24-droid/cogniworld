@@ -169,3 +169,13 @@ lahar,Draft,Ack,Immediate,Minor,Likely,severity_label,Minor
 lahar,Draft,Ack,Immediate,Minor,Likely,certainty_label,Likely
 lahar,Draft,Ack,Immediate,Minor,Likely,reference_check,required
 lahar,Draft,Ack,Immediate,Minor,Likely,display_lane,draft
+lahar,Draft,Ack,Immediate,Minor,Possible,delivery,offline_only
+lahar,Draft,Ack,Immediate,Minor,Possible,authority_verification,unverified
+lahar,Draft,Ack,Immediate,Minor,Possible,human_review,required
+lahar,Draft,Ack,Immediate,Minor,Possible,status_label,Draft
+lahar,Draft,Ack,Immediate,Minor,Possible,message_label,Ack
+lahar,Draft,Ack,Immediate,Minor,Possible,urgency_label,Immediate
+lahar,Draft,Ack,Immediate,Minor,Possible,severity_label,Minor
+lahar,Draft,Ack,Immediate,Minor,Possible,certainty_label,Possible
+lahar,Draft,Ack,Immediate,Minor,Possible,reference_check,required
+lahar,Draft,Ack,Immediate,Minor,Possible,display_lane,draft
