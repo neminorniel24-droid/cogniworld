@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169713,Los Vientos 025,57335,Valid,L~6,506,Found,2011,-24.683330,-69.766670,"(-24.68333, -69.76667)"
 169714,Los Vientos 026,57336,Valid,L~6,203,Found,2011,-24.683330,-69.766670,"(-24.68333, -69.76667)"
 169715,Los Vientos 027,57337,Valid,L~6,131,Found,2011,-24.683330,-69.766670,"(-24.68333, -69.76667)"
+169716,Los Vientos 028,57338,Valid,H~5,"12,110",Found,2012,-24.683330,-69.766670,"(-24.68333, -69.76667)"
