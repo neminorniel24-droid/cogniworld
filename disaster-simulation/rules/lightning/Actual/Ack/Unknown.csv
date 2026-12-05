@@ -19,3 +19,13 @@ lightning,Actual,Ack,Unknown,Extreme,Likely,severity_label,Extreme
 lightning,Actual,Ack,Unknown,Extreme,Likely,certainty_label,Likely
 lightning,Actual,Ack,Unknown,Extreme,Likely,reference_check,required
 lightning,Actual,Ack,Unknown,Extreme,Likely,display_lane,simulation_inbox
+lightning,Actual,Ack,Unknown,Extreme,Possible,delivery,offline_only
+lightning,Actual,Ack,Unknown,Extreme,Possible,authority_verification,unverified
+lightning,Actual,Ack,Unknown,Extreme,Possible,human_review,required
+lightning,Actual,Ack,Unknown,Extreme,Possible,status_label,Actual
+lightning,Actual,Ack,Unknown,Extreme,Possible,message_label,Ack
+lightning,Actual,Ack,Unknown,Extreme,Possible,urgency_label,Unknown
+lightning,Actual,Ack,Unknown,Extreme,Possible,severity_label,Extreme
+lightning,Actual,Ack,Unknown,Extreme,Possible,certainty_label,Possible
+lightning,Actual,Ack,Unknown,Extreme,Possible,reference_check,required
+lightning,Actual,Ack,Unknown,Extreme,Possible,display_lane,simulation_inbox
