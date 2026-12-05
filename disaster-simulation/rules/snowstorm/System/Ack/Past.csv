@@ -159,3 +159,13 @@ snowstorm,System,Ack,Past,Minor,Observed,severity_label,Minor
 snowstorm,System,Ack,Past,Minor,Observed,certainty_label,Observed
 snowstorm,System,Ack,Past,Minor,Observed,reference_check,required
 snowstorm,System,Ack,Past,Minor,Observed,display_lane,system
+snowstorm,System,Ack,Past,Minor,Likely,delivery,offline_only
+snowstorm,System,Ack,Past,Minor,Likely,authority_verification,unverified
+snowstorm,System,Ack,Past,Minor,Likely,human_review,required
+snowstorm,System,Ack,Past,Minor,Likely,status_label,System
+snowstorm,System,Ack,Past,Minor,Likely,message_label,Ack
+snowstorm,System,Ack,Past,Minor,Likely,urgency_label,Past
+snowstorm,System,Ack,Past,Minor,Likely,severity_label,Minor
+snowstorm,System,Ack,Past,Minor,Likely,certainty_label,Likely
+snowstorm,System,Ack,Past,Minor,Likely,reference_check,required
+snowstorm,System,Ack,Past,Minor,Likely,display_lane,system
