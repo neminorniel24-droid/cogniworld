@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172243,Miller Range 05032,44434,Valid,H6,127.8,Found,2005,,,
 172244,Miller Range 05033,44435,Valid,H5,179.2,Found,2005,,,
 172245,Miller Range 05034,44436,Valid,L6,192.4,Found,2005,,,
+172246,Miller Range 05035,36481,Valid,Lunar (basalt),142.19999999999999,Found,2005,,,
