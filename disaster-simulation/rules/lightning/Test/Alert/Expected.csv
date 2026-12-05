@@ -209,3 +209,13 @@ lightning,Test,Alert,Expected,Unknown,Observed,severity_label,Unknown
 lightning,Test,Alert,Expected,Unknown,Observed,certainty_label,Observed
 lightning,Test,Alert,Expected,Unknown,Observed,reference_check,optional
 lightning,Test,Alert,Expected,Unknown,Observed,display_lane,test
+lightning,Test,Alert,Expected,Unknown,Likely,delivery,offline_only
+lightning,Test,Alert,Expected,Unknown,Likely,authority_verification,unverified
+lightning,Test,Alert,Expected,Unknown,Likely,human_review,required
+lightning,Test,Alert,Expected,Unknown,Likely,status_label,Test
+lightning,Test,Alert,Expected,Unknown,Likely,message_label,Alert
+lightning,Test,Alert,Expected,Unknown,Likely,urgency_label,Expected
+lightning,Test,Alert,Expected,Unknown,Likely,severity_label,Unknown
+lightning,Test,Alert,Expected,Unknown,Likely,certainty_label,Likely
+lightning,Test,Alert,Expected,Unknown,Likely,reference_check,optional
+lightning,Test,Alert,Expected,Unknown,Likely,display_lane,test
