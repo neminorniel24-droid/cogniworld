@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174369,New Almelo,16951,Valid,L5,"8,000",Found,1917,39.666670,-100.000000,"(39.66667, -100.0)"
 174370,New Baltimore,16952,Valid,"Iron, ungrouped","20,000",Found,1922,40.000000,-78.850000,"(40.0, -78.85)"
 174371,New Deal,52094,Valid,H6,266,Found,2010,33.721000,-101.838900,"(33.721, -101.8389)"
+174372,New Leipzig,16955,Valid,"Iron, IAB-MG","20,000",Found,1936,46.366670,-101.950000,"(46.36667, -101.95)"
