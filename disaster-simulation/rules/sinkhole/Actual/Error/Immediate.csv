@@ -149,3 +149,13 @@ sinkhole,Actual,Error,Immediate,Moderate,Unknown,severity_label,Moderate
 sinkhole,Actual,Error,Immediate,Moderate,Unknown,certainty_label,Unknown
 sinkhole,Actual,Error,Immediate,Moderate,Unknown,reference_check,required
 sinkhole,Actual,Error,Immediate,Moderate,Unknown,display_lane,simulation_inbox
+sinkhole,Actual,Error,Immediate,Minor,Observed,delivery,offline_only
+sinkhole,Actual,Error,Immediate,Minor,Observed,authority_verification,unverified
+sinkhole,Actual,Error,Immediate,Minor,Observed,human_review,required
+sinkhole,Actual,Error,Immediate,Minor,Observed,status_label,Actual
+sinkhole,Actual,Error,Immediate,Minor,Observed,message_label,Error
+sinkhole,Actual,Error,Immediate,Minor,Observed,urgency_label,Immediate
+sinkhole,Actual,Error,Immediate,Minor,Observed,severity_label,Minor
+sinkhole,Actual,Error,Immediate,Minor,Observed,certainty_label,Observed
+sinkhole,Actual,Error,Immediate,Minor,Observed,reference_check,required
+sinkhole,Actual,Error,Immediate,Minor,Observed,display_lane,simulation_inbox
