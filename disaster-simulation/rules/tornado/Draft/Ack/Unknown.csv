@@ -89,3 +89,13 @@ tornado,Draft,Ack,Unknown,Severe,Unlikely,severity_label,Severe
 tornado,Draft,Ack,Unknown,Severe,Unlikely,certainty_label,Unlikely
 tornado,Draft,Ack,Unknown,Severe,Unlikely,reference_check,required
 tornado,Draft,Ack,Unknown,Severe,Unlikely,display_lane,draft
+tornado,Draft,Ack,Unknown,Severe,Unknown,delivery,offline_only
+tornado,Draft,Ack,Unknown,Severe,Unknown,authority_verification,unverified
+tornado,Draft,Ack,Unknown,Severe,Unknown,human_review,required
+tornado,Draft,Ack,Unknown,Severe,Unknown,status_label,Draft
+tornado,Draft,Ack,Unknown,Severe,Unknown,message_label,Ack
+tornado,Draft,Ack,Unknown,Severe,Unknown,urgency_label,Unknown
+tornado,Draft,Ack,Unknown,Severe,Unknown,severity_label,Severe
+tornado,Draft,Ack,Unknown,Severe,Unknown,certainty_label,Unknown
+tornado,Draft,Ack,Unknown,Severe,Unknown,reference_check,required
+tornado,Draft,Ack,Unknown,Severe,Unknown,display_lane,draft
