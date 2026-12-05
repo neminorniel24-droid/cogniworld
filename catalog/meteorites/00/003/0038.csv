@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149935,Allan Hills 84139,741,Valid,H5,157.1,Found,1984,-76.752800,158.762890,"(-76.7528, 158.76289)"
 149936,Allan Hills 84140,742,Valid,L6,164,Found,1984,-77.023800,156.996560,"(-77.0238, 156.99656)"
 149937,Allan Hills 84141,743,Valid,L6,130.30000000000001,Found,1984,-76.906810,156.847950,"(-76.90681, 156.84795)"
+149938,Cacilandia,5191,Valid,H6,,Found,,,,
