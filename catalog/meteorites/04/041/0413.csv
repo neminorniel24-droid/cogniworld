@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168679,Lewis Cliff 87240,13701,Valid,H5,44.3,Found,1987,-84.272880,161.712930,"(-84.27288, 161.71293)"
 168680,Lewis Cliff 87241,13702,Relict,Chondrite-fusion crust,0.5,Found,1987,-84.345630,161.310580,"(-84.34563, 161.31058)"
 168681,Lewis Cliff 87242,13703,Valid,H5,17.3,Found,1987,-84.272830,161.712700,"(-84.27283, 161.7127)"
+168682,Lewis Cliff 87243,13704,Valid,H5,34.799999999999997,Found,1987,-84.272810,161.712920,"(-84.27281, 161.71292)"
