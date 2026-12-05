@@ -219,3 +219,13 @@ glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Likely,severity_label,Unknown
 glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Likely,certainty_label,Likely
 glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Likely,reference_check,optional
 glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Likely,display_lane,simulation_inbox
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,delivery,offline_only
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,authority_verification,unverified
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,human_review,required
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,status_label,Actual
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,message_label,Alert
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,urgency_label,Unknown
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,severity_label,Unknown
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,certainty_label,Possible
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,reference_check,optional
+glacial_lake_outburst,Actual,Alert,Unknown,Unknown,Possible,display_lane,simulation_inbox
