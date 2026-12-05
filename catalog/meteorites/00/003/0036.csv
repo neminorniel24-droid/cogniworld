@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 149801,Allan Hills 84005,608,Valid,L5,"12,000",Found,1984,-76.891020,156.893210,"(-76.89102, 156.89321)"
 149802,Allan Hills 84006,609,Valid,H4/5,"16,000",Found,1984,-76.762280,158.774380,"(-76.76228, 158.77438)"
+149803,Allan Hills 84007,610,Valid,Aubrite,705.6,Found,1984,-76.877830,158.501930,"(-76.87783, 158.50193)"
