@@ -79,3 +79,13 @@ volcanic_ash,Actual,Alert,Expected,Severe,Possible,severity_label,Severe
 volcanic_ash,Actual,Alert,Expected,Severe,Possible,certainty_label,Possible
 volcanic_ash,Actual,Alert,Expected,Severe,Possible,reference_check,optional
 volcanic_ash,Actual,Alert,Expected,Severe,Possible,display_lane,simulation_inbox
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,delivery,offline_only
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,authority_verification,unverified
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,human_review,required
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,status_label,Actual
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,message_label,Alert
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,urgency_label,Expected
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,severity_label,Severe
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,certainty_label,Unlikely
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,reference_check,optional
+volcanic_ash,Actual,Alert,Expected,Severe,Unlikely,display_lane,simulation_inbox
