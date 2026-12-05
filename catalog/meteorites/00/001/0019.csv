@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148953,Ställdalen,23712,Valid,H5,"34,000",Fell,1876,59.933330,14.950000,"(59.93333, 14.95)"
 148954,Stannern,23713,Valid,Eucrite-mmict,"52,000",Fell,1808,49.283330,15.566670,"(49.28333, 15.56667)"
 148955,Stavropol,23717,Valid,L6,"1,500",Fell,1857,45.050000,41.983330,"(45.05, 41.98333)"
+148956,Ste. Marguerite,23099,Valid,H4,"4,960",Fell,1962,50.766670,3.000000,"(50.76667, 3.0)"
