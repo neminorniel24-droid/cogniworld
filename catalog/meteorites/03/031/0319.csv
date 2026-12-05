@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163977,Hamilton (Texas),11484,Valid,OC,"2,700",Found,1965,31.593330,-98.250000,"(31.59333, -98.25)"
 163978,Hammadah al Hamra 001,11486,Valid,H5,"19,418",Found,1990,29.000000,12.233330,"(29.0, 12.23333)"
 163979,Hammadah al Hamra 002,11487,Valid,H3.9,375,Found,1990,28.983330,12.150000,"(28.98333, 12.15)"
+163980,Hammadah al Hamra 003,11488,Valid,H5,"2,376",Found,1990,28.983330,12.183330,"(28.98333, 12.18333)"
