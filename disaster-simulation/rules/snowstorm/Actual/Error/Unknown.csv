@@ -189,3 +189,13 @@ snowstorm,Actual,Error,Unknown,Minor,Unlikely,severity_label,Minor
 snowstorm,Actual,Error,Unknown,Minor,Unlikely,certainty_label,Unlikely
 snowstorm,Actual,Error,Unknown,Minor,Unlikely,reference_check,required
 snowstorm,Actual,Error,Unknown,Minor,Unlikely,display_lane,simulation_inbox
+snowstorm,Actual,Error,Unknown,Minor,Unknown,delivery,offline_only
+snowstorm,Actual,Error,Unknown,Minor,Unknown,authority_verification,unverified
+snowstorm,Actual,Error,Unknown,Minor,Unknown,human_review,required
+snowstorm,Actual,Error,Unknown,Minor,Unknown,status_label,Actual
+snowstorm,Actual,Error,Unknown,Minor,Unknown,message_label,Error
+snowstorm,Actual,Error,Unknown,Minor,Unknown,urgency_label,Unknown
+snowstorm,Actual,Error,Unknown,Minor,Unknown,severity_label,Minor
+snowstorm,Actual,Error,Unknown,Minor,Unknown,certainty_label,Unknown
+snowstorm,Actual,Error,Unknown,Minor,Unknown,reference_check,required
+snowstorm,Actual,Error,Unknown,Minor,Unknown,display_lane,simulation_inbox
