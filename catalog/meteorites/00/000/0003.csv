@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148166,Cangas de Onis,5252,Valid,H5,"34,000",Fell,1866,43.383330,-5.150000,"(43.38333, -5.15)"
 148167,Canon City,5253,Valid,H6,"1,400",Fell,1973,38.470280,-105.241390,"(38.47028, -105.24139)"
 148168,Cape Girardeau,5260,Valid,H6,"2,300",Fell,1846,37.266670,-89.583330,"(37.26667, -89.58333)"
+148169,Capilla del Monte,5264,Valid,H6,750,Fell,1934,-30.883330,-64.550000,"(-30.88333, -64.55)"
