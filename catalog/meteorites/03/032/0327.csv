@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164393,Hoba,11890,Valid,"Iron, IVB","60,000,000",Found,1920,-19.583330,17.916670,"(-19.58333, 17.91667)"
 164394,Hobbs,11891,Valid,H4,"2,300",Found,1933,32.733330,-103.100000,"(32.73333, -103.1)"
 164395,Hobbs (b),11892,Valid,H5,"1,600",Found,1933,32.733330,-103.100000,"(32.73333, -103.1)"
+164396,Holland's Store,11896,Valid,"Iron, IIAB","12,200",Found,1887,34.366670,-85.433330,"(34.36667, -85.43333)"
