@@ -119,3 +119,13 @@ lightning,Actual,Update,Past,Moderate,Likely,severity_label,Moderate
 lightning,Actual,Update,Past,Moderate,Likely,certainty_label,Likely
 lightning,Actual,Update,Past,Moderate,Likely,reference_check,required
 lightning,Actual,Update,Past,Moderate,Likely,display_lane,simulation_inbox
+lightning,Actual,Update,Past,Moderate,Possible,delivery,offline_only
+lightning,Actual,Update,Past,Moderate,Possible,authority_verification,unverified
+lightning,Actual,Update,Past,Moderate,Possible,human_review,required
+lightning,Actual,Update,Past,Moderate,Possible,status_label,Actual
+lightning,Actual,Update,Past,Moderate,Possible,message_label,Update
+lightning,Actual,Update,Past,Moderate,Possible,urgency_label,Past
+lightning,Actual,Update,Past,Moderate,Possible,severity_label,Moderate
+lightning,Actual,Update,Past,Moderate,Possible,certainty_label,Possible
+lightning,Actual,Update,Past,Moderate,Possible,reference_check,required
+lightning,Actual,Update,Past,Moderate,Possible,display_lane,simulation_inbox
