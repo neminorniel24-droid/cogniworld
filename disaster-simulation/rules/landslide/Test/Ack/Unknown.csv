@@ -119,3 +119,13 @@ landslide,Test,Ack,Unknown,Moderate,Likely,severity_label,Moderate
 landslide,Test,Ack,Unknown,Moderate,Likely,certainty_label,Likely
 landslide,Test,Ack,Unknown,Moderate,Likely,reference_check,required
 landslide,Test,Ack,Unknown,Moderate,Likely,display_lane,test
+landslide,Test,Ack,Unknown,Moderate,Possible,delivery,offline_only
+landslide,Test,Ack,Unknown,Moderate,Possible,authority_verification,unverified
+landslide,Test,Ack,Unknown,Moderate,Possible,human_review,required
+landslide,Test,Ack,Unknown,Moderate,Possible,status_label,Test
+landslide,Test,Ack,Unknown,Moderate,Possible,message_label,Ack
+landslide,Test,Ack,Unknown,Moderate,Possible,urgency_label,Unknown
+landslide,Test,Ack,Unknown,Moderate,Possible,severity_label,Moderate
+landslide,Test,Ack,Unknown,Moderate,Possible,certainty_label,Possible
+landslide,Test,Ack,Unknown,Moderate,Possible,reference_check,required
+landslide,Test,Ack,Unknown,Moderate,Possible,display_lane,test
