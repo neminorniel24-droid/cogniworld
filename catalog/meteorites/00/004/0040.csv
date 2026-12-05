@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150031,Allan Hills 84233,835,Valid,"Iron, ungrouped",13.6,Found,1984,-76.711900,158.729420,"(-76.7119, 158.72942)"
 150032,Allan Hills 84234,836,Valid,L6,3.9,Found,1984,-76.952620,156.937600,"(-76.95262, 156.9376)"
 150033,Allan Hills 84235,837,Valid,EH3,6,Found,1984,-76.751740,158.764830,"(-76.75174, 158.76483)"
+150034,Allan Hills 84236,838,Valid,H5,32.299999999999997,Found,1984,-76.709840,159.326600,"(-76.70984, 159.3266)"
