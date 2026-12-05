@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148127,Bloomington,5076,Valid,LL6,67.8,Fell,1938,40.480000,-89.004170,"(40.48, -89.00417)"
 148128,Bo Xian,5090,Valid,LL3.9,"7,500",Fell,1977,33.833330,115.833330,"(33.83333, 115.83333)"
 148129,Bocas,5093,Valid,L6,56,Fell,1804,23.000000,-102.000000,"(23.0, -102.0)"
+148130,Bogou,5097,Valid,"Iron, IAB-MG","8,800",Fell,1962,12.500000,0.700000,"(12.5, 0.7)"
