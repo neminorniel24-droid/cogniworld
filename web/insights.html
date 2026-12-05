@@ -1,14 +1,55 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Population insights · CogniWorld</title><link href="/web/field.css" rel="stylesheet">
 <style>
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Segoe UI",sans-serif}main{max-width:1180px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;font-weight:500;margin:0}h1{font-size:clamp(34px,5vw,58px)}h2{font-size:25px}header,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}button,select{font:inherit;padding:6px 11px;border-radius:6px;background:var(--card);color:var(--ink);border:1px solid #778979;cursor:pointer}button:disabled{opacity:.55}#pin{background:var(--pine);color:white}p{margin:6px 0;color:var(--sub)}section{background:var(--card);padding:20px;border:1px solid var(--line);border-radius:10px;margin-top:16px}.pair,#cards{display:grid;gap:14px}.pair{grid-template-columns:1fr 1fr}#cards{grid-template-columns:repeat(4,1fr)}#cards section{border-top:3px solid #859c7d}output{display:block;font:33px Georgia,serif;margin-top:7px}canvas{display:block;width:100%;height:150px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}meter{width:100%}small{color:var(--sub)}@media(max-width:650px){main{padding:12px}#cards{grid-template-columns:repeat(2,1fr);gap:6px}.pair{grid-template-columns:1fr;gap:0}}
-</style></head><body><nav class="cw-nav" aria-label="CogniWorld navigation"><a class="cw-brand" href="/">CogniWorld</a><div class="cw-links"><a href="/">Field station</a><a href="/atlas">Atlas</a><a href="/3d">3D world</a><a href="/insights" aria-current="page">Insights</a></div></nav><main>
+.analyst{background:#17382e;color:#eef1e4;border-color:#214b3d}.analyst p,.analyst small{color:#c7d9ca}.analyst output{color:#efcf91}.analyst details{margin-top:12px;border-top:1px solid #527165;padding-top:10px}.analyst summary{cursor:pointer}.analyst select{max-width:100%}.analyst h2{font-size:29px}.analyst label{display:grid;gap:4px}</style></head><body><nav class="cw-nav" aria-label="CogniWorld navigation"><a class="cw-brand" href="/">CogniWorld</a><div class="cw-links"><a href="/">Field station</a><a href="/atlas">Atlas</a><a href="/3d">3D world</a><a href="/insights" aria-current="page">Insights</a></div></nav><main>
 <header><div><h1>Population insights</h1><p id="status" role="status">Waiting for the first snapshot…</p></div><div class="controls"><button id="pin" disabled>Pin baseline</button><button id="export" disabled>Export history CSV</button></div></header>
+<section class="analyst" aria-label="CogniWorld analyst">
+<header><h2>CogniWorld analyst</h2><label>Ask about this run
+<select id="question"><option value="forecast">Where is mean energy heading?</option><option value="habitat">Where are residents finding food?</option><option value="turnover">How much turnover occurred?</option><option value="goals">Which goal is most common?</option></select></label></header>
+<p id="source">Waiting for simulation data</p><output id="estimate"></output><p id="answer"></p>
+<details id="evaluation"><summary>How reliable is the forecast?</summary><p id="score"></p><p id="signals"></p>
+<small>The browser fits a regularized linear model to this run’s recent snapshots. It learns the change in mean energy over two simulation steps. Each historical prediction is scored before its outcome enters training. Errors are in energy units, and smaller is better. An intervention may change the pattern.</small></details>
+</section>
 <div id="cards"></div>
 <section><header><h2>Population trend</h2><label>Measure <select id="metric"></select></label></header><p id="baseline">Pin a snapshot to compare it with later steps in this run.</p><canvas id="trend" aria-label="Selected population metric over simulation steps"></canvas><small id="range"></small></section>
 <section><h2>Foraging by habitat</h2><p>Food and energy change are averages per recorded decision, grouped by the resident’s destination. Newly refilled slots contribute after their first decision.</p><div class="scroll"><table><thead><tr><th>Habitat</th><th>Residents</th><th>Decisions</th><th>Food collected</th><th>Energy change</th><th>Moved %</th></tr></thead><tbody id="habitats"></tbody></table></div></section>
 <div class="pair"><section><h2>Current goals</h2><div id="goals"></div></section><section><h2>Selected strategies</h2><div id="strategies"></div></section></div>
 <p>Refills count slots restored by reproduction since startup. Neural activation measures the mean absolute hidden response per recorded decision on a 0–1 scale. The server retains the latest 120 published steps.</p>
 </main><script type="module">
+import {forecast,observation,minimumPairs} from '/web/analyst.mjs';
+function analyst(){
+  if(!data)return;
+  const step=data.summary.totals.step;
+  const question=el('question').value;
+  const predictive=question==='forecast';
+  el('evaluation').hidden=!predictive;
+  el('estimate').textContent='';
+  el('source').textContent=(predictive?'Model forecast':'Observed data')+' · snapshot at step '+step;
+  if(!predictive){
+    el('answer').textContent=observation(question,data);
+    return;
+  }
+  const f=forecast(data.samples);
+  el('signals').textContent='';
+  el('score').textContent=f.scored
+    ? 'Mean absolute error over '+f.scored+' chronological predictions · model '+fmt(f.mae)+' · holding energy constant '+fmt(f.baseline)+'.'
+    : 'Waiting for outcomes to score after training.';
+  if(!f.ready){
+    el('answer').textContent=f.hasInputs
+      ? 'Learning from this run · '+f.pairs+' of '+minimumPairs+' training pairs collected.'
+      : 'Waiting for two snapshots two steps apart with current decision readings.';
+    return;
+  }
+  el('estimate').textContent=fmt(f.estimate)+' energy at step '+f.step;
+  const evidence=f.scored<8 ? 'Early estimate, with '+f.scored+' outcomes scored.'
+    : f.mae<f.baseline ? 'Lower recent error than holding energy constant.'
+    : 'Holding energy constant was at least as accurate in this window.';
+  el('answer').textContent='Predicted change '+(f.delta>0?'+':'')+fmt(f.delta)+' from '+fmt(data.summary.totals.energy)+'. '+evidence;
+  const signals=f.signals.filter(s=>Math.abs(s.impact)>=.0001).slice(0,2);
+  if(signals.length) el('signals').textContent='Largest model contributions relative to typical inputs in this window · '+signals.map(s=>s.label+' ('+(s.impact>0?'+':'')+fmt(s.impact)+')').join(', ')+'. These describe associations.';
+}
+document.getElementById('question').onchange=analyst;
+
 const fields={residents:'Residents',energy:'Mean energy',slots_refilled:'Slots refilled',activation:'Neural activation',food:'Food per decision',energy_change:'Energy change per decision',moved_pct:'Moved (%)',decisions:'Recorded decisions'};
 const el=id=>document.getElementById(id);
 const node=(tag,value)=>{const n=document.createElement(tag);n.textContent=value;return n};
@@ -58,6 +99,7 @@ function distribution(key){
 function show(frame){
   if(data?.run!==frame.run)base=null;
   data=frame;
+  analyst();
   const {totals,habitats}=data.summary;
   el('status').textContent=(data.paused?'Paused · ':'')+'Completed steps '+totals.step+' · '+totals.decisions+' decisions sampled';
   el('pin').disabled=el('export').disabled=false;
