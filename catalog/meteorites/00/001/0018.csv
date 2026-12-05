@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148908,Sevilla,23508,Valid,LL4,180,Fell,1862,37.416670,-6.000000,"(37.41667, -6.0)"
 148909,Sevrukovo,23509,Valid,L5,"101,000",Fell,1874,50.616670,36.600000,"(50.61667, 36.6)"
 148910,Sfax,23512,Valid,L6,"7,000",Fell,1989,34.750000,10.716670,"(34.75, 10.71667)"
+148911,Shalka,23521,Valid,Diogenite,"4,000",Fell,1850,23.100000,87.300000,"(23.1, 87.3)"
