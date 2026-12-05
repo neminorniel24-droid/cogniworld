@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164373,Hayes Center,11865,Valid,L6,"4,500",Found,1941,40.516670,-101.033330,"(40.51667, -101.03333)"
 164374,Hayy 001,55517,Valid,H5,"4,208",Found,2010,20.841320,57.629950,"(20.84132, 57.62995)"
 164375,Hebei,11866,Valid,L6,"1,910",Found,1981,,,
+164376,Hebron,11867,Valid,H6,"21,820",Found,1965,40.166670,-97.600000,"(40.16667, -97.6)"
