@@ -119,3 +119,13 @@ avalanche,Exercise,Ack,Immediate,Moderate,Likely,severity_label,Moderate
 avalanche,Exercise,Ack,Immediate,Moderate,Likely,certainty_label,Likely
 avalanche,Exercise,Ack,Immediate,Moderate,Likely,reference_check,required
 avalanche,Exercise,Ack,Immediate,Moderate,Likely,display_lane,exercise
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,delivery,offline_only
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,authority_verification,unverified
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,human_review,required
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,status_label,Exercise
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,message_label,Ack
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,urgency_label,Immediate
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,severity_label,Moderate
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,certainty_label,Possible
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,reference_check,required
+avalanche,Exercise,Ack,Immediate,Moderate,Possible,display_lane,exercise
