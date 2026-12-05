@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164395,Hobbs (b),11892,Valid,H5,"1,600",Found,1933,32.733330,-103.100000,"(32.73333, -103.1)"
 164396,Holland's Store,11896,Valid,"Iron, IIAB","12,200",Found,1887,34.366670,-85.433330,"(34.36667, -85.43333)"
 164397,Holliday,11897,Valid,Iron,12,Found,1950,33.750000,-98.833330,"(33.75, -98.83333)"
+164398,Holly,11898,Valid,H4,299,Found,1937,38.066670,-102.100000,"(38.06667, -102.1)"
