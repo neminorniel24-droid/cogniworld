@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172632,Miller Range 07256,51279,Valid,L6,0.4,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172633,Miller Range 07257,51280,Valid,H6,4.2,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172634,Miller Range 07258,51281,Valid,L6,3,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+172635,Miller Range 07259,53196,Valid,Acapulcoite/lodranite,3.5,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
