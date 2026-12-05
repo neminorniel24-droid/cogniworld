@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167731,Lazbuddie,12746,Valid,LL5,"8,600",Found,1970,34.500000,-102.750000,"(34.5, -102.75)"
 167732,Lea County 001,12750,Valid,H5,498,Found,1988,32.033330,-103.150000,"(32.03333, -103.15)"
 167733,Lea County 002,12751,Valid,K3,11,Found,1988,32.033330,-103.166670,"(32.03333, -103.16667)"
+167734,Lea County 003,12752,Valid,H4,4.91,Found,1999,32.043330,-103.153330,"(32.04333, -103.15333)"
