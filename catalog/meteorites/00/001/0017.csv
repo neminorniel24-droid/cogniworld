@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148878,San Juan Capistrano,23128,Valid,H6,56,Fell,1973,33.484720,-117.662500,"(33.48472, -117.6625)"
 148879,San Michele,31315,Valid,L6,237,Fell,2002,43.666670,13.000000,"(43.66667, 13.0)"
 148880,San Pedro de Quiles,23130,Valid,L6,282,Fell,1956,-31.016670,-71.400000,"(-31.01667, -71.4)"
+148881,San Pedro Jacuaro,34063,Valid,LL6,460,Fell,1968,19.766670,-100.650000,"(19.76667, -100.65)"
