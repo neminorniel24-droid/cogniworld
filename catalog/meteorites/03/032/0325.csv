@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164263,Hammadah al Hamra 285,11768,Valid,Howardite,"1,236",Found,2000,29.038570,13.207120,"(29.03857, 13.20712)"
 164264,Hammadah al Hamra 286,11769,Valid,Eucrite,612,Found,2000,29.055680,13.119370,"(29.05568, 13.11937)"
 164265,Hammadah al Hamra 287,11770,Valid,LL6,620,Found,2000,28.990250,12.938580,"(28.99025, 12.93858)"
+164266,Hammadah al Hamra 288,11771,Valid,H6,"2,625",Found,1999,29.075500,12.577830,"(29.0755, 12.57783)"
