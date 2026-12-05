@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161261,Grosvenor Mountains 85207,11216,Valid,L6,"2,372.1",Found,1985,-85.666670,175.000000,"(-85.66667, 175.0)"
 161262,Grosvenor Mountains 85208,11217,Valid,L6,"1,356.9",Found,1985,-85.666670,175.000000,"(-85.66667, 175.0)"
 161263,Grosvenor Mountains 85209,11218,Valid,L6,"1,126.0999999999999",Found,1985,-85.666670,175.000000,"(-85.66667, 175.0)"
+161264,Grosvenor Mountains 85210,11219,Valid,H5,246.8,Found,1985,-85.666670,175.000000,"(-85.66667, 175.0)"
