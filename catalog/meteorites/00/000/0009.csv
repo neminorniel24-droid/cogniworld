@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148458,Kasamatsu,12266,Valid,H,710,Fell,1938,35.366670,136.766670,"(35.36667, 136.76667)"
 148459,Kasauli,30740,Valid,H4,"16,820",Fell,2003,29.583330,77.583330,"(29.58333, 77.58333)"
 148460,Katagum,35465,Valid,L6,"1,500",Fell,1999,11.333330,10.083330,"(11.33333, 10.08333)"
+148461,Kavarpura,47351,Valid,"Iron, IIE-an","6,800",Fell,2006,25.143330,75.813330,"(25.14333, 75.81333)"
