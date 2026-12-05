@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160574,Geologists Range 85700,10872,Valid,L6,"2,409",Found,1985,-82.500000,155.500000,"(-82.5, 155.5)"
 160575,Geologists Range 85701,10873,Valid,L6,438.6,Found,1985,-82.500000,155.500000,"(-82.5, 155.5)"
 160576,Geologists Range 99100,10874,Valid,H5,979.5,Found,1999,-82.500000,155.500000,"(-82.5, 155.5)"
+160577,Geologists Range 99101,10875,Valid,H4,383.9,Found,1999,-82.500000,155.500000,"(-82.5, 155.5)"
