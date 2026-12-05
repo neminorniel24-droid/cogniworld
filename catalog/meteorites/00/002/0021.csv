@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149069,Wethersfield (1982),24251,Valid,L6,"2,756",Fell,1982,41.710560,-72.673610,"(41.71056, -72.67361)"
 149070,Whetstone Mountains,49514,Valid,H5,"2,138.7399999999998",Fell,2009,31.961850,-110.434183,"(31.96185, -110.434183)"
 149071,Wiluna,24281,Valid,H5,"150,000",Fell,1967,-26.592780,120.328330,"(-26.59278, 120.32833)"
+149072,Witklip Farm,24321,Valid,H5,22,Fell,1918,-26.000000,30.000000,"(-26.0, 30.0)"
