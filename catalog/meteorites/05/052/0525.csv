@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174289,Mughsayl,45979,Valid,L6,300,Found,2005,16.924500,53.785000,"(16.9245, 53.785)"
 174290,Mühlau,16843,Valid,OC,5,Found,1877,47.283330,11.416670,"(47.28333, 11.41667)"
 174291,Muizenberg,16844,Valid,L6,"4,610",Found,1880,-34.100000,18.466670,"(-34.1, 18.46667)"
+174292,Mukinbudin,45813,Valid,H5,"8,200",Found,1938,-30.916670,118.200000,"(-30.91667, 118.2)"
