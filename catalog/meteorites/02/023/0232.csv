@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159625,Elephant Moraine A79010,10010,Valid,L6,287.3,Found,1979,-76.291670,157.222500,"(-76.29167, 157.2225)"
 159626,Elephant Moraine A79011,10011,Valid,Eucrite-pmict,86.4,Found,1979,-76.291110,157.221670,"(-76.29111, 157.22167)"
 159627,Elga,10012,Valid,"Iron, IIE","28,800",Found,1959,64.700000,141.200000,"(64.7, 141.2)"
+159628,Eli Elwah,10013,Valid,L6,"15,200",Found,1888,-34.500000,144.716670,"(-34.5, 144.71667)"
