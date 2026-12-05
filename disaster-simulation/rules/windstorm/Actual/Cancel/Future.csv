@@ -69,3 +69,13 @@ windstorm,Actual,Cancel,Future,Severe,Likely,severity_label,Severe
 windstorm,Actual,Cancel,Future,Severe,Likely,certainty_label,Likely
 windstorm,Actual,Cancel,Future,Severe,Likely,reference_check,required
 windstorm,Actual,Cancel,Future,Severe,Likely,display_lane,simulation_inbox
+windstorm,Actual,Cancel,Future,Severe,Possible,delivery,offline_only
+windstorm,Actual,Cancel,Future,Severe,Possible,authority_verification,unverified
+windstorm,Actual,Cancel,Future,Severe,Possible,human_review,required
+windstorm,Actual,Cancel,Future,Severe,Possible,status_label,Actual
+windstorm,Actual,Cancel,Future,Severe,Possible,message_label,Cancel
+windstorm,Actual,Cancel,Future,Severe,Possible,urgency_label,Future
+windstorm,Actual,Cancel,Future,Severe,Possible,severity_label,Severe
+windstorm,Actual,Cancel,Future,Severe,Possible,certainty_label,Possible
+windstorm,Actual,Cancel,Future,Severe,Possible,reference_check,required
+windstorm,Actual,Cancel,Future,Severe,Possible,display_lane,simulation_inbox
