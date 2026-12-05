@@ -179,3 +179,13 @@ dust_storm,System,Error,Unknown,Minor,Possible,severity_label,Minor
 dust_storm,System,Error,Unknown,Minor,Possible,certainty_label,Possible
 dust_storm,System,Error,Unknown,Minor,Possible,reference_check,required
 dust_storm,System,Error,Unknown,Minor,Possible,display_lane,system
+dust_storm,System,Error,Unknown,Minor,Unlikely,delivery,offline_only
+dust_storm,System,Error,Unknown,Minor,Unlikely,authority_verification,unverified
+dust_storm,System,Error,Unknown,Minor,Unlikely,human_review,required
+dust_storm,System,Error,Unknown,Minor,Unlikely,status_label,System
+dust_storm,System,Error,Unknown,Minor,Unlikely,message_label,Error
+dust_storm,System,Error,Unknown,Minor,Unlikely,urgency_label,Unknown
+dust_storm,System,Error,Unknown,Minor,Unlikely,severity_label,Minor
+dust_storm,System,Error,Unknown,Minor,Unlikely,certainty_label,Unlikely
+dust_storm,System,Error,Unknown,Minor,Unlikely,reference_check,required
+dust_storm,System,Error,Unknown,Minor,Unlikely,display_lane,system
