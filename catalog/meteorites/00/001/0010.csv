@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148507,Kunya-Urgench,12379,Valid,H5,"1,100,000",Fell,1998,42.250000,59.200000,"(42.25, 59.2)"
 148508,Kushiike,12381,Valid,OC,"4,460",Fell,1920,37.050000,138.383330,"(37.05, 138.38333)"
 148509,Kusiali,12382,Valid,L6,5,Fell,1860,29.683330,78.383330,"(29.68333, 78.38333)"
+148510,Kutais,12383,Valid,H5,23,Fell,1977,44.516670,39.300000,"(44.51667, 39.3)"
