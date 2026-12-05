@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165363,Kirishi,51592,Valid,L4,"1,350",Found,2006,59.548330,32.113330,"(59.54833, 32.11333)"
 165364,Kissij,12324,Valid,H5,"5,500",Found,1899,54.866670,50.883330,"(54.86667, 50.88333)"
 165365,Kittakittaooloo,12327,Valid,H4,"3,600",Found,1970,-28.033330,138.133330,"(-28.03333, 138.13333)"
+165366,Kivesvaara,12328,Valid,CM2,164,Found,1968,64.450000,27.566670,"(64.45, 27.56667)"
