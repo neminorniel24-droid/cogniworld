@@ -209,3 +209,13 @@ hail,Draft,Error,Future,Unknown,Observed,severity_label,Unknown
 hail,Draft,Error,Future,Unknown,Observed,certainty_label,Observed
 hail,Draft,Error,Future,Unknown,Observed,reference_check,required
 hail,Draft,Error,Future,Unknown,Observed,display_lane,draft
+hail,Draft,Error,Future,Unknown,Likely,delivery,offline_only
+hail,Draft,Error,Future,Unknown,Likely,authority_verification,unverified
+hail,Draft,Error,Future,Unknown,Likely,human_review,required
+hail,Draft,Error,Future,Unknown,Likely,status_label,Draft
+hail,Draft,Error,Future,Unknown,Likely,message_label,Error
+hail,Draft,Error,Future,Unknown,Likely,urgency_label,Future
+hail,Draft,Error,Future,Unknown,Likely,severity_label,Unknown
+hail,Draft,Error,Future,Unknown,Likely,certainty_label,Likely
+hail,Draft,Error,Future,Unknown,Likely,reference_check,required
+hail,Draft,Error,Future,Unknown,Likely,display_lane,draft
