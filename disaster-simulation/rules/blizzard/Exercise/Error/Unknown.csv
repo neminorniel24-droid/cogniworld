@@ -139,3 +139,13 @@ blizzard,Exercise,Error,Unknown,Moderate,Unlikely,severity_label,Moderate
 blizzard,Exercise,Error,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 blizzard,Exercise,Error,Unknown,Moderate,Unlikely,reference_check,required
 blizzard,Exercise,Error,Unknown,Moderate,Unlikely,display_lane,exercise
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,delivery,offline_only
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,authority_verification,unverified
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,human_review,required
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,status_label,Exercise
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,message_label,Error
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,urgency_label,Unknown
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,severity_label,Moderate
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,certainty_label,Unknown
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,reference_check,required
+blizzard,Exercise,Error,Unknown,Moderate,Unknown,display_lane,exercise
