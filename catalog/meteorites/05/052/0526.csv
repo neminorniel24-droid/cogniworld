@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174346,Naryilco,16918,Valid,LL6,"27,000",Found,1975,-28.600000,141.150000,"(-28.6, 141.15)"
 174347,Näs,16919,Valid,LL6,375,Found,1907,59.183330,12.216670,"(59.18333, 12.21667)"
 174348,Nashville (iron),16920,Valid,Iron,"18,000",Found,1934,35.966670,-77.966670,"(35.96667, -77.96667)"
+174349,Nashville (stone),16921,Valid,L6,"25,000",Found,1939,37.450000,-98.416670,"(37.45, -98.41667)"
