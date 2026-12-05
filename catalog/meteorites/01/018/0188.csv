@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157406,El Médano 176,57324,Valid,L6,64,Found,2011,-24.850000,-70.533330,"(-24.85, -70.53333)"
 157407,El Médano 177,57325,Valid,H~5,"1,198",Found,2011,-24.850000,-70.533330,"(-24.85, -70.53333)"
 157408,El Médano 178,57326,Valid,H~5,"5,758",Found,2011,-24.850000,-70.533330,"(-24.85, -70.53333)"
+157409,El Mirage,7809,Valid,"Iron, IIAB",598,Found,1972,33.683330,-112.266670,"(33.68333, -112.26667)"
