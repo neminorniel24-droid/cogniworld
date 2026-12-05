@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 158606,Elephant Moraine 90590,8999,Valid,L6,3.2,Found,1990,-76.285260,156.440480,"(-76.28526, 156.44048)"
 158607,Elephant Moraine 90591,9000,Valid,L6,6.2,Found,1990,-76.287220,156.440450,"(-76.28722, 156.44045)"
 158608,Elephant Moraine 90592,9001,Valid,L6,6.4,Found,1990,-76.286790,156.453090,"(-76.28679, 156.45309)"
+158609,Elephant Moraine 90593,9002,Valid,L6,31.9,Found,1990,-76.285990,156.435960,"(-76.28599, 156.43596)"
