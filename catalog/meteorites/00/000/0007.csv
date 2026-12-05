@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148362,Hallingeberg,11479,Valid,L3.4,"1,456",Fell,1944,57.816670,16.233330,"(57.81667, 16.23333)"
 148363,Hamlet,11485,Valid,LL4,"3,710",Fell,1959,41.383330,-86.600000,"(41.38333, -86.6)"
 148364,Haraiya,11824,Valid,Eucrite-mmict,"1,000",Fell,1878,26.800000,82.533330,"(26.8, 82.53333)"
+148365,Haripura,11829,Valid,CM2,315,Fell,1921,28.383330,75.783330,"(28.38333, 75.78333)"
