@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164513,Imperial,12026,Valid,H4,4,Found,1908,32.866670,-115.583330,"(32.86667, -115.58333)"
 164514,Indian Valley,12029,Valid,"Iron, IIAB","14,100",Found,1887,36.933330,-80.500000,"(36.93333, -80.5)"
 164515,Indianola,12030,Valid,L5,"4,000",Found,1939,40.233330,-100.416670,"(40.23333, -100.41667)"
+164516,Indianópolis,12031,Valid,"Iron, IIAB","14,850",Found,1989,-19.166670,-47.833330,"(-19.16667, -47.83333)"
