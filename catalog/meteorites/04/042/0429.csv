@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169485,Lewis Cliff 88762,14499,Valid,H5,18.8,Found,1988,-84.286220,161.375790,"(-84.28622, 161.37579)"
 169486,Lewis Cliff 88763,14500,Valid,Brachinite,4.0999999999999996,Found,1988,-84.245850,161.401390,"(-84.24585, 161.40139)"
 169487,Lewis Cliff 88764,14501,Valid,H5,9,Found,1988,-84.232950,161.475520,"(-84.23295, 161.47552)"
+169488,Lewis Cliff 88765,14502,Valid,H5,4.2,Found,1988,-84.231120,161.463350,"(-84.23112, 161.46335)"
