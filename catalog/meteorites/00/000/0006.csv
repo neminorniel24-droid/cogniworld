@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148321,Gao-Guenie,10854,Valid,H5,,Fell,1960,11.650000,-2.183330,"(11.65, -2.18333)"
 148322,Garhi Yasin,10860,Valid,"Iron, IIE",380,Fell,1917,27.883330,68.533330,"(27.88333, 68.53333)"
 148323,Garland,10861,Valid,Diogenite-pm,102,Fell,1950,41.683330,-112.133330,"(41.68333, -112.13333)"
+148324,Gashua,44882,Valid,L6,"4,162",Fell,1984,12.850000,11.033330,"(12.85, 11.03333)"
