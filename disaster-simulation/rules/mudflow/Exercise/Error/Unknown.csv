@@ -29,3 +29,13 @@ mudflow,Exercise,Error,Unknown,Extreme,Possible,severity_label,Extreme
 mudflow,Exercise,Error,Unknown,Extreme,Possible,certainty_label,Possible
 mudflow,Exercise,Error,Unknown,Extreme,Possible,reference_check,required
 mudflow,Exercise,Error,Unknown,Extreme,Possible,display_lane,exercise
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,delivery,offline_only
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,authority_verification,unverified
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,human_review,required
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,status_label,Exercise
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,message_label,Error
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,urgency_label,Unknown
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,severity_label,Extreme
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,reference_check,required
+mudflow,Exercise,Error,Unknown,Extreme,Unlikely,display_lane,exercise
