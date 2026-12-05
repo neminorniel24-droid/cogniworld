@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148112,Bhola,5040,Valid,LL3-6,"1,047",Fell,1940,22.683330,90.650000,"(22.68333, 90.65)"
 148113,Bholghati,5041,Valid,Howardite,"2,500",Fell,1905,22.083330,86.900000,"(22.08333, 86.9)"
 148114,Bialystok,5042,Valid,Eucrite-pmict,"4,000",Fell,1827,53.100000,23.200000,"(53.1, 23.2)"
+148115,Bielokrynitschie,5043,Valid,H4,"1,900",Fell,1887,50.133330,27.166670,"(50.13333, 27.16667)"
