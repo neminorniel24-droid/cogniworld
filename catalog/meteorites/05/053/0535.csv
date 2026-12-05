@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174792,Northwest Africa 1576,17335,Valid,L6,550,Found,2002,,,
 174793,Northwest Africa 1577,17336,Valid,L6,112,Found,2002,,,
 174794,Northwest Africa 1578,17337,Valid,L6,"1,549",Found,2001,31.600000,-4.383330,"(31.6, -4.38333)"
+174795,Northwest Africa 1579,17338,Valid,L5,"5,200",Found,2001,31.500000,-4.850000,"(31.5, -4.85)"
