@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174547,Northwest Africa 1154,32121,Valid,H5,54,Found,1999,0.000000,0.000000,"(0.0, 0.0)"
 174548,Northwest Africa 1155,32122,Valid,H5,360,Found,1999,0.000000,0.000000,"(0.0, 0.0)"
 174549,Northwest Africa 1156,32123,Valid,H6,80,Found,1999,0.000000,0.000000,"(0.0, 0.0)"
+174550,Northwest Africa 1159,32126,Valid,L6,85,Found,1999,0.000000,0.000000,"(0.0, 0.0)"
