@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153367,Canton,5254,Valid,"Iron, IIIAB","7,030",Found,1894,34.200000,-84.483330,"(34.2, -84.48333)"
 153368,Canyon,5255,Valid,H?,860,Found,1957,34.966670,-101.933330,"(34.96667, -101.93333)"
 153369,Cumulus Hills 04073,32529,Valid,Pallasite,928.2,Found,2003,,,
+153370,Canyon City,5256,Valid,"Iron, IIIAB","8,600",Found,1875,40.900000,-123.100000,"(40.9, -123.1)"
