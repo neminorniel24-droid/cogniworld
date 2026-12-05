@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174336,Nainital,16897,Valid,L,"5,000",Found,1980,29.366670,79.433330,"(29.36667, 79.43333)"
 174337,Nallah,16900,Valid,H,4.62,Found,1968,-31.966670,126.250000,"(-31.96667, 126.25)"
 174338,Namib Desert,16901,Valid,H4,"1,000",Found,1979,-24.750000,15.366670,"(-24.75, 15.36667)"
+174339,Nantan,16906,Valid,"Iron, IAB-MG","9,500,000",Found,1958,25.100000,107.700000,"(25.1, 107.7)"
