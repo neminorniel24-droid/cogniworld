@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153151,Bluewing 030,51574,Valid,H5,18.809999999999999,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
 153152,Bluewing 031,51575,Valid,H5,170,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
+153153,Bluewing 032,54474,Valid,L5,78,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
