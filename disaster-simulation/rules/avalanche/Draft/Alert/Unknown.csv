@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+avalanche,Draft,Alert,Unknown,Extreme,Observed,delivery,offline_only
+avalanche,Draft,Alert,Unknown,Extreme,Observed,authority_verification,unverified
+avalanche,Draft,Alert,Unknown,Extreme,Observed,human_review,required
+avalanche,Draft,Alert,Unknown,Extreme,Observed,status_label,Draft
+avalanche,Draft,Alert,Unknown,Extreme,Observed,message_label,Alert
+avalanche,Draft,Alert,Unknown,Extreme,Observed,urgency_label,Unknown
+avalanche,Draft,Alert,Unknown,Extreme,Observed,severity_label,Extreme
+avalanche,Draft,Alert,Unknown,Extreme,Observed,certainty_label,Observed
+avalanche,Draft,Alert,Unknown,Extreme,Observed,reference_check,optional
+avalanche,Draft,Alert,Unknown,Extreme,Observed,display_lane,draft
