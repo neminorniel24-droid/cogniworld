@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153093,Berdyansk,5027,Valid,L6,"2,250",Found,1843,46.750000,36.816670,"(46.75, 36.81667)"
 153094,Bernic Lake,54851,Valid,"Iron, IAB-MG","9,162",Found,2002,50.438450,-95.529370,"(50.43845, -95.52937)"
 153095,Bethel (a),5030,Valid,OC,18.3,Found,1968,34.233330,-103.383330,"(34.23333, -103.38333)"
+153096,Bethel (b),5031,Valid,H4,56.8,Found,1968,34.246670,-103.395000,"(34.24667, -103.395)"
