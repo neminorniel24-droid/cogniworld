@@ -19,3 +19,13 @@ landslide,Exercise,Alert,Unknown,Extreme,Likely,severity_label,Extreme
 landslide,Exercise,Alert,Unknown,Extreme,Likely,certainty_label,Likely
 landslide,Exercise,Alert,Unknown,Extreme,Likely,reference_check,optional
 landslide,Exercise,Alert,Unknown,Extreme,Likely,display_lane,exercise
+landslide,Exercise,Alert,Unknown,Extreme,Possible,delivery,offline_only
+landslide,Exercise,Alert,Unknown,Extreme,Possible,authority_verification,unverified
+landslide,Exercise,Alert,Unknown,Extreme,Possible,human_review,required
+landslide,Exercise,Alert,Unknown,Extreme,Possible,status_label,Exercise
+landslide,Exercise,Alert,Unknown,Extreme,Possible,message_label,Alert
+landslide,Exercise,Alert,Unknown,Extreme,Possible,urgency_label,Unknown
+landslide,Exercise,Alert,Unknown,Extreme,Possible,severity_label,Extreme
+landslide,Exercise,Alert,Unknown,Extreme,Possible,certainty_label,Possible
+landslide,Exercise,Alert,Unknown,Extreme,Possible,reference_check,optional
+landslide,Exercise,Alert,Unknown,Extreme,Possible,display_lane,exercise
