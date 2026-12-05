@@ -89,3 +89,13 @@ snowstorm,Exercise,Update,Unknown,Severe,Unlikely,severity_label,Severe
 snowstorm,Exercise,Update,Unknown,Severe,Unlikely,certainty_label,Unlikely
 snowstorm,Exercise,Update,Unknown,Severe,Unlikely,reference_check,required
 snowstorm,Exercise,Update,Unknown,Severe,Unlikely,display_lane,exercise
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,delivery,offline_only
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,authority_verification,unverified
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,human_review,required
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,status_label,Exercise
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,message_label,Update
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,urgency_label,Unknown
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,severity_label,Severe
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,certainty_label,Unknown
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,reference_check,required
+snowstorm,Exercise,Update,Unknown,Severe,Unknown,display_lane,exercise
