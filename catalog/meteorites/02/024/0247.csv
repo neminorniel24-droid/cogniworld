@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160380,Frontier Mountain 93028,10659,Valid,H4,10.19,Found,1993,-72.951390,160.456670,"(-72.95139, 160.45667)"
 160381,Frontier Mountain 93030,10661,Valid,H4,7.8,Found,1993,-72.987170,160.404330,"(-72.98717, 160.40433)"
 160382,Frontier Mountain 93031,10662,Valid,H5,6.1,Found,1993,-72.987170,160.404670,"(-72.98717, 160.40467)"
+160383,Graves Nunataks 06216,46068,Valid,L5,1.1000000000000001,Found,2006,,,
