@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153268,Burlington,5172,Valid,"Iron, IIIE","68,000",Found,1819,42.750000,-75.183330,"(42.75, -75.18333)"
 153269,Burnabbie,5173,Valid,H5,"2,515",Found,1965,-32.050000,126.166670,"(-32.05, 126.16667)"
 153270,Burns,57342,Valid,"Iron, IIIAB","18,400",Found,2003,39.866670,-106.883330,"(39.86667, -106.88333)"
+153271,Burns Flat,5174,Valid,L6,"1,987",Found,1971,35.333330,-99.150000,"(35.33333, -99.15)"
