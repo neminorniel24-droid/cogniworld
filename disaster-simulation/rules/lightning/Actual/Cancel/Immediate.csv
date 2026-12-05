@@ -239,3 +239,13 @@ lightning,Actual,Cancel,Immediate,Unknown,Unlikely,severity_label,Unknown
 lightning,Actual,Cancel,Immediate,Unknown,Unlikely,certainty_label,Unlikely
 lightning,Actual,Cancel,Immediate,Unknown,Unlikely,reference_check,required
 lightning,Actual,Cancel,Immediate,Unknown,Unlikely,display_lane,simulation_inbox
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,delivery,offline_only
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,authority_verification,unverified
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,human_review,required
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,status_label,Actual
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,message_label,Cancel
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,urgency_label,Immediate
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,severity_label,Unknown
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,certainty_label,Unknown
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,reference_check,required
+lightning,Actual,Cancel,Immediate,Unknown,Unknown,display_lane,simulation_inbox
