@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148004,Acapulco,10,Valid,Acapulcoite,"1,914",Fell,1976,16.883330,-99.900000,"(16.88333, -99.9)"
 148005,Achiras,370,Valid,L6,780,Fell,1902,-33.166670,-64.950000,"(-33.16667, -64.95)"
 148006,Adhi Kot,379,Valid,EH4,"4,239",Fell,1919,32.100000,71.800000,"(32.1, 71.8)"
+148007,Adzhi-Bogdo (stone),390,Valid,LL3-6,910,Fell,1949,44.833330,95.166670,"(44.83333, 95.16667)"
