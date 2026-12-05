@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159426,Elephant Moraine 96222,9813,Valid,L5,8.3000000000000007,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
 159427,Graves Nunataks 06214,46066,Valid,LL6,21.4,Found,2006,,,
 159428,Elephant Moraine 96223,9814,Valid,EH4/5,2.7,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
+159429,Elephant Moraine 96224,9815,Valid,L5,0.6,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
