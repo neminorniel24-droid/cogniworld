@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154438,Dar al Gani 666,6213,Valid,L/LL3,33,Found,1999,27.050000,16.050000,"(27.05, 16.05)"
 154439,Dar al Gani 667,6214,Valid,CO3,108,Found,1999,27.050000,16.050000,"(27.05, 16.05)"
 154440,Dar al Gani 668,6215,Valid,CO3,86,Found,1999,27.066670,16.066670,"(27.06667, 16.06667)"
+154441,Dar al Gani 669,6216,Valid,Howardite,926,Found,1999,27.333330,16.166670,"(27.33333, 16.16667)"
