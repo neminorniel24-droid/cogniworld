@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153358,Camel Donga 051,50988,Valid,H5,5,Found,1993,-30.308830,126.584500,"(-30.30883, 126.5845)"
 153359,Camel Donga 052,50989,Valid,H3-an,61.4,Found,1993,-30.368500,126.612500,"(-30.3685, 126.6125)"
 153360,Camel Donga 053,55717,Valid,LL5-6,579,Found,2008,-30.316670,126.616670,"(-30.31667, 126.61667)"
+153361,Camp Creek,53490,Valid,H4,"3,016",Found,2009,33.880980,-111.785580,"(33.88098, -111.78558)"
