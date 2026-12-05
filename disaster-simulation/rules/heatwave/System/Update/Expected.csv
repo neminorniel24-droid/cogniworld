@@ -109,3 +109,13 @@ heatwave,System,Update,Expected,Moderate,Observed,severity_label,Moderate
 heatwave,System,Update,Expected,Moderate,Observed,certainty_label,Observed
 heatwave,System,Update,Expected,Moderate,Observed,reference_check,required
 heatwave,System,Update,Expected,Moderate,Observed,display_lane,system
+heatwave,System,Update,Expected,Moderate,Likely,delivery,offline_only
+heatwave,System,Update,Expected,Moderate,Likely,authority_verification,unverified
+heatwave,System,Update,Expected,Moderate,Likely,human_review,required
+heatwave,System,Update,Expected,Moderate,Likely,status_label,System
+heatwave,System,Update,Expected,Moderate,Likely,message_label,Update
+heatwave,System,Update,Expected,Moderate,Likely,urgency_label,Expected
+heatwave,System,Update,Expected,Moderate,Likely,severity_label,Moderate
+heatwave,System,Update,Expected,Moderate,Likely,certainty_label,Likely
+heatwave,System,Update,Expected,Moderate,Likely,reference_check,required
+heatwave,System,Update,Expected,Moderate,Likely,display_lane,system
