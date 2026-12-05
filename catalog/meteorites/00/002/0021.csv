@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149083,Yafa,24351,Valid,H5,"5,700",Fell,2000,13.711110,45.170000,"(13.71111, 45.17)"
 149084,Yambo,30345,Valid,H5,4,Fell,1951,1.000000,22.500000,"(1.0, 22.5)"
 149085,Yangchiang,30348,Valid,H5,"20,000",Fell,1954,21.833330,111.833330,"(21.83333, 111.83333)"
+149086,Yanzhuang,30350,Valid,H6,"3,500",Fell,1990,24.566670,114.166670,"(24.56667, 114.16667)"
