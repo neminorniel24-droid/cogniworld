@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154811,David Glacier 92300,6606,Valid,CK4,26.7,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
 154812,David Glacier 92301,6607,Valid,LL5,108.7,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
 154813,David Glacier 92302,6608,Valid,LL3.6,58.8,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
+154814,David Glacier 92303,6609,Valid,H5,7.3,Found,1992,-75.316670,162.000000,"(-75.31667, 162.0)"
