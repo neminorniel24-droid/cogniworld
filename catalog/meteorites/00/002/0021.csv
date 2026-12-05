@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149071,Wiluna,24281,Valid,H5,"150,000",Fell,1967,-26.592780,120.328330,"(-26.59278, 120.32833)"
 149072,Witklip Farm,24321,Valid,H5,22,Fell,1918,-26.000000,30.000000,"(-26.0, 30.0)"
 149073,Witsand Farm,24322,Valid,LL4,66,Fell,1932,-28.666670,18.916670,"(-28.66667, 18.91667)"
+149074,Wittekrantz,24323,Valid,L5,"2,200",Fell,1880,-32.500000,23.000000,"(-32.5, 23.0)"
