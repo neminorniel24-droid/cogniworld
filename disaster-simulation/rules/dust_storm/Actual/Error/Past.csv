@@ -109,3 +109,13 @@ dust_storm,Actual,Error,Past,Moderate,Observed,severity_label,Moderate
 dust_storm,Actual,Error,Past,Moderate,Observed,certainty_label,Observed
 dust_storm,Actual,Error,Past,Moderate,Observed,reference_check,required
 dust_storm,Actual,Error,Past,Moderate,Observed,display_lane,simulation_inbox
+dust_storm,Actual,Error,Past,Moderate,Likely,delivery,offline_only
+dust_storm,Actual,Error,Past,Moderate,Likely,authority_verification,unverified
+dust_storm,Actual,Error,Past,Moderate,Likely,human_review,required
+dust_storm,Actual,Error,Past,Moderate,Likely,status_label,Actual
+dust_storm,Actual,Error,Past,Moderate,Likely,message_label,Error
+dust_storm,Actual,Error,Past,Moderate,Likely,urgency_label,Past
+dust_storm,Actual,Error,Past,Moderate,Likely,severity_label,Moderate
+dust_storm,Actual,Error,Past,Moderate,Likely,certainty_label,Likely
+dust_storm,Actual,Error,Past,Moderate,Likely,reference_check,required
+dust_storm,Actual,Error,Past,Moderate,Likely,display_lane,simulation_inbox
