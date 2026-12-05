@@ -139,3 +139,13 @@ earthquake,System,Cancel,Future,Moderate,Unlikely,severity_label,Moderate
 earthquake,System,Cancel,Future,Moderate,Unlikely,certainty_label,Unlikely
 earthquake,System,Cancel,Future,Moderate,Unlikely,reference_check,required
 earthquake,System,Cancel,Future,Moderate,Unlikely,display_lane,system
+earthquake,System,Cancel,Future,Moderate,Unknown,delivery,offline_only
+earthquake,System,Cancel,Future,Moderate,Unknown,authority_verification,unverified
+earthquake,System,Cancel,Future,Moderate,Unknown,human_review,required
+earthquake,System,Cancel,Future,Moderate,Unknown,status_label,System
+earthquake,System,Cancel,Future,Moderate,Unknown,message_label,Cancel
+earthquake,System,Cancel,Future,Moderate,Unknown,urgency_label,Future
+earthquake,System,Cancel,Future,Moderate,Unknown,severity_label,Moderate
+earthquake,System,Cancel,Future,Moderate,Unknown,certainty_label,Unknown
+earthquake,System,Cancel,Future,Moderate,Unknown,reference_check,required
+earthquake,System,Cancel,Future,Moderate,Unknown,display_lane,system
