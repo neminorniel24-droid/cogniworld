@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148601,Mauritius,15447,Valid,L6,220,Fell,1801,-20.000000,57.000000,"(-20.0, 57.0)"
+148602,Mayo Belwa,15451,Valid,Aubrite,"4,850",Fell,1974,8.966670,12.083330,"(8.96667, 12.08333)"
