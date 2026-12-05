@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148246,Djermaia,7656,Valid,H,"3,950",Fell,1961,12.733330,15.050000,"(12.73333, 15.05)"
 148247,Djoumine,7657,Valid,H5-6,"10,000",Fell,1999,36.950000,9.550000,"(36.95, 9.55)"
 148248,Dokachi,7658,Valid,H5,"3,840",Fell,1903,23.500000,90.333330,"(23.5, 90.33333)"
+148249,Dolgovoli,7659,Valid,L6,"1,600",Fell,1864,50.750000,25.300000,"(50.75, 25.3)"
