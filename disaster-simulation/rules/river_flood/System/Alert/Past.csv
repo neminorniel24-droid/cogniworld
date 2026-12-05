@@ -49,3 +49,13 @@ river_flood,System,Alert,Past,Extreme,Unknown,severity_label,Extreme
 river_flood,System,Alert,Past,Extreme,Unknown,certainty_label,Unknown
 river_flood,System,Alert,Past,Extreme,Unknown,reference_check,optional
 river_flood,System,Alert,Past,Extreme,Unknown,display_lane,system
+river_flood,System,Alert,Past,Severe,Observed,delivery,offline_only
+river_flood,System,Alert,Past,Severe,Observed,authority_verification,unverified
+river_flood,System,Alert,Past,Severe,Observed,human_review,required
+river_flood,System,Alert,Past,Severe,Observed,status_label,System
+river_flood,System,Alert,Past,Severe,Observed,message_label,Alert
+river_flood,System,Alert,Past,Severe,Observed,urgency_label,Past
+river_flood,System,Alert,Past,Severe,Observed,severity_label,Severe
+river_flood,System,Alert,Past,Severe,Observed,certainty_label,Observed
+river_flood,System,Alert,Past,Severe,Observed,reference_check,optional
+river_flood,System,Alert,Past,Severe,Observed,display_lane,system
