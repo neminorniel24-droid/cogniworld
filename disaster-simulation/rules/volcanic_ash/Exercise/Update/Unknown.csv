@@ -29,3 +29,13 @@ volcanic_ash,Exercise,Update,Unknown,Extreme,Possible,severity_label,Extreme
 volcanic_ash,Exercise,Update,Unknown,Extreme,Possible,certainty_label,Possible
 volcanic_ash,Exercise,Update,Unknown,Extreme,Possible,reference_check,required
 volcanic_ash,Exercise,Update,Unknown,Extreme,Possible,display_lane,exercise
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,delivery,offline_only
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,authority_verification,unverified
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,human_review,required
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,status_label,Exercise
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,message_label,Update
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,urgency_label,Unknown
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,severity_label,Extreme
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,reference_check,required
+volcanic_ash,Exercise,Update,Unknown,Extreme,Unlikely,display_lane,exercise
