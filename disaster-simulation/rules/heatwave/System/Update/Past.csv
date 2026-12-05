@@ -219,3 +219,13 @@ heatwave,System,Update,Past,Unknown,Likely,severity_label,Unknown
 heatwave,System,Update,Past,Unknown,Likely,certainty_label,Likely
 heatwave,System,Update,Past,Unknown,Likely,reference_check,required
 heatwave,System,Update,Past,Unknown,Likely,display_lane,system
+heatwave,System,Update,Past,Unknown,Possible,delivery,offline_only
+heatwave,System,Update,Past,Unknown,Possible,authority_verification,unverified
+heatwave,System,Update,Past,Unknown,Possible,human_review,required
+heatwave,System,Update,Past,Unknown,Possible,status_label,System
+heatwave,System,Update,Past,Unknown,Possible,message_label,Update
+heatwave,System,Update,Past,Unknown,Possible,urgency_label,Past
+heatwave,System,Update,Past,Unknown,Possible,severity_label,Unknown
+heatwave,System,Update,Past,Unknown,Possible,certainty_label,Possible
+heatwave,System,Update,Past,Unknown,Possible,reference_check,required
+heatwave,System,Update,Past,Unknown,Possible,display_lane,system
