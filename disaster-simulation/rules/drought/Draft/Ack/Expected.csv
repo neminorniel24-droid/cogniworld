@@ -89,3 +89,13 @@ drought,Draft,Ack,Expected,Severe,Unlikely,severity_label,Severe
 drought,Draft,Ack,Expected,Severe,Unlikely,certainty_label,Unlikely
 drought,Draft,Ack,Expected,Severe,Unlikely,reference_check,required
 drought,Draft,Ack,Expected,Severe,Unlikely,display_lane,draft
+drought,Draft,Ack,Expected,Severe,Unknown,delivery,offline_only
+drought,Draft,Ack,Expected,Severe,Unknown,authority_verification,unverified
+drought,Draft,Ack,Expected,Severe,Unknown,human_review,required
+drought,Draft,Ack,Expected,Severe,Unknown,status_label,Draft
+drought,Draft,Ack,Expected,Severe,Unknown,message_label,Ack
+drought,Draft,Ack,Expected,Severe,Unknown,urgency_label,Expected
+drought,Draft,Ack,Expected,Severe,Unknown,severity_label,Severe
+drought,Draft,Ack,Expected,Severe,Unknown,certainty_label,Unknown
+drought,Draft,Ack,Expected,Severe,Unknown,reference_check,required
+drought,Draft,Ack,Expected,Severe,Unknown,display_lane,draft
