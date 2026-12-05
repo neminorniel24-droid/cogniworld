@@ -119,3 +119,13 @@ heatwave,Exercise,Update,Unknown,Moderate,Likely,severity_label,Moderate
 heatwave,Exercise,Update,Unknown,Moderate,Likely,certainty_label,Likely
 heatwave,Exercise,Update,Unknown,Moderate,Likely,reference_check,required
 heatwave,Exercise,Update,Unknown,Moderate,Likely,display_lane,exercise
+heatwave,Exercise,Update,Unknown,Moderate,Possible,delivery,offline_only
+heatwave,Exercise,Update,Unknown,Moderate,Possible,authority_verification,unverified
+heatwave,Exercise,Update,Unknown,Moderate,Possible,human_review,required
+heatwave,Exercise,Update,Unknown,Moderate,Possible,status_label,Exercise
+heatwave,Exercise,Update,Unknown,Moderate,Possible,message_label,Update
+heatwave,Exercise,Update,Unknown,Moderate,Possible,urgency_label,Unknown
+heatwave,Exercise,Update,Unknown,Moderate,Possible,severity_label,Moderate
+heatwave,Exercise,Update,Unknown,Moderate,Possible,certainty_label,Possible
+heatwave,Exercise,Update,Unknown,Moderate,Possible,reference_check,required
+heatwave,Exercise,Update,Unknown,Moderate,Possible,display_lane,exercise
