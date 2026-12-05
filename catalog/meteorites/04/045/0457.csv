@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170863,MacKay Glacier 05254,36391,Valid,LL6,8.8000000000000007,Found,2005,,,
 170864,MacKay Glacier 05255,44401,Valid,L5,1,Found,2005,,,
 170865,MacKay Glacier 05256,44402,Valid,H6,1.3,Found,2005,,,
+170866,MacKay Glacier 05257,44403,Valid,L6,0.5,Found,2005,,,
