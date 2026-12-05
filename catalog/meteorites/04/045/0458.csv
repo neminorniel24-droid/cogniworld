@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170936,Melrose (b),15476,Valid,Howardite,50.5,Found,1971,34.398330,-103.605000,"(34.39833, -103.605)"
 170937,Melvern Lake,15477,Valid,H5,"7,746",Found,1950,38.525000,-95.780560,"(38.525, -95.78056)"
 170938,Menindee Lakes 001,15479,Valid,L6,747,Found,1969,-33.166670,141.750000,"(-33.16667, 141.75)"
+170939,Menindee Lakes 002,15480,Valid,H5,270,Found,1969,-32.916670,141.883330,"(-32.91667, 141.88333)"
