@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153227,Buck Mountains 005,55334,Valid,L6,859.7,Found,2007,34.703370,-114.190970,"(34.70337, -114.19097)"
 153228,Buckleboo,5160,Valid,H6,992,Found,1963,-32.955560,136.137500,"(-32.95556, 136.1375)"
 153229,Buckley Island 10930,56774,Valid,L6,374.5,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+153230,Buckley Island 10932,56775,Valid,L6,879.9,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
