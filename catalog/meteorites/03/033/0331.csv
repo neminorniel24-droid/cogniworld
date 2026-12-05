@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164558,Jerslev,12084,Valid,"Iron, IIAB","40,000",Found,1976,55.608833,11.229167,"(55.608833, 11.229167)"
 164559,Jiapigou,12088,Valid,Stone-uncl,,Found,1880,42.833330,127.500000,"(42.83333, 127.5)"
 164560,Jiddat al Harasis,12089,Valid,H4,"1,400",Found,1957,19.250000,56.066670,"(19.25, 56.06667)"
+164561,Jiddat al Harasis 002,12090,Valid,L5,265,Found,1999,19.313330,56.063330,"(19.31333, 56.06333)"
