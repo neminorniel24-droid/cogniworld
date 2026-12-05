@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150606,Allan Hills A77168,1480,Valid,H5,24.7,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150607,Allan Hills A77169,1481,Valid,L6,7.34,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150608,Allan Hills A77170,1482,Valid,L3.5,12.2,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150609,Allan Hills A77171,1483,Valid,H5,23.8,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
