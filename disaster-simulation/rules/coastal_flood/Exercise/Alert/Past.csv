@@ -89,3 +89,13 @@ coastal_flood,Exercise,Alert,Past,Severe,Unlikely,severity_label,Severe
 coastal_flood,Exercise,Alert,Past,Severe,Unlikely,certainty_label,Unlikely
 coastal_flood,Exercise,Alert,Past,Severe,Unlikely,reference_check,optional
 coastal_flood,Exercise,Alert,Past,Severe,Unlikely,display_lane,exercise
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,delivery,offline_only
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,authority_verification,unverified
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,human_review,required
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,status_label,Exercise
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,message_label,Alert
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,urgency_label,Past
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,severity_label,Severe
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,certainty_label,Unknown
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,reference_check,optional
+coastal_flood,Exercise,Alert,Past,Severe,Unknown,display_lane,exercise
