@@ -79,3 +79,13 @@ rockfall,Exercise,Error,Unknown,Severe,Possible,severity_label,Severe
 rockfall,Exercise,Error,Unknown,Severe,Possible,certainty_label,Possible
 rockfall,Exercise,Error,Unknown,Severe,Possible,reference_check,required
 rockfall,Exercise,Error,Unknown,Severe,Possible,display_lane,exercise
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,delivery,offline_only
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,authority_verification,unverified
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,human_review,required
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,status_label,Exercise
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,message_label,Error
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,urgency_label,Unknown
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,severity_label,Severe
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,certainty_label,Unlikely
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,reference_check,required
+rockfall,Exercise,Error,Unknown,Severe,Unlikely,display_lane,exercise
