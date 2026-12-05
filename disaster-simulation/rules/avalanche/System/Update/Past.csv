@@ -119,3 +119,13 @@ avalanche,System,Update,Past,Moderate,Likely,severity_label,Moderate
 avalanche,System,Update,Past,Moderate,Likely,certainty_label,Likely
 avalanche,System,Update,Past,Moderate,Likely,reference_check,required
 avalanche,System,Update,Past,Moderate,Likely,display_lane,system
+avalanche,System,Update,Past,Moderate,Possible,delivery,offline_only
+avalanche,System,Update,Past,Moderate,Possible,authority_verification,unverified
+avalanche,System,Update,Past,Moderate,Possible,human_review,required
+avalanche,System,Update,Past,Moderate,Possible,status_label,System
+avalanche,System,Update,Past,Moderate,Possible,message_label,Update
+avalanche,System,Update,Past,Moderate,Possible,urgency_label,Past
+avalanche,System,Update,Past,Moderate,Possible,severity_label,Moderate
+avalanche,System,Update,Past,Moderate,Possible,certainty_label,Possible
+avalanche,System,Update,Past,Moderate,Possible,reference_check,required
+avalanche,System,Update,Past,Moderate,Possible,display_lane,system
