@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172178,Miller Range 03411,35152,Valid,H5,14.6,Found,2003,,,
 172179,Miller Range 03412,35153,Valid,H5,26.5,Found,2003,,,
 172180,Miller Range 03413,35154,Valid,L4,4,Found,2003,,,
+172181,Miller Range 07023,51086,Valid,L5,"2,085",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
