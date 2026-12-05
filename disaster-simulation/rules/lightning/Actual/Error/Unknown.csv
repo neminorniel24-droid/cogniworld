@@ -229,3 +229,13 @@ lightning,Actual,Error,Unknown,Unknown,Possible,severity_label,Unknown
 lightning,Actual,Error,Unknown,Unknown,Possible,certainty_label,Possible
 lightning,Actual,Error,Unknown,Unknown,Possible,reference_check,required
 lightning,Actual,Error,Unknown,Unknown,Possible,display_lane,simulation_inbox
+lightning,Actual,Error,Unknown,Unknown,Unlikely,delivery,offline_only
+lightning,Actual,Error,Unknown,Unknown,Unlikely,authority_verification,unverified
+lightning,Actual,Error,Unknown,Unknown,Unlikely,human_review,required
+lightning,Actual,Error,Unknown,Unknown,Unlikely,status_label,Actual
+lightning,Actual,Error,Unknown,Unknown,Unlikely,message_label,Error
+lightning,Actual,Error,Unknown,Unknown,Unlikely,urgency_label,Unknown
+lightning,Actual,Error,Unknown,Unknown,Unlikely,severity_label,Unknown
+lightning,Actual,Error,Unknown,Unknown,Unlikely,certainty_label,Unlikely
+lightning,Actual,Error,Unknown,Unknown,Unlikely,reference_check,required
+lightning,Actual,Error,Unknown,Unknown,Unlikely,display_lane,simulation_inbox
