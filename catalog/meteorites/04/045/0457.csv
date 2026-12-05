@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170877,MacKay Glacier 92503,15376,Valid,H5,7.7,Found,1992,-76.966670,162.000000,"(-76.96667, 162.0)"
 170878,Macy,15378,Valid,L6,"42,000",Found,1984,34.216670,-103.916670,"(34.21667, -103.91667)"
 170879,Madoc,15381,Valid,"Iron, IIIAB","168,000",Found,1854,44.500000,-77.466670,"(44.5, -77.46667)"
+170880,Mafuta,15384,Valid,"Iron, IID","71,500",Found,1984,-16.902500,30.407220,"(-16.9025, 30.40722)"
