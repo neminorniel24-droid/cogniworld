@@ -99,3 +99,13 @@ storm_surge,System,Update,Immediate,Severe,Unknown,severity_label,Severe
 storm_surge,System,Update,Immediate,Severe,Unknown,certainty_label,Unknown
 storm_surge,System,Update,Immediate,Severe,Unknown,reference_check,required
 storm_surge,System,Update,Immediate,Severe,Unknown,display_lane,system
+storm_surge,System,Update,Immediate,Moderate,Observed,delivery,offline_only
+storm_surge,System,Update,Immediate,Moderate,Observed,authority_verification,unverified
+storm_surge,System,Update,Immediate,Moderate,Observed,human_review,required
+storm_surge,System,Update,Immediate,Moderate,Observed,status_label,System
+storm_surge,System,Update,Immediate,Moderate,Observed,message_label,Update
+storm_surge,System,Update,Immediate,Moderate,Observed,urgency_label,Immediate
+storm_surge,System,Update,Immediate,Moderate,Observed,severity_label,Moderate
+storm_surge,System,Update,Immediate,Moderate,Observed,certainty_label,Observed
+storm_surge,System,Update,Immediate,Moderate,Observed,reference_check,required
+storm_surge,System,Update,Immediate,Moderate,Observed,display_lane,system
