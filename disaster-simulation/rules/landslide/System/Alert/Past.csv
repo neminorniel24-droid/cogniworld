@@ -169,3 +169,13 @@ landslide,System,Alert,Past,Minor,Likely,severity_label,Minor
 landslide,System,Alert,Past,Minor,Likely,certainty_label,Likely
 landslide,System,Alert,Past,Minor,Likely,reference_check,optional
 landslide,System,Alert,Past,Minor,Likely,display_lane,system
+landslide,System,Alert,Past,Minor,Possible,delivery,offline_only
+landslide,System,Alert,Past,Minor,Possible,authority_verification,unverified
+landslide,System,Alert,Past,Minor,Possible,human_review,required
+landslide,System,Alert,Past,Minor,Possible,status_label,System
+landslide,System,Alert,Past,Minor,Possible,message_label,Alert
+landslide,System,Alert,Past,Minor,Possible,urgency_label,Past
+landslide,System,Alert,Past,Minor,Possible,severity_label,Minor
+landslide,System,Alert,Past,Minor,Possible,certainty_label,Possible
+landslide,System,Alert,Past,Minor,Possible,reference_check,optional
+landslide,System,Alert,Past,Minor,Possible,display_lane,system
