@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148291,Essebi,10055,Valid,C2-ung,500,Fell,1957,2.883330,30.833330,"(2.88333, 30.83333)"
 148292,Estherville,10059,Valid,Mesosiderite-A3/4,"320,000",Fell,1879,43.416670,-94.833330,"(43.41667, -94.83333)"
 148293,Farmington,10074,Valid,L5,"89,400",Fell,1890,39.750000,-97.033330,"(39.75, -97.03333)"
+148294,Farmville,10075,Valid,H4,"56,000",Fell,1934,35.550000,-77.533330,"(35.55, -77.53333)"
