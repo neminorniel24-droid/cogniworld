@@ -79,3 +79,13 @@ tornado,Test,Alert,Unknown,Severe,Possible,severity_label,Severe
 tornado,Test,Alert,Unknown,Severe,Possible,certainty_label,Possible
 tornado,Test,Alert,Unknown,Severe,Possible,reference_check,optional
 tornado,Test,Alert,Unknown,Severe,Possible,display_lane,test
+tornado,Test,Alert,Unknown,Severe,Unlikely,delivery,offline_only
+tornado,Test,Alert,Unknown,Severe,Unlikely,authority_verification,unverified
+tornado,Test,Alert,Unknown,Severe,Unlikely,human_review,required
+tornado,Test,Alert,Unknown,Severe,Unlikely,status_label,Test
+tornado,Test,Alert,Unknown,Severe,Unlikely,message_label,Alert
+tornado,Test,Alert,Unknown,Severe,Unlikely,urgency_label,Unknown
+tornado,Test,Alert,Unknown,Severe,Unlikely,severity_label,Severe
+tornado,Test,Alert,Unknown,Severe,Unlikely,certainty_label,Unlikely
+tornado,Test,Alert,Unknown,Severe,Unlikely,reference_check,optional
+tornado,Test,Alert,Unknown,Severe,Unlikely,display_lane,test
