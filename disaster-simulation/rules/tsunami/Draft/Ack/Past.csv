@@ -219,3 +219,13 @@ tsunami,Draft,Ack,Past,Unknown,Likely,severity_label,Unknown
 tsunami,Draft,Ack,Past,Unknown,Likely,certainty_label,Likely
 tsunami,Draft,Ack,Past,Unknown,Likely,reference_check,required
 tsunami,Draft,Ack,Past,Unknown,Likely,display_lane,draft
+tsunami,Draft,Ack,Past,Unknown,Possible,delivery,offline_only
+tsunami,Draft,Ack,Past,Unknown,Possible,authority_verification,unverified
+tsunami,Draft,Ack,Past,Unknown,Possible,human_review,required
+tsunami,Draft,Ack,Past,Unknown,Possible,status_label,Draft
+tsunami,Draft,Ack,Past,Unknown,Possible,message_label,Ack
+tsunami,Draft,Ack,Past,Unknown,Possible,urgency_label,Past
+tsunami,Draft,Ack,Past,Unknown,Possible,severity_label,Unknown
+tsunami,Draft,Ack,Past,Unknown,Possible,certainty_label,Possible
+tsunami,Draft,Ack,Past,Unknown,Possible,reference_check,required
+tsunami,Draft,Ack,Past,Unknown,Possible,display_lane,draft
