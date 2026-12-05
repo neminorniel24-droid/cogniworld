@@ -49,3 +49,13 @@ snowstorm,System,Alert,Expected,Extreme,Unknown,severity_label,Extreme
 snowstorm,System,Alert,Expected,Extreme,Unknown,certainty_label,Unknown
 snowstorm,System,Alert,Expected,Extreme,Unknown,reference_check,optional
 snowstorm,System,Alert,Expected,Extreme,Unknown,display_lane,system
+snowstorm,System,Alert,Expected,Severe,Observed,delivery,offline_only
+snowstorm,System,Alert,Expected,Severe,Observed,authority_verification,unverified
+snowstorm,System,Alert,Expected,Severe,Observed,human_review,required
+snowstorm,System,Alert,Expected,Severe,Observed,status_label,System
+snowstorm,System,Alert,Expected,Severe,Observed,message_label,Alert
+snowstorm,System,Alert,Expected,Severe,Observed,urgency_label,Expected
+snowstorm,System,Alert,Expected,Severe,Observed,severity_label,Severe
+snowstorm,System,Alert,Expected,Severe,Observed,certainty_label,Observed
+snowstorm,System,Alert,Expected,Severe,Observed,reference_check,optional
+snowstorm,System,Alert,Expected,Severe,Observed,display_lane,system
