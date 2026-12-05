@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148674,Nan Yang Pao,16903,Valid,L6,"52,900",Fell,1917,35.666670,103.500000,"(35.66667, 103.5)"
 148675,Nanjemoy,16904,Valid,H6,"7,500",Fell,1825,38.416670,-77.166670,"(38.41667, -77.16667)"
 148676,Nantong,16907,Valid,H6,529,Fell,1984,32.116670,121.800000,"(32.11667, 121.8)"
+148677,Naoki,16908,Valid,H6,"17,000",Fell,1928,19.250000,77.000000,"(19.25, 77.0)"
