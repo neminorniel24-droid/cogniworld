@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148581,Mamra Springs,15401,Valid,L6,"1,000",Fell,1927,45.216670,62.083330,"(45.21667, 62.08333)"
 148582,Manbhoom,15402,Valid,LL6,"1,700",Fell,1863,23.050000,86.700000,"(23.05, 86.7)"
 148583,Manegaon,15403,Valid,Diogenite,50,Fell,1843,20.966670,76.100000,"(20.96667, 76.1)"
+148584,Mangwendi,15405,Valid,LL6,"22,300",Fell,1934,-17.650000,31.600000,"(-17.65, 31.6)"
