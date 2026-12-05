@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151407,Allan Hills A81317,2275,Valid,H6,0.4,Found,1981,-76.693610,159.394160,"(-76.69361, 159.39416)"
 151408,Allen,2277,Valid,H4,"1,407",Found,1923,33.100000,-96.700000,"(33.1, -96.7)"
 151409,Allred,2280,Valid,L4,"6,570",Found,1978,33.100000,-102.950000,"(33.1, -102.95)"
+151410,Almelo Township,2281,Valid,L5,"3,180",Found,1949,39.600000,-100.116670,"(39.6, -100.11667)"
