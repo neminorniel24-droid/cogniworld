@@ -19,3 +19,13 @@ storm_surge,System,Update,Expected,Extreme,Likely,severity_label,Extreme
 storm_surge,System,Update,Expected,Extreme,Likely,certainty_label,Likely
 storm_surge,System,Update,Expected,Extreme,Likely,reference_check,required
 storm_surge,System,Update,Expected,Extreme,Likely,display_lane,system
+storm_surge,System,Update,Expected,Extreme,Possible,delivery,offline_only
+storm_surge,System,Update,Expected,Extreme,Possible,authority_verification,unverified
+storm_surge,System,Update,Expected,Extreme,Possible,human_review,required
+storm_surge,System,Update,Expected,Extreme,Possible,status_label,System
+storm_surge,System,Update,Expected,Extreme,Possible,message_label,Update
+storm_surge,System,Update,Expected,Extreme,Possible,urgency_label,Expected
+storm_surge,System,Update,Expected,Extreme,Possible,severity_label,Extreme
+storm_surge,System,Update,Expected,Extreme,Possible,certainty_label,Possible
+storm_surge,System,Update,Expected,Extreme,Possible,reference_check,required
+storm_surge,System,Update,Expected,Extreme,Possible,display_lane,system
