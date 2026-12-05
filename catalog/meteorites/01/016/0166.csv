@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156317,Djebel Chaab 001,7653,Valid,L/LL6,"1,388",Found,2003,25.223670,0.845600,"(25.22367, 0.8456)"
 156318,Djebel Chaab 002,7654,Valid,LL6,"30,616",Found,2003,25.155920,0.822130,"(25.15592, 0.82213)"
 156319,Djebel Chaab 003,30560,Valid,L6,"4,570.2",Found,2003,25.086830,0.832400,"(25.08683, 0.8324)"
+156320,Djebel In-Azzene,7655,Valid,"Iron, IIIAB","12,500",Found,1990,27.866670,0.450000,"(27.86667, 0.45)"
