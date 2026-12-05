@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148771,Patwar,18171,Valid,Mesosiderite-A1,"37,350",Fell,1935,23.150000,91.183330,"(23.15, 91.18333)"
 148772,Pavel,18173,Valid,H5,"2,968",Fell,1966,43.466670,25.516670,"(43.46667, 25.51667)"
 148773,Pavlodar (stone),18175,Valid,H5,142.5,Fell,1938,52.300000,77.033330,"(52.3, 77.03333)"
+148774,Pavlograd,18176,Valid,L6,"40,000",Fell,1826,48.533330,35.983330,"(48.53333, 35.98333)"
