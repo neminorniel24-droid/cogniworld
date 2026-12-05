@@ -19,3 +19,13 @@ earthquake,Draft,Error,Expected,Extreme,Likely,severity_label,Extreme
 earthquake,Draft,Error,Expected,Extreme,Likely,certainty_label,Likely
 earthquake,Draft,Error,Expected,Extreme,Likely,reference_check,required
 earthquake,Draft,Error,Expected,Extreme,Likely,display_lane,draft
+earthquake,Draft,Error,Expected,Extreme,Possible,delivery,offline_only
+earthquake,Draft,Error,Expected,Extreme,Possible,authority_verification,unverified
+earthquake,Draft,Error,Expected,Extreme,Possible,human_review,required
+earthquake,Draft,Error,Expected,Extreme,Possible,status_label,Draft
+earthquake,Draft,Error,Expected,Extreme,Possible,message_label,Error
+earthquake,Draft,Error,Expected,Extreme,Possible,urgency_label,Expected
+earthquake,Draft,Error,Expected,Extreme,Possible,severity_label,Extreme
+earthquake,Draft,Error,Expected,Extreme,Possible,certainty_label,Possible
+earthquake,Draft,Error,Expected,Extreme,Possible,reference_check,required
+earthquake,Draft,Error,Expected,Extreme,Possible,display_lane,draft
