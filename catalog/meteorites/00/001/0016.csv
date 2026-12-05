@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148803,Ploschkovitz,18849,Valid,L5,39,Fell,1723,50.533330,14.116670,"(50.53333, 14.11667)"
 148804,Pnompehn,18851,Valid,L6,96,Fell,1868,11.583330,104.916670,"(11.58333, 104.91667)"
 148805,Dominion Range 03240,32592,Valid,LL5,290.89999999999998,Found,2002,,,
+148806,Pohlitz,18853,Valid,L5,"3,000",Fell,1819,50.933330,12.133330,"(50.93333, 12.13333)"
