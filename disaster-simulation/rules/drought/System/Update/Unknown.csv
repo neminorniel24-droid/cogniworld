@@ -169,3 +169,13 @@ drought,System,Update,Unknown,Minor,Likely,severity_label,Minor
 drought,System,Update,Unknown,Minor,Likely,certainty_label,Likely
 drought,System,Update,Unknown,Minor,Likely,reference_check,required
 drought,System,Update,Unknown,Minor,Likely,display_lane,system
+drought,System,Update,Unknown,Minor,Possible,delivery,offline_only
+drought,System,Update,Unknown,Minor,Possible,authority_verification,unverified
+drought,System,Update,Unknown,Minor,Possible,human_review,required
+drought,System,Update,Unknown,Minor,Possible,status_label,System
+drought,System,Update,Unknown,Minor,Possible,message_label,Update
+drought,System,Update,Unknown,Minor,Possible,urgency_label,Unknown
+drought,System,Update,Unknown,Minor,Possible,severity_label,Minor
+drought,System,Update,Unknown,Minor,Possible,certainty_label,Possible
+drought,System,Update,Unknown,Minor,Possible,reference_check,required
+drought,System,Update,Unknown,Minor,Possible,display_lane,system
