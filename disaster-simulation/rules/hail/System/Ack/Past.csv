@@ -39,3 +39,13 @@ hail,System,Ack,Past,Extreme,Unlikely,severity_label,Extreme
 hail,System,Ack,Past,Extreme,Unlikely,certainty_label,Unlikely
 hail,System,Ack,Past,Extreme,Unlikely,reference_check,required
 hail,System,Ack,Past,Extreme,Unlikely,display_lane,system
+hail,System,Ack,Past,Extreme,Unknown,delivery,offline_only
+hail,System,Ack,Past,Extreme,Unknown,authority_verification,unverified
+hail,System,Ack,Past,Extreme,Unknown,human_review,required
+hail,System,Ack,Past,Extreme,Unknown,status_label,System
+hail,System,Ack,Past,Extreme,Unknown,message_label,Ack
+hail,System,Ack,Past,Extreme,Unknown,urgency_label,Past
+hail,System,Ack,Past,Extreme,Unknown,severity_label,Extreme
+hail,System,Ack,Past,Extreme,Unknown,certainty_label,Unknown
+hail,System,Ack,Past,Extreme,Unknown,reference_check,required
+hail,System,Ack,Past,Extreme,Unknown,display_lane,system
