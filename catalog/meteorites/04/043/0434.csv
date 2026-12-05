@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169721,Lovina,45978,Valid,"Iron, ungrouped","8,200",Found,1981,-8.650000,115.216670,"(-8.65, 115.21667)"
 169722,Loxton,14719,Valid,L5,22,Found,1968,-34.450000,140.566670,"(-34.45, 140.56667)"
 169723,Loyola,14720,Valid,L5,"2,077",Found,1947,,,
+169724,Lubbock,14722,Valid,L5,"1,457.8",Found,1938,33.600000,-101.733330,"(33.6, -101.73333)"
