@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148853,Richardton,22599,Valid,H5,"90,000",Fell,1918,46.883330,-102.316670,"(46.88333, -102.31667)"
 148854,Richland Springs,22602,Valid,OC,"1,900",Fell,1980,31.250000,-99.033330,"(31.25, -99.03333)"
 148855,Richmond,22603,Valid,LL5,"1,800",Fell,1828,37.466670,-77.500000,"(37.46667, -77.5)"
+148856,Rio Negro,22611,Valid,L4,"1,310",Fell,1934,-26.100000,-49.800000,"(-26.1, -49.8)"
