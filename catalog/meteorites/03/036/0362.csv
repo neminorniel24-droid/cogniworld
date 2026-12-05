@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166110,LaPaz Icefield 03559,35981,Valid,L6,"1,839.1",Found,2003,,,
 166111,LaPaz Icefield 03560,35982,Valid,L6,"1,780",Found,2003,,,
 166112,LaPaz Icefield 03561,35983,Valid,L5,"1,853.2",Found,2003,,,
+166113,LaPaz Icefield 03562,35984,Valid,H5,833.5,Found,2003,,,
