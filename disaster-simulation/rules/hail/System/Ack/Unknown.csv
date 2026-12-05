@@ -109,3 +109,13 @@ hail,System,Ack,Unknown,Moderate,Observed,severity_label,Moderate
 hail,System,Ack,Unknown,Moderate,Observed,certainty_label,Observed
 hail,System,Ack,Unknown,Moderate,Observed,reference_check,required
 hail,System,Ack,Unknown,Moderate,Observed,display_lane,system
+hail,System,Ack,Unknown,Moderate,Likely,delivery,offline_only
+hail,System,Ack,Unknown,Moderate,Likely,authority_verification,unverified
+hail,System,Ack,Unknown,Moderate,Likely,human_review,required
+hail,System,Ack,Unknown,Moderate,Likely,status_label,System
+hail,System,Ack,Unknown,Moderate,Likely,message_label,Ack
+hail,System,Ack,Unknown,Moderate,Likely,urgency_label,Unknown
+hail,System,Ack,Unknown,Moderate,Likely,severity_label,Moderate
+hail,System,Ack,Unknown,Moderate,Likely,certainty_label,Likely
+hail,System,Ack,Unknown,Moderate,Likely,reference_check,required
+hail,System,Ack,Unknown,Moderate,Likely,display_lane,system
