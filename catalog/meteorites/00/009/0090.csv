@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152505,Asuka 881547,4256,Valid,H3,15.81,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152506,Asuka 881548,4257,Valid,Achondrite-ung,110.16,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152507,Asuka 881550,4259,Valid,H5,16.88,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152508,Asuka 881551,4260,Valid,C6,162.47999999999999,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
