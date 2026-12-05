@@ -179,3 +179,13 @@ hail,System,Update,Expected,Minor,Possible,severity_label,Minor
 hail,System,Update,Expected,Minor,Possible,certainty_label,Possible
 hail,System,Update,Expected,Minor,Possible,reference_check,required
 hail,System,Update,Expected,Minor,Possible,display_lane,system
+hail,System,Update,Expected,Minor,Unlikely,delivery,offline_only
+hail,System,Update,Expected,Minor,Unlikely,authority_verification,unverified
+hail,System,Update,Expected,Minor,Unlikely,human_review,required
+hail,System,Update,Expected,Minor,Unlikely,status_label,System
+hail,System,Update,Expected,Minor,Unlikely,message_label,Update
+hail,System,Update,Expected,Minor,Unlikely,urgency_label,Expected
+hail,System,Update,Expected,Minor,Unlikely,severity_label,Minor
+hail,System,Update,Expected,Minor,Unlikely,certainty_label,Unlikely
+hail,System,Update,Expected,Minor,Unlikely,reference_check,required
+hail,System,Update,Expected,Minor,Unlikely,display_lane,system
