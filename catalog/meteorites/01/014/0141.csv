@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155090,Dhofar 1085,6893,Valid,Lunar (anorth),197,Found,2003,19.328100,54.777180,"(19.3281, 54.77718)"
 155091,Dhofar 1086,33790,Valid,L6,4.7,Found,2004,19.330570,54.792380,"(19.33057, 54.79238)"
 155092,Dhofar 1087,33791,Valid,L~5,3.4,Found,2004,19.332650,54.793730,"(19.33265, 54.79373)"
+155093,Dhofar 1088,33792,Valid,L~6,470,Found,2004,18.153630,54.105620,"(18.15363, 54.10562)"
