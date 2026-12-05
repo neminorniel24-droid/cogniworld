@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148180,Chadong,5313,Valid,L6,"3,700",Fell,1998,28.533330,109.316670,"(28.53333, 109.31667)"
 148181,Chail,5314,Valid,H6,0.5,Fell,1814,25.366670,81.666670,"(25.36667, 81.66667)"
 148182,Chainpur,5315,Valid,LL3.4,"8,200",Fell,1907,25.850000,83.483330,"(25.85, 83.48333)"
+148183,Chajari,5316,Valid,L5,"18,300",Fell,1933,-30.783330,-58.050000,"(-30.78333, -58.05)"
