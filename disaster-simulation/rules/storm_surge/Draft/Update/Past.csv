@@ -219,3 +219,13 @@ storm_surge,Draft,Update,Past,Unknown,Likely,severity_label,Unknown
 storm_surge,Draft,Update,Past,Unknown,Likely,certainty_label,Likely
 storm_surge,Draft,Update,Past,Unknown,Likely,reference_check,required
 storm_surge,Draft,Update,Past,Unknown,Likely,display_lane,draft
+storm_surge,Draft,Update,Past,Unknown,Possible,delivery,offline_only
+storm_surge,Draft,Update,Past,Unknown,Possible,authority_verification,unverified
+storm_surge,Draft,Update,Past,Unknown,Possible,human_review,required
+storm_surge,Draft,Update,Past,Unknown,Possible,status_label,Draft
+storm_surge,Draft,Update,Past,Unknown,Possible,message_label,Update
+storm_surge,Draft,Update,Past,Unknown,Possible,urgency_label,Past
+storm_surge,Draft,Update,Past,Unknown,Possible,severity_label,Unknown
+storm_surge,Draft,Update,Past,Unknown,Possible,certainty_label,Possible
+storm_surge,Draft,Update,Past,Unknown,Possible,reference_check,required
+storm_surge,Draft,Update,Past,Unknown,Possible,display_lane,draft
