@@ -99,3 +99,13 @@ rockfall,System,Update,Immediate,Severe,Unknown,severity_label,Severe
 rockfall,System,Update,Immediate,Severe,Unknown,certainty_label,Unknown
 rockfall,System,Update,Immediate,Severe,Unknown,reference_check,required
 rockfall,System,Update,Immediate,Severe,Unknown,display_lane,system
+rockfall,System,Update,Immediate,Moderate,Observed,delivery,offline_only
+rockfall,System,Update,Immediate,Moderate,Observed,authority_verification,unverified
+rockfall,System,Update,Immediate,Moderate,Observed,human_review,required
+rockfall,System,Update,Immediate,Moderate,Observed,status_label,System
+rockfall,System,Update,Immediate,Moderate,Observed,message_label,Update
+rockfall,System,Update,Immediate,Moderate,Observed,urgency_label,Immediate
+rockfall,System,Update,Immediate,Moderate,Observed,severity_label,Moderate
+rockfall,System,Update,Immediate,Moderate,Observed,certainty_label,Observed
+rockfall,System,Update,Immediate,Moderate,Observed,reference_check,required
+rockfall,System,Update,Immediate,Moderate,Observed,display_lane,system
