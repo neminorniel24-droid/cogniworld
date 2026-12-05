@@ -189,3 +189,13 @@ sandstorm,Test,Error,Expected,Minor,Unlikely,severity_label,Minor
 sandstorm,Test,Error,Expected,Minor,Unlikely,certainty_label,Unlikely
 sandstorm,Test,Error,Expected,Minor,Unlikely,reference_check,required
 sandstorm,Test,Error,Expected,Minor,Unlikely,display_lane,test
+sandstorm,Test,Error,Expected,Minor,Unknown,delivery,offline_only
+sandstorm,Test,Error,Expected,Minor,Unknown,authority_verification,unverified
+sandstorm,Test,Error,Expected,Minor,Unknown,human_review,required
+sandstorm,Test,Error,Expected,Minor,Unknown,status_label,Test
+sandstorm,Test,Error,Expected,Minor,Unknown,message_label,Error
+sandstorm,Test,Error,Expected,Minor,Unknown,urgency_label,Expected
+sandstorm,Test,Error,Expected,Minor,Unknown,severity_label,Minor
+sandstorm,Test,Error,Expected,Minor,Unknown,certainty_label,Unknown
+sandstorm,Test,Error,Expected,Minor,Unknown,reference_check,required
+sandstorm,Test,Error,Expected,Minor,Unknown,display_lane,test
