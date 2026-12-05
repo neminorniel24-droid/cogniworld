@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151018,Allan Hills A79014,1889,Valid,H5,10.8,Found,1979,-76.716670,159.666670,"(-76.71667, 159.66667)"
 151019,Allan Hills A79015,1890,Valid,H5,64,Found,1979,-76.705280,159.326940,"(-76.70528, 159.32694)"
 151020,Allan Hills A79016,1891,Valid,H6,"1,146",Found,1979,-76.716670,159.666670,"(-76.71667, 159.66667)"
+151021,Allan Hills A79017,1892,Valid,Eucrite-pmict,310,Found,1979,-76.701390,159.353610,"(-76.70139, 159.35361)"
