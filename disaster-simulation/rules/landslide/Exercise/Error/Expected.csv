@@ -69,3 +69,13 @@ landslide,Exercise,Error,Expected,Severe,Likely,severity_label,Severe
 landslide,Exercise,Error,Expected,Severe,Likely,certainty_label,Likely
 landslide,Exercise,Error,Expected,Severe,Likely,reference_check,required
 landslide,Exercise,Error,Expected,Severe,Likely,display_lane,exercise
+landslide,Exercise,Error,Expected,Severe,Possible,delivery,offline_only
+landslide,Exercise,Error,Expected,Severe,Possible,authority_verification,unverified
+landslide,Exercise,Error,Expected,Severe,Possible,human_review,required
+landslide,Exercise,Error,Expected,Severe,Possible,status_label,Exercise
+landslide,Exercise,Error,Expected,Severe,Possible,message_label,Error
+landslide,Exercise,Error,Expected,Severe,Possible,urgency_label,Expected
+landslide,Exercise,Error,Expected,Severe,Possible,severity_label,Severe
+landslide,Exercise,Error,Expected,Severe,Possible,certainty_label,Possible
+landslide,Exercise,Error,Expected,Severe,Possible,reference_check,required
+landslide,Exercise,Error,Expected,Severe,Possible,display_lane,exercise
