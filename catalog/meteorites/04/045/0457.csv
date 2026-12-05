@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170896,Mantos Blancos,15408,Valid,"Iron, IVA","10,300",Found,1876,-23.450000,-70.116670,"(-23.45, -70.11667)"
 170897,Mapleton,15410,Valid,"Iron, IIIAB","49,000",Found,1939,42.183330,-95.716670,"(42.18333, -95.71667)"
 170898,Maralinga,15412,Valid,CK4-an,"3,388",Found,1974,-30.300000,131.266670,"(-30.3, 131.26667)"
+170899,Marburg,15413,Valid,Pallasite,"3,000",Found,1906,50.816670,8.766670,"(50.81667, 8.76667)"
