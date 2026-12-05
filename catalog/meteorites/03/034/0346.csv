@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165347,Keystone Lake,57290,Valid,L5,787,Found,2003,36.284020,-96.437010,"(36.28402, -96.43701)"
 165348,Kharga,12290,Valid,"Iron, IVA","1,040",Found,2000,31.132500,25.047170,"(31.1325, 25.04717)"
 165349,Khatiyah,12292,Valid,H5,"1,500",Found,2000,25.433330,50.783330,"(25.43333, 50.78333)"
+165350,Khatyrka,55600,Valid,CV3,0.1,Found,2011,62.653160,174.500430,"(62.65316, 174.50043)"
