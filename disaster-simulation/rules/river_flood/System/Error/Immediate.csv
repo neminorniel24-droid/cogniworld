@@ -39,3 +39,13 @@ river_flood,System,Error,Immediate,Extreme,Unlikely,severity_label,Extreme
 river_flood,System,Error,Immediate,Extreme,Unlikely,certainty_label,Unlikely
 river_flood,System,Error,Immediate,Extreme,Unlikely,reference_check,required
 river_flood,System,Error,Immediate,Extreme,Unlikely,display_lane,system
+river_flood,System,Error,Immediate,Extreme,Unknown,delivery,offline_only
+river_flood,System,Error,Immediate,Extreme,Unknown,authority_verification,unverified
+river_flood,System,Error,Immediate,Extreme,Unknown,human_review,required
+river_flood,System,Error,Immediate,Extreme,Unknown,status_label,System
+river_flood,System,Error,Immediate,Extreme,Unknown,message_label,Error
+river_flood,System,Error,Immediate,Extreme,Unknown,urgency_label,Immediate
+river_flood,System,Error,Immediate,Extreme,Unknown,severity_label,Extreme
+river_flood,System,Error,Immediate,Extreme,Unknown,certainty_label,Unknown
+river_flood,System,Error,Immediate,Extreme,Unknown,reference_check,required
+river_flood,System,Error,Immediate,Extreme,Unknown,display_lane,system
