@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176834,Northwest Africa 463,17731,Valid,L6,15,Found,2001,26.784000,-12.833500,"(26.784, -12.8335)"
 176835,Northwest Africa 4630,45573,Valid,H6,26.4,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176836,Northwest Africa 4633,45576,Valid,H4,122,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+176837,Northwest Africa 4634,45577,Valid,LL5,170,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
