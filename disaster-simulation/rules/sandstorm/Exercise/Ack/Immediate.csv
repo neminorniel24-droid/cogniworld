@@ -19,3 +19,13 @@ sandstorm,Exercise,Ack,Immediate,Extreme,Likely,severity_label,Extreme
 sandstorm,Exercise,Ack,Immediate,Extreme,Likely,certainty_label,Likely
 sandstorm,Exercise,Ack,Immediate,Extreme,Likely,reference_check,required
 sandstorm,Exercise,Ack,Immediate,Extreme,Likely,display_lane,exercise
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,delivery,offline_only
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,authority_verification,unverified
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,human_review,required
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,status_label,Exercise
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,message_label,Ack
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,urgency_label,Immediate
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,severity_label,Extreme
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,certainty_label,Possible
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,reference_check,required
+sandstorm,Exercise,Ack,Immediate,Extreme,Possible,display_lane,exercise
