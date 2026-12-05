@@ -169,3 +169,13 @@ dust_storm,System,Alert,Past,Minor,Likely,severity_label,Minor
 dust_storm,System,Alert,Past,Minor,Likely,certainty_label,Likely
 dust_storm,System,Alert,Past,Minor,Likely,reference_check,optional
 dust_storm,System,Alert,Past,Minor,Likely,display_lane,system
+dust_storm,System,Alert,Past,Minor,Possible,delivery,offline_only
+dust_storm,System,Alert,Past,Minor,Possible,authority_verification,unverified
+dust_storm,System,Alert,Past,Minor,Possible,human_review,required
+dust_storm,System,Alert,Past,Minor,Possible,status_label,System
+dust_storm,System,Alert,Past,Minor,Possible,message_label,Alert
+dust_storm,System,Alert,Past,Minor,Possible,urgency_label,Past
+dust_storm,System,Alert,Past,Minor,Possible,severity_label,Minor
+dust_storm,System,Alert,Past,Minor,Possible,certainty_label,Possible
+dust_storm,System,Alert,Past,Minor,Possible,reference_check,optional
+dust_storm,System,Alert,Past,Minor,Possible,display_lane,system
