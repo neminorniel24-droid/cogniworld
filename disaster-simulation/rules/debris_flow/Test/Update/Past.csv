@@ -19,3 +19,13 @@ debris_flow,Test,Update,Past,Extreme,Likely,severity_label,Extreme
 debris_flow,Test,Update,Past,Extreme,Likely,certainty_label,Likely
 debris_flow,Test,Update,Past,Extreme,Likely,reference_check,required
 debris_flow,Test,Update,Past,Extreme,Likely,display_lane,test
+debris_flow,Test,Update,Past,Extreme,Possible,delivery,offline_only
+debris_flow,Test,Update,Past,Extreme,Possible,authority_verification,unverified
+debris_flow,Test,Update,Past,Extreme,Possible,human_review,required
+debris_flow,Test,Update,Past,Extreme,Possible,status_label,Test
+debris_flow,Test,Update,Past,Extreme,Possible,message_label,Update
+debris_flow,Test,Update,Past,Extreme,Possible,urgency_label,Past
+debris_flow,Test,Update,Past,Extreme,Possible,severity_label,Extreme
+debris_flow,Test,Update,Past,Extreme,Possible,certainty_label,Possible
+debris_flow,Test,Update,Past,Extreme,Possible,reference_check,required
+debris_flow,Test,Update,Past,Extreme,Possible,display_lane,test
