@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153222,Buck Mountain Wash,30446,Valid,H3-5,798,Found,2004,34.724530,-114.208830,"(34.72453, -114.20883)"
 153223,Buck Mountains 001,35488,Valid,H6,50,Found,2004,34.732450,-114.222570,"(34.73245, -114.22257)"
 153224,Buck Mountains 002,35489,Valid,L6,18.399999999999999,Found,2004,34.719330,-114.207830,"(34.71933, -114.20783)"
+153225,Buck Mountains 003,44705,Valid,L6,"34,200",Found,2005,34.734500,-114.217170,"(34.7345, -114.21717)"
