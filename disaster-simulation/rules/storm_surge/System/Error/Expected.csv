@@ -189,3 +189,13 @@ storm_surge,System,Error,Expected,Minor,Unlikely,severity_label,Minor
 storm_surge,System,Error,Expected,Minor,Unlikely,certainty_label,Unlikely
 storm_surge,System,Error,Expected,Minor,Unlikely,reference_check,required
 storm_surge,System,Error,Expected,Minor,Unlikely,display_lane,system
+storm_surge,System,Error,Expected,Minor,Unknown,delivery,offline_only
+storm_surge,System,Error,Expected,Minor,Unknown,authority_verification,unverified
+storm_surge,System,Error,Expected,Minor,Unknown,human_review,required
+storm_surge,System,Error,Expected,Minor,Unknown,status_label,System
+storm_surge,System,Error,Expected,Minor,Unknown,message_label,Error
+storm_surge,System,Error,Expected,Minor,Unknown,urgency_label,Expected
+storm_surge,System,Error,Expected,Minor,Unknown,severity_label,Minor
+storm_surge,System,Error,Expected,Minor,Unknown,certainty_label,Unknown
+storm_surge,System,Error,Expected,Minor,Unknown,reference_check,required
+storm_surge,System,Error,Expected,Minor,Unknown,display_lane,system
