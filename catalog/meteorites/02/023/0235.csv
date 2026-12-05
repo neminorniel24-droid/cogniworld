@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159762,Franklinville,10179,Valid,L6,108,Found,1888,38.500000,-100.000000,"(38.5, -100.0)"
 159763,Freda,10180,Valid,"Iron, IAB-sLH",268,Found,1919,46.383330,-101.233330,"(46.38333, -101.23333)"
 159764,Fremont Butte,10181,Valid,L4,"6,647",Found,1963,38.500000,-105.500000,"(38.5, -105.5)"
+159765,Frenchman Bay,10182,Valid,H3.5,"8,800",Found,1964,-30.608330,115.166670,"(-30.60833, 115.16667)"
