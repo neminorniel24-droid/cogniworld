@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151435,Aprel'sky,2319,Valid,"Iron, IIIAB","54,600",Found,1969,53.300000,126.116670,"(53.3, 126.11667)"
 151436,Arabella,2321,Valid,Iron,"1,000",Found,1955,,,
 151437,Arabian Peninsula 001,44870,Valid,Diogenite,145,Found,2006,,,
+151438,Arabian Peninsula 002,44871,Valid,Eucrite,54,Found,2006,,,
