@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153106,Billings,5047,Valid,"Iron, IIIAB","24,500",Found,1903,37.066670,-93.550000,"(37.06667, -93.55)"
 153107,Billygoat Donga,5048,Valid,L6,893,Found,1962,-30.133330,126.366670,"(-30.13333, 126.36667)"
 153108,Binda,5049,Valid,Eucrite-cm,"5,400",Found,1912,-34.316670,149.383330,"(-34.31667, 149.38333)"
+153109,Bingera,5050,Valid,"Iron, IIAB","10,841",Found,1880,-29.883330,150.566670,"(-29.88333, 150.56667)"
