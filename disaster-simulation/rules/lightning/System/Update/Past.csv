@@ -159,3 +159,13 @@ lightning,System,Update,Past,Minor,Observed,severity_label,Minor
 lightning,System,Update,Past,Minor,Observed,certainty_label,Observed
 lightning,System,Update,Past,Minor,Observed,reference_check,required
 lightning,System,Update,Past,Minor,Observed,display_lane,system
+lightning,System,Update,Past,Minor,Likely,delivery,offline_only
+lightning,System,Update,Past,Minor,Likely,authority_verification,unverified
+lightning,System,Update,Past,Minor,Likely,human_review,required
+lightning,System,Update,Past,Minor,Likely,status_label,System
+lightning,System,Update,Past,Minor,Likely,message_label,Update
+lightning,System,Update,Past,Minor,Likely,urgency_label,Past
+lightning,System,Update,Past,Minor,Likely,severity_label,Minor
+lightning,System,Update,Past,Minor,Likely,certainty_label,Likely
+lightning,System,Update,Past,Minor,Likely,reference_check,required
+lightning,System,Update,Past,Minor,Likely,display_lane,system
