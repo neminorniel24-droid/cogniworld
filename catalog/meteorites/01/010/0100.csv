@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153006,Augusta County,4897,Valid,"Iron, IIIAB","76,000",Found,1858,38.166670,-79.083330,"(38.16667, -79.08333)"
 153007,Augustinovka,4898,Valid,"Iron, IIIAB","400,000",Found,1890,48.066670,35.083330,"(48.06667, 35.08333)"
 153008,Aurora,4901,Valid,H4,"1,000",Found,1938,36.333330,-105.050000,"(36.33333, -105.05)"
+153009,Aus,4902,Valid,L,30.2,Found,,-26.666670,16.250000,"(-26.66667, 16.25)"
