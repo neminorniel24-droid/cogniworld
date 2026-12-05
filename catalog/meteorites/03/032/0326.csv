@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164331,Happy Draw (a),11822,Valid,L4,224.2,Found,1981,,,
 164332,Happy Draw (b),11823,Valid,H4/5,120,Found,1981,,,
 164333,Hardesty,11825,Valid,"Iron, IIIAB","8,580",Found,1986,36.570000,-101.190000,"(36.57, -101.19)"
+164334,Harding County,11826,Valid,L4,"3,075",Found,1941,45.500000,-103.500000,"(45.5, -103.5)"
