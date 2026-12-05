@@ -179,3 +179,13 @@ debris_flow,System,Ack,Future,Minor,Possible,severity_label,Minor
 debris_flow,System,Ack,Future,Minor,Possible,certainty_label,Possible
 debris_flow,System,Ack,Future,Minor,Possible,reference_check,required
 debris_flow,System,Ack,Future,Minor,Possible,display_lane,system
+debris_flow,System,Ack,Future,Minor,Unlikely,delivery,offline_only
+debris_flow,System,Ack,Future,Minor,Unlikely,authority_verification,unverified
+debris_flow,System,Ack,Future,Minor,Unlikely,human_review,required
+debris_flow,System,Ack,Future,Minor,Unlikely,status_label,System
+debris_flow,System,Ack,Future,Minor,Unlikely,message_label,Ack
+debris_flow,System,Ack,Future,Minor,Unlikely,urgency_label,Future
+debris_flow,System,Ack,Future,Minor,Unlikely,severity_label,Minor
+debris_flow,System,Ack,Future,Minor,Unlikely,certainty_label,Unlikely
+debris_flow,System,Ack,Future,Minor,Unlikely,reference_check,required
+debris_flow,System,Ack,Future,Minor,Unlikely,display_lane,system
