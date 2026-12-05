@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175058,Northwest Africa 1947,17569,Valid,L4,63,Found,2003,,,
 175059,Northwest Africa 1948,17570,Valid,LL6,116,Found,2003,,,
 175060,Northwest Africa 1949,17571,Valid,EL6,"1,400",Found,2003,,,
+175061,Northwest Africa 1950,17572,Valid,Martian (shergottite),812,Found,2001,,,
