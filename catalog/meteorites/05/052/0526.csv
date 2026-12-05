@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174345,Naruna (b),16917,Valid,H4,513.29999999999995,Found,1942,30.950000,-98.283330,"(30.95, -98.28333)"
 174346,Naryilco,16918,Valid,LL6,"27,000",Found,1975,-28.600000,141.150000,"(-28.6, 141.15)"
 174347,Näs,16919,Valid,LL6,375,Found,1907,59.183330,12.216670,"(59.18333, 12.21667)"
+174348,Nashville (iron),16920,Valid,Iron,"18,000",Found,1934,35.966670,-77.966670,"(35.96667, -77.96667)"
