@@ -179,3 +179,13 @@ cyclone,System,Error,Expected,Minor,Possible,severity_label,Minor
 cyclone,System,Error,Expected,Minor,Possible,certainty_label,Possible
 cyclone,System,Error,Expected,Minor,Possible,reference_check,required
 cyclone,System,Error,Expected,Minor,Possible,display_lane,system
+cyclone,System,Error,Expected,Minor,Unlikely,delivery,offline_only
+cyclone,System,Error,Expected,Minor,Unlikely,authority_verification,unverified
+cyclone,System,Error,Expected,Minor,Unlikely,human_review,required
+cyclone,System,Error,Expected,Minor,Unlikely,status_label,System
+cyclone,System,Error,Expected,Minor,Unlikely,message_label,Error
+cyclone,System,Error,Expected,Minor,Unlikely,urgency_label,Expected
+cyclone,System,Error,Expected,Minor,Unlikely,severity_label,Minor
+cyclone,System,Error,Expected,Minor,Unlikely,certainty_label,Unlikely
+cyclone,System,Error,Expected,Minor,Unlikely,reference_check,required
+cyclone,System,Error,Expected,Minor,Unlikely,display_lane,system
