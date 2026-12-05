@@ -239,3 +239,13 @@ wildfire_smoke,System,Error,Immediate,Unknown,Unlikely,severity_label,Unknown
 wildfire_smoke,System,Error,Immediate,Unknown,Unlikely,certainty_label,Unlikely
 wildfire_smoke,System,Error,Immediate,Unknown,Unlikely,reference_check,required
 wildfire_smoke,System,Error,Immediate,Unknown,Unlikely,display_lane,system
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,delivery,offline_only
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,authority_verification,unverified
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,human_review,required
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,status_label,System
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,message_label,Error
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,urgency_label,Immediate
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,severity_label,Unknown
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,certainty_label,Unknown
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,reference_check,required
+wildfire_smoke,System,Error,Immediate,Unknown,Unknown,display_lane,system
