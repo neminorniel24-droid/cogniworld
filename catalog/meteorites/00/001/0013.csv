@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148687,Nerft,16945,Valid,L6,"10,250",Fell,1864,56.500000,21.500000,"(56.5, 21.5)"
 148688,Neuschwanstein,16950,Valid,EL6,"6,189",Fell,2002,47.525000,10.808330,"(47.525, 10.80833)"
 148689,New Concord,16953,Valid,L6,"230,000",Fell,1860,40.000000,-81.766670,"(40.0, -81.76667)"
+148690,New Halfa,16954,Valid,L4,"12,000",Fell,1994,15.366670,35.683330,"(15.36667, 35.68333)"
