@@ -129,3 +129,13 @@ cyclone,Test,Error,Expected,Moderate,Possible,severity_label,Moderate
 cyclone,Test,Error,Expected,Moderate,Possible,certainty_label,Possible
 cyclone,Test,Error,Expected,Moderate,Possible,reference_check,required
 cyclone,Test,Error,Expected,Moderate,Possible,display_lane,test
+cyclone,Test,Error,Expected,Moderate,Unlikely,delivery,offline_only
+cyclone,Test,Error,Expected,Moderate,Unlikely,authority_verification,unverified
+cyclone,Test,Error,Expected,Moderate,Unlikely,human_review,required
+cyclone,Test,Error,Expected,Moderate,Unlikely,status_label,Test
+cyclone,Test,Error,Expected,Moderate,Unlikely,message_label,Error
+cyclone,Test,Error,Expected,Moderate,Unlikely,urgency_label,Expected
+cyclone,Test,Error,Expected,Moderate,Unlikely,severity_label,Moderate
+cyclone,Test,Error,Expected,Moderate,Unlikely,certainty_label,Unlikely
+cyclone,Test,Error,Expected,Moderate,Unlikely,reference_check,required
+cyclone,Test,Error,Expected,Moderate,Unlikely,display_lane,test
