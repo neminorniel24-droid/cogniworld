@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165428,La Villa,12405,Valid,H4,"19,800",Found,1956,26.271670,-97.901670,"(26.27167, -97.90167)"
 165429,La Yesera 001,12406,Valid,H6,205,Found,2003,-23.270500,-70.483000,"(-23.2705, -70.483)"
 165430,La Yesera 002,12407,Valid,LL5,"2,625",Found,2003,-23.270500,-70.483000,"(-23.2705, -70.483)"
+165431,La Yesera 003,54648,Valid,L4,447,Found,2003,-23.290860,-70.472390,"(-23.29086, -70.47239)"
