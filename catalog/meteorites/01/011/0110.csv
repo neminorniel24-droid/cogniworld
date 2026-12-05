@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153501,Cole Creek,5400,Valid,H5,"16,300",Found,1991,41.350000,-99.116670,"(41.35, -99.11667)"
 153502,Colfax,5402,Valid,"Iron, IAB-ung","2,300",Found,1880,35.300000,-81.733330,"(35.3, -81.73333)"
+153503,Colomera,5404,Valid,"Iron, IIE","134,000",Found,1912,37.433330,-3.650000,"(37.43333, -3.65)"
