@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152730,Asuka 881835,4544,Valid,H5,210.06,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152731,Asuka 881836,4545,Valid,LL4,218.3,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152732,Asuka 881837,4546,Valid,LL3,55.57,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152733,Asuka 881838,4547,Valid,Diogenite,80.36,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
