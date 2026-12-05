@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163825,Grove Mountains 054658,50655,Valid,L5,0.52,Found,2006,-72.998890,75.187200,"(-72.99889, 75.1872)"
 163826,Grove Mountains 054790,50656,Valid,L5,0.52,Found,2006,-72.998890,75.187220,"(-72.99889, 75.18722)"
 163827,Grove Mountains 054791,50657,Valid,H5,0.52,Found,2006,-72.998890,75.187220,"(-72.99889, 75.18722)"
+163828,Grove Mountains 054854,50658,Valid,Mesosiderite,0.84,Found,2006,-72.998890,75.187220,"(-72.99889, 75.18722)"
