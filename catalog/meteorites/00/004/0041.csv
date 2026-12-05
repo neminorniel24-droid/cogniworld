@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150067,Allan Hills 85005,871,Valid,CM2,18.899999999999999,Found,1985,-76.977600,156.935800,"(-76.9776, 156.9358)"
 150068,Allan Hills 85006,872,Valid,CV3,49,Found,1985,-76.852240,156.317480,"(-76.85224, 156.31748)"
 150069,Allan Hills 85007,873,Valid,CM2,82,Found,1985,-76.905410,156.882230,"(-76.90541, 156.88223)"
+150070,Allan Hills 85008,874,Valid,CM2,32.1,Found,1985,-76.836620,156.141510,"(-76.83662, 156.14151)"
