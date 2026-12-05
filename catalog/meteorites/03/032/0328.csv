@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164420,Hughes 002,11926,Valid,L6,"1,074",Found,,-30.566670,129.633330,"(-30.56667, 129.63333)"
 164421,Hughes 003,11927,Valid,H5,"3,200",Found,,-30.233330,129.400000,"(-30.23333, 129.4)"
 164422,Hughes 004,11928,Valid,Howardite,304,Found,1991,-30.585170,129.586670,"(-30.58517, 129.58667)"
+164423,Hughes 005,11929,Valid,Howardite,284,Found,1991,-30.602670,129.575280,"(-30.60267, 129.57528)"
