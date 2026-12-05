@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174307,Mundrabilla 010,16861,Valid,L6,26.6,Found,1982,-30.016670,127.700000,"(-30.01667, 127.7)"
 174308,Mundrabilla 011,16862,Valid,L5,89,Found,1989,-30.333330,127.616670,"(-30.33333, 127.61667)"
 174309,Mundrabilla 012,16863,Valid,CV2,30.6,Found,1992,-30.933330,127.500000,"(-30.93333, 127.5)"
+174310,Mundrabilla 013,16864,Valid,H6,9.16,Found,1992,-30.126330,127.410330,"(-30.12633, 127.41033)"
