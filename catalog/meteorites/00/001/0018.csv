@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148934,Slobodka,23645,Valid,L4,"2,750",Fell,1818,55.000000,35.000000,"(55.0, 35.0)"
 148935,Soheria,23660,Valid,OC,72.900000000000006,Fell,1960,27.133330,84.066670,"(27.13333, 84.06667)"
 148936,Soko-Banja,23661,Valid,LL4,"80,000",Fell,1877,43.666670,21.866670,"(43.66667, 21.86667)"
+148937,Sologne,23663,Valid,H5,54,Fell,1860,47.366670,1.733330,"(47.36667, 1.73333)"
