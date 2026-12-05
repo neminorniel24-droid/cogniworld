@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157155,Doolgunna,7710,Valid,L,20,Found,1967,-25.933330,119.300000,"(-25.93333, 119.3)"
 157156,Dor el Gani,7711,Valid,"Iron, IIIAB","2,575",Found,1972,26.958330,16.033330,"(26.95833, 16.03333)"
 157157,Dora (pallasite),7712,Valid,"Pallasite, PMG","7,600",Found,1955,33.926670,-103.955000,"(33.92667, -103.955)"
+157158,Dora (stone),7713,Valid,OC,"1,570",Found,1970,33.923330,-103.350000,"(33.92333, -103.35)"
