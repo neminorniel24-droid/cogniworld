@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148290,Esnandes,10051,Valid,L6,"1,500",Fell,1837,46.250000,-1.100000,"(46.25, -1.1)"
 148291,Essebi,10055,Valid,C2-ung,500,Fell,1957,2.883330,30.833330,"(2.88333, 30.83333)"
 148292,Estherville,10059,Valid,Mesosiderite-A3/4,"320,000",Fell,1879,43.416670,-94.833330,"(43.41667, -94.83333)"
+148293,Farmington,10074,Valid,L5,"89,400",Fell,1890,39.750000,-97.033330,"(39.75, -97.03333)"
