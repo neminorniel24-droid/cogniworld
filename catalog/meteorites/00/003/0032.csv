@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149632,Algoma,470,Valid,"Iron, IAB-sHL","4,100",Found,1887,44.650000,-87.466670,"(44.65, -87.46667)"
 149633,Alikatnima,471,Valid,"Iron, ungrouped","20,000",Found,1931,-23.333330,134.116670,"(-23.33333, 134.11667)"
 149634,Aliskerovo,472,Valid,"Iron, IIIE-an","58,400",Found,1977,67.883330,167.500000,"(67.88333, 167.5)"
+149635,al-Jimshan,473,Valid,H4,"11,450",Found,1955,20.700000,52.833330,"(20.7, 52.83333)"
