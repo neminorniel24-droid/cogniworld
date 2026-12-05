@@ -199,3 +199,13 @@ sinkhole,System,Error,Expected,Minor,Unknown,severity_label,Minor
 sinkhole,System,Error,Expected,Minor,Unknown,certainty_label,Unknown
 sinkhole,System,Error,Expected,Minor,Unknown,reference_check,required
 sinkhole,System,Error,Expected,Minor,Unknown,display_lane,system
+sinkhole,System,Error,Expected,Unknown,Observed,delivery,offline_only
+sinkhole,System,Error,Expected,Unknown,Observed,authority_verification,unverified
+sinkhole,System,Error,Expected,Unknown,Observed,human_review,required
+sinkhole,System,Error,Expected,Unknown,Observed,status_label,System
+sinkhole,System,Error,Expected,Unknown,Observed,message_label,Error
+sinkhole,System,Error,Expected,Unknown,Observed,urgency_label,Expected
+sinkhole,System,Error,Expected,Unknown,Observed,severity_label,Unknown
+sinkhole,System,Error,Expected,Unknown,Observed,certainty_label,Observed
+sinkhole,System,Error,Expected,Unknown,Observed,reference_check,required
+sinkhole,System,Error,Expected,Unknown,Observed,display_lane,system
