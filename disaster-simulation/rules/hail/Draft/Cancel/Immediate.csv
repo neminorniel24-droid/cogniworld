@@ -139,3 +139,13 @@ hail,Draft,Cancel,Immediate,Moderate,Unlikely,severity_label,Moderate
 hail,Draft,Cancel,Immediate,Moderate,Unlikely,certainty_label,Unlikely
 hail,Draft,Cancel,Immediate,Moderate,Unlikely,reference_check,required
 hail,Draft,Cancel,Immediate,Moderate,Unlikely,display_lane,draft
+hail,Draft,Cancel,Immediate,Moderate,Unknown,delivery,offline_only
+hail,Draft,Cancel,Immediate,Moderate,Unknown,authority_verification,unverified
+hail,Draft,Cancel,Immediate,Moderate,Unknown,human_review,required
+hail,Draft,Cancel,Immediate,Moderate,Unknown,status_label,Draft
+hail,Draft,Cancel,Immediate,Moderate,Unknown,message_label,Cancel
+hail,Draft,Cancel,Immediate,Moderate,Unknown,urgency_label,Immediate
+hail,Draft,Cancel,Immediate,Moderate,Unknown,severity_label,Moderate
+hail,Draft,Cancel,Immediate,Moderate,Unknown,certainty_label,Unknown
+hail,Draft,Cancel,Immediate,Moderate,Unknown,reference_check,required
+hail,Draft,Cancel,Immediate,Moderate,Unknown,display_lane,draft
