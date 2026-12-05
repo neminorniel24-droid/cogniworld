@@ -19,3 +19,13 @@ ice_storm,Actual,Ack,Immediate,Extreme,Likely,severity_label,Extreme
 ice_storm,Actual,Ack,Immediate,Extreme,Likely,certainty_label,Likely
 ice_storm,Actual,Ack,Immediate,Extreme,Likely,reference_check,required
 ice_storm,Actual,Ack,Immediate,Extreme,Likely,display_lane,simulation_inbox
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,delivery,offline_only
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,authority_verification,unverified
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,human_review,required
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,status_label,Actual
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,message_label,Ack
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,urgency_label,Immediate
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,severity_label,Extreme
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,certainty_label,Possible
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,reference_check,required
+ice_storm,Actual,Ack,Immediate,Extreme,Possible,display_lane,simulation_inbox
