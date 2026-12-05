@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149554,Aguemour 012,411,Valid,H5,347,Found,1993,27.517500,4.191110,"(27.5175, 4.19111)"
 149555,Aguemour 013,412,Valid,L5,364,Found,1993,27.569720,4.525560,"(27.56972, 4.52556)"
 149556,Aguemour 014,413,Valid,L5,167,Found,1993,27.578060,4.322500,"(27.57806, 4.3225)"
+149557,Aguemour 015,414,Valid,L4,"1,106",Found,1993,27.509720,4.161110,"(27.50972, 4.16111)"
