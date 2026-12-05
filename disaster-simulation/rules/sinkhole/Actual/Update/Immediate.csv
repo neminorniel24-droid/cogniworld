@@ -89,3 +89,13 @@ sinkhole,Actual,Update,Immediate,Severe,Unlikely,severity_label,Severe
 sinkhole,Actual,Update,Immediate,Severe,Unlikely,certainty_label,Unlikely
 sinkhole,Actual,Update,Immediate,Severe,Unlikely,reference_check,required
 sinkhole,Actual,Update,Immediate,Severe,Unlikely,display_lane,simulation_inbox
+sinkhole,Actual,Update,Immediate,Severe,Unknown,delivery,offline_only
+sinkhole,Actual,Update,Immediate,Severe,Unknown,authority_verification,unverified
+sinkhole,Actual,Update,Immediate,Severe,Unknown,human_review,required
+sinkhole,Actual,Update,Immediate,Severe,Unknown,status_label,Actual
+sinkhole,Actual,Update,Immediate,Severe,Unknown,message_label,Update
+sinkhole,Actual,Update,Immediate,Severe,Unknown,urgency_label,Immediate
+sinkhole,Actual,Update,Immediate,Severe,Unknown,severity_label,Severe
+sinkhole,Actual,Update,Immediate,Severe,Unknown,certainty_label,Unknown
+sinkhole,Actual,Update,Immediate,Severe,Unknown,reference_check,required
+sinkhole,Actual,Update,Immediate,Severe,Unknown,display_lane,simulation_inbox
