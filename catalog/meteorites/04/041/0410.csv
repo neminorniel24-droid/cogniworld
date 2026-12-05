@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168505,Lewis Cliff 87053,13527,Valid,Howardite,0.4,Found,1987,-84.346730,161.479770,"(-84.34673, 161.47977)"
 168506,Lewis Cliff 87054,13528,Valid,H5,5.8,Found,1987,-84.254270,161.471070,"(-84.25427, 161.47107)"
 168507,Lewis Cliff 87055,13529,Valid,H6,150,Found,1987,-84.380520,162.039640,"(-84.38052, 162.03964)"
+168508,Lewis Cliff 87056,13530,Valid,Aubrite,0.1,Found,1987,-84.345320,161.478090,"(-84.34532, 161.47809)"
