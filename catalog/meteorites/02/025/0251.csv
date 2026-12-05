@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160568,Garrison,10864,Valid,H5,"5,116",Found,1969,33.863330,-103.346670,"(33.86333, -103.34667)"
 160569,Gascoyne Junction,10865,Valid,H5,"10,000",Found,1978,-24.500000,115.183330,"(-24.5, 115.18333)"
 160570,Gay Gulch,10867,Valid,"Iron, IAB-sHH",483,Found,1901,63.916670,-139.333330,"(63.91667, -139.33333)"
+160571,Gaylord,10868,Valid,H4,"8,480",Found,1983,39.616670,-98.700000,"(39.61667, -98.7)"
