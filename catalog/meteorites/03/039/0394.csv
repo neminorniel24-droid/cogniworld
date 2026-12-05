@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167737,Lefroy,12757,Valid,Iron,3.3,Found,1904,-40.733330,146.966670,"(-40.73333, 146.96667)"
 167738,Leikanger,12761,Valid,L6,"1,513",Found,1978,61.266670,6.850000,"(61.26667, 6.85)"
 167739,Lemmon,12762,Valid,H5,"6,680",Found,1984,45.933330,-102.183330,"(45.93333, -102.18333)"
+167740,Lenarto,12763,Valid,"Iron, IIIAB","108,500",Found,1814,49.000000,21.000000,"(49.0, 21.0)"
