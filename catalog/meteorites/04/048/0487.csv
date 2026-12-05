@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172383,Miller Range 05171,44552,Valid,H6,4.3,Found,2005,,,
 172384,Miller Range 07001,47641,Valid,Diogenite-olivine,924.2,Found,2007,,,
 172385,Miller Range 07002,47642,Valid,CV3,758.4,Found,2007,,,
+172386,Miller Range 07003,47643,Valid,Diogenite,291.89999999999998,Found,2007,,,
