@@ -69,3 +69,13 @@ wildfire,Exercise,Error,Past,Severe,Likely,severity_label,Severe
 wildfire,Exercise,Error,Past,Severe,Likely,certainty_label,Likely
 wildfire,Exercise,Error,Past,Severe,Likely,reference_check,required
 wildfire,Exercise,Error,Past,Severe,Likely,display_lane,exercise
+wildfire,Exercise,Error,Past,Severe,Possible,delivery,offline_only
+wildfire,Exercise,Error,Past,Severe,Possible,authority_verification,unverified
+wildfire,Exercise,Error,Past,Severe,Possible,human_review,required
+wildfire,Exercise,Error,Past,Severe,Possible,status_label,Exercise
+wildfire,Exercise,Error,Past,Severe,Possible,message_label,Error
+wildfire,Exercise,Error,Past,Severe,Possible,urgency_label,Past
+wildfire,Exercise,Error,Past,Severe,Possible,severity_label,Severe
+wildfire,Exercise,Error,Past,Severe,Possible,certainty_label,Possible
+wildfire,Exercise,Error,Past,Severe,Possible,reference_check,required
+wildfire,Exercise,Error,Past,Severe,Possible,display_lane,exercise
