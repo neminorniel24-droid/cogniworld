@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173040,Miller Range 07671,48899,Valid,CV3,19.399999999999999,Found,2007,,,
 173041,Miller Range 07672,51379,Valid,CM2,1.8,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 173042,Miller Range 07673,47657,Valid,CO3,27.2,Found,2007,,,
+173043,Miller Range 07674,51380,Valid,CM2,4.2,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
