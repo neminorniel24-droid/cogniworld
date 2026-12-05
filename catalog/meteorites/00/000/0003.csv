@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148188,Charlotte,5328,Valid,"Iron, IVA","4,300",Fell,1835,36.166670,-87.333330,"(36.16667, -87.33333)"
 148189,Charsonville,5329,Valid,H6,"27,000",Fell,1810,47.933330,1.566670,"(47.93333, 1.56667)"
 148190,Charwallas,5330,Valid,H6,"12,000",Fell,1834,29.483330,75.500000,"(29.48333, 75.5)"
+148191,Chassigny,5331,Valid,Martian (chassignite),"4,000",Fell,1815,47.716670,5.366670,"(47.71667, 5.36667)"
