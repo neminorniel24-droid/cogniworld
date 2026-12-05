@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153184,Bou Kra 003,57217,Valid,L6,50,Found,2010,26.810890,-12.718640,"(26.81089, -12.71864)"
 153185,Bou Kra 004,57347,Valid,Eucrite-mmict,272.75,Found,2010,26.707000,-12.759000,"(26.707, -12.759)"
 153186,Bou Kra 005,57348,Valid,CM2,31.14,Found,2010,26.819000,-12.724000,"(26.819, -12.724)"
+153187,Bouanane,52888,Valid,L6,"1,395",Found,2009,31.983330,-3.200000,"(31.98333, -3.2)"
