@@ -99,3 +99,13 @@ flash_flood,Test,Error,Unknown,Severe,Unknown,severity_label,Severe
 flash_flood,Test,Error,Unknown,Severe,Unknown,certainty_label,Unknown
 flash_flood,Test,Error,Unknown,Severe,Unknown,reference_check,required
 flash_flood,Test,Error,Unknown,Severe,Unknown,display_lane,test
+flash_flood,Test,Error,Unknown,Moderate,Observed,delivery,offline_only
+flash_flood,Test,Error,Unknown,Moderate,Observed,authority_verification,unverified
+flash_flood,Test,Error,Unknown,Moderate,Observed,human_review,required
+flash_flood,Test,Error,Unknown,Moderate,Observed,status_label,Test
+flash_flood,Test,Error,Unknown,Moderate,Observed,message_label,Error
+flash_flood,Test,Error,Unknown,Moderate,Observed,urgency_label,Unknown
+flash_flood,Test,Error,Unknown,Moderate,Observed,severity_label,Moderate
+flash_flood,Test,Error,Unknown,Moderate,Observed,certainty_label,Observed
+flash_flood,Test,Error,Unknown,Moderate,Observed,reference_check,required
+flash_flood,Test,Error,Unknown,Moderate,Observed,display_lane,test
