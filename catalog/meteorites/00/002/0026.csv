@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149309,Acfer 193,201,Valid,LL4-6,157,Found,1990,27.566670,3.950000,"(27.56667, 3.95)"
 149310,Acfer 194,202,Valid,H5,361,Found,1991,27.499440,3.688890,"(27.49944, 3.68889)"
 149311,Acfer 195,203,Valid,H6,233,Found,1991,27.524720,3.811390,"(27.52472, 3.81139)"
+149312,Acfer 196,204,Valid,H5,29,Found,1991,27.576940,4.033890,"(27.57694, 4.03389)"
