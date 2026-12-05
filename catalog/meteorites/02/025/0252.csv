@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160617,Gilgoin,10915,Valid,H5,"147,000",Found,1889,-30.383330,147.200000,"(-30.38333, 147.2)"
 160618,Gilzem,10916,Valid,H5,436,Found,1987,49.873610,6.505560,"(49.87361, 6.50556)"
 160619,Giroux,10918,Valid,"Pallasite, PMG","4,275",Found,1954,49.616670,-96.550000,"(49.61667, -96.55)"
+160620,Gladstone (iron),10920,Valid,"Iron, IAB-MG","736,600",Found,1915,-23.900000,151.300000,"(-23.9, 151.3)"
