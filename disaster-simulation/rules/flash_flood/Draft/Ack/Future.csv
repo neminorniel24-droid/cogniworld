@@ -29,3 +29,13 @@ flash_flood,Draft,Ack,Future,Extreme,Possible,severity_label,Extreme
 flash_flood,Draft,Ack,Future,Extreme,Possible,certainty_label,Possible
 flash_flood,Draft,Ack,Future,Extreme,Possible,reference_check,required
 flash_flood,Draft,Ack,Future,Extreme,Possible,display_lane,draft
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,delivery,offline_only
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,authority_verification,unverified
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,human_review,required
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,status_label,Draft
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,message_label,Ack
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,urgency_label,Future
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,severity_label,Extreme
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,certainty_label,Unlikely
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,reference_check,required
+flash_flood,Draft,Ack,Future,Extreme,Unlikely,display_lane,draft
