@@ -179,3 +179,13 @@ sandstorm,Actual,Ack,Unknown,Minor,Possible,severity_label,Minor
 sandstorm,Actual,Ack,Unknown,Minor,Possible,certainty_label,Possible
 sandstorm,Actual,Ack,Unknown,Minor,Possible,reference_check,required
 sandstorm,Actual,Ack,Unknown,Minor,Possible,display_lane,simulation_inbox
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,delivery,offline_only
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,authority_verification,unverified
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,human_review,required
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,status_label,Actual
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,message_label,Ack
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,urgency_label,Unknown
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,severity_label,Minor
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,certainty_label,Unlikely
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,reference_check,required
+sandstorm,Actual,Ack,Unknown,Minor,Unlikely,display_lane,simulation_inbox
