@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148451,Kaptal-Aryk,12253,Valid,L6,"3,500",Fell,1937,42.450000,73.366670,"(42.45, 73.36667)"
 148452,Karakol,12256,Valid,LL6,"3,000",Fell,1840,47.216670,81.016670,"(47.21667, 81.01667)"
 148453,Karatu,12258,Valid,LL6,"2,220",Fell,1963,-3.500000,35.583330,"(-3.5, 35.58333)"
+148454,Karewar,12260,Valid,L6,180,Fell,1949,12.900000,7.150000,"(12.9, 7.15)"
