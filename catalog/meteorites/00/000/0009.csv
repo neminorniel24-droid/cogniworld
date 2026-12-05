@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148487,Kirbyville,12321,Valid,Eucrite-mmict,97.7,Fell,1906,30.750000,-95.950000,"(30.75, -95.95)"
 148488,Kisvarsány,12325,Valid,L6,"1,550",Fell,1914,48.166670,22.308330,"(48.16667, 22.30833)"
 148489,Kitchener,12326,Valid,L6,202.6,Fell,1998,43.383330,-80.383330,"(43.38333, -80.38333)"
+148490,Klein-Wenden,12332,Valid,H6,"3,250",Fell,1843,51.600000,10.800000,"(51.6, 10.8)"
