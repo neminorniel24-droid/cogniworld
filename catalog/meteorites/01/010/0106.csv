@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153329,Camel Donga 022,5225,Valid,L6,0.4,Found,1994,-30.085500,126.901170,"(-30.0855, 126.90117)"
 153330,Camel Donga 023,5226,Valid,H6,0.6,Found,1994,-30.087330,126.901670,"(-30.08733, 126.90167)"
 153331,Camel Donga 024,5227,Valid,L6,0.65,Found,1994,-30.098670,126.885500,"(-30.09867, 126.8855)"
+153332,Camel Donga 025,5228,Valid,L/LL6,2.58,Found,1994,-30.098670,126.885330,"(-30.09867, 126.88533)"
