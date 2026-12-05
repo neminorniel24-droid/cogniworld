@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177797,Northwest Africa 6278,51850,Valid,L5,516,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177798,Northwest Africa 891,31912,Valid,H4,70.8,Found,2001,,,
 177799,Northwest Africa 6279,51857,Valid,"Iron, IIAB","11,445",Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+177800,Northwest Africa 6280,52015,Valid,R5,135,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
