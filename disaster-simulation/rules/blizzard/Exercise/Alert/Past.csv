@@ -89,3 +89,13 @@ blizzard,Exercise,Alert,Past,Severe,Unlikely,severity_label,Severe
 blizzard,Exercise,Alert,Past,Severe,Unlikely,certainty_label,Unlikely
 blizzard,Exercise,Alert,Past,Severe,Unlikely,reference_check,optional
 blizzard,Exercise,Alert,Past,Severe,Unlikely,display_lane,exercise
+blizzard,Exercise,Alert,Past,Severe,Unknown,delivery,offline_only
+blizzard,Exercise,Alert,Past,Severe,Unknown,authority_verification,unverified
+blizzard,Exercise,Alert,Past,Severe,Unknown,human_review,required
+blizzard,Exercise,Alert,Past,Severe,Unknown,status_label,Exercise
+blizzard,Exercise,Alert,Past,Severe,Unknown,message_label,Alert
+blizzard,Exercise,Alert,Past,Severe,Unknown,urgency_label,Past
+blizzard,Exercise,Alert,Past,Severe,Unknown,severity_label,Severe
+blizzard,Exercise,Alert,Past,Severe,Unknown,certainty_label,Unknown
+blizzard,Exercise,Alert,Past,Severe,Unknown,reference_check,optional
+blizzard,Exercise,Alert,Past,Severe,Unknown,display_lane,exercise
