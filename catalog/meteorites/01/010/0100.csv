@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153040,Bates Nunataks 00302,4960,Valid,H3.3,37.1,Found,2000,-80.250000,153.500000,"(-80.25, 153.5)"
 153041,Bates Nunataks 00303,4961,Valid,H3.3,15.8,Found,2000,-80.250000,153.500000,"(-80.25, 153.5)"
 153042,Bates Nunataks 00304,4962,Valid,L6,709,Found,2000,-80.250000,153.500000,"(-80.25, 153.5)"
+153043,Bates Nunataks 00305,4963,Valid,H5,316.39999999999998,Found,2000,-80.250000,153.500000,"(-80.25, 153.5)"
