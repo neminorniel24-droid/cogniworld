@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174396,Norquín,16996,Valid,"Iron, IIIAB","19,250",Found,1945,-37.716670,-70.616670,"(-37.71667, -70.61667)"
 174397,Norristown,16997,Valid,"Iron, IIIAB","4,200",Found,1965,32.516670,-82.550000,"(32.51667, -82.55)"
 174398,North Chile,17001,Valid,"Iron, IIAB","300,000",Found,1875,-23.000000,-69.000000,"(-23.0, -69.0)"
+174399,North East Reid,17002,Valid,H5,38.6,Found,1969,-30.033330,129.016670,"(-30.03333, 129.01667)"
