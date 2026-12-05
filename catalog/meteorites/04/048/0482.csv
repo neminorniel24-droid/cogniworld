@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172120,Miller Range 03353,36417,Valid,L5,262.89999999999998,Found,2003,,,
 172121,Miller Range 03354,36418,Valid,L5,159.80000000000001,Found,2003,,,
 172122,Miller Range 03355,36419,Valid,L6,202.6,Found,2003,,,
+172123,Miller Range 03356,16652,Valid,"Iron, IVA",443.5,Found,2003,-83.250000,157.000000,"(-83.25, 157.0)"
