@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175145,Northwest Africa 2041,32846,Valid,OC3,"4,500",Found,2003,,,
 175146,Northwest Africa 2042,30842,Valid,Mesosiderite,700,Found,2003,,,
 175147,Northwest Africa 2043,32847,Valid,CK3,34.9,Found,2003,0.000000,0.000000,"(0.0, 0.0)"
+175148,Northwest Africa 2044,32848,Valid,CV3,661,Found,2003,,,
