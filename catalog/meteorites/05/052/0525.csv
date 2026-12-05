@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174286,Muckera 019,16839,Valid,L4,37.700000000000003,Found,1993,-30.416670,129.850000,"(-30.41667, 129.85)"
 174287,Mud Dry Lake,16840,Valid,H3,"18,255",Found,2002,37.859400,-117.020970,"(37.8594, -117.02097)"
 174288,Muenatauray,16842,Valid,"Iron, IIAB","30,000",Found,1960,4.900000,-61.200000,"(4.9, -61.2)"
+174289,Mughsayl,45979,Valid,L6,300,Found,2005,16.924500,53.785000,"(16.9245, 53.785)"
