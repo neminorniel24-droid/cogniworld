@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170891,Mandalay Spring,57454,Valid,L6,"2,854",Found,2012,40.892010,-118.553190,"(40.89201, -118.55319)"
 170892,Mangalo,15404,Valid,L6,"1,050",Found,1975,-33.566670,136.650000,"(-33.56667, 136.65)"
 170893,Mangum,55331,Valid,H4,750,Found,2008,34.849000,-99.704000,"(34.849, -99.704)"
+170894,Manitouwabing,15406,Valid,"Iron, IIIAB","39,000",Found,1962,45.440000,-79.875560,"(45.44, -79.87556)"
