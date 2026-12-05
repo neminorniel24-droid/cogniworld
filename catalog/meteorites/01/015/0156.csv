@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155832,Dhofar 455,7229,Valid,Howardite,63,Found,2001,19.018270,54.398770,"(19.01827, 54.39877)"
 155833,Dhofar 457,30416,Valid,Lunar (anorth),99.5,Found,2001,18.248350,54.001600,"(18.24835, 54.0016)"
 155834,Dhofar 458,30417,Valid,Lunar (anorth),36.700000000000003,Found,2001,18.248620,54.002420,"(18.24862, 54.00242)"
+155835,Dhofar 459,30418,Valid,Lunar (anorth),31.5,Found,2001,18.248570,54.003370,"(18.24857, 54.00337)"
