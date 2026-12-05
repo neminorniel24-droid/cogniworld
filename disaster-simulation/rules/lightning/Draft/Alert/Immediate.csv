@@ -169,3 +169,13 @@ lightning,Draft,Alert,Immediate,Minor,Likely,severity_label,Minor
 lightning,Draft,Alert,Immediate,Minor,Likely,certainty_label,Likely
 lightning,Draft,Alert,Immediate,Minor,Likely,reference_check,optional
 lightning,Draft,Alert,Immediate,Minor,Likely,display_lane,draft
+lightning,Draft,Alert,Immediate,Minor,Possible,delivery,offline_only
+lightning,Draft,Alert,Immediate,Minor,Possible,authority_verification,unverified
+lightning,Draft,Alert,Immediate,Minor,Possible,human_review,required
+lightning,Draft,Alert,Immediate,Minor,Possible,status_label,Draft
+lightning,Draft,Alert,Immediate,Minor,Possible,message_label,Alert
+lightning,Draft,Alert,Immediate,Minor,Possible,urgency_label,Immediate
+lightning,Draft,Alert,Immediate,Minor,Possible,severity_label,Minor
+lightning,Draft,Alert,Immediate,Minor,Possible,certainty_label,Possible
+lightning,Draft,Alert,Immediate,Minor,Possible,reference_check,optional
+lightning,Draft,Alert,Immediate,Minor,Possible,display_lane,draft
