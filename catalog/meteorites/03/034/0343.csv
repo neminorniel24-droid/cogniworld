@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165178,Jiddat al Harasis 715,56267,Valid,L5,163.5,Found,2011,19.702050,56.724730,"(19.70205, 56.72473)"
 165179,Jiddat al Harasis 716,56268,Valid,L5,364.2,Found,2011,19.661320,56.676600,"(19.66132, 56.6766)"
 165180,Jiddat al Harasis 717,56353,Valid,L5/6,942,Found,2011,19.807920,56.456030,"(19.80792, 56.45603)"
+165181,Jiddat al Harasis 719,56433,Valid,L6,"2,144",Found,,19.660560,55.734720,"(19.66056, 55.73472)"
