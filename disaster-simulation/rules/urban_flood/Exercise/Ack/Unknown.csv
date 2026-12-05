@@ -99,3 +99,13 @@ urban_flood,Exercise,Ack,Unknown,Severe,Unknown,severity_label,Severe
 urban_flood,Exercise,Ack,Unknown,Severe,Unknown,certainty_label,Unknown
 urban_flood,Exercise,Ack,Unknown,Severe,Unknown,reference_check,required
 urban_flood,Exercise,Ack,Unknown,Severe,Unknown,display_lane,exercise
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,delivery,offline_only
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,authority_verification,unverified
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,human_review,required
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,status_label,Exercise
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,message_label,Ack
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,urgency_label,Unknown
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,severity_label,Moderate
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,certainty_label,Observed
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,reference_check,required
+urban_flood,Exercise,Ack,Unknown,Moderate,Observed,display_lane,exercise
