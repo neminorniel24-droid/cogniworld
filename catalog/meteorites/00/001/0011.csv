@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148551,Lorton,52843,Valid,L6,329.7,Fell,2010,38.700660,-77.211630,"(38.70066, -77.21163)"
 148552,Los Martinez,14708,Valid,L6,25,Fell,1894,38.000000,-0.833330,"(38.0, -0.83333)"
+148553,Lost City,14711,Valid,H5,"17,000",Fell,1970,36.008330,-95.150000,"(36.00833, -95.15)"
