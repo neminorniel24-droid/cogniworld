@@ -19,3 +19,13 @@ dust_storm,System,Error,Unknown,Extreme,Likely,severity_label,Extreme
 dust_storm,System,Error,Unknown,Extreme,Likely,certainty_label,Likely
 dust_storm,System,Error,Unknown,Extreme,Likely,reference_check,required
 dust_storm,System,Error,Unknown,Extreme,Likely,display_lane,system
+dust_storm,System,Error,Unknown,Extreme,Possible,delivery,offline_only
+dust_storm,System,Error,Unknown,Extreme,Possible,authority_verification,unverified
+dust_storm,System,Error,Unknown,Extreme,Possible,human_review,required
+dust_storm,System,Error,Unknown,Extreme,Possible,status_label,System
+dust_storm,System,Error,Unknown,Extreme,Possible,message_label,Error
+dust_storm,System,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+dust_storm,System,Error,Unknown,Extreme,Possible,severity_label,Extreme
+dust_storm,System,Error,Unknown,Extreme,Possible,certainty_label,Possible
+dust_storm,System,Error,Unknown,Extreme,Possible,reference_check,required
+dust_storm,System,Error,Unknown,Extreme,Possible,display_lane,system
