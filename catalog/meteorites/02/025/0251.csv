@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160564,Gardner Ridge 98400,10858,Valid,L6,77.8,Found,1998,-86.933330,-148.550000,"(-86.93333, -148.55)"
 160565,Gardner Ridge 98401,10859,Valid,H4,5.3,Found,1998,-86.933330,-148.550000,"(-86.93333, -148.55)"
 160566,Garnett,10862,Valid,H4,"4,788",Found,1938,38.266670,-95.250000,"(38.26667, -95.25)"
+160567,Garraf,10863,Valid,L6,"8,800",Found,1905,41.266670,1.916670,"(41.26667, 1.91667)"
