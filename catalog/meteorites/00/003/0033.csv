@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 149651,Allan Hills 06011,44868,Valid,H~5,24.3,Found,2006,-76.712550,158.778600,"(-76.71255, 158.7786)"
+149652,Allan Hills 06012,44869,Valid,H5,91,Found,2006,-76.717330,158.773980,"(-76.71733, 158.77398)"
