@@ -179,3 +179,13 @@ storm_surge,Draft,Error,Past,Minor,Possible,severity_label,Minor
 storm_surge,Draft,Error,Past,Minor,Possible,certainty_label,Possible
 storm_surge,Draft,Error,Past,Minor,Possible,reference_check,required
 storm_surge,Draft,Error,Past,Minor,Possible,display_lane,draft
+storm_surge,Draft,Error,Past,Minor,Unlikely,delivery,offline_only
+storm_surge,Draft,Error,Past,Minor,Unlikely,authority_verification,unverified
+storm_surge,Draft,Error,Past,Minor,Unlikely,human_review,required
+storm_surge,Draft,Error,Past,Minor,Unlikely,status_label,Draft
+storm_surge,Draft,Error,Past,Minor,Unlikely,message_label,Error
+storm_surge,Draft,Error,Past,Minor,Unlikely,urgency_label,Past
+storm_surge,Draft,Error,Past,Minor,Unlikely,severity_label,Minor
+storm_surge,Draft,Error,Past,Minor,Unlikely,certainty_label,Unlikely
+storm_surge,Draft,Error,Past,Minor,Unlikely,reference_check,required
+storm_surge,Draft,Error,Past,Minor,Unlikely,display_lane,draft
