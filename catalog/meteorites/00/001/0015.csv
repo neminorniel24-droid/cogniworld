@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148756,Palmyra,18079,Valid,L3,135,Fell,1926,39.800000,-91.500000,"(39.8, -91.5)"
 148757,Palolo Valley,18082,Valid,H5,682,Fell,1949,21.300000,-157.783330,"(21.3, -157.78333)"
 148758,Dominion Range 03239,32591,Valid,L6,69.5,Found,2002,,,
+148759,Pampanga,18093,Valid,L5,"10,500",Fell,1859,15.083330,120.700000,"(15.08333, 120.7)"
