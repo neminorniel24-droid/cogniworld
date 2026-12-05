@@ -119,3 +119,13 @@ blizzard,System,Alert,Past,Moderate,Likely,severity_label,Moderate
 blizzard,System,Alert,Past,Moderate,Likely,certainty_label,Likely
 blizzard,System,Alert,Past,Moderate,Likely,reference_check,optional
 blizzard,System,Alert,Past,Moderate,Likely,display_lane,system
+blizzard,System,Alert,Past,Moderate,Possible,delivery,offline_only
+blizzard,System,Alert,Past,Moderate,Possible,authority_verification,unverified
+blizzard,System,Alert,Past,Moderate,Possible,human_review,required
+blizzard,System,Alert,Past,Moderate,Possible,status_label,System
+blizzard,System,Alert,Past,Moderate,Possible,message_label,Alert
+blizzard,System,Alert,Past,Moderate,Possible,urgency_label,Past
+blizzard,System,Alert,Past,Moderate,Possible,severity_label,Moderate
+blizzard,System,Alert,Past,Moderate,Possible,certainty_label,Possible
+blizzard,System,Alert,Past,Moderate,Possible,reference_check,optional
+blizzard,System,Alert,Past,Moderate,Possible,display_lane,system
