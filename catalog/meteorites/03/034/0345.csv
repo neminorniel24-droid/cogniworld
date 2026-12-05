@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165297,Juncal,12211,Valid,"Iron, IIIAB","104,000",Found,1866,-26.000000,-69.250000,"(-26.0, -69.25)"
 165298,Junction,12212,Valid,L5,241,Found,1932,30.500000,-99.833330,"(30.5, -99.83333)"
 165299,Jungo 001,50762,Valid,L6,70.7,Found,2007,40.890550,-118.362780,"(40.89055, -118.36278)"
+165300,Jungo 002,50763,Valid,H6,27.8,Found,2007,40.898050,-118.353880,"(40.89805, -118.35388)"
