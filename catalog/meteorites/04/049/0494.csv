@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172719,Miller Range 07343,52235,Valid,CO3,25.4,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172720,Miller Range 07344,52236,Valid,LL6,13.2,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172721,Miller Range 07345,52237,Valid,H6,28.6,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+172722,Miller Range 07346,52238,Valid,CO3,39.700000000000003,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
