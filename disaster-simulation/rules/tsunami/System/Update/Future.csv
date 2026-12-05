@@ -189,3 +189,13 @@ tsunami,System,Update,Future,Minor,Unlikely,severity_label,Minor
 tsunami,System,Update,Future,Minor,Unlikely,certainty_label,Unlikely
 tsunami,System,Update,Future,Minor,Unlikely,reference_check,required
 tsunami,System,Update,Future,Minor,Unlikely,display_lane,system
+tsunami,System,Update,Future,Minor,Unknown,delivery,offline_only
+tsunami,System,Update,Future,Minor,Unknown,authority_verification,unverified
+tsunami,System,Update,Future,Minor,Unknown,human_review,required
+tsunami,System,Update,Future,Minor,Unknown,status_label,System
+tsunami,System,Update,Future,Minor,Unknown,message_label,Update
+tsunami,System,Update,Future,Minor,Unknown,urgency_label,Future
+tsunami,System,Update,Future,Minor,Unknown,severity_label,Minor
+tsunami,System,Update,Future,Minor,Unknown,certainty_label,Unknown
+tsunami,System,Update,Future,Minor,Unknown,reference_check,required
+tsunami,System,Update,Future,Minor,Unknown,display_lane,system
