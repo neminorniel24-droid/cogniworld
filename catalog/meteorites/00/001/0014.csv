@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148713,Noyan-Bogdo,17936,Valid,L6,250,Fell,1933,42.916670,102.466670,"(42.91667, 102.46667)"
 148714,Nuevo Mercurio,17938,Valid,H5,"50,000",Fell,1978,24.300000,-102.133330,"(24.3, -102.13333)"
 148715,Nulles,17959,Valid,H6,"5,000",Fell,1851,41.633330,0.750000,"(41.63333, 0.75)"
+148716,Numakai,17960,Valid,H4,363,Fell,1925,43.333330,141.866670,"(43.33333, 141.86667)"
