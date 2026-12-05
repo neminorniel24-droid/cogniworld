@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153096,Bethel (b),5031,Valid,H4,56.8,Found,1968,34.246670,-103.395000,"(34.24667, -103.395)"
 153097,Bethune,5033,Valid,EH4/5,67,Found,1941,39.300000,-102.416670,"(39.3, -102.41667)"
 153098,Beyneu,30444,Valid,H6,45,Found,2001,45.463300,55.234970,"(45.4633, 55.23497)"
+153099,Biduna Blowhole 001,52648,Valid,L4,103.4,Found,2009,-31.016670,131.316670,"(-31.01667, 131.31667)"
