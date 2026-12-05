@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148437,Kaidun,12228,Valid,CR2,"2,000",Fell,1980,15.000000,48.300000,"(15.0, 48.3)"
 148438,Kainsaz,12229,Valid,CO3.2,"200,000",Fell,1937,55.433330,53.250000,"(55.43333, 53.25)"
 148439,Kakangari,12230,Valid,K3,350,Fell,1890,12.383330,78.516670,"(12.38333, 78.51667)"
+148440,Kakowa,12231,Valid,L6,577,Fell,1858,45.133330,21.666670,"(45.13333, 21.66667)"
