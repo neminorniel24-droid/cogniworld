@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151411,Alnif,2282,Valid,H5,"8,000",Found,1992,30.666670,-5.166670,"(30.66667, -5.16667)"
 151412,Alt Bela,2283,Valid,"Iron, IID","4,000",Found,1898,49.766670,18.250000,"(49.76667, 18.25)"
 151413,Altonah,2286,Valid,"Iron, IVA","21,500",Found,1932,40.566670,-110.483330,"(40.56667, -110.48333)"
+151414,Alvord,2287,Valid,"Iron, IVA","17,500",Found,1976,43.322220,-96.288890,"(43.32222, -96.28889)"
