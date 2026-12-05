@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174293,Mulberry Draw,16845,Valid,L5,"9,716",Found,1963,35.633330,-100.133330,"(35.63333, -100.13333)"
 174294,Muleshoe,16846,Valid,H4/6,"3,600",Found,1972,34.121670,-102.695000,"(34.12167, -102.695)"
 174295,Mulga (north),16847,Valid,H6,"19,900",Found,1964,-30.183330,126.366670,"(-30.18333, 126.36667)"
+174296,Mulga (south),16848,Valid,H4,894,Found,1963,-30.200000,126.366670,"(-30.2, 126.36667)"
