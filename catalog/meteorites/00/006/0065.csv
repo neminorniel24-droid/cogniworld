@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151276,Allan Hills A81186,2146,Valid,H5,22.7,Found,1981,-76.709440,159.370000,"(-76.70944, 159.37)"
 151277,Allan Hills A81187,2147,Valid,Acapulcoite,40,Found,1981,-76.692780,159.318330,"(-76.69278, 159.31833)"
 151278,Allan Hills A81188,2148,Valid,H5,8.6999999999999993,Found,1981,-76.657050,159.323110,"(-76.65705, 159.32311)"
+151279,Allan Hills A81189,2149,Valid,EH3,2.6,Found,1981,-76.723330,159.275000,"(-76.72333, 159.275)"
