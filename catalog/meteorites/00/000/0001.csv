@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148051,Ashdon,2346,Valid,L6,"1,300",Fell,1923,52.050000,0.300000,"(52.05, 0.3)"
 148052,Assisi,2353,Valid,H5,"2,000",Fell,1886,43.033330,12.550000,"(43.03333, 12.55)"
 148053,Atarra,4883,Valid,L4,"1,280",Fell,1920,25.254170,80.625000,"(25.25417, 80.625)"
+148054,Atemajac,4884,Valid,L6,94.2,Fell,1896,20.066670,-103.666670,"(20.06667, -103.66667)"
