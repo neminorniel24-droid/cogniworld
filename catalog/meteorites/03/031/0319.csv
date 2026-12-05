@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 163951,Gunlock,11453,Valid,L3.2,"6,800",Found,1982,37.283330,-113.783330,"(37.28333, -113.78333)"
 163952,Gunnadorah,11454,Valid,H5,19.7,Found,1968,-31.000000,125.933330,"(-31.0, 125.93333)"
+163953,Gunnadorah 002,11455,Valid,L5,46,Found,1976,-30.466670,126.183330,"(-30.46667, 126.18333)"
