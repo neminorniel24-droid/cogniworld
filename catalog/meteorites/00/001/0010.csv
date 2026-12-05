@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148544,Linum,14655,Valid,L6,"1,862",Fell,1854,52.750000,12.900000,"(52.75, 12.9)"
 148545,Lishui,14659,Valid,L5,498,Fell,1978,31.633330,118.983330,"(31.63333, 118.98333)"
 148546,Lissa,14661,Valid,L6,"12,800",Fell,1808,50.200000,14.850000,"(50.2, 14.85)"
+148547,Little Piney,14664,Valid,L5,491,Fell,1839,37.916670,-92.083330,"(37.91667, -92.08333)"
