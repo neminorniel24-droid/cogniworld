@@ -189,3 +189,13 @@ sinkhole,Test,Update,Past,Minor,Unlikely,severity_label,Minor
 sinkhole,Test,Update,Past,Minor,Unlikely,certainty_label,Unlikely
 sinkhole,Test,Update,Past,Minor,Unlikely,reference_check,required
 sinkhole,Test,Update,Past,Minor,Unlikely,display_lane,test
+sinkhole,Test,Update,Past,Minor,Unknown,delivery,offline_only
+sinkhole,Test,Update,Past,Minor,Unknown,authority_verification,unverified
+sinkhole,Test,Update,Past,Minor,Unknown,human_review,required
+sinkhole,Test,Update,Past,Minor,Unknown,status_label,Test
+sinkhole,Test,Update,Past,Minor,Unknown,message_label,Update
+sinkhole,Test,Update,Past,Minor,Unknown,urgency_label,Past
+sinkhole,Test,Update,Past,Minor,Unknown,severity_label,Minor
+sinkhole,Test,Update,Past,Minor,Unknown,certainty_label,Unknown
+sinkhole,Test,Update,Past,Minor,Unknown,reference_check,required
+sinkhole,Test,Update,Past,Minor,Unknown,display_lane,test
