@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149077,Woolgorong,24334,Valid,L6,"36,000",Fell,1960,-27.750000,115.833330,"(-27.75, 115.83333)"
 149078,Worden,24337,Valid,L5,"1,551",Fell,1997,42.384670,-83.611500,"(42.38467, -83.6115)"
 149079,Wuan,24340,Valid,H6,"50,000",Fell,1986,36.750000,114.250000,"(36.75, 114.25)"
+149080,Wuzhi,24342,Valid,Stone-uncl,,Fell,1931,35.133330,113.333330,"(35.13333, 113.33333)"
