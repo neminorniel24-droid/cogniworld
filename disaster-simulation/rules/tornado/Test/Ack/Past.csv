@@ -169,3 +169,13 @@ tornado,Test,Ack,Past,Minor,Likely,severity_label,Minor
 tornado,Test,Ack,Past,Minor,Likely,certainty_label,Likely
 tornado,Test,Ack,Past,Minor,Likely,reference_check,required
 tornado,Test,Ack,Past,Minor,Likely,display_lane,test
+tornado,Test,Ack,Past,Minor,Possible,delivery,offline_only
+tornado,Test,Ack,Past,Minor,Possible,authority_verification,unverified
+tornado,Test,Ack,Past,Minor,Possible,human_review,required
+tornado,Test,Ack,Past,Minor,Possible,status_label,Test
+tornado,Test,Ack,Past,Minor,Possible,message_label,Ack
+tornado,Test,Ack,Past,Minor,Possible,urgency_label,Past
+tornado,Test,Ack,Past,Minor,Possible,severity_label,Minor
+tornado,Test,Ack,Past,Minor,Possible,certainty_label,Possible
+tornado,Test,Ack,Past,Minor,Possible,reference_check,required
+tornado,Test,Ack,Past,Minor,Possible,display_lane,test
