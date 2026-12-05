@@ -69,3 +69,13 @@ rockfall,Actual,Ack,Unknown,Severe,Likely,severity_label,Severe
 rockfall,Actual,Ack,Unknown,Severe,Likely,certainty_label,Likely
 rockfall,Actual,Ack,Unknown,Severe,Likely,reference_check,required
 rockfall,Actual,Ack,Unknown,Severe,Likely,display_lane,simulation_inbox
+rockfall,Actual,Ack,Unknown,Severe,Possible,delivery,offline_only
+rockfall,Actual,Ack,Unknown,Severe,Possible,authority_verification,unverified
+rockfall,Actual,Ack,Unknown,Severe,Possible,human_review,required
+rockfall,Actual,Ack,Unknown,Severe,Possible,status_label,Actual
+rockfall,Actual,Ack,Unknown,Severe,Possible,message_label,Ack
+rockfall,Actual,Ack,Unknown,Severe,Possible,urgency_label,Unknown
+rockfall,Actual,Ack,Unknown,Severe,Possible,severity_label,Severe
+rockfall,Actual,Ack,Unknown,Severe,Possible,certainty_label,Possible
+rockfall,Actual,Ack,Unknown,Severe,Possible,reference_check,required
+rockfall,Actual,Ack,Unknown,Severe,Possible,display_lane,simulation_inbox
