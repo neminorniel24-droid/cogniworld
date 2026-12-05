@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148014,Akaba,426,Valid,L6,779,Fell,1949,29.516670,35.050000,"(29.51667, 35.05)"
 148015,Akbarpur,427,Valid,H4,"1,800",Fell,1838,29.716670,77.950000,"(29.71667, 77.95)"
 148016,Akwanga,432,Valid,H,"3,000",Fell,1959,8.916670,8.433330,"(8.91667, 8.43333)"
+148017,Akyumak,433,Valid,"Iron, IVA","50,000",Fell,1981,39.916670,42.816670,"(39.91667, 42.81667)"
