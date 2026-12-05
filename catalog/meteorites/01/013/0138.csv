@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154941,Dhofar 045,6744,Valid,H6,264,Found,1999,19.129000,54.786170,"(19.129, 54.78617)"
 154942,Dhofar 046,6745,Valid,H4,"1,177",Found,1999,19.157500,54.819670,"(19.1575, 54.81967)"
 154943,Dhofar 047,6746,Valid,L5/6,102,Found,1999,19.221830,54.692670,"(19.22183, 54.69267)"
+154944,Dhofar 048,6747,Valid,H5,203,Found,1999,19.149500,54.755500,"(19.1495, 54.7555)"
