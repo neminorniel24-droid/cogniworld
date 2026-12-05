@@ -169,3 +169,13 @@ lava_flow,Test,Alert,Future,Minor,Likely,severity_label,Minor
 lava_flow,Test,Alert,Future,Minor,Likely,certainty_label,Likely
 lava_flow,Test,Alert,Future,Minor,Likely,reference_check,optional
 lava_flow,Test,Alert,Future,Minor,Likely,display_lane,test
+lava_flow,Test,Alert,Future,Minor,Possible,delivery,offline_only
+lava_flow,Test,Alert,Future,Minor,Possible,authority_verification,unverified
+lava_flow,Test,Alert,Future,Minor,Possible,human_review,required
+lava_flow,Test,Alert,Future,Minor,Possible,status_label,Test
+lava_flow,Test,Alert,Future,Minor,Possible,message_label,Alert
+lava_flow,Test,Alert,Future,Minor,Possible,urgency_label,Future
+lava_flow,Test,Alert,Future,Minor,Possible,severity_label,Minor
+lava_flow,Test,Alert,Future,Minor,Possible,certainty_label,Possible
+lava_flow,Test,Alert,Future,Minor,Possible,reference_check,optional
+lava_flow,Test,Alert,Future,Minor,Possible,display_lane,test
