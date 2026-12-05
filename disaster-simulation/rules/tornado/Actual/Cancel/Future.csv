@@ -159,3 +159,13 @@ tornado,Actual,Cancel,Future,Minor,Observed,severity_label,Minor
 tornado,Actual,Cancel,Future,Minor,Observed,certainty_label,Observed
 tornado,Actual,Cancel,Future,Minor,Observed,reference_check,required
 tornado,Actual,Cancel,Future,Minor,Observed,display_lane,simulation_inbox
+tornado,Actual,Cancel,Future,Minor,Likely,delivery,offline_only
+tornado,Actual,Cancel,Future,Minor,Likely,authority_verification,unverified
+tornado,Actual,Cancel,Future,Minor,Likely,human_review,required
+tornado,Actual,Cancel,Future,Minor,Likely,status_label,Actual
+tornado,Actual,Cancel,Future,Minor,Likely,message_label,Cancel
+tornado,Actual,Cancel,Future,Minor,Likely,urgency_label,Future
+tornado,Actual,Cancel,Future,Minor,Likely,severity_label,Minor
+tornado,Actual,Cancel,Future,Minor,Likely,certainty_label,Likely
+tornado,Actual,Cancel,Future,Minor,Likely,reference_check,required
+tornado,Actual,Cancel,Future,Minor,Likely,display_lane,simulation_inbox
