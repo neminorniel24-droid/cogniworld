@@ -49,3 +49,13 @@ urban_flood,System,Error,Immediate,Extreme,Unknown,severity_label,Extreme
 urban_flood,System,Error,Immediate,Extreme,Unknown,certainty_label,Unknown
 urban_flood,System,Error,Immediate,Extreme,Unknown,reference_check,required
 urban_flood,System,Error,Immediate,Extreme,Unknown,display_lane,system
+urban_flood,System,Error,Immediate,Severe,Observed,delivery,offline_only
+urban_flood,System,Error,Immediate,Severe,Observed,authority_verification,unverified
+urban_flood,System,Error,Immediate,Severe,Observed,human_review,required
+urban_flood,System,Error,Immediate,Severe,Observed,status_label,System
+urban_flood,System,Error,Immediate,Severe,Observed,message_label,Error
+urban_flood,System,Error,Immediate,Severe,Observed,urgency_label,Immediate
+urban_flood,System,Error,Immediate,Severe,Observed,severity_label,Severe
+urban_flood,System,Error,Immediate,Severe,Observed,certainty_label,Observed
+urban_flood,System,Error,Immediate,Severe,Observed,reference_check,required
+urban_flood,System,Error,Immediate,Severe,Observed,display_lane,system
