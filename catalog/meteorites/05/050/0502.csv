@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173124,Mount Pratt 04420,44571,Valid,L6,21.6,Found,2004,,,
 173125,Miller Range 090045,55826,Valid,LL6,257.39999999999998,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173126,Miller Range 090046,55827,Valid,LL6,331.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173127,Miller Range 090047,55828,Valid,L6,210,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
