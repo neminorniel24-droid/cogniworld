@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173078,Mount Pratt 04419,44570,Valid,LL6,62.9,Found,2004,,,
 173079,Miller Range 07710,52354,Valid,L4,147.1,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 173080,Miller Range 090001,52355,Valid,CR2,"6,290",Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173081,Miller Range 090002,54160,Valid,Pallasite,"3,971",Found,2009,0.000000,0.000000,"(0.0, 0.0)"
