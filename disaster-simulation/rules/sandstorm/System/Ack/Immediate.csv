@@ -189,3 +189,13 @@ sandstorm,System,Ack,Immediate,Minor,Unlikely,severity_label,Minor
 sandstorm,System,Ack,Immediate,Minor,Unlikely,certainty_label,Unlikely
 sandstorm,System,Ack,Immediate,Minor,Unlikely,reference_check,required
 sandstorm,System,Ack,Immediate,Minor,Unlikely,display_lane,system
+sandstorm,System,Ack,Immediate,Minor,Unknown,delivery,offline_only
+sandstorm,System,Ack,Immediate,Minor,Unknown,authority_verification,unverified
+sandstorm,System,Ack,Immediate,Minor,Unknown,human_review,required
+sandstorm,System,Ack,Immediate,Minor,Unknown,status_label,System
+sandstorm,System,Ack,Immediate,Minor,Unknown,message_label,Ack
+sandstorm,System,Ack,Immediate,Minor,Unknown,urgency_label,Immediate
+sandstorm,System,Ack,Immediate,Minor,Unknown,severity_label,Minor
+sandstorm,System,Ack,Immediate,Minor,Unknown,certainty_label,Unknown
+sandstorm,System,Ack,Immediate,Minor,Unknown,reference_check,required
+sandstorm,System,Ack,Immediate,Minor,Unknown,display_lane,system
