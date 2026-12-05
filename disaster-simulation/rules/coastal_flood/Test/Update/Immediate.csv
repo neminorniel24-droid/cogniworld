@@ -159,3 +159,13 @@ coastal_flood,Test,Update,Immediate,Minor,Observed,severity_label,Minor
 coastal_flood,Test,Update,Immediate,Minor,Observed,certainty_label,Observed
 coastal_flood,Test,Update,Immediate,Minor,Observed,reference_check,required
 coastal_flood,Test,Update,Immediate,Minor,Observed,display_lane,test
+coastal_flood,Test,Update,Immediate,Minor,Likely,delivery,offline_only
+coastal_flood,Test,Update,Immediate,Minor,Likely,authority_verification,unverified
+coastal_flood,Test,Update,Immediate,Minor,Likely,human_review,required
+coastal_flood,Test,Update,Immediate,Minor,Likely,status_label,Test
+coastal_flood,Test,Update,Immediate,Minor,Likely,message_label,Update
+coastal_flood,Test,Update,Immediate,Minor,Likely,urgency_label,Immediate
+coastal_flood,Test,Update,Immediate,Minor,Likely,severity_label,Minor
+coastal_flood,Test,Update,Immediate,Minor,Likely,certainty_label,Likely
+coastal_flood,Test,Update,Immediate,Minor,Likely,reference_check,required
+coastal_flood,Test,Update,Immediate,Minor,Likely,display_lane,test
