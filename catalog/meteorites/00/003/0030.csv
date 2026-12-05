@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149528,Adrar 001,381,Valid,H4/5,"1,917",Found,1990,28.050000,0.166670,"(28.05, 0.16667)"
 149529,Adrar 002,382,Valid,L5,407,Found,1990,27.816670,0.133330,"(27.81667, 0.13333)"
 149530,Adrar 003,383,Valid,L/LL3.10,287,Found,1990,27.133330,0.200000,"(27.13333, 0.2)"
+149531,Adrar Bous,384,Valid,EL5,360,Found,2001,20.500000,9.000000,"(20.5, 9.0)"
