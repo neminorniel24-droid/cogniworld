@@ -9,3 +9,13 @@ tsunami,System,Update,Immediate,Extreme,Observed,severity_label,Extreme
 tsunami,System,Update,Immediate,Extreme,Observed,certainty_label,Observed
 tsunami,System,Update,Immediate,Extreme,Observed,reference_check,required
 tsunami,System,Update,Immediate,Extreme,Observed,display_lane,system
+tsunami,System,Update,Immediate,Extreme,Likely,delivery,offline_only
+tsunami,System,Update,Immediate,Extreme,Likely,authority_verification,unverified
+tsunami,System,Update,Immediate,Extreme,Likely,human_review,required
+tsunami,System,Update,Immediate,Extreme,Likely,status_label,System
+tsunami,System,Update,Immediate,Extreme,Likely,message_label,Update
+tsunami,System,Update,Immediate,Extreme,Likely,urgency_label,Immediate
+tsunami,System,Update,Immediate,Extreme,Likely,severity_label,Extreme
+tsunami,System,Update,Immediate,Extreme,Likely,certainty_label,Likely
+tsunami,System,Update,Immediate,Extreme,Likely,reference_check,required
+tsunami,System,Update,Immediate,Extreme,Likely,display_lane,system
