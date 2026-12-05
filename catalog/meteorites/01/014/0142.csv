@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 155101,Dhofar 1128,33831,Valid,Ureilite,186,Found,2005,19.194833,54.918417,"(19.194833, 54.918417)"
+155102,Dhofar 113,6898,Valid,L6,356,Found,2000,18.191500,54.112500,"(18.1915, 54.1125)"
