@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148214,Conquista,5418,Valid,H4,"20,350",Fell,1965,-19.850000,-47.550000,"(-19.85, -47.55)"
 148215,Cosina,5451,Valid,H5,"1,200",Fell,1844,21.166670,-100.866670,"(21.16667, -100.86667)"
 148216,Cranganore,5465,Valid,L6,"1,460",Fell,1917,10.200000,76.266670,"(10.2, 76.26667)"
+148217,Crescent,5470,Valid,CM2,78.400000000000006,Fell,1936,35.950000,-97.583330,"(35.95, -97.58333)"
