@@ -219,3 +219,13 @@ avalanche,Actual,Ack,Immediate,Unknown,Likely,severity_label,Unknown
 avalanche,Actual,Ack,Immediate,Unknown,Likely,certainty_label,Likely
 avalanche,Actual,Ack,Immediate,Unknown,Likely,reference_check,required
 avalanche,Actual,Ack,Immediate,Unknown,Likely,display_lane,simulation_inbox
+avalanche,Actual,Ack,Immediate,Unknown,Possible,delivery,offline_only
+avalanche,Actual,Ack,Immediate,Unknown,Possible,authority_verification,unverified
+avalanche,Actual,Ack,Immediate,Unknown,Possible,human_review,required
+avalanche,Actual,Ack,Immediate,Unknown,Possible,status_label,Actual
+avalanche,Actual,Ack,Immediate,Unknown,Possible,message_label,Ack
+avalanche,Actual,Ack,Immediate,Unknown,Possible,urgency_label,Immediate
+avalanche,Actual,Ack,Immediate,Unknown,Possible,severity_label,Unknown
+avalanche,Actual,Ack,Immediate,Unknown,Possible,certainty_label,Possible
+avalanche,Actual,Ack,Immediate,Unknown,Possible,reference_check,required
+avalanche,Actual,Ack,Immediate,Unknown,Possible,display_lane,simulation_inbox
