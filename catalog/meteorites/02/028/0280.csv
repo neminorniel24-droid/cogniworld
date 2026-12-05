@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 162020,Grove Mountains 021786,46566,Valid,L6,72.489999999999995,Found,2003,-72.775280,75.338890,"(-72.77528, 75.33889)"
 162021,Grove Mountains 021787,46567,Valid,L6,70.11,Found,2003,-72.775000,75.341670,"(-72.775, 75.34167)"
 162022,Grove Mountains 021788,30712,Valid,Ureilite,24.9,Found,2003,-72.773330,75.322220,"(-72.77333, 75.32222)"
+162023,Grove Mountains 021789,46799,Valid,H5,35.11,Found,2003,-72.774440,75.333330,"(-72.77444, 75.33333)"
