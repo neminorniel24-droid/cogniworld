@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+heatwave,Test,Cancel,Immediate,Extreme,Observed,delivery,offline_only
+heatwave,Test,Cancel,Immediate,Extreme,Observed,authority_verification,unverified
+heatwave,Test,Cancel,Immediate,Extreme,Observed,human_review,required
+heatwave,Test,Cancel,Immediate,Extreme,Observed,status_label,Test
+heatwave,Test,Cancel,Immediate,Extreme,Observed,message_label,Cancel
+heatwave,Test,Cancel,Immediate,Extreme,Observed,urgency_label,Immediate
+heatwave,Test,Cancel,Immediate,Extreme,Observed,severity_label,Extreme
+heatwave,Test,Cancel,Immediate,Extreme,Observed,certainty_label,Observed
+heatwave,Test,Cancel,Immediate,Extreme,Observed,reference_check,required
+heatwave,Test,Cancel,Immediate,Extreme,Observed,display_lane,test
