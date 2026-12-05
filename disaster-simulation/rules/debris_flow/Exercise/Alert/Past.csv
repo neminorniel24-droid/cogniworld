@@ -139,3 +139,13 @@ debris_flow,Exercise,Alert,Past,Moderate,Unlikely,severity_label,Moderate
 debris_flow,Exercise,Alert,Past,Moderate,Unlikely,certainty_label,Unlikely
 debris_flow,Exercise,Alert,Past,Moderate,Unlikely,reference_check,optional
 debris_flow,Exercise,Alert,Past,Moderate,Unlikely,display_lane,exercise
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,delivery,offline_only
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,authority_verification,unverified
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,human_review,required
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,status_label,Exercise
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,message_label,Alert
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,urgency_label,Past
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,severity_label,Moderate
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,certainty_label,Unknown
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,reference_check,optional
+debris_flow,Exercise,Alert,Past,Moderate,Unknown,display_lane,exercise
