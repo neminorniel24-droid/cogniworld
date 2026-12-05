@@ -99,3 +99,13 @@ heatwave,Test,Error,Past,Severe,Unknown,severity_label,Severe
 heatwave,Test,Error,Past,Severe,Unknown,certainty_label,Unknown
 heatwave,Test,Error,Past,Severe,Unknown,reference_check,required
 heatwave,Test,Error,Past,Severe,Unknown,display_lane,test
+heatwave,Test,Error,Past,Moderate,Observed,delivery,offline_only
+heatwave,Test,Error,Past,Moderate,Observed,authority_verification,unverified
+heatwave,Test,Error,Past,Moderate,Observed,human_review,required
+heatwave,Test,Error,Past,Moderate,Observed,status_label,Test
+heatwave,Test,Error,Past,Moderate,Observed,message_label,Error
+heatwave,Test,Error,Past,Moderate,Observed,urgency_label,Past
+heatwave,Test,Error,Past,Moderate,Observed,severity_label,Moderate
+heatwave,Test,Error,Past,Moderate,Observed,certainty_label,Observed
+heatwave,Test,Error,Past,Moderate,Observed,reference_check,required
+heatwave,Test,Error,Past,Moderate,Observed,display_lane,test
