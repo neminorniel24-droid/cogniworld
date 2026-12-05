@@ -209,3 +209,13 @@ urban_flood,System,Alert,Future,Unknown,Observed,severity_label,Unknown
 urban_flood,System,Alert,Future,Unknown,Observed,certainty_label,Observed
 urban_flood,System,Alert,Future,Unknown,Observed,reference_check,optional
 urban_flood,System,Alert,Future,Unknown,Observed,display_lane,system
+urban_flood,System,Alert,Future,Unknown,Likely,delivery,offline_only
+urban_flood,System,Alert,Future,Unknown,Likely,authority_verification,unverified
+urban_flood,System,Alert,Future,Unknown,Likely,human_review,required
+urban_flood,System,Alert,Future,Unknown,Likely,status_label,System
+urban_flood,System,Alert,Future,Unknown,Likely,message_label,Alert
+urban_flood,System,Alert,Future,Unknown,Likely,urgency_label,Future
+urban_flood,System,Alert,Future,Unknown,Likely,severity_label,Unknown
+urban_flood,System,Alert,Future,Unknown,Likely,certainty_label,Likely
+urban_flood,System,Alert,Future,Unknown,Likely,reference_check,optional
+urban_flood,System,Alert,Future,Unknown,Likely,display_lane,system
