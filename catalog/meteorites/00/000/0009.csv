@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148467,Kerilis,12282,Valid,H5,"5,000",Fell,1874,48.400000,-3.300000,"(48.4, -3.3)"
 148468,Kernouve,12284,Valid,H6,"80,000",Fell,1869,48.116670,-3.083330,"(48.11667, -3.08333)"
 148469,Kesen,12286,Valid,H4,"135,000",Fell,1850,38.983330,141.616670,"(38.98333, 141.61667)"
+148470,Khairpur,12288,Valid,EL6,"13,600",Fell,1873,29.533330,72.300000,"(29.53333, 72.3)"
