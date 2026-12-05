@@ -219,3 +219,13 @@ cyclone,System,Cancel,Immediate,Unknown,Likely,severity_label,Unknown
 cyclone,System,Cancel,Immediate,Unknown,Likely,certainty_label,Likely
 cyclone,System,Cancel,Immediate,Unknown,Likely,reference_check,required
 cyclone,System,Cancel,Immediate,Unknown,Likely,display_lane,system
+cyclone,System,Cancel,Immediate,Unknown,Possible,delivery,offline_only
+cyclone,System,Cancel,Immediate,Unknown,Possible,authority_verification,unverified
+cyclone,System,Cancel,Immediate,Unknown,Possible,human_review,required
+cyclone,System,Cancel,Immediate,Unknown,Possible,status_label,System
+cyclone,System,Cancel,Immediate,Unknown,Possible,message_label,Cancel
+cyclone,System,Cancel,Immediate,Unknown,Possible,urgency_label,Immediate
+cyclone,System,Cancel,Immediate,Unknown,Possible,severity_label,Unknown
+cyclone,System,Cancel,Immediate,Unknown,Possible,certainty_label,Possible
+cyclone,System,Cancel,Immediate,Unknown,Possible,reference_check,required
+cyclone,System,Cancel,Immediate,Unknown,Possible,display_lane,system
