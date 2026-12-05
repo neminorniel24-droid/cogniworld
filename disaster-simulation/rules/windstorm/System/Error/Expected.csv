@@ -159,3 +159,13 @@ windstorm,System,Error,Expected,Minor,Observed,severity_label,Minor
 windstorm,System,Error,Expected,Minor,Observed,certainty_label,Observed
 windstorm,System,Error,Expected,Minor,Observed,reference_check,required
 windstorm,System,Error,Expected,Minor,Observed,display_lane,system
+windstorm,System,Error,Expected,Minor,Likely,delivery,offline_only
+windstorm,System,Error,Expected,Minor,Likely,authority_verification,unverified
+windstorm,System,Error,Expected,Minor,Likely,human_review,required
+windstorm,System,Error,Expected,Minor,Likely,status_label,System
+windstorm,System,Error,Expected,Minor,Likely,message_label,Error
+windstorm,System,Error,Expected,Minor,Likely,urgency_label,Expected
+windstorm,System,Error,Expected,Minor,Likely,severity_label,Minor
+windstorm,System,Error,Expected,Minor,Likely,certainty_label,Likely
+windstorm,System,Error,Expected,Minor,Likely,reference_check,required
+windstorm,System,Error,Expected,Minor,Likely,display_lane,system
