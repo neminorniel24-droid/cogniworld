@@ -219,3 +219,13 @@ snowstorm,Draft,Error,Past,Unknown,Likely,severity_label,Unknown
 snowstorm,Draft,Error,Past,Unknown,Likely,certainty_label,Likely
 snowstorm,Draft,Error,Past,Unknown,Likely,reference_check,required
 snowstorm,Draft,Error,Past,Unknown,Likely,display_lane,draft
+snowstorm,Draft,Error,Past,Unknown,Possible,delivery,offline_only
+snowstorm,Draft,Error,Past,Unknown,Possible,authority_verification,unverified
+snowstorm,Draft,Error,Past,Unknown,Possible,human_review,required
+snowstorm,Draft,Error,Past,Unknown,Possible,status_label,Draft
+snowstorm,Draft,Error,Past,Unknown,Possible,message_label,Error
+snowstorm,Draft,Error,Past,Unknown,Possible,urgency_label,Past
+snowstorm,Draft,Error,Past,Unknown,Possible,severity_label,Unknown
+snowstorm,Draft,Error,Past,Unknown,Possible,certainty_label,Possible
+snowstorm,Draft,Error,Past,Unknown,Possible,reference_check,required
+snowstorm,Draft,Error,Past,Unknown,Possible,display_lane,draft
