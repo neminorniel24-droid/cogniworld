@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160992,Grayton,11177,Valid,H5,"11,300",Found,1983,30.311670,-86.166670,"(30.31167, -86.16667)"
 160993,Great Bear Lake,11179,Valid,H6,40,Found,1936,66.000000,-120.000000,"(66.0, -120.0)"
 160994,Great Bend,11180,Valid,H6,"28,770",Found,1983,38.395000,-98.915830,"(38.395, -98.91583)"
+160995,Great Sand Sea 001,11181,Valid,L6,130,Found,1991,26.200000,25.666670,"(26.2, 25.66667)"
