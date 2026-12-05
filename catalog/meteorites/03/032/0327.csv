@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164389,Hildreth,11885,Valid,L5,"3,060",Found,1894,40.333330,-99.033330,"(40.33333, -99.03333)"
 164390,Hill City,11886,Valid,"Iron, IVA","11,700",Found,1947,39.366670,-99.850000,"(39.36667, -99.85)"
 164391,Hinojal,11887,Valid,L6,"50,000",Found,1927,-32.366670,-60.150000,"(-32.36667, -60.15)"
+164392,Hinojo,11888,Valid,H,"1,155",Found,1928,-36.866670,-60.166670,"(-36.86667, -60.16667)"
