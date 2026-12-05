@@ -169,3 +169,13 @@ volcanic_ash,Actual,Update,Future,Minor,Likely,severity_label,Minor
 volcanic_ash,Actual,Update,Future,Minor,Likely,certainty_label,Likely
 volcanic_ash,Actual,Update,Future,Minor,Likely,reference_check,required
 volcanic_ash,Actual,Update,Future,Minor,Likely,display_lane,simulation_inbox
+volcanic_ash,Actual,Update,Future,Minor,Possible,delivery,offline_only
+volcanic_ash,Actual,Update,Future,Minor,Possible,authority_verification,unverified
+volcanic_ash,Actual,Update,Future,Minor,Possible,human_review,required
+volcanic_ash,Actual,Update,Future,Minor,Possible,status_label,Actual
+volcanic_ash,Actual,Update,Future,Minor,Possible,message_label,Update
+volcanic_ash,Actual,Update,Future,Minor,Possible,urgency_label,Future
+volcanic_ash,Actual,Update,Future,Minor,Possible,severity_label,Minor
+volcanic_ash,Actual,Update,Future,Minor,Possible,certainty_label,Possible
+volcanic_ash,Actual,Update,Future,Minor,Possible,reference_check,required
+volcanic_ash,Actual,Update,Future,Minor,Possible,display_lane,simulation_inbox
