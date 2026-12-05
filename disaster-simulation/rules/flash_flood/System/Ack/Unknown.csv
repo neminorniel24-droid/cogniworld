@@ -69,3 +69,13 @@ flash_flood,System,Ack,Unknown,Severe,Likely,severity_label,Severe
 flash_flood,System,Ack,Unknown,Severe,Likely,certainty_label,Likely
 flash_flood,System,Ack,Unknown,Severe,Likely,reference_check,required
 flash_flood,System,Ack,Unknown,Severe,Likely,display_lane,system
+flash_flood,System,Ack,Unknown,Severe,Possible,delivery,offline_only
+flash_flood,System,Ack,Unknown,Severe,Possible,authority_verification,unverified
+flash_flood,System,Ack,Unknown,Severe,Possible,human_review,required
+flash_flood,System,Ack,Unknown,Severe,Possible,status_label,System
+flash_flood,System,Ack,Unknown,Severe,Possible,message_label,Ack
+flash_flood,System,Ack,Unknown,Severe,Possible,urgency_label,Unknown
+flash_flood,System,Ack,Unknown,Severe,Possible,severity_label,Severe
+flash_flood,System,Ack,Unknown,Severe,Possible,certainty_label,Possible
+flash_flood,System,Ack,Unknown,Severe,Possible,reference_check,required
+flash_flood,System,Ack,Unknown,Severe,Possible,display_lane,system
