@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149378,Acfer 262,270,Valid,H4,92,Found,1991,27.670000,4.497220,"(27.67, 4.49722)"
 149379,Acfer 263,271,Valid,L6,438,Found,1991,27.691110,4.337500,"(27.69111, 4.3375)"
 149380,Acfer 264,272,Valid,LL6,243,Found,1991,27.694720,4.306390,"(27.69472, 4.30639)"
+149381,Acfer 265,273,Valid,Mesosiderite,83,Found,1991,27.715000,4.192780,"(27.715, 4.19278)"
