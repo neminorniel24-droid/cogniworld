@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148074,Banswal,4937,Valid,L5,14,Fell,1913,30.400000,78.200000,"(30.4, 78.2)"
 148075,Banten,4938,Valid,CM2,629,Fell,1933,-6.333330,106.000000,"(-6.33333, 106.0)"
 148076,Barbotan,4942,Valid,H5,"6,400",Fell,1790,43.950000,-0.050000,"(43.95, -0.05)"
+148077,Barcelona (stone),4944,Valid,OC,,Fell,1704,41.366670,2.166670,"(41.36667, 2.16667)"
