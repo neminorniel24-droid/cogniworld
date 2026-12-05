@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148793,Piancaldoli,18813,Valid,LL3.4,13.1,Fell,1968,44.244170,11.502220,"(44.24417, 11.50222)"
 148794,Picote,18816,Valid,Stone-uncl,,Fell,1843,41.366670,-6.233330,"(41.36667, -6.23333)"
 148795,Pillistfer,18822,Valid,EL6,"23,250",Fell,1863,58.666670,25.733330,"(58.66667, 25.73333)"
+148796,Piplia Kalan,18831,Valid,Eucrite-mmict,"42,000",Fell,1996,26.034720,73.941670,"(26.03472, 73.94167)"
