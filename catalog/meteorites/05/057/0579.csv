@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176956,Northwest Africa 4805,45729,Valid,L6,34.5,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 176957,Northwest Africa 4806,45730,Valid,H6,38.200000000000003,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 176958,Northwest Africa 4807,45731,Valid,Diogenite,16.27,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+176959,Northwest Africa 4808,45732,Valid,Diogenite,69,Found,2006,,,
