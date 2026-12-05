@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148911,Shalka,23521,Valid,Diogenite,"4,000",Fell,1850,23.100000,87.300000,"(23.1, 87.3)"
 148912,Sharps,23525,Valid,H3.4,"1,265",Fell,1921,37.833330,-76.700000,"(37.83333, -76.7)"
 148913,Shelburne,23529,Valid,L5,"18,600",Fell,1904,44.050000,-80.166670,"(44.05, -80.16667)"
+148914,Shergotty,23530,Valid,Martian (shergottite),"5,000",Fell,1865,24.550000,84.833330,"(24.55, 84.83333)"
