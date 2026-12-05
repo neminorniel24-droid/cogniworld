@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 164901,Jiddat al Harasis 437,48588,Valid,H5,364.02199999999999,Found,2007,19.581070,56.472130,"(19.58107, 56.47213)"
 164902,Jiddat al Harasis 438,48589,Valid,H4,658,Found,2007,19.578720,56.445080,"(19.57872, 56.44508)"
+164903,Jiddat al Harasis 439,48590,Valid,H4,"1,024.3",Found,2007,19.581500,56.440630,"(19.5815, 56.44063)"
