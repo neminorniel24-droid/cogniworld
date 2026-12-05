@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149058,Vishnupur,24187,Valid,LL4-6,"2,437",Fell,1906,23.100000,87.433330,"(23.1, 87.43333)"
 149059,Vissannapeta,24188,Valid,Eucrite-cm,"1,303.8",Fell,1997,16.833330,80.750000,"(16.83333, 80.75)"
 149060,Visuni,24189,Valid,H6,594,Fell,1915,25.450000,70.000000,"(25.45, 70.0)"
+149061,Vouillé,24191,Valid,L6,"20,000",Fell,1831,46.633330,0.166670,"(46.63333, 0.16667)"
