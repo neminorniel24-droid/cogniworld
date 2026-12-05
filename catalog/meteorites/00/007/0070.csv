@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151516,Asuka 87101,2458,Valid,L6,17.38,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151517,Asuka 87104,2461,Valid,H4,86.71,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151518,Asuka 87105,2462,Valid,L6,253.65,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
+151519,Asuka 87106,2463,Valid,Mesosiderite,35.19,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
