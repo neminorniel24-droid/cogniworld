@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153851,Dar al Gani 1033,5648,Valid,H4,38.9,Found,1999,27.467670,16.170170,"(27.46767, 16.17017)"
+153852,Dar al Gani 1034,5649,Valid,LL6,232,Found,1999,27.667330,15.950500,"(27.66733, 15.9505)"
