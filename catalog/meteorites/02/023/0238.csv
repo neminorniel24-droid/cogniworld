@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159909,Frontier Mountain 01145,10327,Valid,H4,12.3,Found,2001,-72.993060,160.400560,"(-72.99306, 160.40056)"
 159910,Frontier Mountain 01146,10328,Valid,H6,1,Found,2001,-72.992780,160.406940,"(-72.99278, 160.40694)"
 159911,Frontier Mountain 01147,10329,Valid,Ureilite,0.5,Found,2001,-72.973610,160.338060,"(-72.97361, 160.33806)"
+159912,Frontier Mountain 01148,10330,Valid,L4,3.3,Found,2001,-72.934170,160.648610,"(-72.93417, 160.64861)"
