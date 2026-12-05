@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148016,Akwanga,432,Valid,H,"3,000",Fell,1959,8.916670,8.433330,"(8.91667, 8.43333)"
 148017,Akyumak,433,Valid,"Iron, IVA","50,000",Fell,1981,39.916670,42.816670,"(39.91667, 42.81667)"
 148018,Al Rais,446,Valid,CR2-an,160,Fell,1957,24.416670,39.516670,"(24.41667, 39.51667)"
+148019,Al Zarnkh,447,Valid,LL5,700,Fell,2001,13.660330,28.960000,"(13.66033, 28.96)"
