@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170926,McKenzie Draw (a),15461,Valid,H4,"11,800",Found,1989,32.925000,-102.625000,"(32.925, -102.625)"
 170927,McKenzie Draw (b),15462,Valid,H4,"2,990",Found,1989,32.925000,-102.625000,"(32.925, -102.625)"
 170928,McKinney,15463,Valid,L4,"150,000",Found,1870,33.183330,-96.716670,"(33.18333, -96.71667)"
+170929,McLean,15464,Valid,H6,"4,300",Found,1939,35.233330,-100.600000,"(35.23333, -100.6)"
