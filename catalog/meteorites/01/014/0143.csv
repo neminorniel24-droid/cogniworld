@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155171,Dhofar 1296,34512,Valid,L5,48,Found,2002,18.166670,54.083330,"(18.16667, 54.08333)"
 155172,Dhofar 1297,34513,Valid,H5,184,Found,2001,19.140000,54.770000,"(19.14, 54.77)"
 155173,Dhofar 1298,34514,Valid,H5,52,Found,2002,19.116670,54.785000,"(19.11667, 54.785)"
+155174,Dhofar 1299,34515,Valid,H6,20,Found,2002,19.136670,54.785000,"(19.13667, 54.785)"
