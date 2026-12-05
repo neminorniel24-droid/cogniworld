@@ -169,3 +169,13 @@ lahar,System,Cancel,Unknown,Minor,Likely,severity_label,Minor
 lahar,System,Cancel,Unknown,Minor,Likely,certainty_label,Likely
 lahar,System,Cancel,Unknown,Minor,Likely,reference_check,required
 lahar,System,Cancel,Unknown,Minor,Likely,display_lane,system
+lahar,System,Cancel,Unknown,Minor,Possible,delivery,offline_only
+lahar,System,Cancel,Unknown,Minor,Possible,authority_verification,unverified
+lahar,System,Cancel,Unknown,Minor,Possible,human_review,required
+lahar,System,Cancel,Unknown,Minor,Possible,status_label,System
+lahar,System,Cancel,Unknown,Minor,Possible,message_label,Cancel
+lahar,System,Cancel,Unknown,Minor,Possible,urgency_label,Unknown
+lahar,System,Cancel,Unknown,Minor,Possible,severity_label,Minor
+lahar,System,Cancel,Unknown,Minor,Possible,certainty_label,Possible
+lahar,System,Cancel,Unknown,Minor,Possible,reference_check,required
+lahar,System,Cancel,Unknown,Minor,Possible,display_lane,system
