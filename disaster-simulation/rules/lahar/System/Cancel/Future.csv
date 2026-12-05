@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+lahar,System,Cancel,Future,Extreme,Observed,delivery,offline_only
+lahar,System,Cancel,Future,Extreme,Observed,authority_verification,unverified
+lahar,System,Cancel,Future,Extreme,Observed,human_review,required
+lahar,System,Cancel,Future,Extreme,Observed,status_label,System
+lahar,System,Cancel,Future,Extreme,Observed,message_label,Cancel
+lahar,System,Cancel,Future,Extreme,Observed,urgency_label,Future
+lahar,System,Cancel,Future,Extreme,Observed,severity_label,Extreme
+lahar,System,Cancel,Future,Extreme,Observed,certainty_label,Observed
+lahar,System,Cancel,Future,Extreme,Observed,reference_check,required
+lahar,System,Cancel,Future,Extreme,Observed,display_lane,system
