@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153079,Belmont,5008,Valid,H6,"25,300",Found,1958,42.733330,-90.350000,"(42.73333, -90.35)"
 153080,Ben Kesbes 001,5010,Valid,H5,177,Found,1991,30.361940,5.300830,"(30.36194, 5.30083)"
 153081,Benares (b),5012,Valid,Iron,,Found,,25.333330,83.000000,"(25.33333, 83.0)"
+153082,Bench Crater,5013,Valid,C1-ung,,Found,1969,,,
