@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148615,Meuselbach,16626,Valid,L6,870,Fell,1897,50.583330,11.100000,"(50.58333, 11.1)"
 148616,Mezel,16627,Valid,L6,"1,300",Fell,1949,45.766670,3.250000,"(45.76667, 3.25)"
 148617,Mezö-Madaras,16628,Valid,L3.7,"22,700",Fell,1852,46.500000,25.733330,"(46.5, 25.73333)"
+148618,Mhow,16629,Valid,L6,350,Fell,1827,25.900000,83.616670,"(25.9, 83.61667)"
