@@ -169,3 +169,13 @@ flash_flood,Actual,Update,Past,Minor,Likely,severity_label,Minor
 flash_flood,Actual,Update,Past,Minor,Likely,certainty_label,Likely
 flash_flood,Actual,Update,Past,Minor,Likely,reference_check,required
 flash_flood,Actual,Update,Past,Minor,Likely,display_lane,simulation_inbox
+flash_flood,Actual,Update,Past,Minor,Possible,delivery,offline_only
+flash_flood,Actual,Update,Past,Minor,Possible,authority_verification,unverified
+flash_flood,Actual,Update,Past,Minor,Possible,human_review,required
+flash_flood,Actual,Update,Past,Minor,Possible,status_label,Actual
+flash_flood,Actual,Update,Past,Minor,Possible,message_label,Update
+flash_flood,Actual,Update,Past,Minor,Possible,urgency_label,Past
+flash_flood,Actual,Update,Past,Minor,Possible,severity_label,Minor
+flash_flood,Actual,Update,Past,Minor,Possible,certainty_label,Possible
+flash_flood,Actual,Update,Past,Minor,Possible,reference_check,required
+flash_flood,Actual,Update,Past,Minor,Possible,display_lane,simulation_inbox
