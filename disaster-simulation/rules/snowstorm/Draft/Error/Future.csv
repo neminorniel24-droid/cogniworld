@@ -9,3 +9,13 @@ snowstorm,Draft,Error,Future,Extreme,Observed,severity_label,Extreme
 snowstorm,Draft,Error,Future,Extreme,Observed,certainty_label,Observed
 snowstorm,Draft,Error,Future,Extreme,Observed,reference_check,required
 snowstorm,Draft,Error,Future,Extreme,Observed,display_lane,draft
+snowstorm,Draft,Error,Future,Extreme,Likely,delivery,offline_only
+snowstorm,Draft,Error,Future,Extreme,Likely,authority_verification,unverified
+snowstorm,Draft,Error,Future,Extreme,Likely,human_review,required
+snowstorm,Draft,Error,Future,Extreme,Likely,status_label,Draft
+snowstorm,Draft,Error,Future,Extreme,Likely,message_label,Error
+snowstorm,Draft,Error,Future,Extreme,Likely,urgency_label,Future
+snowstorm,Draft,Error,Future,Extreme,Likely,severity_label,Extreme
+snowstorm,Draft,Error,Future,Extreme,Likely,certainty_label,Likely
+snowstorm,Draft,Error,Future,Extreme,Likely,reference_check,required
+snowstorm,Draft,Error,Future,Extreme,Likely,display_lane,draft
