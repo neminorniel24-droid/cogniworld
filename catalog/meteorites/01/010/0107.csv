@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153360,Camel Donga 053,55717,Valid,LL5-6,579,Found,2008,-30.316670,126.616670,"(-30.31667, 126.61667)"
 153361,Camp Creek,53490,Valid,H4,"3,016",Found,2009,33.880980,-111.785580,"(33.88098, -111.78558)"
 153362,Camp Wood,51830,Valid,"Iron, IIIAB","148,000",Found,,29.772500,-99.875000,"(29.7725, -99.875)"
+153363,Campbellsville,5245,Valid,"Iron, IIIAB","15,400",Found,1929,37.366670,-85.366670,"(37.36667, -85.36667)"
