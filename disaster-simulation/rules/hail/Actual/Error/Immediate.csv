@@ -169,3 +169,13 @@ hail,Actual,Error,Immediate,Minor,Likely,severity_label,Minor
 hail,Actual,Error,Immediate,Minor,Likely,certainty_label,Likely
 hail,Actual,Error,Immediate,Minor,Likely,reference_check,required
 hail,Actual,Error,Immediate,Minor,Likely,display_lane,simulation_inbox
+hail,Actual,Error,Immediate,Minor,Possible,delivery,offline_only
+hail,Actual,Error,Immediate,Minor,Possible,authority_verification,unverified
+hail,Actual,Error,Immediate,Minor,Possible,human_review,required
+hail,Actual,Error,Immediate,Minor,Possible,status_label,Actual
+hail,Actual,Error,Immediate,Minor,Possible,message_label,Error
+hail,Actual,Error,Immediate,Minor,Possible,urgency_label,Immediate
+hail,Actual,Error,Immediate,Minor,Possible,severity_label,Minor
+hail,Actual,Error,Immediate,Minor,Possible,certainty_label,Possible
+hail,Actual,Error,Immediate,Minor,Possible,reference_check,required
+hail,Actual,Error,Immediate,Minor,Possible,display_lane,simulation_inbox
