@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153187,Bouanane,52888,Valid,L6,"1,395",Found,2009,31.983330,-3.200000,"(31.98333, -3.2)"
 153188,Boulder Mine,52852,Valid,L5,"1,560",Found,2008,34.685000,-114.323000,"(34.685, -114.323)"
 153189,Cumulus Hills 04072,32528,Valid,Pallasite,"2,312.9",Found,2003,,,
+153190,Bouse,35487,Valid,L4-6,147.4,Found,2004,33.966670,-114.066670,"(33.96667, -114.06667)"
