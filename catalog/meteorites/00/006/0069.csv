@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151461,Artracoona,2341,Valid,L6,"20,810",Found,1914,-29.066670,139.916670,"(-29.06667, 139.91667)"
 151462,Asab,2343,Valid,H5,"1,530",Found,1999,-25.433330,17.916670,"(-25.43333, 17.91667)"
 151463,Asarco Mexicana,2344,Valid,"Iron, IIIAB",,Found,,,,
+151464,Asheville,2347,Valid,"Iron, IIIAB",800,Found,1839,35.583330,-82.533330,"(35.58333, -82.53333)"
