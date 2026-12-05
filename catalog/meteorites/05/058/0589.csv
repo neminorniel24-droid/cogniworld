@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177452,Northwest Africa 5607,48949,Valid,L5,479,Found,2006,,,
 177453,Northwest Africa 5608,48920,Valid,"Iron, IIE",40.9,Found,2007,,,
 177454,Northwest Africa 5609,49299,Valid,L4,"2,134",Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+177455,Northwest Africa 5613,48985,Valid,Diogenite,107,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
