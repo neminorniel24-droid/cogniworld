@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169930,MacAlpine Hills 02600,14900,Valid,H5,281,Found,2002,,,
 169931,MacAlpine Hills 02601,14901,Valid,L4,328.3,Found,2002,,,
 169932,MacAlpine Hills 02602,14902,Valid,H5,691.7,Found,2002,,,
+169933,MacAlpine Hills 02603,14903,Valid,H5,3.1,Found,2002,-84.216670,160.500000,"(-84.21667, 160.5)"
