@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148922,Silao,23594,Valid,H5,"1,710",Fell,1995,20.933330,-101.383330,"(20.93333, -101.38333)"
 148923,Silistra,55584,Valid,Achondrite-ung,0.15,Fell,1917,44.116670,27.266670,"(44.11667, 27.26667)"
 148924,Simmern,23603,Valid,H5,"1,222",Fell,1920,49.983330,7.533330,"(49.98333, 7.53333)"
+148925,Sinai,23606,Valid,L6,"1,455",Fell,1916,30.900000,32.483330,"(30.9, 32.48333)"
