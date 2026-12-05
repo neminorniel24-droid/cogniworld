@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177523,Northwest Africa 5787,49467,Valid,Eucrite,48,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177524,Northwest Africa 5788,49468,Valid,L3.8,"7,286",Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 177525,Northwest Africa 5789,49469,Valid,Martian (shergottite),49,Found,,0.000000,0.000000,"(0.0, 0.0)"
+177526,Northwest Africa 5790,49470,Valid,Martian (nakhlite),145,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
