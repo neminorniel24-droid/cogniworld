@@ -179,3 +179,13 @@ wildfire,Exercise,Cancel,Future,Minor,Possible,severity_label,Minor
 wildfire,Exercise,Cancel,Future,Minor,Possible,certainty_label,Possible
 wildfire,Exercise,Cancel,Future,Minor,Possible,reference_check,required
 wildfire,Exercise,Cancel,Future,Minor,Possible,display_lane,exercise
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,delivery,offline_only
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,authority_verification,unverified
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,human_review,required
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,status_label,Exercise
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,message_label,Cancel
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,urgency_label,Future
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,severity_label,Minor
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,certainty_label,Unlikely
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,reference_check,required
+wildfire,Exercise,Cancel,Future,Minor,Unlikely,display_lane,exercise
