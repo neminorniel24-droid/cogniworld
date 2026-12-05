@@ -119,3 +119,13 @@ river_flood,System,Error,Future,Moderate,Likely,severity_label,Moderate
 river_flood,System,Error,Future,Moderate,Likely,certainty_label,Likely
 river_flood,System,Error,Future,Moderate,Likely,reference_check,required
 river_flood,System,Error,Future,Moderate,Likely,display_lane,system
+river_flood,System,Error,Future,Moderate,Possible,delivery,offline_only
+river_flood,System,Error,Future,Moderate,Possible,authority_verification,unverified
+river_flood,System,Error,Future,Moderate,Possible,human_review,required
+river_flood,System,Error,Future,Moderate,Possible,status_label,System
+river_flood,System,Error,Future,Moderate,Possible,message_label,Error
+river_flood,System,Error,Future,Moderate,Possible,urgency_label,Future
+river_flood,System,Error,Future,Moderate,Possible,severity_label,Moderate
+river_flood,System,Error,Future,Moderate,Possible,certainty_label,Possible
+river_flood,System,Error,Future,Moderate,Possible,reference_check,required
+river_flood,System,Error,Future,Moderate,Possible,display_lane,system
