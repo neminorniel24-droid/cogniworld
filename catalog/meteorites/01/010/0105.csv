@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153281,Cadell,5193,Valid,L6,"3,290",Found,1910,-34.066670,139.750000,"(-34.06667, 139.75)"
 153282,Calcalong Creek,5194,Valid,Lunar (anorth),19,Found,1960,-26.450000,120.366670,"(-26.45, 120.36667)"
 153283,Caldera,5196,Valid,Eucrite-mmict,500,Found,1967,-27.050000,-70.800000,"(-27.05, -70.8)"
+153284,Caldwell,5197,Valid,L-imp melt,"12,900",Found,1961,37.033330,-97.625000,"(37.03333, -97.625)"
