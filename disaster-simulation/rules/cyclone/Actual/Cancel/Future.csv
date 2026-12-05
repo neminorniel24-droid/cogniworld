@@ -139,3 +139,13 @@ cyclone,Actual,Cancel,Future,Moderate,Unlikely,severity_label,Moderate
 cyclone,Actual,Cancel,Future,Moderate,Unlikely,certainty_label,Unlikely
 cyclone,Actual,Cancel,Future,Moderate,Unlikely,reference_check,required
 cyclone,Actual,Cancel,Future,Moderate,Unlikely,display_lane,simulation_inbox
+cyclone,Actual,Cancel,Future,Moderate,Unknown,delivery,offline_only
+cyclone,Actual,Cancel,Future,Moderate,Unknown,authority_verification,unverified
+cyclone,Actual,Cancel,Future,Moderate,Unknown,human_review,required
+cyclone,Actual,Cancel,Future,Moderate,Unknown,status_label,Actual
+cyclone,Actual,Cancel,Future,Moderate,Unknown,message_label,Cancel
+cyclone,Actual,Cancel,Future,Moderate,Unknown,urgency_label,Future
+cyclone,Actual,Cancel,Future,Moderate,Unknown,severity_label,Moderate
+cyclone,Actual,Cancel,Future,Moderate,Unknown,certainty_label,Unknown
+cyclone,Actual,Cancel,Future,Moderate,Unknown,reference_check,required
+cyclone,Actual,Cancel,Future,Moderate,Unknown,display_lane,simulation_inbox
