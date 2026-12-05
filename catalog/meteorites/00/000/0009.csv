@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148453,Karatu,12258,Valid,LL6,"2,220",Fell,1963,-3.500000,35.583330,"(-3.5, 35.58333)"
 148454,Karewar,12260,Valid,L6,180,Fell,1949,12.900000,7.150000,"(12.9, 7.15)"
 148455,Karkh,12262,Valid,L6,"22,000",Fell,1905,27.800000,67.166670,"(27.8, 67.16667)"
+148456,Karloowala,12263,Valid,L6,"2,950",Fell,1955,31.583330,71.600000,"(31.58333, 71.6)"
