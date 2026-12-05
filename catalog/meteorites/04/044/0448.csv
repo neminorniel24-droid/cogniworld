@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170414,MacAlpine Hills 041151,36268,Valid,L5,0.5,Found,2004,,,
 170415,MacAlpine Hills 041152,36269,Valid,H5,0.3,Found,2004,,,
 170416,MacAlpine Hills 87302,15245,Valid,L4,"1,094.5999999999999",Found,1987,-84.216670,160.500000,"(-84.21667, 160.5)"
+170417,MacAlpine Hills 041153,36270,Valid,L5,0.5,Found,2004,,,
