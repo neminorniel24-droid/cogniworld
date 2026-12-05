@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153135,Bledsoe,5074,Valid,H4,"30,500",Found,1970,33.591670,-103.026670,"(33.59167, -103.02667)"
 153136,Blithfield,5075,Valid,EL6,"1,830",Found,1910,45.500000,-77.000000,"(45.5, -77.0)"
 153137,Blue Eagle,45972,Valid,R3-6,70,Found,2006,38.661670,-115.518330,"(38.66167, -115.51833)"
+153138,Blue Tier,5077,Valid,Iron,"1,400",Found,1890,-41.183330,148.033330,"(-41.18333, 148.03333)"
