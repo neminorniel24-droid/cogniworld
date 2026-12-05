@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 174351,Naviska,48657,Valid,"Iron, IAB complex",147,Found,2004,32.500000,-111.280000,"(32.5, -111.28)"
 174352,Nazareth (a),16928,Valid,L6,44,Found,1938,34.500000,-102.250000,"(34.5, -102.25)"
+174353,Nazareth (b),16929,Valid,L6,"3,600",Found,1967,34.500000,-102.250000,"(34.5, -102.25)"
