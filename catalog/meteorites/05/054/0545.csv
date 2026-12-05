@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175280,Northwest Africa 2210,32950,Valid,CH3 ,74,Found,2000,,,
 175281,Northwest Africa 2211,32951,Valid,L,"27,690",Found,2005,0.000000,0.000000,"(0.0, 0.0)"
 175282,Northwest Africa 2212,32952,Valid,EL6,322,Found,2002,,,
+175283,Northwest Africa 2213,32953,Valid,EL6,125,Found,2002,,,
