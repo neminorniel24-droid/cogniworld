@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165404,Kufra,12366,Valid,H5,344,Found,1999,24.473330,23.043330,"(24.47333, 23.04333)"
 165405,Kuga,12367,Valid,"Iron, IIIAB","5,600",Found,1950,34.100000,132.083330,"(34.1, 132.08333)"
 165406,Kulnine,12372,Valid,L6,"55,300",Found,1886,-34.150000,141.783330,"(-34.15, 141.78333)"
+165407,Kumdah,12374,Valid,Iron,,Found,1973,20.383330,45.083330,"(20.38333, 45.08333)"
