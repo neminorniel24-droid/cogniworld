@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172189,Miller Range 03421,36457,Valid,H5,2.4,Found,2003,,,
 172190,Miller Range 03422,36458,Valid,L5,29.4,Found,2003,,,
 172191,Miller Range 03423,36459,Valid,LL5,45.4,Found,2003,,,
+172192,Miller Range 03424,36460,Valid,LL5,4.4000000000000004,Found,2003,,,
