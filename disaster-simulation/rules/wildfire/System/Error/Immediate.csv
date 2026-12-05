@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+wildfire,System,Error,Immediate,Extreme,Observed,delivery,offline_only
+wildfire,System,Error,Immediate,Extreme,Observed,authority_verification,unverified
+wildfire,System,Error,Immediate,Extreme,Observed,human_review,required
+wildfire,System,Error,Immediate,Extreme,Observed,status_label,System
+wildfire,System,Error,Immediate,Extreme,Observed,message_label,Error
+wildfire,System,Error,Immediate,Extreme,Observed,urgency_label,Immediate
+wildfire,System,Error,Immediate,Extreme,Observed,severity_label,Extreme
+wildfire,System,Error,Immediate,Extreme,Observed,certainty_label,Observed
+wildfire,System,Error,Immediate,Extreme,Observed,reference_check,required
+wildfire,System,Error,Immediate,Extreme,Observed,display_lane,system
