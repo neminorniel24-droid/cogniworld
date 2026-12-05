@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148195,Chelyabinsk,57165,Valid,LL5,"100,000",Fell,2013,54.816670,61.116670,"(54.81667, 61.11667)"
 148196,Chergach ,47347,Valid,H5,"100,000",Fell,2007,23.696390,-5.014720,"(23.69639, -5.01472)"
 148197,Chernyi Bor,5339,Valid,H4,"6,000",Fell,1964,53.700000,30.100000,"(53.7, 30.1)"
+148198,Cherokee Springs,5340,Valid,LL6,"8,400",Fell,1933,35.033330,-81.883330,"(35.03333, -81.88333)"
