@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153446,Chambord,5318,Valid,"Iron, IIIAB","6,600",Found,1904,48.450000,-72.066670,"(48.45, -72.06667)"
 153447,Chañaral,5319,Valid,"Iron, IIIAB","1,207",Found,1884,-26.500000,-70.250000,"(-26.5, -70.25)"
 153448,Chandler,53491,Valid,L6,350.4,Found,2009,33.245580,-111.896330,"(33.24558, -111.89633)"
+153449,Changxing,5323,Valid,H5,"27,900",Found,1964,31.333330,121.666670,"(31.33333, 121.66667)"
