@@ -19,3 +19,13 @@ tsunami,Test,Ack,Future,Extreme,Likely,severity_label,Extreme
 tsunami,Test,Ack,Future,Extreme,Likely,certainty_label,Likely
 tsunami,Test,Ack,Future,Extreme,Likely,reference_check,required
 tsunami,Test,Ack,Future,Extreme,Likely,display_lane,test
+tsunami,Test,Ack,Future,Extreme,Possible,delivery,offline_only
+tsunami,Test,Ack,Future,Extreme,Possible,authority_verification,unverified
+tsunami,Test,Ack,Future,Extreme,Possible,human_review,required
+tsunami,Test,Ack,Future,Extreme,Possible,status_label,Test
+tsunami,Test,Ack,Future,Extreme,Possible,message_label,Ack
+tsunami,Test,Ack,Future,Extreme,Possible,urgency_label,Future
+tsunami,Test,Ack,Future,Extreme,Possible,severity_label,Extreme
+tsunami,Test,Ack,Future,Extreme,Possible,certainty_label,Possible
+tsunami,Test,Ack,Future,Extreme,Possible,reference_check,required
+tsunami,Test,Ack,Future,Extreme,Possible,display_lane,test
