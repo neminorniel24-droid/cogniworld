@@ -19,3 +19,13 @@ rockfall,System,Error,Unknown,Extreme,Likely,severity_label,Extreme
 rockfall,System,Error,Unknown,Extreme,Likely,certainty_label,Likely
 rockfall,System,Error,Unknown,Extreme,Likely,reference_check,required
 rockfall,System,Error,Unknown,Extreme,Likely,display_lane,system
+rockfall,System,Error,Unknown,Extreme,Possible,delivery,offline_only
+rockfall,System,Error,Unknown,Extreme,Possible,authority_verification,unverified
+rockfall,System,Error,Unknown,Extreme,Possible,human_review,required
+rockfall,System,Error,Unknown,Extreme,Possible,status_label,System
+rockfall,System,Error,Unknown,Extreme,Possible,message_label,Error
+rockfall,System,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+rockfall,System,Error,Unknown,Extreme,Possible,severity_label,Extreme
+rockfall,System,Error,Unknown,Extreme,Possible,certainty_label,Possible
+rockfall,System,Error,Unknown,Extreme,Possible,reference_check,required
+rockfall,System,Error,Unknown,Extreme,Possible,display_lane,system
