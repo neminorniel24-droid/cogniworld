@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149620,Alamogordo,449,Valid,H5,"13,600",Found,1938,32.900000,-105.933330,"(32.9, -105.93333)"
 149621,Alamosa,450,Valid,L6,"1,800",Found,1937,37.466670,-105.866670,"(37.46667, -105.86667)"
 149622,Alatage,452,Valid,"Iron, IIIAB","37,500",Found,1959,42.333330,93.000000,"(42.33333, 93.0)"
+149623,Albin (pallasite),455,Valid,"Pallasite, PMG","37,600",Found,1915,41.500000,-104.100000,"(41.5, -104.1)"
