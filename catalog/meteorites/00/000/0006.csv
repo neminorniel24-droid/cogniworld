@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148347,Guangnan,11436,Valid,L6,,Fell,1983,24.100000,105.000000,"(24.1, 105.0)"
 148348,Guangrao,11437,Valid,L6,"1,900",Fell,1980,37.100000,118.400000,"(37.1, 118.4)"
 148349,Guareña,11439,Valid,H6,"39,000",Fell,1892,38.733330,-6.016670,"(38.73333, -6.01667)"
+148350,Guêa,11440,Valid,Stone-uncl,"1,915",Fell,1891,43.766670,20.233330,"(43.76667, 20.23333)"
