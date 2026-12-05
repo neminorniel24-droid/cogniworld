@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176839,Northwest Africa 4636,44987,Valid,Mesosiderite,"2,850",Found,2005,,,
 176840,Northwest Africa 4637,45579,Valid,L3,36.1,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176841,Northwest Africa 4638,45580,Valid,H5/6,54.3,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+176842,Northwest Africa 4639,45581,Valid,LL4-6,52.5,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
