@@ -19,3 +19,13 @@ river_flood,Test,Error,Past,Extreme,Likely,severity_label,Extreme
 river_flood,Test,Error,Past,Extreme,Likely,certainty_label,Likely
 river_flood,Test,Error,Past,Extreme,Likely,reference_check,required
 river_flood,Test,Error,Past,Extreme,Likely,display_lane,test
+river_flood,Test,Error,Past,Extreme,Possible,delivery,offline_only
+river_flood,Test,Error,Past,Extreme,Possible,authority_verification,unverified
+river_flood,Test,Error,Past,Extreme,Possible,human_review,required
+river_flood,Test,Error,Past,Extreme,Possible,status_label,Test
+river_flood,Test,Error,Past,Extreme,Possible,message_label,Error
+river_flood,Test,Error,Past,Extreme,Possible,urgency_label,Past
+river_flood,Test,Error,Past,Extreme,Possible,severity_label,Extreme
+river_flood,Test,Error,Past,Extreme,Possible,certainty_label,Possible
+river_flood,Test,Error,Past,Extreme,Possible,reference_check,required
+river_flood,Test,Error,Past,Extreme,Possible,display_lane,test
