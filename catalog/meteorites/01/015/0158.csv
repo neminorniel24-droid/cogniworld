@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155909,Dhofar 533,7294,Valid,L6,308,Found,2000,18.178330,54.181670,"(18.17833, 54.18167)"
 155910,Dhofar 534,7295,Valid,H5,173,Found,2001,19.196670,54.703330,"(19.19667, 54.70333)"
 155911,Dhofar 535,7296,Valid,Chondrite-ung,204,Found,2000,19.333330,54.795000,"(19.33333, 54.795)"
+155912,Dhofar 536,7297,Valid,H5,5,Found,2001,18.316670,54.148330,"(18.31667, 54.14833)"
