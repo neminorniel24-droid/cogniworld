@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176778,Northwest Africa 458,17726,Valid,L6,387,Found,2001,26.784000,-12.833500,"(26.784, -12.8335)"
 176779,Northwest Africa 4580,45529,Valid,L5-6,431,Found,2006,,,
 176780,Northwest Africa 4581,45530,Valid,H6,214,Found,2006,,,
+176781,Northwest Africa 4582,45531,Valid,H4-6,224,Found,2006,,,
