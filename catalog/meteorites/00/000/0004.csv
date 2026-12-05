@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148216,Cranganore,5465,Valid,L6,"1,460",Fell,1917,10.200000,76.266670,"(10.2, 76.26667)"
 148217,Crescent,5470,Valid,CM2,78.400000000000006,Fell,1936,35.950000,-97.583330,"(35.95, -97.58333)"
 148218,Cronstad,5474,Valid,H5,"3,650",Fell,1877,-27.700000,27.300000,"(-27.7, 27.3)"
+148219,Cross Roads,5476,Valid,H5,167,Fell,1892,35.633330,-78.133330,"(35.63333, -78.13333)"
