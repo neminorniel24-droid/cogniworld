@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148525,Lancon,12456,Valid,H6,"7,000",Fell,1897,43.750000,5.116670,"(43.75, 5.11667)"
 148526,Långhalsen,12461,Valid,L6,"2,300",Fell,1947,58.850000,16.733330,"(58.85, 16.73333)"
 148527,Lanxi,12464,Valid,L6,"1,282",Fell,1986,46.241670,126.196110,"(46.24167, 126.19611)"
+148528,Lanzenkirchen,12465,Valid,L4,"7,000",Fell,1925,47.750000,16.233330,"(47.75, 16.23333)"
