@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173216,Miller Range 090136,52370,Valid,Martian (nakhlite),171,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173217,Miller Range 090137,55904,Valid,L5,265.60000000000002,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173218,Miller Range 090138,55905,Valid,CO3,49.4,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173219,Miller Range 090139,55906,Valid,CO3,126.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
