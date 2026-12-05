@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+windstorm,Test,Alert,Future,Extreme,Observed,delivery,offline_only
+windstorm,Test,Alert,Future,Extreme,Observed,authority_verification,unverified
+windstorm,Test,Alert,Future,Extreme,Observed,human_review,required
+windstorm,Test,Alert,Future,Extreme,Observed,status_label,Test
+windstorm,Test,Alert,Future,Extreme,Observed,message_label,Alert
+windstorm,Test,Alert,Future,Extreme,Observed,urgency_label,Future
+windstorm,Test,Alert,Future,Extreme,Observed,severity_label,Extreme
+windstorm,Test,Alert,Future,Extreme,Observed,certainty_label,Observed
+windstorm,Test,Alert,Future,Extreme,Observed,reference_check,optional
+windstorm,Test,Alert,Future,Extreme,Observed,display_lane,test
