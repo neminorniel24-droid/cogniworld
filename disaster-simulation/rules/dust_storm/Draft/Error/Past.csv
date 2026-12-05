@@ -159,3 +159,13 @@ dust_storm,Draft,Error,Past,Minor,Observed,severity_label,Minor
 dust_storm,Draft,Error,Past,Minor,Observed,certainty_label,Observed
 dust_storm,Draft,Error,Past,Minor,Observed,reference_check,required
 dust_storm,Draft,Error,Past,Minor,Observed,display_lane,draft
+dust_storm,Draft,Error,Past,Minor,Likely,delivery,offline_only
+dust_storm,Draft,Error,Past,Minor,Likely,authority_verification,unverified
+dust_storm,Draft,Error,Past,Minor,Likely,human_review,required
+dust_storm,Draft,Error,Past,Minor,Likely,status_label,Draft
+dust_storm,Draft,Error,Past,Minor,Likely,message_label,Error
+dust_storm,Draft,Error,Past,Minor,Likely,urgency_label,Past
+dust_storm,Draft,Error,Past,Minor,Likely,severity_label,Minor
+dust_storm,Draft,Error,Past,Minor,Likely,certainty_label,Likely
+dust_storm,Draft,Error,Past,Minor,Likely,reference_check,required
+dust_storm,Draft,Error,Past,Minor,Likely,display_lane,draft
