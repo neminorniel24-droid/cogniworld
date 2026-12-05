@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159937,Frontier Mountain 03001,10355,Valid,Lodranite,1.5,Found,2003,-72.953860,160.490970,"(-72.95386, 160.49097)"
 159938,Frontier Mountain 03002,10356,Valid,H6,12.7,Found,2003,-72.952920,160.497420,"(-72.95292, 160.49742)"
 159939,Frontier Mountain 03003,10357,Valid,H3,15.3,Found,2003,-72.952750,160.497330,"(-72.95275, 160.49733)"
+159940,Frontier Mountain 03004,10358,Valid,H5/6,4.5,Found,2003,-72.952750,160.497500,"(-72.95275, 160.4975)"
