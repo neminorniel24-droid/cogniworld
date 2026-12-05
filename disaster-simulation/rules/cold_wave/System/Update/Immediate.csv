@@ -19,3 +19,13 @@ cold_wave,System,Update,Immediate,Extreme,Likely,severity_label,Extreme
 cold_wave,System,Update,Immediate,Extreme,Likely,certainty_label,Likely
 cold_wave,System,Update,Immediate,Extreme,Likely,reference_check,required
 cold_wave,System,Update,Immediate,Extreme,Likely,display_lane,system
+cold_wave,System,Update,Immediate,Extreme,Possible,delivery,offline_only
+cold_wave,System,Update,Immediate,Extreme,Possible,authority_verification,unverified
+cold_wave,System,Update,Immediate,Extreme,Possible,human_review,required
+cold_wave,System,Update,Immediate,Extreme,Possible,status_label,System
+cold_wave,System,Update,Immediate,Extreme,Possible,message_label,Update
+cold_wave,System,Update,Immediate,Extreme,Possible,urgency_label,Immediate
+cold_wave,System,Update,Immediate,Extreme,Possible,severity_label,Extreme
+cold_wave,System,Update,Immediate,Extreme,Possible,certainty_label,Possible
+cold_wave,System,Update,Immediate,Extreme,Possible,reference_check,required
+cold_wave,System,Update,Immediate,Extreme,Possible,display_lane,system
