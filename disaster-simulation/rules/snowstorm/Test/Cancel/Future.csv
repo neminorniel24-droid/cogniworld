@@ -39,3 +39,13 @@ snowstorm,Test,Cancel,Future,Extreme,Unlikely,severity_label,Extreme
 snowstorm,Test,Cancel,Future,Extreme,Unlikely,certainty_label,Unlikely
 snowstorm,Test,Cancel,Future,Extreme,Unlikely,reference_check,required
 snowstorm,Test,Cancel,Future,Extreme,Unlikely,display_lane,test
+snowstorm,Test,Cancel,Future,Extreme,Unknown,delivery,offline_only
+snowstorm,Test,Cancel,Future,Extreme,Unknown,authority_verification,unverified
+snowstorm,Test,Cancel,Future,Extreme,Unknown,human_review,required
+snowstorm,Test,Cancel,Future,Extreme,Unknown,status_label,Test
+snowstorm,Test,Cancel,Future,Extreme,Unknown,message_label,Cancel
+snowstorm,Test,Cancel,Future,Extreme,Unknown,urgency_label,Future
+snowstorm,Test,Cancel,Future,Extreme,Unknown,severity_label,Extreme
+snowstorm,Test,Cancel,Future,Extreme,Unknown,certainty_label,Unknown
+snowstorm,Test,Cancel,Future,Extreme,Unknown,reference_check,required
+snowstorm,Test,Cancel,Future,Extreme,Unknown,display_lane,test
