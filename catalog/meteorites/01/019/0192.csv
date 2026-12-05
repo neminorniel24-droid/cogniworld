@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157639,Elephant Moraine 83403,8038,Valid,H5,11.7,Found,1983,-76.301950,157.272770,"(-76.30195, 157.27277)"
 157640,Elephant Moraine 84300,8039,Valid,"Iron, IAB-ung",72.2,Found,1984,-76.320000,157.257500,"(-76.32, 157.2575)"
 157641,Elephant Moraine 84301,8040,Valid,L6,75.099999999999994,Found,1984,-76.287500,157.221110,"(-76.2875, 157.22111)"
+157642,Elephant Moraine 84302,8041,Valid,Acapulcoite/Lodranite,59.6,Found,1984,-76.276390,157.176110,"(-76.27639, 157.17611)"
