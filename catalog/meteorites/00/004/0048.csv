@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150445,Allan Hills A77004,1320,Valid,H4,"2,230",Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150446,Allan Hills A77005,1321,Valid,Martian (shergottite),482.5,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150447,Allan Hills A77007,1322,Valid,H5,99.3,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150448,Allan Hills A77008,1323,Valid,L6,93,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
