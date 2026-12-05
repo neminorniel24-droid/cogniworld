@@ -239,3 +239,13 @@ hail,Exercise,Error,Immediate,Unknown,Unlikely,severity_label,Unknown
 hail,Exercise,Error,Immediate,Unknown,Unlikely,certainty_label,Unlikely
 hail,Exercise,Error,Immediate,Unknown,Unlikely,reference_check,required
 hail,Exercise,Error,Immediate,Unknown,Unlikely,display_lane,exercise
+hail,Exercise,Error,Immediate,Unknown,Unknown,delivery,offline_only
+hail,Exercise,Error,Immediate,Unknown,Unknown,authority_verification,unverified
+hail,Exercise,Error,Immediate,Unknown,Unknown,human_review,required
+hail,Exercise,Error,Immediate,Unknown,Unknown,status_label,Exercise
+hail,Exercise,Error,Immediate,Unknown,Unknown,message_label,Error
+hail,Exercise,Error,Immediate,Unknown,Unknown,urgency_label,Immediate
+hail,Exercise,Error,Immediate,Unknown,Unknown,severity_label,Unknown
+hail,Exercise,Error,Immediate,Unknown,Unknown,certainty_label,Unknown
+hail,Exercise,Error,Immediate,Unknown,Unknown,reference_check,required
+hail,Exercise,Error,Immediate,Unknown,Unknown,display_lane,exercise
