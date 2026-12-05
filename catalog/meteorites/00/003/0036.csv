@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149808,Allan Hills 84011,614,Valid,Aubrite,138.19999999999999,Found,1984,-76.878510,158.618310,"(-76.87851, 158.61831)"
 149809,Allan Hills 84012,615,Valid,Aubrite,224.7,Found,1984,-76.883040,158.532140,"(-76.88304, 158.53214)"
 149810,Allan Hills 84013,616,Valid,Aubrite,159.9,Found,1984,-76.898200,158.592030,"(-76.8982, 158.59203)"
+149811,Allan Hills 84014,617,Valid,Aubrite,49.4,Found,1984,-76.884350,158.675080,"(-76.88435, 158.67508)"
