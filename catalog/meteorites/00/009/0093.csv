@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152678,Asuka 881774,4483,Valid,H4,207.67,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152679,Cumulus Hills 04065,32521,Valid,Pallasite,"5,738",Found,2003,,,
 152680,Asuka 881775,4484,Valid,H4,474.75,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152681,Asuka 881776,4485,Valid,H6,44.43,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
