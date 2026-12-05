@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153105,Bilibino,5046,Valid,"Iron, IIAB","1,000,000",Found,1981,67.300000,160.800000,"(67.3, 160.8)"
 153106,Billings,5047,Valid,"Iron, IIIAB","24,500",Found,1903,37.066670,-93.550000,"(37.06667, -93.55)"
 153107,Billygoat Donga,5048,Valid,L6,893,Found,1962,-30.133330,126.366670,"(-30.13333, 126.36667)"
+153108,Binda,5049,Valid,Eucrite-cm,"5,400",Found,1912,-34.316670,149.383330,"(-34.31667, 149.38333)"
