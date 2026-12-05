@@ -169,3 +169,13 @@ sandstorm,Actual,Alert,Future,Minor,Likely,severity_label,Minor
 sandstorm,Actual,Alert,Future,Minor,Likely,certainty_label,Likely
 sandstorm,Actual,Alert,Future,Minor,Likely,reference_check,optional
 sandstorm,Actual,Alert,Future,Minor,Likely,display_lane,simulation_inbox
+sandstorm,Actual,Alert,Future,Minor,Possible,delivery,offline_only
+sandstorm,Actual,Alert,Future,Minor,Possible,authority_verification,unverified
+sandstorm,Actual,Alert,Future,Minor,Possible,human_review,required
+sandstorm,Actual,Alert,Future,Minor,Possible,status_label,Actual
+sandstorm,Actual,Alert,Future,Minor,Possible,message_label,Alert
+sandstorm,Actual,Alert,Future,Minor,Possible,urgency_label,Future
+sandstorm,Actual,Alert,Future,Minor,Possible,severity_label,Minor
+sandstorm,Actual,Alert,Future,Minor,Possible,certainty_label,Possible
+sandstorm,Actual,Alert,Future,Minor,Possible,reference_check,optional
+sandstorm,Actual,Alert,Future,Minor,Possible,display_lane,simulation_inbox
