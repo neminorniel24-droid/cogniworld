@@ -209,3 +209,13 @@ avalanche,Test,Cancel,Past,Unknown,Observed,severity_label,Unknown
 avalanche,Test,Cancel,Past,Unknown,Observed,certainty_label,Observed
 avalanche,Test,Cancel,Past,Unknown,Observed,reference_check,required
 avalanche,Test,Cancel,Past,Unknown,Observed,display_lane,test
+avalanche,Test,Cancel,Past,Unknown,Likely,delivery,offline_only
+avalanche,Test,Cancel,Past,Unknown,Likely,authority_verification,unverified
+avalanche,Test,Cancel,Past,Unknown,Likely,human_review,required
+avalanche,Test,Cancel,Past,Unknown,Likely,status_label,Test
+avalanche,Test,Cancel,Past,Unknown,Likely,message_label,Cancel
+avalanche,Test,Cancel,Past,Unknown,Likely,urgency_label,Past
+avalanche,Test,Cancel,Past,Unknown,Likely,severity_label,Unknown
+avalanche,Test,Cancel,Past,Unknown,Likely,certainty_label,Likely
+avalanche,Test,Cancel,Past,Unknown,Likely,reference_check,required
+avalanche,Test,Cancel,Past,Unknown,Likely,display_lane,test
