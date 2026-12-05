@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153535,Coon Butte,5436,Valid,L6,"2,750",Found,1905,35.000000,-111.000000,"(35.0, -111.0)"
 153536,Coonana,5437,Valid,H4,"6,800",Found,1962,-29.850000,140.700000,"(-29.85, 140.7)"
 153537,Coopertown,5438,Valid,"Iron, IIIE","16,800",Found,1860,36.433330,-87.000000,"(36.43333, -87.0)"
+153538,Coorara,5439,Valid,L6,116.7,Found,1966,-30.450000,126.100000,"(-30.45, 126.1)"
