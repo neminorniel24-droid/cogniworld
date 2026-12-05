@@ -239,3 +239,13 @@ river_flood,Draft,Error,Unknown,Unknown,Unlikely,severity_label,Unknown
 river_flood,Draft,Error,Unknown,Unknown,Unlikely,certainty_label,Unlikely
 river_flood,Draft,Error,Unknown,Unknown,Unlikely,reference_check,required
 river_flood,Draft,Error,Unknown,Unknown,Unlikely,display_lane,draft
+river_flood,Draft,Error,Unknown,Unknown,Unknown,delivery,offline_only
+river_flood,Draft,Error,Unknown,Unknown,Unknown,authority_verification,unverified
+river_flood,Draft,Error,Unknown,Unknown,Unknown,human_review,required
+river_flood,Draft,Error,Unknown,Unknown,Unknown,status_label,Draft
+river_flood,Draft,Error,Unknown,Unknown,Unknown,message_label,Error
+river_flood,Draft,Error,Unknown,Unknown,Unknown,urgency_label,Unknown
+river_flood,Draft,Error,Unknown,Unknown,Unknown,severity_label,Unknown
+river_flood,Draft,Error,Unknown,Unknown,Unknown,certainty_label,Unknown
+river_flood,Draft,Error,Unknown,Unknown,Unknown,reference_check,required
+river_flood,Draft,Error,Unknown,Unknown,Unknown,display_lane,draft
