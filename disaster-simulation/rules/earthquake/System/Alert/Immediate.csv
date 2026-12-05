@@ -229,3 +229,13 @@ earthquake,System,Alert,Immediate,Unknown,Possible,severity_label,Unknown
 earthquake,System,Alert,Immediate,Unknown,Possible,certainty_label,Possible
 earthquake,System,Alert,Immediate,Unknown,Possible,reference_check,optional
 earthquake,System,Alert,Immediate,Unknown,Possible,display_lane,system
+earthquake,System,Alert,Immediate,Unknown,Unlikely,delivery,offline_only
+earthquake,System,Alert,Immediate,Unknown,Unlikely,authority_verification,unverified
+earthquake,System,Alert,Immediate,Unknown,Unlikely,human_review,required
+earthquake,System,Alert,Immediate,Unknown,Unlikely,status_label,System
+earthquake,System,Alert,Immediate,Unknown,Unlikely,message_label,Alert
+earthquake,System,Alert,Immediate,Unknown,Unlikely,urgency_label,Immediate
+earthquake,System,Alert,Immediate,Unknown,Unlikely,severity_label,Unknown
+earthquake,System,Alert,Immediate,Unknown,Unlikely,certainty_label,Unlikely
+earthquake,System,Alert,Immediate,Unknown,Unlikely,reference_check,optional
+earthquake,System,Alert,Immediate,Unknown,Unlikely,display_lane,system
