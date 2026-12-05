@@ -19,3 +19,13 @@ storm_surge,Exercise,Error,Unknown,Extreme,Likely,severity_label,Extreme
 storm_surge,Exercise,Error,Unknown,Extreme,Likely,certainty_label,Likely
 storm_surge,Exercise,Error,Unknown,Extreme,Likely,reference_check,required
 storm_surge,Exercise,Error,Unknown,Extreme,Likely,display_lane,exercise
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,delivery,offline_only
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,authority_verification,unverified
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,human_review,required
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,status_label,Exercise
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,message_label,Error
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,severity_label,Extreme
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,certainty_label,Possible
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,reference_check,required
+storm_surge,Exercise,Error,Unknown,Extreme,Possible,display_lane,exercise
