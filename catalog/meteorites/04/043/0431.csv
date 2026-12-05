@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169560,Lewis Cliff 93851,14573,Valid,LL5,4.9000000000000004,Found,1993,-84.235430,161.439830,"(-84.23543, 161.43983)"
 169561,MacAlpine Hills 02719,15015,Valid,H6,0.2,Found,2002,,,
 169562,Lewis Cliff 93852,14574,Valid,H5,10.3,Found,1993,-84.273900,161.684720,"(-84.2739, 161.68472)"
+169563,Lewis Cliff 93853,14575,Valid,H6,3.3,Found,1993,-84.273870,161.685540,"(-84.27387, 161.68554)"
