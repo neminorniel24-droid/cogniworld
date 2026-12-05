@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148731,Oliva-Gandia,18012,Valid,Stone-uncl,,Fell,1519,39.000000,-0.033330,"(39.0, -0.03333)"
 148732,Olivenza,18013,Valid,LL5,"150,000",Fell,1924,38.716670,-7.066670,"(38.71667, -7.06667)"
 148733,Olmedilla de Alarcón,18015,Valid,H5,"40,000",Fell,1929,39.566670,-2.100000,"(39.56667, -2.1)"
+148734,Omolon,18019,Valid,"Pallasite, PMG","250,000",Fell,1981,64.020000,161.808330,"(64.02, 161.80833)"
