@@ -19,3 +19,13 @@ drought,System,Cancel,Unknown,Extreme,Likely,severity_label,Extreme
 drought,System,Cancel,Unknown,Extreme,Likely,certainty_label,Likely
 drought,System,Cancel,Unknown,Extreme,Likely,reference_check,required
 drought,System,Cancel,Unknown,Extreme,Likely,display_lane,system
+drought,System,Cancel,Unknown,Extreme,Possible,delivery,offline_only
+drought,System,Cancel,Unknown,Extreme,Possible,authority_verification,unverified
+drought,System,Cancel,Unknown,Extreme,Possible,human_review,required
+drought,System,Cancel,Unknown,Extreme,Possible,status_label,System
+drought,System,Cancel,Unknown,Extreme,Possible,message_label,Cancel
+drought,System,Cancel,Unknown,Extreme,Possible,urgency_label,Unknown
+drought,System,Cancel,Unknown,Extreme,Possible,severity_label,Extreme
+drought,System,Cancel,Unknown,Extreme,Possible,certainty_label,Possible
+drought,System,Cancel,Unknown,Extreme,Possible,reference_check,required
+drought,System,Cancel,Unknown,Extreme,Possible,display_lane,system
