@@ -39,3 +39,13 @@ drought,Actual,Alert,Unknown,Extreme,Unlikely,severity_label,Extreme
 drought,Actual,Alert,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 drought,Actual,Alert,Unknown,Extreme,Unlikely,reference_check,optional
 drought,Actual,Alert,Unknown,Extreme,Unlikely,display_lane,simulation_inbox
+drought,Actual,Alert,Unknown,Extreme,Unknown,delivery,offline_only
+drought,Actual,Alert,Unknown,Extreme,Unknown,authority_verification,unverified
+drought,Actual,Alert,Unknown,Extreme,Unknown,human_review,required
+drought,Actual,Alert,Unknown,Extreme,Unknown,status_label,Actual
+drought,Actual,Alert,Unknown,Extreme,Unknown,message_label,Alert
+drought,Actual,Alert,Unknown,Extreme,Unknown,urgency_label,Unknown
+drought,Actual,Alert,Unknown,Extreme,Unknown,severity_label,Extreme
+drought,Actual,Alert,Unknown,Extreme,Unknown,certainty_label,Unknown
+drought,Actual,Alert,Unknown,Extreme,Unknown,reference_check,optional
+drought,Actual,Alert,Unknown,Extreme,Unknown,display_lane,simulation_inbox
