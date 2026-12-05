@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154911,Dhofar 016,6715,Valid,H4,22,Found,2000,18.993330,54.415000,"(18.99333, 54.415)"
 154912,Dhofar 017,6716,Valid,H4,"1,736",Found,2000,18.160000,54.138330,"(18.16, 54.13833)"
 154913,Dhofar 018,6717,Valid,Howardite,833,Found,2000,18.301670,54.153330,"(18.30167, 54.15333)"
+154914,Dhofar 019,6718,Valid,Martian (shergottite),"1,056",Found,2000,18.315000,54.148330,"(18.315, 54.14833)"
