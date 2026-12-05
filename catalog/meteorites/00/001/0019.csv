@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148974,Tagish Lake,23782,Valid,C2-ung,"10,000",Fell,2000,59.704440,-134.201390,"(59.70444, -134.20139)"
 148975,Tahara,23784,Valid,H4/5,"1,000",Fell,1991,34.720000,137.305000,"(34.72, 137.305)"
 148976,Takenouchi,23789,Valid,H5,720,Fell,1880,35.383330,134.900000,"(35.38333, 134.9)"
+148977,Talampaya,23791,Valid,Eucrite-cm,"1,421",Fell,1995,,,
