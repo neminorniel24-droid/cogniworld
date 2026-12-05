@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167015,LaPaz Icefield 91902,12731,Valid,L6,119.2,Found,1991,-86.366670,-70.000000,"(-86.36667, -70.0)"
 167016,Larkman Nunatak 04315,32735,Valid,Ureilite-an,"1,164.8",Found,2003,,,
 167017,Larkman Nunatak 04316,32736,Valid,Aubrite,"1,163",Found,2003,,,
+167018,Larkman Nunatak 04317,32737,Valid,CK4,10.4,Found,2003,,,
