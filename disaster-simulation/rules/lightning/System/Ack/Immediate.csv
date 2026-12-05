@@ -79,3 +79,13 @@ lightning,System,Ack,Immediate,Severe,Possible,severity_label,Severe
 lightning,System,Ack,Immediate,Severe,Possible,certainty_label,Possible
 lightning,System,Ack,Immediate,Severe,Possible,reference_check,required
 lightning,System,Ack,Immediate,Severe,Possible,display_lane,system
+lightning,System,Ack,Immediate,Severe,Unlikely,delivery,offline_only
+lightning,System,Ack,Immediate,Severe,Unlikely,authority_verification,unverified
+lightning,System,Ack,Immediate,Severe,Unlikely,human_review,required
+lightning,System,Ack,Immediate,Severe,Unlikely,status_label,System
+lightning,System,Ack,Immediate,Severe,Unlikely,message_label,Ack
+lightning,System,Ack,Immediate,Severe,Unlikely,urgency_label,Immediate
+lightning,System,Ack,Immediate,Severe,Unlikely,severity_label,Severe
+lightning,System,Ack,Immediate,Severe,Unlikely,certainty_label,Unlikely
+lightning,System,Ack,Immediate,Severe,Unlikely,reference_check,required
+lightning,System,Ack,Immediate,Severe,Unlikely,display_lane,system
