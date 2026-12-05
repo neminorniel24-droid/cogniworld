@@ -9,3 +9,13 @@ lahar,System,Error,Past,Extreme,Observed,severity_label,Extreme
 lahar,System,Error,Past,Extreme,Observed,certainty_label,Observed
 lahar,System,Error,Past,Extreme,Observed,reference_check,required
 lahar,System,Error,Past,Extreme,Observed,display_lane,system
+lahar,System,Error,Past,Extreme,Likely,delivery,offline_only
+lahar,System,Error,Past,Extreme,Likely,authority_verification,unverified
+lahar,System,Error,Past,Extreme,Likely,human_review,required
+lahar,System,Error,Past,Extreme,Likely,status_label,System
+lahar,System,Error,Past,Extreme,Likely,message_label,Error
+lahar,System,Error,Past,Extreme,Likely,urgency_label,Past
+lahar,System,Error,Past,Extreme,Likely,severity_label,Extreme
+lahar,System,Error,Past,Extreme,Likely,certainty_label,Likely
+lahar,System,Error,Past,Extreme,Likely,reference_check,required
+lahar,System,Error,Past,Extreme,Likely,display_lane,system
