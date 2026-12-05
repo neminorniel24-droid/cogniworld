@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153185,Bou Kra 004,57347,Valid,Eucrite-mmict,272.75,Found,2010,26.707000,-12.759000,"(26.707, -12.759)"
 153186,Bou Kra 005,57348,Valid,CM2,31.14,Found,2010,26.819000,-12.724000,"(26.819, -12.724)"
 153187,Bouanane,52888,Valid,L6,"1,395",Found,2009,31.983330,-3.200000,"(31.98333, -3.2)"
+153188,Boulder Mine,52852,Valid,L5,"1,560",Found,2008,34.685000,-114.323000,"(34.685, -114.323)"
