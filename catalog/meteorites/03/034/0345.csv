@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165294,Juarez,12205,Valid,L6,"6,100",Found,1938,-37.550000,-60.150000,"(-37.55, -60.15)"
 165295,Juderina Spring,45814,Valid,L6,"2,198",Found,1990,-25.916670,119.300000,"(-25.91667, 119.3)"
 165296,Julesburg,12208,Valid,L3.6,"57,900",Found,1983,39.975000,-102.266670,"(39.975, -102.26667)"
+165297,Juncal,12211,Valid,"Iron, IIIAB","104,000",Found,1866,-26.000000,-69.250000,"(-26.0, -69.25)"
