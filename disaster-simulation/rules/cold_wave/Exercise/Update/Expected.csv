@@ -79,3 +79,13 @@ cold_wave,Exercise,Update,Expected,Severe,Possible,severity_label,Severe
 cold_wave,Exercise,Update,Expected,Severe,Possible,certainty_label,Possible
 cold_wave,Exercise,Update,Expected,Severe,Possible,reference_check,required
 cold_wave,Exercise,Update,Expected,Severe,Possible,display_lane,exercise
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,delivery,offline_only
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,authority_verification,unverified
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,human_review,required
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,status_label,Exercise
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,message_label,Update
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,urgency_label,Expected
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,severity_label,Severe
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,certainty_label,Unlikely
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,reference_check,required
+cold_wave,Exercise,Update,Expected,Severe,Unlikely,display_lane,exercise
