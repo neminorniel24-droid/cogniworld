@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152392,Asuka 881388,4097,Valid,Eucrite-mmict,16.920000000000002,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152393,Asuka 881389,4098,Valid,L6,47.33,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152394,Asuka 881390,4099,Valid,H4,456.13,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152395,Asuka 881391,4100,Valid,H4,30.46,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
