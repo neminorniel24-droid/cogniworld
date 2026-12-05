@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163972,Hale Center (no. 2),11478,Valid,H4,695,Found,1936,34.050000,-101.750000,"(34.05, -101.75)"
 163973,Hamadat Murzùq 001,11481,Valid,H6,895,Found,1999,26.250000,13.016670,"(26.25, 13.01667)"
 163974,Hamadat Murzùq 002,11482,Valid,H4,538,Found,1999,26.250000,13.016670,"(26.25, 13.01667)"
+163975,Hambleton,36590,Valid,"Pallasite, PMG","17,600",Found,2005,54.240280,-1.198890,"(54.24028, -1.19889)"
