@@ -49,3 +49,13 @@ flash_flood,Actual,Error,Expected,Extreme,Unknown,severity_label,Extreme
 flash_flood,Actual,Error,Expected,Extreme,Unknown,certainty_label,Unknown
 flash_flood,Actual,Error,Expected,Extreme,Unknown,reference_check,required
 flash_flood,Actual,Error,Expected,Extreme,Unknown,display_lane,simulation_inbox
+flash_flood,Actual,Error,Expected,Severe,Observed,delivery,offline_only
+flash_flood,Actual,Error,Expected,Severe,Observed,authority_verification,unverified
+flash_flood,Actual,Error,Expected,Severe,Observed,human_review,required
+flash_flood,Actual,Error,Expected,Severe,Observed,status_label,Actual
+flash_flood,Actual,Error,Expected,Severe,Observed,message_label,Error
+flash_flood,Actual,Error,Expected,Severe,Observed,urgency_label,Expected
+flash_flood,Actual,Error,Expected,Severe,Observed,severity_label,Severe
+flash_flood,Actual,Error,Expected,Severe,Observed,certainty_label,Observed
+flash_flood,Actual,Error,Expected,Severe,Observed,reference_check,required
+flash_flood,Actual,Error,Expected,Severe,Observed,display_lane,simulation_inbox
