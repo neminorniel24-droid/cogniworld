@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 151301,Allan Hills A81210,2170,Valid,H6,0.6,Found,1981,-76.688890,159.383050,"(-76.68889, 159.38305)"
 151302,Allan Hills A81211,2171,Valid,H5,7.2,Found,1981,-76.687500,159.358050,"(-76.6875, 159.35805)"
+151303,Allan Hills A81212,2172,Valid,H4,11.5,Found,1981,-76.680380,159.277530,"(-76.68038, 159.27753)"
