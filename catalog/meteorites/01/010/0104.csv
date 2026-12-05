@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153209,Broken Bow,5145,Valid,H4,"6,800",Found,1937,41.433330,-99.700000,"(41.43333, -99.7)"
 153210,Broken Hill,5146,Valid,L6,"34,000",Found,1994,-31.833330,141.766670,"(-31.83333, 141.76667)"
 153211,Bronco,5147,Valid,OC,972,Found,1971,33.283330,-102.966670,"(33.28333, -102.96667)"
+153212,Bronco (b),5148,Valid,OC,101,Found,1980,33.275000,-102.960000,"(33.275, -102.96)"
