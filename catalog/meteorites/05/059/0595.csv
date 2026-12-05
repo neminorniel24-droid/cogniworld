@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 177751,Northwest Africa 6190,51780,Valid,R4,19,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177752,Northwest Africa 6191,51781,Valid,L3.7,145,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+177753,Northwest Africa 6192,51782,Valid,CV3,156,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
