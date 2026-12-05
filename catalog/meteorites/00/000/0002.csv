@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148135,Borkut,5113,Valid,L5,"7,000",Fell,1852,48.150000,24.283330,"(48.15, 24.28333)"
 148136,Borodino,5114,Valid,H5,500,Fell,1812,55.466670,35.866670,"(55.46667, 35.86667)"
 148137,Botschetschki,5117,Valid,L4,614,Fell,1823,51.333330,33.883330,"(51.33333, 33.88333)"
+148138,Boumdeid (2003),57168,Valid,L6,190,Fell,2003,17.710670,-11.371500,"(17.71067, -11.3715)"
