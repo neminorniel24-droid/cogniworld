@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151621,Asuka 87227,2584,Valid,H5,30.09,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151622,Asuka 87229,2586,Valid,L6,93.46,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151623,Asuka 87231,2588,Valid,H6,28.53,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
+151624,Asuka 87232,2589,Valid,H4,451.34,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
