@@ -39,3 +39,13 @@ snowstorm,System,Ack,Unknown,Extreme,Unlikely,severity_label,Extreme
 snowstorm,System,Ack,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 snowstorm,System,Ack,Unknown,Extreme,Unlikely,reference_check,required
 snowstorm,System,Ack,Unknown,Extreme,Unlikely,display_lane,system
+snowstorm,System,Ack,Unknown,Extreme,Unknown,delivery,offline_only
+snowstorm,System,Ack,Unknown,Extreme,Unknown,authority_verification,unverified
+snowstorm,System,Ack,Unknown,Extreme,Unknown,human_review,required
+snowstorm,System,Ack,Unknown,Extreme,Unknown,status_label,System
+snowstorm,System,Ack,Unknown,Extreme,Unknown,message_label,Ack
+snowstorm,System,Ack,Unknown,Extreme,Unknown,urgency_label,Unknown
+snowstorm,System,Ack,Unknown,Extreme,Unknown,severity_label,Extreme
+snowstorm,System,Ack,Unknown,Extreme,Unknown,certainty_label,Unknown
+snowstorm,System,Ack,Unknown,Extreme,Unknown,reference_check,required
+snowstorm,System,Ack,Unknown,Extreme,Unknown,display_lane,system
