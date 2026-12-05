@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153025,Ballinoo,4931,Valid,"Iron, IIC","42,200",Found,1892,-27.700000,115.766670,"(-27.7, 115.76667)"
 153026,Balsas,4932,Valid,"Iron, IIIAB","41,000",Found,1974,-7.531330,-46.041170,"(-7.53133, -46.04117)"
 153027,Ban Cho Lae,48651,Valid,H5,"3,354",Found,1975,19.088330,99.013890,"(19.08833, 99.01389)"
+153028,Baquedano,4939,Valid,"Iron, IIIAB","22,000",Found,1932,-23.300000,-69.883330,"(-23.3, -69.88333)"
