@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154441,Dar al Gani 669,6216,Valid,Howardite,926,Found,1999,27.333330,16.166670,"(27.33333, 16.16667)"
 154442,Dar al Gani 670,6217,Valid,Martian (shergottite),"1,619",Found,1999,,,
 154443,Dar al Gani 671,6218,Valid,Howardite,485,Found,1999,27.350000,16.166670,"(27.35, 16.16667)"
+154444,Dar al Gani 672,6219,Valid,LL5,"1,616",Found,1999,27.466670,16.300000,"(27.46667, 16.3)"
