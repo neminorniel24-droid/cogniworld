@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155362,Dhofar 1548,52421,Valid,L6,"4,070",Found,2008,18.647000,54.175500,"(18.647, 54.1755)"
 155363,Dhofar 1549,53883,Valid,LL3.4,67,Found,2008,18.430330,54.237170,"(18.43033, 54.23717)"
 155364,Dhofar 155,6940,Valid,L6,552,Found,2000,19.127500,54.775330,"(19.1275, 54.77533)"
+155365,Dhofar 1550,52422,Valid,H4,624,Found,2008,18.590830,54.543000,"(18.59083, 54.543)"
