@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156072,Dhofar 700,7456,Valid,Diogenite,"2,770",Found,2002,19.308330,54.551670,"(19.30833, 54.55167)"
 156073,Dhofar 701,7457,Valid,L5,220,Found,2002,19.148330,54.803330,"(19.14833, 54.80333)"
 156074,Dhofar 702,7458,Valid,H4,"2,878",Found,2002,19.165000,54.776670,"(19.165, 54.77667)"
+156075,Dhofar 703,7459,Valid,L5,205,Found,2001,19.173330,54.875000,"(19.17333, 54.875)"
