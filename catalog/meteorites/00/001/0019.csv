@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148959,Stratford,23728,Valid,L6,50,Fell,1974,41.200000,-73.133330,"(41.2, -73.13333)"
 148960,Strathmore,23729,Valid,L6,"13,400",Fell,1917,56.583330,-3.250000,"(56.58333, -3.25)"
 148961,Stretchleigh,23732,Valid,Stone-uncl,"10,400",Fell,1623,50.383330,-3.950000,"(50.38333, -3.95)"
+148962,St-Robert,23733,Valid,H5,"25,400",Fell,1994,45.968610,-72.978060,"(45.96861, -72.97806)"
