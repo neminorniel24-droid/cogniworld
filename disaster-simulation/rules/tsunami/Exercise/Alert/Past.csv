@@ -39,3 +39,13 @@ tsunami,Exercise,Alert,Past,Extreme,Unlikely,severity_label,Extreme
 tsunami,Exercise,Alert,Past,Extreme,Unlikely,certainty_label,Unlikely
 tsunami,Exercise,Alert,Past,Extreme,Unlikely,reference_check,optional
 tsunami,Exercise,Alert,Past,Extreme,Unlikely,display_lane,exercise
+tsunami,Exercise,Alert,Past,Extreme,Unknown,delivery,offline_only
+tsunami,Exercise,Alert,Past,Extreme,Unknown,authority_verification,unverified
+tsunami,Exercise,Alert,Past,Extreme,Unknown,human_review,required
+tsunami,Exercise,Alert,Past,Extreme,Unknown,status_label,Exercise
+tsunami,Exercise,Alert,Past,Extreme,Unknown,message_label,Alert
+tsunami,Exercise,Alert,Past,Extreme,Unknown,urgency_label,Past
+tsunami,Exercise,Alert,Past,Extreme,Unknown,severity_label,Extreme
+tsunami,Exercise,Alert,Past,Extreme,Unknown,certainty_label,Unknown
+tsunami,Exercise,Alert,Past,Extreme,Unknown,reference_check,optional
+tsunami,Exercise,Alert,Past,Extreme,Unknown,display_lane,exercise
