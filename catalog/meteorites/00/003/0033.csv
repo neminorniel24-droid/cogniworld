@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149696,Allan Hills 82127,503,Valid,H6,5.0999999999999996,Found,1982,-76.969660,156.901650,"(-76.96966, 156.90165)"
 149697,Allan Hills 82128,504,Valid,H4,15.2,Found,1982,-76.963390,156.919690,"(-76.96339, 156.91969)"
 149698,Allan Hills 82129,505,Valid,H5,14.1,Found,1982,-76.974950,156.918950,"(-76.97495, 156.91895)"
+149699,Allan Hills 82130,506,Valid,Ureilite,44.6,Found,1982,-77.042370,157.251160,"(-77.04237, 157.25116)"
