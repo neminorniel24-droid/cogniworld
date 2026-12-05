@@ -99,3 +99,13 @@ ice_storm,Actual,Alert,Unknown,Severe,Unknown,severity_label,Severe
 ice_storm,Actual,Alert,Unknown,Severe,Unknown,certainty_label,Unknown
 ice_storm,Actual,Alert,Unknown,Severe,Unknown,reference_check,optional
 ice_storm,Actual,Alert,Unknown,Severe,Unknown,display_lane,simulation_inbox
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,delivery,offline_only
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,authority_verification,unverified
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,human_review,required
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,status_label,Actual
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,message_label,Alert
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,urgency_label,Unknown
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,severity_label,Moderate
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,certainty_label,Observed
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,reference_check,optional
+ice_storm,Actual,Alert,Unknown,Moderate,Observed,display_lane,simulation_inbox
