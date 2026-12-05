@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153087,Benešov (a),54854,Valid,LL3.5,9.7200000000000006,Found,2011,49.766670,14.633330,"(49.76667, 14.63333)"
 153088,Benešov (b),54855,Valid,H5,1.54,Found,2011,49.766670,14.633330,"(49.76667, 14.63333)"
 153089,Beni Semguine,5019,Valid,H5-an,18,Found,1998,30.166670,-5.666670,"(30.16667, -5.66667)"
+153090,Benjamin,5020,Valid,H4/5,"51,800",Found,1969,33.583330,-99.800000,"(33.58333, -99.8)"
