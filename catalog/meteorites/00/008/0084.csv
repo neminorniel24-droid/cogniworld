@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152205,Asuka 881166,3875,Valid,L3,340.69,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152206,Asuka 881167,3876,Valid,L3,243.55,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152207,Asuka 881169,3878,Valid,H4,24.92,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152208,Asuka 881170,3879,Valid,Howardite,26.41,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
