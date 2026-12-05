@@ -169,3 +169,13 @@ hail,System,Ack,Unknown,Minor,Likely,severity_label,Minor
 hail,System,Ack,Unknown,Minor,Likely,certainty_label,Likely
 hail,System,Ack,Unknown,Minor,Likely,reference_check,required
 hail,System,Ack,Unknown,Minor,Likely,display_lane,system
+hail,System,Ack,Unknown,Minor,Possible,delivery,offline_only
+hail,System,Ack,Unknown,Minor,Possible,authority_verification,unverified
+hail,System,Ack,Unknown,Minor,Possible,human_review,required
+hail,System,Ack,Unknown,Minor,Possible,status_label,System
+hail,System,Ack,Unknown,Minor,Possible,message_label,Ack
+hail,System,Ack,Unknown,Minor,Possible,urgency_label,Unknown
+hail,System,Ack,Unknown,Minor,Possible,severity_label,Minor
+hail,System,Ack,Unknown,Minor,Possible,certainty_label,Possible
+hail,System,Ack,Unknown,Minor,Possible,reference_check,required
+hail,System,Ack,Unknown,Minor,Possible,display_lane,system
