@@ -189,3 +189,13 @@ lahar,System,Update,Unknown,Minor,Unlikely,severity_label,Minor
 lahar,System,Update,Unknown,Minor,Unlikely,certainty_label,Unlikely
 lahar,System,Update,Unknown,Minor,Unlikely,reference_check,required
 lahar,System,Update,Unknown,Minor,Unlikely,display_lane,system
+lahar,System,Update,Unknown,Minor,Unknown,delivery,offline_only
+lahar,System,Update,Unknown,Minor,Unknown,authority_verification,unverified
+lahar,System,Update,Unknown,Minor,Unknown,human_review,required
+lahar,System,Update,Unknown,Minor,Unknown,status_label,System
+lahar,System,Update,Unknown,Minor,Unknown,message_label,Update
+lahar,System,Update,Unknown,Minor,Unknown,urgency_label,Unknown
+lahar,System,Update,Unknown,Minor,Unknown,severity_label,Minor
+lahar,System,Update,Unknown,Minor,Unknown,certainty_label,Unknown
+lahar,System,Update,Unknown,Minor,Unknown,reference_check,required
+lahar,System,Update,Unknown,Minor,Unknown,display_lane,system
