@@ -49,3 +49,13 @@ cyclone,Exercise,Update,Immediate,Extreme,Unknown,severity_label,Extreme
 cyclone,Exercise,Update,Immediate,Extreme,Unknown,certainty_label,Unknown
 cyclone,Exercise,Update,Immediate,Extreme,Unknown,reference_check,required
 cyclone,Exercise,Update,Immediate,Extreme,Unknown,display_lane,exercise
+cyclone,Exercise,Update,Immediate,Severe,Observed,delivery,offline_only
+cyclone,Exercise,Update,Immediate,Severe,Observed,authority_verification,unverified
+cyclone,Exercise,Update,Immediate,Severe,Observed,human_review,required
+cyclone,Exercise,Update,Immediate,Severe,Observed,status_label,Exercise
+cyclone,Exercise,Update,Immediate,Severe,Observed,message_label,Update
+cyclone,Exercise,Update,Immediate,Severe,Observed,urgency_label,Immediate
+cyclone,Exercise,Update,Immediate,Severe,Observed,severity_label,Severe
+cyclone,Exercise,Update,Immediate,Severe,Observed,certainty_label,Observed
+cyclone,Exercise,Update,Immediate,Severe,Observed,reference_check,required
+cyclone,Exercise,Update,Immediate,Severe,Observed,display_lane,exercise
