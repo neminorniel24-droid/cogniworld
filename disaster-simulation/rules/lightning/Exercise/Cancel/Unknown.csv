@@ -79,3 +79,13 @@ lightning,Exercise,Cancel,Unknown,Severe,Possible,severity_label,Severe
 lightning,Exercise,Cancel,Unknown,Severe,Possible,certainty_label,Possible
 lightning,Exercise,Cancel,Unknown,Severe,Possible,reference_check,required
 lightning,Exercise,Cancel,Unknown,Severe,Possible,display_lane,exercise
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,delivery,offline_only
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,authority_verification,unverified
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,human_review,required
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,status_label,Exercise
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,message_label,Cancel
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,urgency_label,Unknown
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,severity_label,Severe
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,certainty_label,Unlikely
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,reference_check,required
+lightning,Exercise,Cancel,Unknown,Severe,Unlikely,display_lane,exercise
