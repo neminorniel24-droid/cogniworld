@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+blizzard,Test,Error,Past,Extreme,Observed,delivery,offline_only
+blizzard,Test,Error,Past,Extreme,Observed,authority_verification,unverified
+blizzard,Test,Error,Past,Extreme,Observed,human_review,required
+blizzard,Test,Error,Past,Extreme,Observed,status_label,Test
+blizzard,Test,Error,Past,Extreme,Observed,message_label,Error
+blizzard,Test,Error,Past,Extreme,Observed,urgency_label,Past
+blizzard,Test,Error,Past,Extreme,Observed,severity_label,Extreme
+blizzard,Test,Error,Past,Extreme,Observed,certainty_label,Observed
+blizzard,Test,Error,Past,Extreme,Observed,reference_check,required
+blizzard,Test,Error,Past,Extreme,Observed,display_lane,test
