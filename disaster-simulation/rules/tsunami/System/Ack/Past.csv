@@ -89,3 +89,13 @@ tsunami,System,Ack,Past,Severe,Unlikely,severity_label,Severe
 tsunami,System,Ack,Past,Severe,Unlikely,certainty_label,Unlikely
 tsunami,System,Ack,Past,Severe,Unlikely,reference_check,required
 tsunami,System,Ack,Past,Severe,Unlikely,display_lane,system
+tsunami,System,Ack,Past,Severe,Unknown,delivery,offline_only
+tsunami,System,Ack,Past,Severe,Unknown,authority_verification,unverified
+tsunami,System,Ack,Past,Severe,Unknown,human_review,required
+tsunami,System,Ack,Past,Severe,Unknown,status_label,System
+tsunami,System,Ack,Past,Severe,Unknown,message_label,Ack
+tsunami,System,Ack,Past,Severe,Unknown,urgency_label,Past
+tsunami,System,Ack,Past,Severe,Unknown,severity_label,Severe
+tsunami,System,Ack,Past,Severe,Unknown,certainty_label,Unknown
+tsunami,System,Ack,Past,Severe,Unknown,reference_check,required
+tsunami,System,Ack,Past,Severe,Unknown,display_lane,system
