@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 154801,Daraj 136,6591,Valid,H5,341,Found,1986,29.583330,11.783330,"(29.58333, 11.78333)"
 154802,Daraj 137,6592,Valid,H4,228,Found,1986,29.583330,11.783330,"(29.58333, 11.78333)"
+154803,Daraj 139,6594,Valid,H5,244,Found,1986,29.583330,11.783330,"(29.58333, 11.78333)"
