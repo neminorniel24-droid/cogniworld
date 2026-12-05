@@ -29,3 +29,13 @@ heatwave,Exercise,Ack,Expected,Extreme,Possible,severity_label,Extreme
 heatwave,Exercise,Ack,Expected,Extreme,Possible,certainty_label,Possible
 heatwave,Exercise,Ack,Expected,Extreme,Possible,reference_check,required
 heatwave,Exercise,Ack,Expected,Extreme,Possible,display_lane,exercise
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,delivery,offline_only
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,authority_verification,unverified
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,human_review,required
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,status_label,Exercise
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,message_label,Ack
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,urgency_label,Expected
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,severity_label,Extreme
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,certainty_label,Unlikely
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,reference_check,required
+heatwave,Exercise,Ack,Expected,Extreme,Unlikely,display_lane,exercise
