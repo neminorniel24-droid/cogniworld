@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154841,Deep Springs,6637,Valid,"Iron, ungrouped","11,500",Found,1846,36.500000,-79.750000,"(36.5, -79.75)"
 154842,Dehesa,6638,Valid,"Iron, ungrouped",280,Found,1866,-33.500000,-70.500000,"(-33.5, -70.5)"
 154843,Del Rio,6639,Valid,"Iron, IIF","3,596",Found,1965,29.366670,-100.966670,"(29.36667, -100.96667)"
+154844,Delaware,6640,Valid,L4,"8,346",Found,1972,35.283330,-93.500000,"(35.28333, -93.5)"
