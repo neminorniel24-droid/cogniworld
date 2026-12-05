@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165456,Lahoma,12432,Valid,L5,"21,800",Found,1963,36.383330,-98.083330,"(36.38333, -98.08333)"
 165457,Lake Bonney,12436,Valid,L6,"2,750",Found,1961,-37.750000,140.300000,"(-37.75, 140.3)"
 165458,Lake Brown,12437,Valid,L6,"23,400",Found,1919,-31.000000,118.500000,"(-31.0, 118.5)"
+165459,Lake Carnegie,55549,Valid,Eucrite-cm,12.1,Found,1992,-26.216670,122.500000,"(-26.21667, 122.5)"
