@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159958,Frontier Mountain 03022,30580,Valid,Ureilite-pmict,2.4700000000000002,Found,2003,-72.950890,160.459940,"(-72.95089, 160.45994)"
 159959,Frontier Mountain 03023,30581,Valid,H6,1.84,Found,2003,-72.951750,160.454580,"(-72.95175, 160.45458)"
 159960,Frontier Mountain 03024,30582,Valid,H4,1.53,Found,2003,-72.952670,160.451670,"(-72.95267, 160.45167)"
+159961,Frontier Mountain 03025,30583,Valid,H6,3,Found,2003,-72.952610,160.445470,"(-72.95261, 160.44547)"
