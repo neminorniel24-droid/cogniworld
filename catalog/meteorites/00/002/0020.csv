@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149022,Tysnes Island,24094,Valid,H4,"19,860",Fell,1884,60.000000,5.616670,"(60.0, 5.61667)"
 149023,Tyumen,24095,Valid,Iron,750,Fell,1903,57.166670,65.533330,"(57.16667, 65.53333)"
 149024,Uberaba,24096,Valid,H5,"40,000",Fell,1903,-19.816670,-48.783330,"(-19.81667, -48.78333)"
+149025,Ucera,24097,Valid,H5,"4,590",Fell,1970,11.050000,-69.850000,"(11.05, -69.85)"
