@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174179,Morrill,16749,Valid,"Iron, IAB-an","1,387",Found,1920,42.183330,-103.933330,"(42.18333, -103.93333)"
 174180,Morristown,16750,Valid,Mesosiderite-A3,"16,300",Found,1887,36.200000,-83.383330,"(36.2, -83.38333)"
 174181,Morro do Rocio,16751,Valid,H5,369,Found,1928,-27.000000,-51.000000,"(-27.0, -51.0)"
+174182,Morro la Mina,16752,Valid,H5,"1,430",Found,1986,-24.246670,-68.853330,"(-24.24667, -68.85333)"
