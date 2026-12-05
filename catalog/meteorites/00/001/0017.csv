@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148879,San Michele,31315,Valid,L6,237,Fell,2002,43.666670,13.000000,"(43.66667, 13.0)"
 148880,San Pedro de Quiles,23130,Valid,L6,282,Fell,1956,-31.016670,-71.400000,"(-31.01667, -71.4)"
 148881,San Pedro Jacuaro,34063,Valid,LL6,460,Fell,1968,19.766670,-100.650000,"(19.76667, -100.65)"
+148882,Santa Barbara,23161,Valid,L4,400,Fell,1873,-29.200000,-51.866670,"(-29.2, -51.86667)"
