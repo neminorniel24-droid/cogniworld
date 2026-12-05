@@ -19,3 +19,13 @@ heatwave,Test,Cancel,Unknown,Extreme,Likely,severity_label,Extreme
 heatwave,Test,Cancel,Unknown,Extreme,Likely,certainty_label,Likely
 heatwave,Test,Cancel,Unknown,Extreme,Likely,reference_check,required
 heatwave,Test,Cancel,Unknown,Extreme,Likely,display_lane,test
+heatwave,Test,Cancel,Unknown,Extreme,Possible,delivery,offline_only
+heatwave,Test,Cancel,Unknown,Extreme,Possible,authority_verification,unverified
+heatwave,Test,Cancel,Unknown,Extreme,Possible,human_review,required
+heatwave,Test,Cancel,Unknown,Extreme,Possible,status_label,Test
+heatwave,Test,Cancel,Unknown,Extreme,Possible,message_label,Cancel
+heatwave,Test,Cancel,Unknown,Extreme,Possible,urgency_label,Unknown
+heatwave,Test,Cancel,Unknown,Extreme,Possible,severity_label,Extreme
+heatwave,Test,Cancel,Unknown,Extreme,Possible,certainty_label,Possible
+heatwave,Test,Cancel,Unknown,Extreme,Possible,reference_check,required
+heatwave,Test,Cancel,Unknown,Extreme,Possible,display_lane,test
