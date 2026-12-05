@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+lava_flow,Draft,Update,Unknown,Extreme,Observed,delivery,offline_only
+lava_flow,Draft,Update,Unknown,Extreme,Observed,authority_verification,unverified
+lava_flow,Draft,Update,Unknown,Extreme,Observed,human_review,required
+lava_flow,Draft,Update,Unknown,Extreme,Observed,status_label,Draft
+lava_flow,Draft,Update,Unknown,Extreme,Observed,message_label,Update
+lava_flow,Draft,Update,Unknown,Extreme,Observed,urgency_label,Unknown
+lava_flow,Draft,Update,Unknown,Extreme,Observed,severity_label,Extreme
+lava_flow,Draft,Update,Unknown,Extreme,Observed,certainty_label,Observed
+lava_flow,Draft,Update,Unknown,Extreme,Observed,reference_check,required
+lava_flow,Draft,Update,Unknown,Extreme,Observed,display_lane,draft
