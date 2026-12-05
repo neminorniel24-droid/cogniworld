@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153153,Bluewing 032,54474,Valid,L5,78,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
 153154,Bluewing 033,51576,Valid,L5,287.44,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
 153155,Bluewing 034,51577,Valid,H5,34,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
+153156,Bluewing 035,51578,Valid,L6,12.56,Found,1999,40.266670,-118.933330,"(40.26667, -118.93333)"
