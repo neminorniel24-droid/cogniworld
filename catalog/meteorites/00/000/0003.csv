@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148190,Charwallas,5330,Valid,H6,"12,000",Fell,1834,29.483330,75.500000,"(29.48333, 75.5)"
 148191,Chassigny,5331,Valid,Martian (chassignite),"4,000",Fell,1815,47.716670,5.366670,"(47.71667, 5.36667)"
 148192,Château-Renard,5332,Valid,L6,"30,000",Fell,1841,47.933330,2.916670,"(47.93333, 2.91667)"
+148193,Chaves,5334,Valid,Howardite,"2,945",Fell,1925,41.933330,-7.466670,"(41.93333, -7.46667)"
