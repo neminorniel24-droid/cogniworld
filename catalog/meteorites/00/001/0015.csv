@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148782,Perpeti,18793,Valid,L6,"23,474",Fell,1935,23.325000,91.000000,"(23.325, 91.0)"
 148783,Perth,18797,Valid,LL5,2,Fell,1830,56.400000,-3.433330,"(56.4, -3.43333)"
 148784,Pervomaisky,18798,Valid,L6,"66,000",Fell,1933,56.633330,39.433330,"(56.63333, 39.43333)"
+148785,Pesyanoe,18799,Valid,Aubrite,"3,393",Fell,1933,55.500000,66.083330,"(55.5, 66.08333)"
