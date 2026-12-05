@@ -29,3 +29,13 @@ sinkhole,Draft,Alert,Future,Extreme,Possible,severity_label,Extreme
 sinkhole,Draft,Alert,Future,Extreme,Possible,certainty_label,Possible
 sinkhole,Draft,Alert,Future,Extreme,Possible,reference_check,optional
 sinkhole,Draft,Alert,Future,Extreme,Possible,display_lane,draft
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,delivery,offline_only
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,authority_verification,unverified
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,human_review,required
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,status_label,Draft
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,message_label,Alert
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,urgency_label,Future
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,severity_label,Extreme
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,certainty_label,Unlikely
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,reference_check,optional
+sinkhole,Draft,Alert,Future,Extreme,Unlikely,display_lane,draft
