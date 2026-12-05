@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148160,Cacak,5187,Valid,OC,212,Fell,1919,43.838890,20.333330,"(43.83889, 20.33333)"
 148161,Cali,45976,Valid,H/L4,478,Fell,2007,3.405000,-76.510000,"(3.405, -76.51)"
 148162,Calivo,5200,Valid,Stone-uncl,"2,400",Fell,1916,11.750000,122.333330,"(11.75, 122.33333)"
+148163,Campos Sales,5249,Valid,L5,"23,680",Fell,1991,-7.033330,-40.166670,"(-7.03333, -40.16667)"
