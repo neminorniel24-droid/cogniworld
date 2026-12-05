@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153010,Avoca (Western Australia),4909,Valid,"Iron, IIIAB","37,850",Found,1966,-30.850000,122.316670,"(-30.85, 122.31667)"
 153011,Axtell,4911,Valid,CV3,"6,200",Found,1943,31.660000,-96.971670,"(31.66, -96.97167)"
 153012,Aybut 001,4912,Valid,H6,442.26,Found,2002,17.757930,53.990320,"(17.75793, 53.99032)"
+153013,Baandee,4914,Valid,H6,256.3,Found,1967,-31.616670,118.033330,"(-31.61667, 118.03333)"
