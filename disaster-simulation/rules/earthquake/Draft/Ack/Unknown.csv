@@ -219,3 +219,13 @@ earthquake,Draft,Ack,Unknown,Unknown,Likely,severity_label,Unknown
 earthquake,Draft,Ack,Unknown,Unknown,Likely,certainty_label,Likely
 earthquake,Draft,Ack,Unknown,Unknown,Likely,reference_check,required
 earthquake,Draft,Ack,Unknown,Unknown,Likely,display_lane,draft
+earthquake,Draft,Ack,Unknown,Unknown,Possible,delivery,offline_only
+earthquake,Draft,Ack,Unknown,Unknown,Possible,authority_verification,unverified
+earthquake,Draft,Ack,Unknown,Unknown,Possible,human_review,required
+earthquake,Draft,Ack,Unknown,Unknown,Possible,status_label,Draft
+earthquake,Draft,Ack,Unknown,Unknown,Possible,message_label,Ack
+earthquake,Draft,Ack,Unknown,Unknown,Possible,urgency_label,Unknown
+earthquake,Draft,Ack,Unknown,Unknown,Possible,severity_label,Unknown
+earthquake,Draft,Ack,Unknown,Unknown,Possible,certainty_label,Possible
+earthquake,Draft,Ack,Unknown,Unknown,Possible,reference_check,required
+earthquake,Draft,Ack,Unknown,Unknown,Possible,display_lane,draft
