@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161293,Grosvenor Mountains 95520,11248,Valid,H5,641.4,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
 161294,Grosvenor Mountains 95521,11249,Valid,H5,451.5,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
 161295,Grosvenor Mountains 95522,11250,Valid,"Iron, IIIAB",962.5,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
+161296,Grosvenor Mountains 95523,11251,Valid,L6,402,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
