@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164480,Hunter,11987,Valid,LL5,"74,600",Found,1962,36.560000,-97.666670,"(36.56, -97.66667)"
 164481,Huntsman,11988,Valid,H4,"14,500",Found,1910,41.183330,-103.000000,"(41.18333, -103.0)"
 164482,Hyattville,52755,Valid,L6,"8,911",Found,2008,44.338230,-107.674050,"(44.33823, -107.67405)"
+164483,Idaho,11997,Valid,"Iron, IAB-MG",,Found,,,,
