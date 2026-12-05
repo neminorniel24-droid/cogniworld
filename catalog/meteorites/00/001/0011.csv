@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148594,Marmande,15429,Valid,L5,"3,000",Fell,1848,44.500000,0.150000,"(44.5, 0.15)"
 148595,Maromandia,15430,Valid,L6,"6,000",Fell,2002,-14.200000,48.100000,"(-14.2, 48.1)"
 148596,Maryville,15436,Valid,L6,"1,443",Fell,1983,35.800000,-84.100000,"(35.8, -84.1)"
+148597,Mascombes,15438,Valid,L6,"1,000",Fell,1836,45.366670,1.866670,"(45.36667, 1.86667)"
