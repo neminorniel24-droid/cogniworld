@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148868,Sabetmahet,22792,Valid,H5,"1,250",Fell,1855,27.433330,82.083330,"(27.43333, 82.08333)"
 148869,Sabrum,22793,Valid,LL6,478,Fell,1999,23.083330,91.666670,"(23.08333, 91.66667)"
 148870,Sagan,22796,Valid,Stone-uncl,,Fell,1636,51.533330,14.883330,"(51.53333, 14.88333)"
+148871,Saint-Sauveur,23101,Valid,EH5,"14,000",Fell,1914,43.733330,1.383330,"(43.73333, 1.38333)"
