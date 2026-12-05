@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165411,Kumtag 002,56383,Valid,L4,557,Found,2011,41.500000,93.550000,"(41.5, 93.55)"
 165412,Kumtag 003,56384,Valid,H5,"1,260",Found,2011,41.500000,93.550000,"(41.5, 93.55)"
 165413,Kyancutta,12386,Valid,"Iron, IIIAB","32,700",Found,1932,-33.283330,136.000000,"(-33.28333, 136.0)"
+165414,Kybo 001,12387,Valid,LL5,"2,492.6999999999998",Found,1984,-31.183330,126.416670,"(-31.18333, 126.41667)"
