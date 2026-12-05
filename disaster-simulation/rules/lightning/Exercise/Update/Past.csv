@@ -239,3 +239,13 @@ lightning,Exercise,Update,Past,Unknown,Unlikely,severity_label,Unknown
 lightning,Exercise,Update,Past,Unknown,Unlikely,certainty_label,Unlikely
 lightning,Exercise,Update,Past,Unknown,Unlikely,reference_check,required
 lightning,Exercise,Update,Past,Unknown,Unlikely,display_lane,exercise
+lightning,Exercise,Update,Past,Unknown,Unknown,delivery,offline_only
+lightning,Exercise,Update,Past,Unknown,Unknown,authority_verification,unverified
+lightning,Exercise,Update,Past,Unknown,Unknown,human_review,required
+lightning,Exercise,Update,Past,Unknown,Unknown,status_label,Exercise
+lightning,Exercise,Update,Past,Unknown,Unknown,message_label,Update
+lightning,Exercise,Update,Past,Unknown,Unknown,urgency_label,Past
+lightning,Exercise,Update,Past,Unknown,Unknown,severity_label,Unknown
+lightning,Exercise,Update,Past,Unknown,Unknown,certainty_label,Unknown
+lightning,Exercise,Update,Past,Unknown,Unknown,reference_check,required
+lightning,Exercise,Update,Past,Unknown,Unknown,display_lane,exercise
