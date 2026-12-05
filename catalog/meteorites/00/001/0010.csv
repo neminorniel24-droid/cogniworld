@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148547,Little Piney,14664,Valid,L5,491,Fell,1839,37.916670,-92.083330,"(37.91667, -92.08333)"
 148548,Lixna,14670,Valid,H4,"5,213",Fell,1820,56.000000,26.433330,"(56.0, 26.43333)"
 148549,Lodran,14675,Valid,Lodranite,"1,000",Fell,1868,29.533330,71.800000,"(29.53333, 71.8)"
+148550,Lohawat,14678,Valid,Howardite,"40,000",Fell,1994,26.965560,72.626670,"(26.96556, 72.62667)"
