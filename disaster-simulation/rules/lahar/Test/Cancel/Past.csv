@@ -99,3 +99,13 @@ lahar,Test,Cancel,Past,Severe,Unknown,severity_label,Severe
 lahar,Test,Cancel,Past,Severe,Unknown,certainty_label,Unknown
 lahar,Test,Cancel,Past,Severe,Unknown,reference_check,required
 lahar,Test,Cancel,Past,Severe,Unknown,display_lane,test
+lahar,Test,Cancel,Past,Moderate,Observed,delivery,offline_only
+lahar,Test,Cancel,Past,Moderate,Observed,authority_verification,unverified
+lahar,Test,Cancel,Past,Moderate,Observed,human_review,required
+lahar,Test,Cancel,Past,Moderate,Observed,status_label,Test
+lahar,Test,Cancel,Past,Moderate,Observed,message_label,Cancel
+lahar,Test,Cancel,Past,Moderate,Observed,urgency_label,Past
+lahar,Test,Cancel,Past,Moderate,Observed,severity_label,Moderate
+lahar,Test,Cancel,Past,Moderate,Observed,certainty_label,Observed
+lahar,Test,Cancel,Past,Moderate,Observed,reference_check,required
+lahar,Test,Cancel,Past,Moderate,Observed,display_lane,test
