@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174390,Noktat Addagmar,47710,Valid,LL5,779,Found,2006,25.702500,-10.781670,"(25.7025, -10.78167)"
 174391,Nora Creina,16990,Valid,L4,283.5,Found,1962,-37.316670,139.850000,"(-37.31667, 139.85)"
 174392,Norcateur,16991,Valid,L6,"3,200",Found,1940,39.816670,-100.200000,"(39.81667, -100.2)"
+174393,Nordheim,16992,Valid,"Iron, ungrouped","15,150",Found,1932,28.866670,-97.616670,"(28.86667, -97.61667)"
