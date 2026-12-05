@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153084,Bendegó,5015,Valid,"Iron, IC","5,360,000",Found,1784,-10.116670,-39.200000,"(-10.11667, -39.2)"
 153085,Bendock,5016,Valid,Pallasite,"27,000",Found,1898,-37.150000,148.916670,"(-37.15, 148.91667)"
 153086,Benedict,5017,Valid,"Iron, IIIAB","16,380",Found,1970,41.000000,-97.533330,"(41.0, -97.53333)"
+153087,Benešov (a),54854,Valid,LL3.5,9.7200000000000006,Found,2011,49.766670,14.633330,"(49.76667, 14.63333)"
