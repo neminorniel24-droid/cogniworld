@@ -139,3 +139,13 @@ tornado,Actual,Cancel,Expected,Moderate,Unlikely,severity_label,Moderate
 tornado,Actual,Cancel,Expected,Moderate,Unlikely,certainty_label,Unlikely
 tornado,Actual,Cancel,Expected,Moderate,Unlikely,reference_check,required
 tornado,Actual,Cancel,Expected,Moderate,Unlikely,display_lane,simulation_inbox
+tornado,Actual,Cancel,Expected,Moderate,Unknown,delivery,offline_only
+tornado,Actual,Cancel,Expected,Moderate,Unknown,authority_verification,unverified
+tornado,Actual,Cancel,Expected,Moderate,Unknown,human_review,required
+tornado,Actual,Cancel,Expected,Moderate,Unknown,status_label,Actual
+tornado,Actual,Cancel,Expected,Moderate,Unknown,message_label,Cancel
+tornado,Actual,Cancel,Expected,Moderate,Unknown,urgency_label,Expected
+tornado,Actual,Cancel,Expected,Moderate,Unknown,severity_label,Moderate
+tornado,Actual,Cancel,Expected,Moderate,Unknown,certainty_label,Unknown
+tornado,Actual,Cancel,Expected,Moderate,Unknown,reference_check,required
+tornado,Actual,Cancel,Expected,Moderate,Unknown,display_lane,simulation_inbox
