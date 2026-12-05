@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148626,Millbillillie,16643,Valid,Eucrite-mmict,"330,000",Fell,1960,-26.450000,120.366670,"(-26.45, 120.36667)"
 148627,Miller (Arkansas),16645,Valid,H5,"16,700",Fell,1930,35.400000,-92.050000,"(35.4, -92.05)"
 148628,Minamino,16692,Valid,L,"1,040",Fell,1632,35.078330,136.933330,"(35.07833, 136.93333)"
+148629,Mineo,16696,Valid,Pallasite,42,Fell,1826,37.283330,14.700000,"(37.28333, 14.7)"
