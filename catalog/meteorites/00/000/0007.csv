@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148360,Hachi-oji,11468,Valid,H?,0.2,Fell,1817,35.650000,139.333330,"(35.65, 139.33333)"
 148361,Hainaut,11472,Valid,H3-6,"9,000",Fell,1934,50.316670,3.733330,"(50.31667, 3.73333)"
 148362,Hallingeberg,11479,Valid,L3.4,"1,456",Fell,1944,57.816670,16.233330,"(57.81667, 16.23333)"
+148363,Hamlet,11485,Valid,LL4,"3,710",Fell,1959,41.383330,-86.600000,"(41.38333, -86.6)"
