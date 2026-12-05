@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148691,New Orleans,16960,Valid,H5,"19,256",Fell,2003,29.947180,-90.109760,"(29.94718, -90.10976)"
 148692,Ngawi,16966,Valid,LL3.6,"1,393",Fell,1883,-7.450000,111.416670,"(-7.45, 111.41667)"
 148693,N'Goureyma,16968,Valid,"Iron, ungrouped","37,500",Fell,1900,13.850000,-4.383330,"(13.85, -4.38333)"
+148694,Nicorps,16970,Valid,Stone-uncl,,Fell,1750,49.033330,-1.433330,"(49.03333, -1.43333)"
