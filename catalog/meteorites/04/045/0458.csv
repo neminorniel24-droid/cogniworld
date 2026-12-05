@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170924,McCook,15459,Valid,L6,"3,602",Found,1965,40.020000,-100.783330,"(40.02, -100.78333)"
 170925,McCracken,15460,Valid,H4/5,"1,530",Found,1980,38.525000,-99.810000,"(38.525, -99.81)"
 170926,McKenzie Draw (a),15461,Valid,H4,"11,800",Found,1989,32.925000,-102.625000,"(32.925, -102.625)"
+170927,McKenzie Draw (b),15462,Valid,H4,"2,990",Found,1989,32.925000,-102.625000,"(32.925, -102.625)"
