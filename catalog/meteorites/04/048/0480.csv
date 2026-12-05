@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172019,Meteorite Hills 01325,16557,Valid,L5,29.8,Found,2001,-79.683330,159.750000,"(-79.68333, 159.75)"
 172020,Meteorite Hills 01326,16558,Valid,L5,10.9,Found,2001,-79.683330,159.750000,"(-79.68333, 159.75)"
 172021,Meteorite Hills 96500,16559,Valid,Howardite,592.9,Found,1996,-79.683330,159.750000,"(-79.68333, 159.75)"
+172022,Meteorite Hills 96501,16560,Valid,L6,"4,939.3",Found,1996,-79.683330,155.750000,"(-79.68333, 155.75)"
