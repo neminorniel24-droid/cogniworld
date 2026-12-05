@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165432,La Yesera 004,54649,Valid,L6,"1,489",Found,2003,-23.288610,-70.474690,"(-23.28861, -70.47469)"
 165433,Lac Dodon,12409,Valid,"Iron, IAB complex",800,Found,1993,45.950000,-73.916670,"(45.95, -73.91667)"
 165434,Ladder Creek,12410,Valid,L6,"35,100",Found,1937,38.616670,-101.633330,"(38.61667, -101.63333)"
+165435,Lafayette (stone),12412,Valid,Martian (nakhlite),800,Found,1931,40.416670,-86.883330,"(40.41667, -86.88333)"
