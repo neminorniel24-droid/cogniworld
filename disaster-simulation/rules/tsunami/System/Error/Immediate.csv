@@ -209,3 +209,13 @@ tsunami,System,Error,Immediate,Unknown,Observed,severity_label,Unknown
 tsunami,System,Error,Immediate,Unknown,Observed,certainty_label,Observed
 tsunami,System,Error,Immediate,Unknown,Observed,reference_check,required
 tsunami,System,Error,Immediate,Unknown,Observed,display_lane,system
+tsunami,System,Error,Immediate,Unknown,Likely,delivery,offline_only
+tsunami,System,Error,Immediate,Unknown,Likely,authority_verification,unverified
+tsunami,System,Error,Immediate,Unknown,Likely,human_review,required
+tsunami,System,Error,Immediate,Unknown,Likely,status_label,System
+tsunami,System,Error,Immediate,Unknown,Likely,message_label,Error
+tsunami,System,Error,Immediate,Unknown,Likely,urgency_label,Immediate
+tsunami,System,Error,Immediate,Unknown,Likely,severity_label,Unknown
+tsunami,System,Error,Immediate,Unknown,Likely,certainty_label,Likely
+tsunami,System,Error,Immediate,Unknown,Likely,reference_check,required
+tsunami,System,Error,Immediate,Unknown,Likely,display_lane,system
