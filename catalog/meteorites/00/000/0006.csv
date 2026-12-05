@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148338,Grefsheim,11196,Valid,L5,45.5,Fell,1976,60.666670,11.000000,"(60.66667, 11.0)"
 148339,Grimsby,50911,Valid,H5,215,Fell,2009,43.200000,-79.616670,"(43.2, -79.61667)"
 148340,Grosnaja,11206,Valid,CV3,"3,500",Fell,1861,43.666670,45.383330,"(43.66667, 45.38333)"
+148341,Gross-Divina,11207,Valid,H5,"10,500",Fell,1837,49.266670,18.716670,"(49.26667, 18.71667)"
