@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153496,Coffeyville,51051,Valid,H5,"35,900",Found,2006,37.016670,-95.666670,"(37.01667, -95.66667)"
 153497,Colby (Kansas),5394,Valid,H5,"2,400",Found,1940,39.416670,-101.050000,"(39.41667, -101.05)"
 153498,Cold Bay,5396,Valid,"Pallasite, PES",320,Found,1921,55.183330,-162.550000,"(55.18333, -162.55)"
+153499,Coldwater (iron),5398,Valid,Iron,"18,400",Found,1923,37.266670,-99.333330,"(37.26667, -99.33333)"
