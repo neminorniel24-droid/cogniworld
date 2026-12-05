@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148914,Shergotty,23530,Valid,Martian (shergottite),"5,000",Fell,1865,24.550000,84.833330,"(24.55, 84.83333)"
 148915,Sheyang,23531,Valid,L6,605,Fell,1976,33.650000,120.066670,"(33.65, 120.06667)"
 148916,Shikarpur,23534,Valid,L6,"3,679.7",Fell,1921,25.850000,87.577500,"(25.85, 87.5775)"
+148917,Shuangyang,23582,Valid,H5,"3,900",Fell,1971,43.500000,125.666670,"(43.5, 125.66667)"
