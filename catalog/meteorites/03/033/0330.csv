@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164508,Ilizi,35519,Valid,H4,185,Found,1991,26.750000,8.883330,"(26.75, 8.88333)"
 164509,Illinois Gulch,12024,Valid,"Iron, ungrouped","2,500",Found,1899,46.683330,-112.550000,"(46.68333, -112.55)"
 164510,Imilac,12025,Valid,"Pallasite, PMG","920,000",Found,1822,-24.203330,-68.806670,"(-24.20333, -68.80667)"
+164511,LaPaz Icefield 031055,34837,Valid,LL5,3.5,Found,2003,,,
