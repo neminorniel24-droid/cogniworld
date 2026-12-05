@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153434,Catalina 036,57329,Valid,H~5,42,Found,2011,-25.233330,-69.716670,"(-25.23333, -69.71667)"
 153435,Catherwood,5298,Valid,L6,"3,920",Found,1965,51.965000,-107.438330,"(51.965, -107.43833)"
 153436,Cave Creek,5299,Valid,H4,"1,492",Found,1992,31.704500,-110.779170,"(31.7045, -110.77917)"
+153437,Cavour,5300,Valid,H6,"26,210",Found,1938,44.221494,-98.059192,"(44.221494, -98.059192)"
