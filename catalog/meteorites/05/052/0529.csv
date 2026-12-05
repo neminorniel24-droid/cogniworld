@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174458,Northwest Africa 047,17057,Valid,Eucrite,"5,200",Found,2000,,,
 174459,Northwest Africa 048,17058,Valid,LL6,851,Found,,,,
 174460,Northwest Africa 049,17059,Valid,Eucrite-pmict,276,Found,2000,,,
+174461,Northwest Africa 051,17061,Valid,L4,330,Found,,29.916670,-5.583330,"(29.91667, -5.58333)"
