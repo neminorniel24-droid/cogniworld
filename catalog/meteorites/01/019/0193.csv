@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157670,Elephant Moraine 87518,8069,Valid,Eucrite-pmict,349.6,Found,1987,-76.285620,157.241550,"(-76.28562, 157.24155)"
 157671,Elephant Moraine 87519,8070,Valid,CK5,23.2,Found,1987,-76.283410,156.439380,"(-76.28341, 156.43938)"
 157672,Elephant Moraine 87520,8071,Valid,Eucrite-Mg rich,52.3,Found,1987,-76.183330,157.166670,"(-76.18333, 157.16667)"
+157673,Elephant Moraine 87521,8072,Valid,Lunar (basalt),30.7,Found,1987,-76.183330,157.166670,"(-76.18333, 157.16667)"
