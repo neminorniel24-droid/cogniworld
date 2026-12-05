@@ -139,3 +139,13 @@ sandstorm,Draft,Error,Past,Moderate,Unlikely,severity_label,Moderate
 sandstorm,Draft,Error,Past,Moderate,Unlikely,certainty_label,Unlikely
 sandstorm,Draft,Error,Past,Moderate,Unlikely,reference_check,required
 sandstorm,Draft,Error,Past,Moderate,Unlikely,display_lane,draft
+sandstorm,Draft,Error,Past,Moderate,Unknown,delivery,offline_only
+sandstorm,Draft,Error,Past,Moderate,Unknown,authority_verification,unverified
+sandstorm,Draft,Error,Past,Moderate,Unknown,human_review,required
+sandstorm,Draft,Error,Past,Moderate,Unknown,status_label,Draft
+sandstorm,Draft,Error,Past,Moderate,Unknown,message_label,Error
+sandstorm,Draft,Error,Past,Moderate,Unknown,urgency_label,Past
+sandstorm,Draft,Error,Past,Moderate,Unknown,severity_label,Moderate
+sandstorm,Draft,Error,Past,Moderate,Unknown,certainty_label,Unknown
+sandstorm,Draft,Error,Past,Moderate,Unknown,reference_check,required
+sandstorm,Draft,Error,Past,Moderate,Unknown,display_lane,draft
