@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175095,Northwest Africa 1987,17583,Valid,H,71.099999999999994,Found,2002,,,
 175096,Northwest Africa 1988,17584,Valid,H5,21.1,Found,2003,,,
 175097,Northwest Africa 1989,32825,Valid,LL5,44,Found,2002,0.000000,0.000000,"(0.0, 0.0)"
+175098,Northwest Africa 1990,17585,Valid,L4,20.9,Found,2002,,,
