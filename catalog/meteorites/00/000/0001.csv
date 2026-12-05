@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148076,Barbotan,4942,Valid,H5,"6,400",Fell,1790,43.950000,-0.050000,"(43.95, -0.05)"
 148077,Barcelona (stone),4944,Valid,OC,,Fell,1704,41.366670,2.166670,"(41.36667, 2.16667)"
 148078,Barea,4946,Valid,Mesosiderite-A1,"3,200",Fell,1842,42.383330,-2.500000,"(42.38333, -2.5)"
+148079,Barnaul,4947,Valid,H5,23.2,Fell,1904,52.733330,84.083330,"(52.73333, 84.08333)"
