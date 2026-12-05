@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168736,Lewis Cliff 88002,13757,Valid,CM2,7.2,Found,1988,-84.280400,161.368490,"(-84.2804, 161.36849)"
 168737,Lewis Cliff 88003,13758,Valid,CM2,1.7,Found,1988,-84.274670,161.377840,"(-84.27467, 161.37784)"
 168738,Lewis Cliff 88005,13759,Valid,Eucrite-pmict,253.9,Found,1988,-84.249470,161.387770,"(-84.24947, 161.38777)"
+168739,Lewis Cliff 88006,13760,Valid,Ureilite,27,Found,1988,-84.281600,161.341440,"(-84.2816, 161.34144)"
