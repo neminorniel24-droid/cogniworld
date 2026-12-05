@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170807,MacAlpine Hills 88203,15367,Valid,H5,36.9,Found,1988,-84.216670,160.500000,"(-84.21667, 160.5)"
 170808,MacAlpine Hills 88204,15368,Valid,H5,34.4,Found,1988,-84.216670,160.500000,"(-84.21667, 160.5)"
 170809,MacKay Glacier 05200,36342,Valid,LL5,"3,532.3",Found,2005,,,
+170810,MacKay Glacier 05201,36343,Valid,L5,"1,917.7",Found,2005,,,
