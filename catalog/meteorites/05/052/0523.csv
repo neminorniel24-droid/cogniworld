@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174190,Mossgiel,16758,Valid,L4,"32,383",Found,1967,-33.316670,144.783330,"(-33.31667, 144.78333)"
 174191,Motpena (a),16760,Valid,L6,"8,810",Found,1968,-31.100000,138.266670,"(-31.1, 138.26667)"
 174192,Motpena (b),16761,Valid,Chondrite-ung,304,Found,1972,-31.200000,138.300000,"(-31.2, 138.3)"
+174193,Mount Ayliff,16763,Valid,"Iron, IAB-MG","13,600",Found,1907,-30.816670,29.350000,"(-30.81667, 29.35)"
