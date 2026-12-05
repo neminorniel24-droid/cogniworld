@@ -149,3 +149,13 @@ coastal_flood,System,Update,Future,Moderate,Unknown,severity_label,Moderate
 coastal_flood,System,Update,Future,Moderate,Unknown,certainty_label,Unknown
 coastal_flood,System,Update,Future,Moderate,Unknown,reference_check,required
 coastal_flood,System,Update,Future,Moderate,Unknown,display_lane,system
+coastal_flood,System,Update,Future,Minor,Observed,delivery,offline_only
+coastal_flood,System,Update,Future,Minor,Observed,authority_verification,unverified
+coastal_flood,System,Update,Future,Minor,Observed,human_review,required
+coastal_flood,System,Update,Future,Minor,Observed,status_label,System
+coastal_flood,System,Update,Future,Minor,Observed,message_label,Update
+coastal_flood,System,Update,Future,Minor,Observed,urgency_label,Future
+coastal_flood,System,Update,Future,Minor,Observed,severity_label,Minor
+coastal_flood,System,Update,Future,Minor,Observed,certainty_label,Observed
+coastal_flood,System,Update,Future,Minor,Observed,reference_check,required
+coastal_flood,System,Update,Future,Minor,Observed,display_lane,system
