@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148669,Nagaria,16892,Valid,Eucrite-cm,20,Fell,1875,26.983330,78.216670,"(26.98333, 78.21667)"
 148670,Nagy-Borové,16893,Valid,L5,"6,100",Fell,1895,49.166670,19.500000,"(49.16667, 19.5)"
 148671,Nakhla,16898,Valid,Martian (nakhlite),"10,000",Fell,1911,31.316670,30.350000,"(31.31667, 30.35)"
+148672,Nakhon Pathom,16899,Valid,L6,"23,200",Fell,1923,13.733330,100.083330,"(13.73333, 100.08333)"
