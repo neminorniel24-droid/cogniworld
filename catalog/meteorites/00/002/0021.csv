@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149094,Zaborzika,30379,Valid,L6,"3,867",Fell,1818,50.283330,27.683330,"(50.28333, 27.68333)"
 149095,Zabrodje,30380,Valid,L6,"3,000",Fell,1893,55.183330,27.916670,"(55.18333, 27.91667)"
 149096,Zag,30384,Valid,H3-6,"175,000",Fell,1998,27.333330,-9.333330,"(27.33333, -9.33333)"
+149097,Zagami,30386,Valid,Martian (shergottite),"18,000",Fell,1962,11.733330,7.083330,"(11.73333, 7.08333)"
