@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160557,Gaines County Park,10844,Valid,H5,"13,700",Found,1977,32.833330,-102.733330,"(32.83333, -102.73333)"
 160558,Galatia,10847,Valid,L6,"23,900",Found,1971,38.641670,-98.883330,"(38.64167, -98.88333)"
 160559,Galleta Flat,52414,Valid,H4,392,Found,2009,32.004150,-110.375030,"(32.00415, -110.37503)"
+160560,Gan Gan,10852,Valid,"Iron, IVA","83,000",Found,1984,-42.666670,-68.083330,"(-42.66667, -68.08333)"
