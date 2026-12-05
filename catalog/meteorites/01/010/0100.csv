@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153020,Bakhardok,4923,Valid,L6,"4,120",Found,1978,38.600000,58.000000,"(38.6, 58.0)"
 153021,Bald Eagle,4924,Valid,"Iron, IIIAB","3,200",Found,1891,41.283330,-77.050000,"(41.28333, -77.05)"
 153022,Balfour Downs,4927,Valid,"Iron, IAB-sLL","2,400",Found,1962,-22.750000,120.833330,"(-22.75, 120.83333)"
+153023,Ballarat,4929,Valid,"Iron, IAB complex",15,Found,1867,-37.570830,143.825330,"(-37.57083, 143.82533)"
