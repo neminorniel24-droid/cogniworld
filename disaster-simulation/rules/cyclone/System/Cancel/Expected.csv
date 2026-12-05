@@ -169,3 +169,13 @@ cyclone,System,Cancel,Expected,Minor,Likely,severity_label,Minor
 cyclone,System,Cancel,Expected,Minor,Likely,certainty_label,Likely
 cyclone,System,Cancel,Expected,Minor,Likely,reference_check,required
 cyclone,System,Cancel,Expected,Minor,Likely,display_lane,system
+cyclone,System,Cancel,Expected,Minor,Possible,delivery,offline_only
+cyclone,System,Cancel,Expected,Minor,Possible,authority_verification,unverified
+cyclone,System,Cancel,Expected,Minor,Possible,human_review,required
+cyclone,System,Cancel,Expected,Minor,Possible,status_label,System
+cyclone,System,Cancel,Expected,Minor,Possible,message_label,Cancel
+cyclone,System,Cancel,Expected,Minor,Possible,urgency_label,Expected
+cyclone,System,Cancel,Expected,Minor,Possible,severity_label,Minor
+cyclone,System,Cancel,Expected,Minor,Possible,certainty_label,Possible
+cyclone,System,Cancel,Expected,Minor,Possible,reference_check,required
+cyclone,System,Cancel,Expected,Minor,Possible,display_lane,system
