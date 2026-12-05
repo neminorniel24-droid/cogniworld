@@ -39,3 +39,13 @@ wildfire_smoke,System,Ack,Immediate,Extreme,Unlikely,severity_label,Extreme
 wildfire_smoke,System,Ack,Immediate,Extreme,Unlikely,certainty_label,Unlikely
 wildfire_smoke,System,Ack,Immediate,Extreme,Unlikely,reference_check,required
 wildfire_smoke,System,Ack,Immediate,Extreme,Unlikely,display_lane,system
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,delivery,offline_only
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,authority_verification,unverified
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,human_review,required
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,status_label,System
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,message_label,Ack
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,urgency_label,Immediate
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,severity_label,Extreme
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,certainty_label,Unknown
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,reference_check,required
+wildfire_smoke,System,Ack,Immediate,Extreme,Unknown,display_lane,system
