@@ -219,3 +219,13 @@ tornado,Exercise,Update,Immediate,Unknown,Likely,severity_label,Unknown
 tornado,Exercise,Update,Immediate,Unknown,Likely,certainty_label,Likely
 tornado,Exercise,Update,Immediate,Unknown,Likely,reference_check,required
 tornado,Exercise,Update,Immediate,Unknown,Likely,display_lane,exercise
+tornado,Exercise,Update,Immediate,Unknown,Possible,delivery,offline_only
+tornado,Exercise,Update,Immediate,Unknown,Possible,authority_verification,unverified
+tornado,Exercise,Update,Immediate,Unknown,Possible,human_review,required
+tornado,Exercise,Update,Immediate,Unknown,Possible,status_label,Exercise
+tornado,Exercise,Update,Immediate,Unknown,Possible,message_label,Update
+tornado,Exercise,Update,Immediate,Unknown,Possible,urgency_label,Immediate
+tornado,Exercise,Update,Immediate,Unknown,Possible,severity_label,Unknown
+tornado,Exercise,Update,Immediate,Unknown,Possible,certainty_label,Possible
+tornado,Exercise,Update,Immediate,Unknown,Possible,reference_check,required
+tornado,Exercise,Update,Immediate,Unknown,Possible,display_lane,exercise
