@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149961,Allan Hills 84164,766,Valid,L6,101.4,Found,1984,-76.820650,158.258080,"(-76.82065, 158.25808)"
 149962,Allan Hills 84165,767,Valid,"Iron, IIIAB",94.7,Found,1984,-76.726790,159.155970,"(-76.72679, 159.15597)"
 149963,Allan Hills 84166,768,Valid,L6,39,Found,1984,-76.704460,159.386470,"(-76.70446, 159.38647)"
+149964,Allan Hills 84167,769,Valid,H5,150.69999999999999,Found,1984,-76.690040,159.354720,"(-76.69004, 159.35472)"
