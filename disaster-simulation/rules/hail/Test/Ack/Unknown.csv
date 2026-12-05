@@ -99,3 +99,13 @@ hail,Test,Ack,Unknown,Severe,Unknown,severity_label,Severe
 hail,Test,Ack,Unknown,Severe,Unknown,certainty_label,Unknown
 hail,Test,Ack,Unknown,Severe,Unknown,reference_check,required
 hail,Test,Ack,Unknown,Severe,Unknown,display_lane,test
+hail,Test,Ack,Unknown,Moderate,Observed,delivery,offline_only
+hail,Test,Ack,Unknown,Moderate,Observed,authority_verification,unverified
+hail,Test,Ack,Unknown,Moderate,Observed,human_review,required
+hail,Test,Ack,Unknown,Moderate,Observed,status_label,Test
+hail,Test,Ack,Unknown,Moderate,Observed,message_label,Ack
+hail,Test,Ack,Unknown,Moderate,Observed,urgency_label,Unknown
+hail,Test,Ack,Unknown,Moderate,Observed,severity_label,Moderate
+hail,Test,Ack,Unknown,Moderate,Observed,certainty_label,Observed
+hail,Test,Ack,Unknown,Moderate,Observed,reference_check,required
+hail,Test,Ack,Unknown,Moderate,Observed,display_lane,test
