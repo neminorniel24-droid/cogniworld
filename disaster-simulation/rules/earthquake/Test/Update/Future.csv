@@ -169,3 +169,13 @@ earthquake,Test,Update,Future,Minor,Likely,severity_label,Minor
 earthquake,Test,Update,Future,Minor,Likely,certainty_label,Likely
 earthquake,Test,Update,Future,Minor,Likely,reference_check,required
 earthquake,Test,Update,Future,Minor,Likely,display_lane,test
+earthquake,Test,Update,Future,Minor,Possible,delivery,offline_only
+earthquake,Test,Update,Future,Minor,Possible,authority_verification,unverified
+earthquake,Test,Update,Future,Minor,Possible,human_review,required
+earthquake,Test,Update,Future,Minor,Possible,status_label,Test
+earthquake,Test,Update,Future,Minor,Possible,message_label,Update
+earthquake,Test,Update,Future,Minor,Possible,urgency_label,Future
+earthquake,Test,Update,Future,Minor,Possible,severity_label,Minor
+earthquake,Test,Update,Future,Minor,Possible,certainty_label,Possible
+earthquake,Test,Update,Future,Minor,Possible,reference_check,required
+earthquake,Test,Update,Future,Minor,Possible,display_lane,test
