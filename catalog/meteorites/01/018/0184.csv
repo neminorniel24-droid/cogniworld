@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157211,Finger Ridge 01602,10099,Valid,H5,94.84,Found,2001,,,
 157212,El Atchane 016,54595,Valid,H5,156,Found,1998,29.366670,4.750000,"(29.36667, 4.75)"
 157213,El Atchane 017,54596,Valid,H~4/5,148,Found,1997,29.533330,4.316670,"(29.53333, 4.31667)"
+157214,El Bahrain,7790,Valid,L6,"14,000",Found,1983,28.600000,26.400000,"(28.6, 26.4)"
