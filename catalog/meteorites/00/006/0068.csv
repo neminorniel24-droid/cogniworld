@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151414,Alvord,2287,Valid,"Iron, IVA","17,500",Found,1976,43.322220,-96.288890,"(43.32222, -96.28889)"
 151415,Amadror 001,2289,Valid,H4-5,239,Found,1991,24.947780,6.943060,"(24.94778, 6.94306)"
 151416,Amber,2291,Valid,L6,"4,532",Found,1934,35.166670,-97.883330,"(35.16667, -97.88333)"
+151417,Ameca-Ameca,2292,Valid,Iron,1.2,Found,1889,20.583330,-104.066670,"(20.58333, -104.06667)"
