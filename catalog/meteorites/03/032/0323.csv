@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164168,Hammadah al Hamra 191,11674,Valid,LL6,95,Found,1996,28.643500,13.406670,"(28.6435, 13.40667)"
 164169,Hammadah al Hamra 192,11675,Valid,H5-6,43,Found,1996,28.645330,13.433170,"(28.64533, 13.43317)"
 164170,Hammadah al Hamra 193,11676,Valid,Winonaite,259,Found,1996,28.654670,13.458670,"(28.65467, 13.45867)"
+164171,Hammadah al Hamra 194,11677,Valid,L4,"1,255",Found,1996,28.655170,13.470170,"(28.65517, 13.47017)"
