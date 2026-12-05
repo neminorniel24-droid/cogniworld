@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153936,Dar al Gani 162,5710,Valid,LL6,89,Found,1996,27.030830,16.521500,"(27.03083, 16.5215)"
 153937,Dar al Gani 163,5711,Valid,H6,151,Found,1996,27.026830,16.508500,"(27.02683, 16.5085)"
 153938,Dar al Gani 164,5712,Valid,Ureilite-pmict,57,Found,1996,27.050500,16.405170,"(27.0505, 16.40517)"
+153939,Dar al Gani 165,5713,Valid,Ureilite-pmict,32,Found,1996,27.051170,16.392330,"(27.05117, 16.39233)"
