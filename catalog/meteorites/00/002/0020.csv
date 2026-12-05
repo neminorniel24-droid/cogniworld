@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149015,Trysil,24057,Valid,L/LL6,640,Fell,1927,61.300000,12.300000,"(61.3, 12.3)"
 149016,Tsukuba,24059,Valid,H5-6,800,Fell,1996,36.063330,140.145000,"(36.06333, 140.145)"
 149017,Tuan Tuc,24060,Valid,L6,"13,100",Fell,1921,9.666670,105.666670,"(9.66667, 105.66667)"
+149018,Tugalin-Bulen,24062,Valid,H6,"10,000",Fell,1967,45.466670,105.383330,"(45.46667, 105.38333)"
