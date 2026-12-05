@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165389,Kress (d),12361,Valid,H5,57,Found,1994,34.383330,-101.716670,"(34.38333, -101.71667)"
 165390,Krider,12362,Valid,H6,"2,386",Found,1978,34.466670,-103.921670,"(34.46667, -103.92167)"
 165391,Krzadka,12365,Valid,Iron,"2,500",Found,1929,50.375000,21.733330,"(50.375, 21.73333)"
+165392,Ksar el Hajoui,53825,Valid,L6,"3,100",Found,2010,31.993170,-2.993470,"(31.99317, -2.99347)"
