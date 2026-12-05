@@ -19,3 +19,13 @@ lahar,Draft,Alert,Future,Extreme,Likely,severity_label,Extreme
 lahar,Draft,Alert,Future,Extreme,Likely,certainty_label,Likely
 lahar,Draft,Alert,Future,Extreme,Likely,reference_check,optional
 lahar,Draft,Alert,Future,Extreme,Likely,display_lane,draft
+lahar,Draft,Alert,Future,Extreme,Possible,delivery,offline_only
+lahar,Draft,Alert,Future,Extreme,Possible,authority_verification,unverified
+lahar,Draft,Alert,Future,Extreme,Possible,human_review,required
+lahar,Draft,Alert,Future,Extreme,Possible,status_label,Draft
+lahar,Draft,Alert,Future,Extreme,Possible,message_label,Alert
+lahar,Draft,Alert,Future,Extreme,Possible,urgency_label,Future
+lahar,Draft,Alert,Future,Extreme,Possible,severity_label,Extreme
+lahar,Draft,Alert,Future,Extreme,Possible,certainty_label,Possible
+lahar,Draft,Alert,Future,Extreme,Possible,reference_check,optional
+lahar,Draft,Alert,Future,Extreme,Possible,display_lane,draft
