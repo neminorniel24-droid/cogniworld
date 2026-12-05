@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154853,Denman 001,6651,Valid,L5,,Found,1991,-30.596940,130.086940,"(-30.59694, 130.08694)"
 154854,Denman 002,6652,Valid,CV3,30,Found,1991,-30.600000,130.066670,"(-30.6, 130.06667)"
 154855,Denman 003,6653,Valid,H5,53,Found,1991,-30.608670,130.080170,"(-30.60867, 130.08017)"
+154856,Denman 004,6654,Valid,L6,113,Found,1991,-30.602170,129.966670,"(-30.60217, 129.96667)"
