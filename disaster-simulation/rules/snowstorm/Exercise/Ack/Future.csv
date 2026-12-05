@@ -169,3 +169,13 @@ snowstorm,Exercise,Ack,Future,Minor,Likely,severity_label,Minor
 snowstorm,Exercise,Ack,Future,Minor,Likely,certainty_label,Likely
 snowstorm,Exercise,Ack,Future,Minor,Likely,reference_check,required
 snowstorm,Exercise,Ack,Future,Minor,Likely,display_lane,exercise
+snowstorm,Exercise,Ack,Future,Minor,Possible,delivery,offline_only
+snowstorm,Exercise,Ack,Future,Minor,Possible,authority_verification,unverified
+snowstorm,Exercise,Ack,Future,Minor,Possible,human_review,required
+snowstorm,Exercise,Ack,Future,Minor,Possible,status_label,Exercise
+snowstorm,Exercise,Ack,Future,Minor,Possible,message_label,Ack
+snowstorm,Exercise,Ack,Future,Minor,Possible,urgency_label,Future
+snowstorm,Exercise,Ack,Future,Minor,Possible,severity_label,Minor
+snowstorm,Exercise,Ack,Future,Minor,Possible,certainty_label,Possible
+snowstorm,Exercise,Ack,Future,Minor,Possible,reference_check,required
+snowstorm,Exercise,Ack,Future,Minor,Possible,display_lane,exercise
