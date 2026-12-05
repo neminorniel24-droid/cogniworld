@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160302,Frontier Mountain 90182,10572,Valid,H4-6,12.45,Found,1990,-72.990830,160.408330,"(-72.99083, 160.40833)"
 160303,Frontier Mountain 90183,10573,Valid,H4,5.88,Found,1990,-72.954880,160.473280,"(-72.95488, 160.47328)"
 160304,Frontier Mountain 90184,10574,Valid,H3,2.1800000000000002,Found,1990,-72.954880,160.473280,"(-72.95488, 160.47328)"
+160305,Frontier Mountain 90185,10575,Valid,H5,4.05,Found,1990,-72.954310,160.501260,"(-72.95431, 160.50126)"
