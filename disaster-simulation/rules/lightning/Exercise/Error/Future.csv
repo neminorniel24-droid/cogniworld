@@ -19,3 +19,13 @@ lightning,Exercise,Error,Future,Extreme,Likely,severity_label,Extreme
 lightning,Exercise,Error,Future,Extreme,Likely,certainty_label,Likely
 lightning,Exercise,Error,Future,Extreme,Likely,reference_check,required
 lightning,Exercise,Error,Future,Extreme,Likely,display_lane,exercise
+lightning,Exercise,Error,Future,Extreme,Possible,delivery,offline_only
+lightning,Exercise,Error,Future,Extreme,Possible,authority_verification,unverified
+lightning,Exercise,Error,Future,Extreme,Possible,human_review,required
+lightning,Exercise,Error,Future,Extreme,Possible,status_label,Exercise
+lightning,Exercise,Error,Future,Extreme,Possible,message_label,Error
+lightning,Exercise,Error,Future,Extreme,Possible,urgency_label,Future
+lightning,Exercise,Error,Future,Extreme,Possible,severity_label,Extreme
+lightning,Exercise,Error,Future,Extreme,Possible,certainty_label,Possible
+lightning,Exercise,Error,Future,Extreme,Possible,reference_check,required
+lightning,Exercise,Error,Future,Extreme,Possible,display_lane,exercise
