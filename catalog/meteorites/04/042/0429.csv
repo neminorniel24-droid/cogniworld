@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169489,Lewis Cliff 88766,14503,Valid,L6,8.4,Found,1988,-84.234030,161.475910,"(-84.23403, 161.47591)"
 169490,Lewis Cliff 88767,14504,Valid,H5,16.3,Found,1988,-84.232360,161.522920,"(-84.23236, 161.52292)"
 169491,Lewis Cliff 88768,14505,Valid,H6,11.6,Found,1988,-84.231740,161.547520,"(-84.23174, 161.54752)"
+169492,Lewis Cliff 88769,14506,Valid,L6,4.8,Found,1988,-84.280110,161.363360,"(-84.28011, 161.36336)"
