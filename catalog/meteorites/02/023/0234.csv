@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159706,Fluvanna (b),10117,Valid,H6,"4,110",Found,1976,32.903330,-101.162780,"(32.90333, -101.16278)"
 159707,Föllinge,10118,Valid,"Iron, IAB-sLH",400,Found,1932,63.733330,14.850000,"(63.73333, 14.85)"
 159708,Forestburg (a),10121,Valid,L4,"26,100",Found,1957,33.506670,-97.651390,"(33.50667, -97.65139)"
+159709,Forestburg (b),10122,Valid,L5,"26,600",Found,1957,33.495560,-97.588610,"(33.49556, -97.58861)"
