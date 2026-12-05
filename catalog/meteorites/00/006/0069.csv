@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 151451,Arispe,2332,Valid,"Iron, IC","683,000",Found,1896,30.333330,-109.983330,"(30.33333, -109.98333)"
 151452,Arivaca,47346,Valid,Eucrite-mmict,30.1,Found,1999,31.593910,-111.370230,"(31.59391, -111.37023)"
+151453,Arlington,2333,Valid,"Iron, IIE-an","8,940",Found,1894,44.600000,-94.100000,"(44.6, -94.1)"
