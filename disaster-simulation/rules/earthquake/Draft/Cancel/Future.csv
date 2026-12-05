@@ -69,3 +69,13 @@ earthquake,Draft,Cancel,Future,Severe,Likely,severity_label,Severe
 earthquake,Draft,Cancel,Future,Severe,Likely,certainty_label,Likely
 earthquake,Draft,Cancel,Future,Severe,Likely,reference_check,required
 earthquake,Draft,Cancel,Future,Severe,Likely,display_lane,draft
+earthquake,Draft,Cancel,Future,Severe,Possible,delivery,offline_only
+earthquake,Draft,Cancel,Future,Severe,Possible,authority_verification,unverified
+earthquake,Draft,Cancel,Future,Severe,Possible,human_review,required
+earthquake,Draft,Cancel,Future,Severe,Possible,status_label,Draft
+earthquake,Draft,Cancel,Future,Severe,Possible,message_label,Cancel
+earthquake,Draft,Cancel,Future,Severe,Possible,urgency_label,Future
+earthquake,Draft,Cancel,Future,Severe,Possible,severity_label,Severe
+earthquake,Draft,Cancel,Future,Severe,Possible,certainty_label,Possible
+earthquake,Draft,Cancel,Future,Severe,Possible,reference_check,required
+earthquake,Draft,Cancel,Future,Severe,Possible,display_lane,draft
