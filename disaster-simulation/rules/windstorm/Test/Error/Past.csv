@@ -109,3 +109,13 @@ windstorm,Test,Error,Past,Moderate,Observed,severity_label,Moderate
 windstorm,Test,Error,Past,Moderate,Observed,certainty_label,Observed
 windstorm,Test,Error,Past,Moderate,Observed,reference_check,required
 windstorm,Test,Error,Past,Moderate,Observed,display_lane,test
+windstorm,Test,Error,Past,Moderate,Likely,delivery,offline_only
+windstorm,Test,Error,Past,Moderate,Likely,authority_verification,unverified
+windstorm,Test,Error,Past,Moderate,Likely,human_review,required
+windstorm,Test,Error,Past,Moderate,Likely,status_label,Test
+windstorm,Test,Error,Past,Moderate,Likely,message_label,Error
+windstorm,Test,Error,Past,Moderate,Likely,urgency_label,Past
+windstorm,Test,Error,Past,Moderate,Likely,severity_label,Moderate
+windstorm,Test,Error,Past,Moderate,Likely,certainty_label,Likely
+windstorm,Test,Error,Past,Moderate,Likely,reference_check,required
+windstorm,Test,Error,Past,Moderate,Likely,display_lane,test
