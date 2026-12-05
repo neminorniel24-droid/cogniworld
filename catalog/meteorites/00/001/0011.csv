@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148577,Malakal,15394,Valid,L5,"2,000",Fell,1970,9.500000,31.750000,"(9.5, 31.75)"
 148578,Malampaka,15395,Valid,H,470,Fell,1930,-3.133330,33.516670,"(-3.13333, 33.51667)"
 148579,Malotas,15397,Valid,H5,,Fell,1931,-28.933330,-63.233330,"(-28.93333, -63.23333)"
+148580,Malvern,15400,Valid,Eucrite-pmict,807,Fell,1933,-29.450000,26.766670,"(-29.45, 26.76667)"
