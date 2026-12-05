@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149090,Yorktown (New York),30370,Valid,L5,250,Fell,1869,41.283330,-73.816670,"(41.28333, -73.81667)"
 149091,Yoshiki,30372,Valid,Stone-uncl,0.1,Fell,1928,34.166670,131.450000,"(34.16667, 131.45)"
 149092,Yukan,30377,Valid,LL6,"4,800",Fell,1931,28.716670,116.616670,"(28.71667, 116.61667)"
+149093,Yurtuk,30378,Valid,Howardite,"1,472",Fell,1936,47.316670,35.366670,"(47.31667, 35.36667)"
