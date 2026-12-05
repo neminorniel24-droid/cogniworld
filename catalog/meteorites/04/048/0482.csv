@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172135,Miller Range 03368,16653,Valid,Diogenite,80.930000000000007,Found,2003,,,
 172136,Miller Range 03369,16654,Valid,"Iron, IAB complex",119.96,Found,2003,-83.250000,157.000000,"(-83.25, 157.0)"
 172137,Miller Range 03370,36426,Valid,H5,169.8,Found,2003,,,
+172138,Miller Range 03371,36427,Valid,L4,82.7,Found,2003,,,
