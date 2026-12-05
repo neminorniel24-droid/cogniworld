@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148658,Mount Vaisi,16805,Valid,Stone-uncl,"17,000",Fell,1637,44.083330,6.866670,"(44.08333, 6.86667)"
 148659,Mtola,16820,Valid,Stone-uncl,"1,100",Fell,1944,-11.500000,33.500000,"(-11.5, 33.5)"
 148660,Muddoor,16841,Valid,L5,"4,400",Fell,1865,12.633330,77.016670,"(12.63333, 77.01667)"
+148661,Mulletiwu,16851,Valid,L,25.5,Fell,1795,9.333330,80.833330,"(9.33333, 80.83333)"
