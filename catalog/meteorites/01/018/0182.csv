@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157116,Dominion Range 10607,56937,Valid,LL5,27.1,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 157117,Dominion Range 10608,56938,Valid,LL6,31.4,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 157118,Dominion Range 10609,56939,Valid,H5,31.8,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+157119,Dominion Range 10630,56940,Valid,LL6,17.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
