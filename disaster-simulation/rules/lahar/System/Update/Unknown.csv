@@ -69,3 +69,13 @@ lahar,System,Update,Unknown,Severe,Likely,severity_label,Severe
 lahar,System,Update,Unknown,Severe,Likely,certainty_label,Likely
 lahar,System,Update,Unknown,Severe,Likely,reference_check,required
 lahar,System,Update,Unknown,Severe,Likely,display_lane,system
+lahar,System,Update,Unknown,Severe,Possible,delivery,offline_only
+lahar,System,Update,Unknown,Severe,Possible,authority_verification,unverified
+lahar,System,Update,Unknown,Severe,Possible,human_review,required
+lahar,System,Update,Unknown,Severe,Possible,status_label,System
+lahar,System,Update,Unknown,Severe,Possible,message_label,Update
+lahar,System,Update,Unknown,Severe,Possible,urgency_label,Unknown
+lahar,System,Update,Unknown,Severe,Possible,severity_label,Severe
+lahar,System,Update,Unknown,Severe,Possible,certainty_label,Possible
+lahar,System,Update,Unknown,Severe,Possible,reference_check,required
+lahar,System,Update,Unknown,Severe,Possible,display_lane,system
