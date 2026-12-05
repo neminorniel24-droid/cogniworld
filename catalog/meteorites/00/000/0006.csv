@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148313,Fünen,10838,Valid,Stone-uncl,,Fell,1654,55.333330,10.333330,"(55.33333, 10.33333)"
 148314,Futtehpur,10839,Valid,L6,"4,000",Fell,1822,25.950000,80.816670,"(25.95, 80.81667)"
 148315,Fuyang,10840,Valid,Stone-uncl,"2,500",Fell,1977,32.900000,115.900000,"(32.9, 115.9)"
+148316,Galapian,10846,Valid,H6,132.69999999999999,Fell,1826,44.300000,0.400000,"(44.3, 0.4)"
