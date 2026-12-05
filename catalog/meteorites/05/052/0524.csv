@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174213,Mount Margaret,16781,Valid,L5,850,Found,1972,-28.833330,122.183330,"(-28.83333, 122.18333)"
 174214,Mount Moroto,52858,Valid,L6,752,Found,1995,2.500000,34.750000,"(2.5, 34.75)"
 174215,Mount Morris (New York),16782,Valid,H,12.5,Found,1897,42.700000,-77.883330,"(42.7, -77.88333)"
+174216,Mount Morris (Wisconsin),16783,Valid,"Iron, IAB-an",676,Found,1937,44.000000,-89.250000,"(44.0, -89.25)"
