@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155860,Dhofar 484,7245,Valid,H3/4,383,Found,2001,19.110450,54.873890,"(19.11045, 54.87389)"
 155861,Dhofar 485,7246,Valid,Howardite,"1,558",Found,2001,19.100830,54.783610,"(19.10083, 54.78361)"
 155862,Dhofar 486,7247,Valid,H5,855,Found,2001,19.111020,54.921110,"(19.11102, 54.92111)"
+155863,Dhofar 487,7248,Valid,H4,"3,549",Found,2001,19.151940,54.766670,"(19.15194, 54.76667)"
