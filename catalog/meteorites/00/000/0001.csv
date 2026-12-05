@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148078,Barea,4946,Valid,Mesosiderite-A1,"3,200",Fell,1842,42.383330,-2.500000,"(42.38333, -2.5)"
 148079,Barnaul,4947,Valid,H5,23.2,Fell,1904,52.733330,84.083330,"(52.73333, 84.08333)"
 148080,Barntrup,4948,Valid,LL4,17,Fell,1886,52.000000,9.100000,"(52.0, 9.1)"
+148081,Baroti,4949,Valid,L6,"4,500",Fell,1910,31.616670,76.800000,"(31.61667, 76.8)"
