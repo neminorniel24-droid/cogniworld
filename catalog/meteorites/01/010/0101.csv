@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153056,Bayard,4978,Valid,L5,"75,000",Found,1982,41.816670,-103.366670,"(41.81667, -103.36667)"
 153057,Baygorria,4980,Valid,"Iron, IAB complex","80,000",Found,1994,-33.000000,-56.000000,"(-33.0, -56.0)"
 153058,Bealiba,4981,Valid,L6,652,Found,1950,-36.800000,143.550000,"(-36.8, 143.55)"
+153059,Bear Creek,4982,Valid,"Iron, IIIAB","227,000",Found,1866,39.600000,-105.300000,"(39.6, -105.3)"
