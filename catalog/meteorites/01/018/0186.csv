@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 157301,El Médano 071,56372,Valid,H5,163,Found,2011,-24.850000,-70.533330,"(-24.85, -70.53333)"
+157302,El Médano 072,56373,Valid,H4,19.899999999999999,Found,2011,-24.850000,-70.533330,"(-24.85, -70.53333)"
