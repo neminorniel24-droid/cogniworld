@@ -159,3 +159,13 @@ sandstorm,System,Cancel,Immediate,Minor,Observed,severity_label,Minor
 sandstorm,System,Cancel,Immediate,Minor,Observed,certainty_label,Observed
 sandstorm,System,Cancel,Immediate,Minor,Observed,reference_check,required
 sandstorm,System,Cancel,Immediate,Minor,Observed,display_lane,system
+sandstorm,System,Cancel,Immediate,Minor,Likely,delivery,offline_only
+sandstorm,System,Cancel,Immediate,Minor,Likely,authority_verification,unverified
+sandstorm,System,Cancel,Immediate,Minor,Likely,human_review,required
+sandstorm,System,Cancel,Immediate,Minor,Likely,status_label,System
+sandstorm,System,Cancel,Immediate,Minor,Likely,message_label,Cancel
+sandstorm,System,Cancel,Immediate,Minor,Likely,urgency_label,Immediate
+sandstorm,System,Cancel,Immediate,Minor,Likely,severity_label,Minor
+sandstorm,System,Cancel,Immediate,Minor,Likely,certainty_label,Likely
+sandstorm,System,Cancel,Immediate,Minor,Likely,reference_check,required
+sandstorm,System,Cancel,Immediate,Minor,Likely,display_lane,system
