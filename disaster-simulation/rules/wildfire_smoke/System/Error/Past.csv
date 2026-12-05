@@ -139,3 +139,13 @@ wildfire_smoke,System,Error,Past,Moderate,Unlikely,severity_label,Moderate
 wildfire_smoke,System,Error,Past,Moderate,Unlikely,certainty_label,Unlikely
 wildfire_smoke,System,Error,Past,Moderate,Unlikely,reference_check,required
 wildfire_smoke,System,Error,Past,Moderate,Unlikely,display_lane,system
+wildfire_smoke,System,Error,Past,Moderate,Unknown,delivery,offline_only
+wildfire_smoke,System,Error,Past,Moderate,Unknown,authority_verification,unverified
+wildfire_smoke,System,Error,Past,Moderate,Unknown,human_review,required
+wildfire_smoke,System,Error,Past,Moderate,Unknown,status_label,System
+wildfire_smoke,System,Error,Past,Moderate,Unknown,message_label,Error
+wildfire_smoke,System,Error,Past,Moderate,Unknown,urgency_label,Past
+wildfire_smoke,System,Error,Past,Moderate,Unknown,severity_label,Moderate
+wildfire_smoke,System,Error,Past,Moderate,Unknown,certainty_label,Unknown
+wildfire_smoke,System,Error,Past,Moderate,Unknown,reference_check,required
+wildfire_smoke,System,Error,Past,Moderate,Unknown,display_lane,system
