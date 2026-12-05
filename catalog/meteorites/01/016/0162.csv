@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156103,Dhofar 733,7487,Valid,Lunar (anorth),98,Found,2002,18.588330,54.230000,"(18.58833, 54.23)"
 156104,Dhofar 735,7488,Valid,CM2,381,Found,2002,19.068330,54.780000,"(19.06833, 54.78)"
 156105,Dhofar 743,7489,Valid,L6,141,Found,2002,19.193330,54.701670,"(19.19333, 54.70167)"
+156106,Dhofar 744,7490,Valid,H6,132,Found,2002,19.260000,54.805000,"(19.26, 54.805)"
