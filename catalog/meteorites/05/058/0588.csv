@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177445,Northwest Africa 5600,48944,Valid,Diogenite,115,Found,2003,,,
 177446,Northwest Africa 5601,48919,Valid,Eucrite-pmict,"6,500",Found,2005,,,
 177447,Northwest Africa 5602,49298,Valid,Ureilite,49,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+177448,Northwest Africa 5603,48945,Valid,Diogenite-olivine,459,Found,2004,,,
