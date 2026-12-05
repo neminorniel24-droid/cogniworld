@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149822,Allan Hills 84025,628,Valid,Brachinite,4.5999999999999996,Found,1984,-77.022670,157.026950,"(-77.02267, 157.02695)"
 149823,Allan Hills 84027,629,Valid,LL7(?),8,Found,1984,-76.901110,156.784360,"(-76.90111, 156.78436)"
 149824,Allan Hills 84028,630,Valid,CV3,735.9,Found,1984,-76.770660,158.892100,"(-76.77066, 158.8921)"
+149825,Allan Hills 84029,631,Valid,CM2,119.8,Found,1984,-77.042390,157.073310,"(-77.04239, 157.07331)"
