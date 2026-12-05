@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170929,McLean,15464,Valid,H6,"4,300",Found,1939,35.233330,-100.600000,"(35.23333, -100.6)"
 170930,Meadow (a),15465,Valid,H5,"1,495",Found,1975,33.331390,-102.268890,"(33.33139, -102.26889)"
 170931,Meadow (b),15466,Valid,L6,691,Found,1981,33.331390,-102.268890,"(33.33139, -102.26889)"
+170932,Mejillones,15472,Valid,"Iron, IIAB","14,830",Found,1875,-23.100000,-70.500000,"(-23.1, -70.5)"
