@@ -49,3 +49,13 @@ hail,System,Cancel,Future,Extreme,Unknown,severity_label,Extreme
 hail,System,Cancel,Future,Extreme,Unknown,certainty_label,Unknown
 hail,System,Cancel,Future,Extreme,Unknown,reference_check,required
 hail,System,Cancel,Future,Extreme,Unknown,display_lane,system
+hail,System,Cancel,Future,Severe,Observed,delivery,offline_only
+hail,System,Cancel,Future,Severe,Observed,authority_verification,unverified
+hail,System,Cancel,Future,Severe,Observed,human_review,required
+hail,System,Cancel,Future,Severe,Observed,status_label,System
+hail,System,Cancel,Future,Severe,Observed,message_label,Cancel
+hail,System,Cancel,Future,Severe,Observed,urgency_label,Future
+hail,System,Cancel,Future,Severe,Observed,severity_label,Severe
+hail,System,Cancel,Future,Severe,Observed,certainty_label,Observed
+hail,System,Cancel,Future,Severe,Observed,reference_check,required
+hail,System,Cancel,Future,Severe,Observed,display_lane,system
