@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148561,Luotolax,14756,Valid,Howardite,885,Fell,1813,61.200000,27.700000,"(61.2, 27.7)"
 148562,Luponnas,14757,Valid,H3-5,"14,000",Fell,1753,46.216670,5.000000,"(46.21667, 5.0)"
 148563,Lusaka,14759,Valid,Unknown,,Fell,1951,-7.216670,29.433330,"(-7.21667, 29.43333)"
+148564,Mabwe-Khoywa,14764,Valid,L5,540,Fell,1937,19.000000,97.000000,"(19.0, 97.0)"
