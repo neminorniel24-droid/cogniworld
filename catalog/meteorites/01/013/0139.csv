@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 154951,Dhofar 055,6754,Valid,Eucrite,235,Found,1999,19.147670,54.776330,"(19.14767, 54.77633)"
 154952,Dhofar 056,6755,Valid,H6,37,Found,1999,19.147830,54.775170,"(19.14783, 54.77517)"
+154953,Dhofar 057,6756,Valid,L6,"4,588",Found,1999,19.162170,54.766500,"(19.16217, 54.7665)"
