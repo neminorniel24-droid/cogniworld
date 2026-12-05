@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153404,Catalina 004,56279,Valid,Mesosiderite,37.5,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
 153405,Catalina 005,56671,Valid,H4,228,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
 153406,Catalina 006,56672,Valid,H5/6,19.5,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
+153407,Catalina 007,56673,Valid,H4,11.9,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
