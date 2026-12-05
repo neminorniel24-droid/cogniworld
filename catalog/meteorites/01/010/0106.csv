@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153308,Camel Donga,5204,Valid,Eucrite-mmict,"25,000",Found,1984,-30.316670,126.616670,"(-30.31667, 126.61667)"
 153309,Camel Donga 002,5205,Valid,L6,280,Found,1989,-30.083330,126.616670,"(-30.08333, 126.61667)"
 153310,Camel Donga 003,5206,Valid,CK3,36.6,Found,1990,-30.116670,126.916670,"(-30.11667, 126.91667)"
+153311,Camel Donga 004,5207,Valid,Howardite,32.799999999999997,Found,1990,-30.316670,126.566670,"(-30.31667, 126.56667)"
