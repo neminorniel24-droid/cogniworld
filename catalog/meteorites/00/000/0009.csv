@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148463,Kediri,12270,Valid,L4,"3,300",Fell,1940,-7.750000,112.016670,"(-7.75, 112.01667)"
 148464,Kemer,53654,Valid,L4,"5,760",Fell,2008,36.541940,29.418220,"(36.54194, 29.41822)"
 148465,Kendleton,12275,Valid,L4,"6,937",Fell,1939,29.450000,-96.000000,"(29.45, -96.0)"
+148466,Kendrapara,12276,Valid,H4-5,"6,669.2",Fell,2003,20.462500,86.702780,"(20.4625, 86.70278)"
