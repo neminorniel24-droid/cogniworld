@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173110,Miller Range 090031,55815,Valid,Ureilite,500.1,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173111,Miller Range 090032,52357,Valid,Martian (nakhlite),532.20000000000005,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173112,Miller Range 090033,55816,Valid,LL5,807.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173113,Miller Range 090034,52358,Valid,Lunar (anorth),195.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
