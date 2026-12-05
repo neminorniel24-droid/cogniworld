@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149013,Tromøy,24053,Valid,H,357.4,Fell,1950,58.473330,8.866670,"(58.47333, 8.86667)"
 149014,Troup,24054,Valid,L6,"1,020",Fell,1917,32.166670,-95.100000,"(32.16667, -95.1)"
 149015,Trysil,24057,Valid,L/LL6,640,Fell,1927,61.300000,12.300000,"(61.3, 12.3)"
+149016,Tsukuba,24059,Valid,H5-6,800,Fell,1996,36.063330,140.145000,"(36.06333, 140.145)"
