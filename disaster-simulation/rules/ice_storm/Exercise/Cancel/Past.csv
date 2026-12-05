@@ -29,3 +29,13 @@ ice_storm,Exercise,Cancel,Past,Extreme,Possible,severity_label,Extreme
 ice_storm,Exercise,Cancel,Past,Extreme,Possible,certainty_label,Possible
 ice_storm,Exercise,Cancel,Past,Extreme,Possible,reference_check,required
 ice_storm,Exercise,Cancel,Past,Extreme,Possible,display_lane,exercise
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,delivery,offline_only
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,authority_verification,unverified
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,human_review,required
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,status_label,Exercise
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,message_label,Cancel
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,urgency_label,Past
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,severity_label,Extreme
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,certainty_label,Unlikely
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,reference_check,required
+ice_storm,Exercise,Cancel,Past,Extreme,Unlikely,display_lane,exercise
