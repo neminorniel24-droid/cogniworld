@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169775,Lucerne Valley 089,52460,Valid,L5,2.6,Found,2007,34.489720,-116.981280,"(34.48972, -116.98128)"
 169776,Lucerne Valley 090,52461,Valid,L5,30.7,Found,2007,34.488230,-116.977970,"(34.48823, -116.97797)"
 169777,Lucerne Valley 091,52462,Valid,H4,12.7,Found,2007,34.480750,-116.978800,"(34.48075, -116.9788)"
+169778,Lucerne Valley 092,52463,Valid,H5,0.6,Found,2007,34.481480,-116.953250,"(34.48148, -116.95325)"
