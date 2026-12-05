@@ -39,3 +39,13 @@ rockfall,Exercise,Update,Immediate,Extreme,Unlikely,severity_label,Extreme
 rockfall,Exercise,Update,Immediate,Extreme,Unlikely,certainty_label,Unlikely
 rockfall,Exercise,Update,Immediate,Extreme,Unlikely,reference_check,required
 rockfall,Exercise,Update,Immediate,Extreme,Unlikely,display_lane,exercise
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,delivery,offline_only
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,authority_verification,unverified
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,human_review,required
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,status_label,Exercise
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,message_label,Update
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,urgency_label,Immediate
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,severity_label,Extreme
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,certainty_label,Unknown
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,reference_check,required
+rockfall,Exercise,Update,Immediate,Extreme,Unknown,display_lane,exercise
