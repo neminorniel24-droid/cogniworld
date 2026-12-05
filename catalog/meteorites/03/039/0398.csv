@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167943,MacAlpine Hills 02546,14852,Valid,LL5,178.13,Found,2002,,,
 167944,Lewis Cliff 86029,12968,Valid,H5,16.5,Found,1986,-84.273740,161.692570,"(-84.27374, 161.69257)"
 167945,Lewis Cliff 86030,12969,Valid,H6,13.4,Found,1986,-84.273740,161.692220,"(-84.27374, 161.69222)"
+167946,Lewis Cliff 86031,12970,Valid,H5,74.5,Found,1986,-84.273730,161.691920,"(-84.27373, 161.69192)"
