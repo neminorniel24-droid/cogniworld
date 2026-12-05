@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148151,Bur-Gheluai,5169,Valid,H5,"120,000",Fell,1919,5.000000,48.000000,"(5.0, 48.0)"
+148152,Burnwell,5175,Valid,H4-an,"1,504",Fell,1990,37.621940,-82.237220,"(37.62194, -82.23722)"
