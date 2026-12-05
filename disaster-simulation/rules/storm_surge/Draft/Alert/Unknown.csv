@@ -139,3 +139,13 @@ storm_surge,Draft,Alert,Unknown,Moderate,Unlikely,severity_label,Moderate
 storm_surge,Draft,Alert,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 storm_surge,Draft,Alert,Unknown,Moderate,Unlikely,reference_check,optional
 storm_surge,Draft,Alert,Unknown,Moderate,Unlikely,display_lane,draft
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,delivery,offline_only
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,authority_verification,unverified
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,human_review,required
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,status_label,Draft
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,message_label,Alert
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,urgency_label,Unknown
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,severity_label,Moderate
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,certainty_label,Unknown
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,reference_check,optional
+storm_surge,Draft,Alert,Unknown,Moderate,Unknown,display_lane,draft
