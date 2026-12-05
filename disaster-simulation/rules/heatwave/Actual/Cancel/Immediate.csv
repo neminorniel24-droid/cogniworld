@@ -179,3 +179,13 @@ heatwave,Actual,Cancel,Immediate,Minor,Possible,severity_label,Minor
 heatwave,Actual,Cancel,Immediate,Minor,Possible,certainty_label,Possible
 heatwave,Actual,Cancel,Immediate,Minor,Possible,reference_check,required
 heatwave,Actual,Cancel,Immediate,Minor,Possible,display_lane,simulation_inbox
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,delivery,offline_only
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,authority_verification,unverified
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,human_review,required
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,status_label,Actual
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,message_label,Cancel
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,urgency_label,Immediate
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,severity_label,Minor
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,certainty_label,Unlikely
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,reference_check,required
+heatwave,Actual,Cancel,Immediate,Minor,Unlikely,display_lane,simulation_inbox
