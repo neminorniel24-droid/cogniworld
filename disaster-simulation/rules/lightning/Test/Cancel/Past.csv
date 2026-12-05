@@ -129,3 +129,13 @@ lightning,Test,Cancel,Past,Moderate,Possible,severity_label,Moderate
 lightning,Test,Cancel,Past,Moderate,Possible,certainty_label,Possible
 lightning,Test,Cancel,Past,Moderate,Possible,reference_check,required
 lightning,Test,Cancel,Past,Moderate,Possible,display_lane,test
+lightning,Test,Cancel,Past,Moderate,Unlikely,delivery,offline_only
+lightning,Test,Cancel,Past,Moderate,Unlikely,authority_verification,unverified
+lightning,Test,Cancel,Past,Moderate,Unlikely,human_review,required
+lightning,Test,Cancel,Past,Moderate,Unlikely,status_label,Test
+lightning,Test,Cancel,Past,Moderate,Unlikely,message_label,Cancel
+lightning,Test,Cancel,Past,Moderate,Unlikely,urgency_label,Past
+lightning,Test,Cancel,Past,Moderate,Unlikely,severity_label,Moderate
+lightning,Test,Cancel,Past,Moderate,Unlikely,certainty_label,Unlikely
+lightning,Test,Cancel,Past,Moderate,Unlikely,reference_check,required
+lightning,Test,Cancel,Past,Moderate,Unlikely,display_lane,test
