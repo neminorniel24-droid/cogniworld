@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153258,Budulan,5161,Valid,Mesosiderite-B4,"100,000",Found,1962,50.566670,114.900000,"(50.56667, 114.9)"
 153259,Buenaventura,5162,Valid,"Iron, IIIAB","113,600",Found,1969,29.800000,-107.550000,"(29.8, -107.55)"
 153260,Buffalo Gap,51831,Valid,"Iron, IAB-ung","9,300",Found,2003,32.246110,-99.993060,"(32.24611, -99.99306)"
+153261,Bunjil,5164,Valid,L6,"38,750",Found,1971,-29.629170,116.482220,"(-29.62917, 116.48222)"
