@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 174151,Minnesota (iron),16698,Valid,Iron,6.1,Found,1950,,,
+174152,Minnesota (stone),16699,Valid,L,1.8,Found,1950,,,
