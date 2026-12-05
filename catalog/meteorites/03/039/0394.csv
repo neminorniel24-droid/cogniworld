@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167719,Las Cruces,55759,Valid,"Iron, IIIAB",528,Found,2001,-23.383160,-70.586050,"(-23.38316, -70.58605)"
 167720,Las Salinas,12734,Valid,"Iron, IIIAB","3,515",Found,1905,-23.000000,-69.500000,"(-23.0, -69.5)"
 167721,Lasher Creek,12735,Valid,Iron,639.5,Found,1948,42.833330,-74.500000,"(42.83333, -74.5)"
+167722,Latham,12736,Valid,L6,,Found,1977,-29.750000,116.433330,"(-29.75, 116.43333)"
