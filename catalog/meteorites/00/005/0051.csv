@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 150551,Allan Hills A77113,1425,Valid,H5,2,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150552,Allan Hills A77114,1426,Valid,H5,44.5,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
