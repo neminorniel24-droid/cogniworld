@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148529,Laochenzhen,12466,Valid,H5,"14,250",Fell,1987,33.133330,115.166670,"(33.13333, 115.16667)"
 148530,Launton,12740,Valid,L6,"1,060",Fell,1830,51.900000,-1.116670,"(51.9, -1.11667)"
 148531,Lavrentievka,12743,Valid,L6,800,Fell,1938,52.450000,51.566670,"(52.45, 51.56667)"
+148532,Le Pressoir,12748,Valid,H5,"3,000",Fell,1845,47.166670,0.433330,"(47.16667, 0.43333)"
