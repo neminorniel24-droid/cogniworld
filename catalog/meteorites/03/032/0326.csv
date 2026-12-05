@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164330,Happy Canyon,11821,Valid,EL6/7,"16,300",Found,1971,34.801670,-101.566670,"(34.80167, -101.56667)"
 164331,Happy Draw (a),11822,Valid,L4,224.2,Found,1981,,,
 164332,Happy Draw (b),11823,Valid,H4/5,120,Found,1981,,,
+164333,Hardesty,11825,Valid,"Iron, IIIAB","8,580",Found,1986,36.570000,-101.190000,"(36.57, -101.19)"
