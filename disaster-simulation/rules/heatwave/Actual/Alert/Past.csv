@@ -29,3 +29,13 @@ heatwave,Actual,Alert,Past,Extreme,Possible,severity_label,Extreme
 heatwave,Actual,Alert,Past,Extreme,Possible,certainty_label,Possible
 heatwave,Actual,Alert,Past,Extreme,Possible,reference_check,optional
 heatwave,Actual,Alert,Past,Extreme,Possible,display_lane,simulation_inbox
+heatwave,Actual,Alert,Past,Extreme,Unlikely,delivery,offline_only
+heatwave,Actual,Alert,Past,Extreme,Unlikely,authority_verification,unverified
+heatwave,Actual,Alert,Past,Extreme,Unlikely,human_review,required
+heatwave,Actual,Alert,Past,Extreme,Unlikely,status_label,Actual
+heatwave,Actual,Alert,Past,Extreme,Unlikely,message_label,Alert
+heatwave,Actual,Alert,Past,Extreme,Unlikely,urgency_label,Past
+heatwave,Actual,Alert,Past,Extreme,Unlikely,severity_label,Extreme
+heatwave,Actual,Alert,Past,Extreme,Unlikely,certainty_label,Unlikely
+heatwave,Actual,Alert,Past,Extreme,Unlikely,reference_check,optional
+heatwave,Actual,Alert,Past,Extreme,Unlikely,display_lane,simulation_inbox
