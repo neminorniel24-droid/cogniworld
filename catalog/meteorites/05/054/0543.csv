@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 175151,Northwest Africa 2048,32850,Valid,Diogenite,44.5,Found,2003,,,
 175152,Northwest Africa 2055,30844,Valid,H4,148,Found,,,,
+175153,Northwest Africa 2056,30845,Valid,L4,"1,447",Found,,,,
