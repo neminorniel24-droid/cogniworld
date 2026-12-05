@@ -199,3 +199,13 @@ landslide,Test,Error,Unknown,Minor,Unknown,severity_label,Minor
 landslide,Test,Error,Unknown,Minor,Unknown,certainty_label,Unknown
 landslide,Test,Error,Unknown,Minor,Unknown,reference_check,required
 landslide,Test,Error,Unknown,Minor,Unknown,display_lane,test
+landslide,Test,Error,Unknown,Unknown,Observed,delivery,offline_only
+landslide,Test,Error,Unknown,Unknown,Observed,authority_verification,unverified
+landslide,Test,Error,Unknown,Unknown,Observed,human_review,required
+landslide,Test,Error,Unknown,Unknown,Observed,status_label,Test
+landslide,Test,Error,Unknown,Unknown,Observed,message_label,Error
+landslide,Test,Error,Unknown,Unknown,Observed,urgency_label,Unknown
+landslide,Test,Error,Unknown,Unknown,Observed,severity_label,Unknown
+landslide,Test,Error,Unknown,Unknown,Observed,certainty_label,Observed
+landslide,Test,Error,Unknown,Unknown,Observed,reference_check,required
+landslide,Test,Error,Unknown,Unknown,Observed,display_lane,test
