@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148030,Allende,2278,Valid,CV3,"2,000,000",Fell,1969,26.966670,-105.316670,"(26.96667, -105.31667)"
 148031,Almahata Sitta,48915,Valid,Ureilite-an,"3,950",Fell,2008,20.745750,32.412750,"(20.74575, 32.41275)"
 148032,Alta'ameem,2284,Valid,LL5,"6,000",Fell,1977,35.273330,44.215560,"(35.27333, 44.21556)"
+148033,Ambapur Nagla,2290,Valid,H5,"6,400",Fell,1895,27.666670,78.250000,"(27.66667, 78.25)"
