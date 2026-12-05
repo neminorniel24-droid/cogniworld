@@ -39,3 +39,13 @@ lightning,Actual,Cancel,Immediate,Extreme,Unlikely,severity_label,Extreme
 lightning,Actual,Cancel,Immediate,Extreme,Unlikely,certainty_label,Unlikely
 lightning,Actual,Cancel,Immediate,Extreme,Unlikely,reference_check,required
 lightning,Actual,Cancel,Immediate,Extreme,Unlikely,display_lane,simulation_inbox
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,delivery,offline_only
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,authority_verification,unverified
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,human_review,required
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,status_label,Actual
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,message_label,Cancel
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,urgency_label,Immediate
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,severity_label,Extreme
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,certainty_label,Unknown
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,reference_check,required
+lightning,Actual,Cancel,Immediate,Extreme,Unknown,display_lane,simulation_inbox
