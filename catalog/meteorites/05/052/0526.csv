@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 174301,Mundrabilla 004,16855,Valid,H5,9.1999999999999993,Found,1975,-30.758330,127.525000,"(-30.75833, 127.525)"
+174302,Mundrabilla 005,16856,Valid,H5,171,Found,1977,-30.475000,127.516670,"(-30.475, 127.51667)"
