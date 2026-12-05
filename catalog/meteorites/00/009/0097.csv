@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152895,Asuka 882021,4730,Valid,L6,"3,547",Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152896,Asuka 882022,4731,Valid,L6,256.61,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152897,Asuka 882023,4732,Valid,Mesosiderite,"1,115.45",Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152898,Asuka 882024,4733,Valid,H5,107.44,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
