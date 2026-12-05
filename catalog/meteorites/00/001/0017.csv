@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148882,Santa Barbara,23161,Valid,L4,400,Fell,1873,-29.200000,-51.866670,"(-29.2, -51.86667)"
 148883,Santa Cruz,23164,Valid,CM2,60,Fell,1939,24.166670,-99.333330,"(24.16667, -99.33333)"
 148884,Santa Isabel,23165,Valid,L6,"5,500",Fell,1924,-33.900000,-61.700000,"(-33.9, -61.7)"
+148885,Santa Lucia (2008),50909,Valid,L6,"4,000",Fell,2008,-31.535556,-68.489444,"(-31.535556, -68.489444)"
