@@ -139,3 +139,13 @@ tornado,Draft,Alert,Past,Moderate,Unlikely,severity_label,Moderate
 tornado,Draft,Alert,Past,Moderate,Unlikely,certainty_label,Unlikely
 tornado,Draft,Alert,Past,Moderate,Unlikely,reference_check,optional
 tornado,Draft,Alert,Past,Moderate,Unlikely,display_lane,draft
+tornado,Draft,Alert,Past,Moderate,Unknown,delivery,offline_only
+tornado,Draft,Alert,Past,Moderate,Unknown,authority_verification,unverified
+tornado,Draft,Alert,Past,Moderate,Unknown,human_review,required
+tornado,Draft,Alert,Past,Moderate,Unknown,status_label,Draft
+tornado,Draft,Alert,Past,Moderate,Unknown,message_label,Alert
+tornado,Draft,Alert,Past,Moderate,Unknown,urgency_label,Past
+tornado,Draft,Alert,Past,Moderate,Unknown,severity_label,Moderate
+tornado,Draft,Alert,Past,Moderate,Unknown,certainty_label,Unknown
+tornado,Draft,Alert,Past,Moderate,Unknown,reference_check,optional
+tornado,Draft,Alert,Past,Moderate,Unknown,display_lane,draft
