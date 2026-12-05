@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 164351,Harriman (Of),11840,Valid,"Iron, IVA","30,000",Found,1947,35.950000,-84.566670,"(35.95, -84.56667)"
+164352,Harriman (Om),11841,Valid,"Iron, IIIAB","13,000",Found,1938,35.950000,-84.566670,"(35.95, -84.56667)"
