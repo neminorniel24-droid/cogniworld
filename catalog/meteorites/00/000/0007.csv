@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148367,Harrison County,11842,Valid,L6,680,Fell,1859,38.250000,-86.166670,"(38.25, -86.16667)"
 148368,Hashima,11848,Valid,H4,"1,110.5999999999999",Fell,1910,35.294500,136.700330,"(35.2945, 136.70033)"
 148369,Hassi-Jekna,11852,Valid,"Iron, IAB-sHL","1,250",Fell,1890,28.950000,0.816670,"(28.95, 0.81667)"
+148370,Hatford,11855,Valid,Stone-uncl,"29,000",Fell,1628,51.650000,-1.516670,"(51.65, -1.51667)"
