@@ -49,3 +49,13 @@ sandstorm,Actual,Alert,Unknown,Extreme,Unknown,severity_label,Extreme
 sandstorm,Actual,Alert,Unknown,Extreme,Unknown,certainty_label,Unknown
 sandstorm,Actual,Alert,Unknown,Extreme,Unknown,reference_check,optional
 sandstorm,Actual,Alert,Unknown,Extreme,Unknown,display_lane,simulation_inbox
+sandstorm,Actual,Alert,Unknown,Severe,Observed,delivery,offline_only
+sandstorm,Actual,Alert,Unknown,Severe,Observed,authority_verification,unverified
+sandstorm,Actual,Alert,Unknown,Severe,Observed,human_review,required
+sandstorm,Actual,Alert,Unknown,Severe,Observed,status_label,Actual
+sandstorm,Actual,Alert,Unknown,Severe,Observed,message_label,Alert
+sandstorm,Actual,Alert,Unknown,Severe,Observed,urgency_label,Unknown
+sandstorm,Actual,Alert,Unknown,Severe,Observed,severity_label,Severe
+sandstorm,Actual,Alert,Unknown,Severe,Observed,certainty_label,Observed
+sandstorm,Actual,Alert,Unknown,Severe,Observed,reference_check,optional
+sandstorm,Actual,Alert,Unknown,Severe,Observed,display_lane,simulation_inbox
