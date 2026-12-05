@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148889,Sauguis,23188,Valid,L6,"4,000",Fell,1868,43.150000,-0.850000,"(43.15, -0.85)"
 148890,Savtschenskoje,23190,Valid,LL4,"2,500",Fell,1894,47.216670,29.866670,"(47.21667, 29.86667)"
 148891,Sayama,23192,Valid,CM2,430,Fell,1986,35.866670,139.400000,"(35.86667, 139.4)"
+148892,Sazovice,23455,Valid,L5,412,Fell,1934,49.233330,17.566670,"(49.23333, 17.56667)"
