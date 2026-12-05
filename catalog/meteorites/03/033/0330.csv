@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164505,Ilafegh 017,44890,Valid,H5,"1,063",Found,2004,21.590670,1.524170,"(21.59067, 1.52417)"
 164506,Ilimaes (iron),12022,Valid,"Iron, IIIAB","51,700",Found,1870,-26.000000,-70.000000,"(-26.0, -70.0)"
 164507,Ilinskaya Stanitza,12023,Valid,"Iron, IIIAB","5,621",Found,1915,51.233330,57.383330,"(51.23333, 57.38333)"
+164508,Ilizi,35519,Valid,H4,185,Found,1991,26.750000,8.883330,"(26.75, 8.88333)"
