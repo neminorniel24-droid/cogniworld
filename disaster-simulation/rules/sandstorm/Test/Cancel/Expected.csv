@@ -219,3 +219,13 @@ sandstorm,Test,Cancel,Expected,Unknown,Likely,severity_label,Unknown
 sandstorm,Test,Cancel,Expected,Unknown,Likely,certainty_label,Likely
 sandstorm,Test,Cancel,Expected,Unknown,Likely,reference_check,required
 sandstorm,Test,Cancel,Expected,Unknown,Likely,display_lane,test
+sandstorm,Test,Cancel,Expected,Unknown,Possible,delivery,offline_only
+sandstorm,Test,Cancel,Expected,Unknown,Possible,authority_verification,unverified
+sandstorm,Test,Cancel,Expected,Unknown,Possible,human_review,required
+sandstorm,Test,Cancel,Expected,Unknown,Possible,status_label,Test
+sandstorm,Test,Cancel,Expected,Unknown,Possible,message_label,Cancel
+sandstorm,Test,Cancel,Expected,Unknown,Possible,urgency_label,Expected
+sandstorm,Test,Cancel,Expected,Unknown,Possible,severity_label,Unknown
+sandstorm,Test,Cancel,Expected,Unknown,Possible,certainty_label,Possible
+sandstorm,Test,Cancel,Expected,Unknown,Possible,reference_check,required
+sandstorm,Test,Cancel,Expected,Unknown,Possible,display_lane,test
