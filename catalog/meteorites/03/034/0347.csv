@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165354,Kimble County,12311,Valid,H6,"153,800",Found,1918,30.416670,-99.400000,"(30.41667, -99.4)"
 165355,Kimbolton,12312,Valid,H4,"7,500",Found,1976,-40.071390,175.730280,"(-40.07139, 175.73028)"
 165356,Kinclaven 001,12313,Valid,L5,17.3,Found,1973,-30.466670,125.700000,"(-30.46667, 125.7)"
+165357,King Solomon,12314,Valid,Iron,,Found,1952,-20.699440,139.804170,"(-20.69944, 139.80417)"
