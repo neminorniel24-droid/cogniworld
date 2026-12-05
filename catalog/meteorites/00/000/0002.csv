@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148121,Bjelaja Zerkov,5063,Valid,H6,"1,850",Fell,1796,49.783330,30.166670,"(49.78333, 30.16667)"
 148122,Bjurböle,5064,Valid,L/LL4,"330,000",Fell,1899,60.400000,25.800000,"(60.4, 25.8)"
 148123,Black Moshannan Park,5065,Valid,L5,705,Fell,1941,40.916670,-78.083330,"(40.91667, -78.08333)"
+148124,Blackwell,5068,Valid,L5,"2,381",Fell,1906,36.833330,-97.333330,"(36.83333, -97.33333)"
