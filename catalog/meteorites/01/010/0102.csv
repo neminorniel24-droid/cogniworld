@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153139,Bluebird,30445,Valid,L6,"3,650",Found,2002,35.867500,-114.191670,"(35.8675, -114.19167)"
 153140,Bluewater,5078,Valid,"Iron, IIIAB","9,540",Found,1946,35.266670,-107.966670,"(35.26667, -107.96667)"
 153141,Bluewing 001,5079,Valid,Eucrite-mmict,6.1,Found,2000,40.249500,-118.936830,"(40.2495, -118.93683)"
+153142,Bluewing 002,5080,Valid,H5,23,Found,1999,40.241480,-118.947630,"(40.24148, -118.94763)"
