@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167769,Lewis Cliff 85325,12795,Valid,L6,536.9,Found,1985,-84.287560,161.625380,"(-84.28756, 161.62538)"
 167770,Lewis Cliff 85326,12796,Valid,H5,224.7,Found,1985,-84.284640,161.375530,"(-84.28464, 161.37553)"
 167771,Lewis Cliff 85327,12797,Valid,H5,439.4,Found,1985,-84.266110,161.316670,"(-84.26611, 161.31667)"
+167772,Lewis Cliff 85328,12798,Valid,Ureilite,106.8,Found,1985,-84.286410,161.622980,"(-84.28641, 161.62298)"
