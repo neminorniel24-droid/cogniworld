@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148163,Campos Sales,5249,Valid,L5,"23,680",Fell,1991,-7.033330,-40.166670,"(-7.03333, -40.16667)"
 148164,Çanakkale,5250,Valid,L6,"4,000",Fell,1964,39.800000,26.600000,"(39.8, 26.6)"
 148165,Cañellas,5251,Valid,H4,945,Fell,1861,41.250000,1.666670,"(41.25, 1.66667)"
+148166,Cangas de Onis,5252,Valid,H5,"34,000",Fell,1866,43.383330,-5.150000,"(43.38333, -5.15)"
