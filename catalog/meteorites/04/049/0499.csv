@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 172951,Miller Range 07580,53272,Valid,L6,14.4,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172952,Miller Range 07581,53273,Valid,L6,16.7,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+172953,Miller Range 07582,49709,Valid,Acapulcoite,12.4,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
