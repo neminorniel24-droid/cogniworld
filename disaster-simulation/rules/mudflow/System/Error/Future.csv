@@ -89,3 +89,13 @@ mudflow,System,Error,Future,Severe,Unlikely,severity_label,Severe
 mudflow,System,Error,Future,Severe,Unlikely,certainty_label,Unlikely
 mudflow,System,Error,Future,Severe,Unlikely,reference_check,required
 mudflow,System,Error,Future,Severe,Unlikely,display_lane,system
+mudflow,System,Error,Future,Severe,Unknown,delivery,offline_only
+mudflow,System,Error,Future,Severe,Unknown,authority_verification,unverified
+mudflow,System,Error,Future,Severe,Unknown,human_review,required
+mudflow,System,Error,Future,Severe,Unknown,status_label,System
+mudflow,System,Error,Future,Severe,Unknown,message_label,Error
+mudflow,System,Error,Future,Severe,Unknown,urgency_label,Future
+mudflow,System,Error,Future,Severe,Unknown,severity_label,Severe
+mudflow,System,Error,Future,Severe,Unknown,certainty_label,Unknown
+mudflow,System,Error,Future,Severe,Unknown,reference_check,required
+mudflow,System,Error,Future,Severe,Unknown,display_lane,system
