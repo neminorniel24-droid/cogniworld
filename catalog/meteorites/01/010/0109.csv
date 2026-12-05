@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153493,Cockburn,5391,Valid,L6,"2,460",Found,1946,-32.133330,141.033330,"(-32.13333, 141.03333)"
 153494,Cocklebiddy,5392,Valid,H5,"19,500",Found,1949,-31.933330,126.216670,"(-31.93333, 126.21667)"
 153495,Cocunda,5393,Valid,L6,482,Found,1945,-32.816670,134.800000,"(-32.81667, 134.8)"
+153496,Coffeyville,51051,Valid,H5,"35,900",Found,2006,37.016670,-95.666670,"(37.01667, -95.66667)"
