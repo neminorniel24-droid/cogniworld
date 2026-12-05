@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159031,Elephant Moraine 92019,9421,Valid,LL6,0.9,Found,1992,-76.038630,156.074390,"(-76.03863, 156.07439)"
 159032,Elephant Moraine 92020,9422,Valid,LL6,1.4,Found,1992,-76.049070,156.034020,"(-76.04907, 156.03402)"
 159033,Elephant Moraine 92021,9423,Valid,LL6,0.5,Found,1992,-76.081930,156.021260,"(-76.08193, 156.02126)"
+159034,Elephant Moraine 92022,9424,Valid,Howardite,9.6999999999999993,Found,1992,-76.024560,156.019230,"(-76.02456, 156.01923)"
