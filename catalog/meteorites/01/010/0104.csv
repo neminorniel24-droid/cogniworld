@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153241,Buckley Island 10943,53893,Valid,CO3,27.8,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 153242,Buckley Island 10944,53894,Valid,CK4,39.700000000000003,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 153243,Buckley Island 10945,56786,Valid,H6,80.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+153244,Buckley Island 10946,56787,Valid,L5,28.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
