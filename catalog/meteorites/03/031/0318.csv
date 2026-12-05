@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163933,Grove Mountains 99026,11423,Valid,L3,11.29,Found,2000,-73.083330,75.200000,"(-73.08333, 75.2)"
 163934,Grove Mountains 99027,11424,Valid,Martian (shergottite),9.9700000000000006,Found,2000,-73.083330,75.200000,"(-73.08333, 75.2)"
 163935,Grove Mountains 99028,11425,Valid,H4,3.56,Found,2000,-73.083330,75.200000,"(-73.08333, 75.2)"
+163936,Gruñidora,11427,Valid,H4,130,Found,1998,24.166670,-102.000000,"(24.16667, -102.0)"
