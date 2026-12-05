@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153472,Circle Back,5367,Valid,L6,"2,268",Found,1977,34.028060,-102.680000,"(34.02806, -102.68)"
 153473,Clarendon (a),5369,Valid,H5,"1,964",Found,1979,34.905000,-100.913330,"(34.905, -100.91333)"
 153474,Clarendon (b),5370,Valid,H5,26.8,Found,1981,34.936110,-100.941670,"(34.93611, -100.94167)"
+153475,Clareton,5371,Valid,L6,"1,050",Found,1931,43.700000,-104.700000,"(43.7, -104.7)"
