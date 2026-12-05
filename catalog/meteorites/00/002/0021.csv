@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149075,Wolamo,24324,Valid,OC,166.4,Fell,1964,9.000000,39.000000,"(9.0, 39.0)"
 149076,Wold Cottage,24325,Valid,L6,"25,000",Fell,1795,54.136670,-0.413330,"(54.13667, -0.41333)"
 149077,Woolgorong,24334,Valid,L6,"36,000",Fell,1960,-27.750000,115.833330,"(-27.75, 115.83333)"
+149078,Worden,24337,Valid,L5,"1,551",Fell,1997,42.384670,-83.611500,"(42.38467, -83.6115)"
