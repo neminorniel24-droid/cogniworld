@@ -169,3 +169,13 @@ avalanche,Draft,Ack,Unknown,Minor,Likely,severity_label,Minor
 avalanche,Draft,Ack,Unknown,Minor,Likely,certainty_label,Likely
 avalanche,Draft,Ack,Unknown,Minor,Likely,reference_check,required
 avalanche,Draft,Ack,Unknown,Minor,Likely,display_lane,draft
+avalanche,Draft,Ack,Unknown,Minor,Possible,delivery,offline_only
+avalanche,Draft,Ack,Unknown,Minor,Possible,authority_verification,unverified
+avalanche,Draft,Ack,Unknown,Minor,Possible,human_review,required
+avalanche,Draft,Ack,Unknown,Minor,Possible,status_label,Draft
+avalanche,Draft,Ack,Unknown,Minor,Possible,message_label,Ack
+avalanche,Draft,Ack,Unknown,Minor,Possible,urgency_label,Unknown
+avalanche,Draft,Ack,Unknown,Minor,Possible,severity_label,Minor
+avalanche,Draft,Ack,Unknown,Minor,Possible,certainty_label,Possible
+avalanche,Draft,Ack,Unknown,Minor,Possible,reference_check,required
+avalanche,Draft,Ack,Unknown,Minor,Possible,display_lane,draft
