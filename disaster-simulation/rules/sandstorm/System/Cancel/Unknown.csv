@@ -19,3 +19,13 @@ sandstorm,System,Cancel,Unknown,Extreme,Likely,severity_label,Extreme
 sandstorm,System,Cancel,Unknown,Extreme,Likely,certainty_label,Likely
 sandstorm,System,Cancel,Unknown,Extreme,Likely,reference_check,required
 sandstorm,System,Cancel,Unknown,Extreme,Likely,display_lane,system
+sandstorm,System,Cancel,Unknown,Extreme,Possible,delivery,offline_only
+sandstorm,System,Cancel,Unknown,Extreme,Possible,authority_verification,unverified
+sandstorm,System,Cancel,Unknown,Extreme,Possible,human_review,required
+sandstorm,System,Cancel,Unknown,Extreme,Possible,status_label,System
+sandstorm,System,Cancel,Unknown,Extreme,Possible,message_label,Cancel
+sandstorm,System,Cancel,Unknown,Extreme,Possible,urgency_label,Unknown
+sandstorm,System,Cancel,Unknown,Extreme,Possible,severity_label,Extreme
+sandstorm,System,Cancel,Unknown,Extreme,Possible,certainty_label,Possible
+sandstorm,System,Cancel,Unknown,Extreme,Possible,reference_check,required
+sandstorm,System,Cancel,Unknown,Extreme,Possible,display_lane,system
