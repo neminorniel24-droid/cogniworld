@@ -19,3 +19,13 @@ urban_flood,Actual,Error,Immediate,Extreme,Likely,severity_label,Extreme
 urban_flood,Actual,Error,Immediate,Extreme,Likely,certainty_label,Likely
 urban_flood,Actual,Error,Immediate,Extreme,Likely,reference_check,required
 urban_flood,Actual,Error,Immediate,Extreme,Likely,display_lane,simulation_inbox
+urban_flood,Actual,Error,Immediate,Extreme,Possible,delivery,offline_only
+urban_flood,Actual,Error,Immediate,Extreme,Possible,authority_verification,unverified
+urban_flood,Actual,Error,Immediate,Extreme,Possible,human_review,required
+urban_flood,Actual,Error,Immediate,Extreme,Possible,status_label,Actual
+urban_flood,Actual,Error,Immediate,Extreme,Possible,message_label,Error
+urban_flood,Actual,Error,Immediate,Extreme,Possible,urgency_label,Immediate
+urban_flood,Actual,Error,Immediate,Extreme,Possible,severity_label,Extreme
+urban_flood,Actual,Error,Immediate,Extreme,Possible,certainty_label,Possible
+urban_flood,Actual,Error,Immediate,Extreme,Possible,reference_check,required
+urban_flood,Actual,Error,Immediate,Extreme,Possible,display_lane,simulation_inbox
