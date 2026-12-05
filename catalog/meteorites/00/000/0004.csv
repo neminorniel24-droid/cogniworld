@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148205,Chitado,5356,Valid,L6,,Fell,1966,-17.350000,13.966670,"(-17.35, 13.96667)"
 148206,Chitenay,5357,Valid,L6,"4,000",Fell,1978,47.470830,0.976670,"(47.47083, 0.97667)"
 148207,Cilimus,5364,Valid,L5,"1,600",Fell,1979,-6.950000,108.100000,"(-6.95, 108.1)"
+148208,Claxton,5374,Valid,L6,"1,455",Fell,1984,32.102500,-81.872780,"(32.1025, -81.87278)"
