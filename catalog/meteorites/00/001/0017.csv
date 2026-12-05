@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148883,Santa Cruz,23164,Valid,CM2,60,Fell,1939,24.166670,-99.333330,"(24.16667, -99.33333)"
 148884,Santa Isabel,23165,Valid,L6,"5,500",Fell,1924,-33.900000,-61.700000,"(-33.9, -61.7)"
 148885,Santa Lucia (2008),50909,Valid,L6,"4,000",Fell,2008,-31.535556,-68.489444,"(-31.535556, -68.489444)"
+148886,São Jose do Rio Preto,23171,Valid,H4,927,Fell,1962,-20.810000,-49.380560,"(-20.81, -49.38056)"
