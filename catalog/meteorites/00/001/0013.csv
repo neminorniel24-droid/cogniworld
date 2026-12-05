@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148664,Murray,16882,Valid,CM2,"12,600",Fell,1950,36.600000,-88.100000,"(36.6, -88.1)"
 148665,Muzaffarpur,16885,Valid,"Iron, IAB-sHL","1,245",Fell,1964,26.133330,85.533330,"(26.13333, 85.53333)"
 148666,Myhee Caunta,16887,Valid,OC,,Fell,1842,23.050000,72.633330,"(23.05, 72.63333)"
+148667,Nadiabondi,16889,Valid,H5,"8,165",Fell,1956,12.000000,1.000000,"(12.0, 1.0)"
