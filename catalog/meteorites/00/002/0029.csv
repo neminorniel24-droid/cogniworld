@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 149451,Acfer 334,341,Valid,L6,211.25,Found,2002,27.650000,4.383330,"(27.65, 4.38333)"
 149452,Acfer 335,342,Valid,H4,261,Found,2002,27.733330,4.433330,"(27.73333, 4.43333)"
+149453,Acfer 336,343,Valid,L3.8,"19,400",Found,2002,27.616670,4.066670,"(27.61667, 4.06667)"
