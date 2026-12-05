@@ -119,3 +119,13 @@ debris_flow,Actual,Error,Unknown,Moderate,Likely,severity_label,Moderate
 debris_flow,Actual,Error,Unknown,Moderate,Likely,certainty_label,Likely
 debris_flow,Actual,Error,Unknown,Moderate,Likely,reference_check,required
 debris_flow,Actual,Error,Unknown,Moderate,Likely,display_lane,simulation_inbox
+debris_flow,Actual,Error,Unknown,Moderate,Possible,delivery,offline_only
+debris_flow,Actual,Error,Unknown,Moderate,Possible,authority_verification,unverified
+debris_flow,Actual,Error,Unknown,Moderate,Possible,human_review,required
+debris_flow,Actual,Error,Unknown,Moderate,Possible,status_label,Actual
+debris_flow,Actual,Error,Unknown,Moderate,Possible,message_label,Error
+debris_flow,Actual,Error,Unknown,Moderate,Possible,urgency_label,Unknown
+debris_flow,Actual,Error,Unknown,Moderate,Possible,severity_label,Moderate
+debris_flow,Actual,Error,Unknown,Moderate,Possible,certainty_label,Possible
+debris_flow,Actual,Error,Unknown,Moderate,Possible,reference_check,required
+debris_flow,Actual,Error,Unknown,Moderate,Possible,display_lane,simulation_inbox
