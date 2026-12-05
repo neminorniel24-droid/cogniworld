@@ -19,3 +19,13 @@ windstorm,Test,Error,Unknown,Extreme,Likely,severity_label,Extreme
 windstorm,Test,Error,Unknown,Extreme,Likely,certainty_label,Likely
 windstorm,Test,Error,Unknown,Extreme,Likely,reference_check,required
 windstorm,Test,Error,Unknown,Extreme,Likely,display_lane,test
+windstorm,Test,Error,Unknown,Extreme,Possible,delivery,offline_only
+windstorm,Test,Error,Unknown,Extreme,Possible,authority_verification,unverified
+windstorm,Test,Error,Unknown,Extreme,Possible,human_review,required
+windstorm,Test,Error,Unknown,Extreme,Possible,status_label,Test
+windstorm,Test,Error,Unknown,Extreme,Possible,message_label,Error
+windstorm,Test,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+windstorm,Test,Error,Unknown,Extreme,Possible,severity_label,Extreme
+windstorm,Test,Error,Unknown,Extreme,Possible,certainty_label,Possible
+windstorm,Test,Error,Unknown,Extreme,Possible,reference_check,required
+windstorm,Test,Error,Unknown,Extreme,Possible,display_lane,test
