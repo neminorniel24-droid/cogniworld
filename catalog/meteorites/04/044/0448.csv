@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 170401,MacAlpine Hills 041138,36255,Valid,H5,0.9,Found,2004,,,
 170402,MacAlpine Hills 041139,36256,Valid,L5,0.6,Found,2004,,,
+170403,MacAlpine Hills 041140,36257,Valid,L5,0.3,Found,2004,,,
