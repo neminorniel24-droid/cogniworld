@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 167001,LaPaz Icefield 10107,56991,Valid,LL5,12.2,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 167002,LaPaz Icefield 10108,56992,Valid,LL5,14.9,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+167003,LaPaz Icefield 10130,56993,Valid,EL6,352.6,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
