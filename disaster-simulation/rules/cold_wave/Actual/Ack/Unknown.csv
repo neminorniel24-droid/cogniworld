@@ -29,3 +29,13 @@ cold_wave,Actual,Ack,Unknown,Extreme,Possible,severity_label,Extreme
 cold_wave,Actual,Ack,Unknown,Extreme,Possible,certainty_label,Possible
 cold_wave,Actual,Ack,Unknown,Extreme,Possible,reference_check,required
 cold_wave,Actual,Ack,Unknown,Extreme,Possible,display_lane,simulation_inbox
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,delivery,offline_only
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,authority_verification,unverified
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,human_review,required
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,status_label,Actual
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,message_label,Ack
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,urgency_label,Unknown
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,severity_label,Extreme
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,reference_check,required
+cold_wave,Actual,Ack,Unknown,Extreme,Unlikely,display_lane,simulation_inbox
