@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166269,LaPaz Icefield 03716,36124,Valid,LL6,25.7,Found,2003,,,
 166270,LaPaz Icefield 03717,36125,Valid,LL5,58.6,Found,2003,,,
 166271,LaPaz Icefield 03718,12722,Valid,CM2,95.21,Found,2003,,,
+166272,LaPaz Icefield 03719,12723,Valid,Aubrite-an,62.02,Found,2003,-86.366670,-70.000000,"(-86.36667, -70.0)"
