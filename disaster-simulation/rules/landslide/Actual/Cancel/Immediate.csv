@@ -129,3 +129,13 @@ landslide,Actual,Cancel,Immediate,Moderate,Possible,severity_label,Moderate
 landslide,Actual,Cancel,Immediate,Moderate,Possible,certainty_label,Possible
 landslide,Actual,Cancel,Immediate,Moderate,Possible,reference_check,required
 landslide,Actual,Cancel,Immediate,Moderate,Possible,display_lane,simulation_inbox
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,delivery,offline_only
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,authority_verification,unverified
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,human_review,required
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,status_label,Actual
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,message_label,Cancel
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,urgency_label,Immediate
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,severity_label,Moderate
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,certainty_label,Unlikely
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,reference_check,required
+landslide,Actual,Cancel,Immediate,Moderate,Unlikely,display_lane,simulation_inbox
