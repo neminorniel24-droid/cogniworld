@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176915,Northwest Africa 473,17741,Valid,L4,45.8,Found,2000,31.960000,-4.128330,"(31.96, -4.12833)"
 176916,Northwest Africa 4734,45660,Valid,Lunar,"1,372",Found,2006,,,
 176917,Northwest Africa 4735,45661,Valid,Acapulcoite/Lodranite,64,Found,2003,,,
+176918,Northwest Africa 474,17742,Valid,H6,28.8,Found,1999,32.021670,-4.138330,"(32.02167, -4.13833)"
