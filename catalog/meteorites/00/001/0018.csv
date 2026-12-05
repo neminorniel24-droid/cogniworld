@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148943,St. Caprais-de-Quinsac,23081,Valid,L6,360,Fell,1883,44.750000,0.050000,"(44.75, 0.05)"
 148944,St. Christophe-la-Chartreuse,23082,Valid,L6,"5,500",Fell,1841,46.950000,-1.500000,"(46.95, -1.5)"
 148945,St. Denis Westrem,23083,Valid,L6,700,Fell,1855,51.050000,3.750000,"(51.05, 3.75)"
+148946,St. Germain-du-Pinel,23087,Valid,H6,"4,000",Fell,1890,48.016670,-1.150000,"(48.01667, -1.15)"
