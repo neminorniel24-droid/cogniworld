@@ -129,3 +129,13 @@ heatwave,Exercise,Alert,Past,Moderate,Possible,severity_label,Moderate
 heatwave,Exercise,Alert,Past,Moderate,Possible,certainty_label,Possible
 heatwave,Exercise,Alert,Past,Moderate,Possible,reference_check,optional
 heatwave,Exercise,Alert,Past,Moderate,Possible,display_lane,exercise
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,delivery,offline_only
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,authority_verification,unverified
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,human_review,required
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,status_label,Exercise
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,message_label,Alert
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,urgency_label,Past
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,severity_label,Moderate
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,certainty_label,Unlikely
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,reference_check,optional
+heatwave,Exercise,Alert,Past,Moderate,Unlikely,display_lane,exercise
