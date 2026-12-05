@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174374,New Mexico,16957,Valid,Iron,130,Found,1935,34.500000,-107.000000,"(34.5, -107.0)"
 174375,New Moore (a),16958,Valid,OC,100.3,Found,1972,33.116670,-102.116670,"(33.11667, -102.11667)"
 174376,New Moore (b),16959,Valid,OC,200,Found,1975,33.118330,-102.113330,"(33.11833, -102.11333)"
+174377,New Raymer,30758,Valid,LL4,"3,400",Found,1995,40.625830,-103.840330,"(40.62583, -103.84033)"
