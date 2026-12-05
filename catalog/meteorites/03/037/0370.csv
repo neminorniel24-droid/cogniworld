@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166532,LaPaz Icefield 03978,34787,Valid,LL5,12.9,Found,2003,,,
 166533,LaPaz Icefield 03979,12728,Valid,Diogenite,2.41,Found,2003,-86.366670,-70.000000,"(-86.36667, -70.0)"
 166534,LaPaz Icefield 03980,34788,Valid,LL6,16.100000000000001,Found,2003,,,
+166535,LaPaz Icefield 03981,34789,Valid,L6,45.4,Found,2003,,,
