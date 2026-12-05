@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164386,Hezma,44713,Valid,L5/6,62,Found,2002,33.250000,10.466670,"(33.25, 10.46667)"
 164387,Hickiwan,11881,Valid,H5,"1,928",Found,1974,32.358330,-112.408890,"(32.35833, -112.40889)"
 164388,Hidden Valley,11882,Valid,"Iron, IIIAB","7,000",Found,1991,-19.116670,145.416670,"(-19.11667, 145.41667)"
+164389,Hildreth,11885,Valid,L5,"3,060",Found,1894,40.333330,-99.033330,"(40.33333, -99.03333)"
