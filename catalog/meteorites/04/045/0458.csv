@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170904,Mar'inka,15423,Valid,"Iron, IIAB",144,Found,1976,47.900000,37.500000,"(47.9, 37.5)"
 170905,Marion (Kansas),15425,Valid,L5,"2,890",Found,1955,38.366670,-97.033330,"(38.36667, -97.03333)"
 170906,Markovka,15427,Valid,H4,"54,200",Found,1967,52.400000,79.800000,"(52.4, 79.8)"
+170907,Markovka (b),30755,Valid,L5,207,Found,2003,52.424050,79.681280,"(52.42405, 79.68128)"
