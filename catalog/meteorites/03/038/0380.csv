@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167012,LaPaz Icefield 10139,57002,Valid,LL5,166.7,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 167013,LaPaz Icefield 91900,12729,Valid,Diogenite,786.9,Found,1991,-86.366670,-70.000000,"(-86.36667, -70.0)"
 167014,LaPaz Icefield 91901,12730,Valid,L6,66.5,Found,1991,-86.366670,-70.000000,"(-86.36667, -70.0)"
+167015,LaPaz Icefield 91902,12731,Valid,L6,119.2,Found,1991,-86.366670,-70.000000,"(-86.36667, -70.0)"
