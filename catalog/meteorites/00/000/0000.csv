@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148010,Aguila Blanca,417,Valid,L,"1,440",Fell,1920,-30.866670,-64.550000,"(-30.86667, -64.55)"
 148011,Aioun el Atrouss,423,Valid,Diogenite-pm,"1,000",Fell,1974,16.398060,-9.570280,"(16.39806, -9.57028)"
 148012,Aïr,424,Valid,L6,"24,000",Fell,1925,19.083330,8.383330,"(19.08333, 8.38333)"
+148013,Aire-sur-la-Lys,425,Valid,Unknown,,Fell,1769,50.666670,2.333330,"(50.66667, 2.33333)"
