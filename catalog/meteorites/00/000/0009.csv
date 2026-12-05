@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148481,Kijima (1906),12305,Valid,Stone-uncl,331,Fell,1906,36.850000,138.383330,"(36.85, 138.38333)"
 148482,Kikino,12306,Valid,H6,195,Fell,1809,55.000000,34.000000,"(55.0, 34.0)"
 148483,Kilabo,12307,Valid,LL6,"19,000",Fell,2002,12.766670,9.800000,"(12.76667, 9.8)"
+148484,Kilbourn,12308,Valid,H5,772,Fell,1911,43.583330,-89.600000,"(43.58333, -89.6)"
