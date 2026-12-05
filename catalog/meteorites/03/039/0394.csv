@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167739,Lemmon,12762,Valid,H5,"6,680",Found,1984,45.933330,-102.183330,"(45.93333, -102.18333)"
 167740,Lenarto,12763,Valid,"Iron, IIIAB","108,500",Found,1814,49.000000,21.000000,"(49.0, 21.0)"
 167741,Leon,12764,Valid,H5,"30,000",Found,1943,37.666670,-96.766670,"(37.66667, -96.76667)"
+167742,Leonora,55550,Valid,L4,"2,572",Found,1990,-28.845190,121.397000,"(-28.84519, 121.397)"
