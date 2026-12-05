@@ -19,3 +19,13 @@ snowstorm,Exercise,Error,Unknown,Extreme,Likely,severity_label,Extreme
 snowstorm,Exercise,Error,Unknown,Extreme,Likely,certainty_label,Likely
 snowstorm,Exercise,Error,Unknown,Extreme,Likely,reference_check,required
 snowstorm,Exercise,Error,Unknown,Extreme,Likely,display_lane,exercise
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,delivery,offline_only
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,authority_verification,unverified
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,human_review,required
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,status_label,Exercise
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,message_label,Error
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,severity_label,Extreme
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,certainty_label,Possible
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,reference_check,required
+snowstorm,Exercise,Error,Unknown,Extreme,Possible,display_lane,exercise
