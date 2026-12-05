@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148012,Aïr,424,Valid,L6,"24,000",Fell,1925,19.083330,8.383330,"(19.08333, 8.38333)"
 148013,Aire-sur-la-Lys,425,Valid,Unknown,,Fell,1769,50.666670,2.333330,"(50.66667, 2.33333)"
 148014,Akaba,426,Valid,L6,779,Fell,1949,29.516670,35.050000,"(29.51667, 35.05)"
+148015,Akbarpur,427,Valid,H4,"1,800",Fell,1838,29.716670,77.950000,"(29.71667, 77.95)"
