@@ -29,3 +29,13 @@ rockfall,Draft,Alert,Past,Extreme,Possible,severity_label,Extreme
 rockfall,Draft,Alert,Past,Extreme,Possible,certainty_label,Possible
 rockfall,Draft,Alert,Past,Extreme,Possible,reference_check,optional
 rockfall,Draft,Alert,Past,Extreme,Possible,display_lane,draft
+rockfall,Draft,Alert,Past,Extreme,Unlikely,delivery,offline_only
+rockfall,Draft,Alert,Past,Extreme,Unlikely,authority_verification,unverified
+rockfall,Draft,Alert,Past,Extreme,Unlikely,human_review,required
+rockfall,Draft,Alert,Past,Extreme,Unlikely,status_label,Draft
+rockfall,Draft,Alert,Past,Extreme,Unlikely,message_label,Alert
+rockfall,Draft,Alert,Past,Extreme,Unlikely,urgency_label,Past
+rockfall,Draft,Alert,Past,Extreme,Unlikely,severity_label,Extreme
+rockfall,Draft,Alert,Past,Extreme,Unlikely,certainty_label,Unlikely
+rockfall,Draft,Alert,Past,Extreme,Unlikely,reference_check,optional
+rockfall,Draft,Alert,Past,Extreme,Unlikely,display_lane,draft
