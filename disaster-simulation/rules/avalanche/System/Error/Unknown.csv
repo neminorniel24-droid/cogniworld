@@ -59,3 +59,13 @@ avalanche,System,Error,Unknown,Severe,Observed,severity_label,Severe
 avalanche,System,Error,Unknown,Severe,Observed,certainty_label,Observed
 avalanche,System,Error,Unknown,Severe,Observed,reference_check,required
 avalanche,System,Error,Unknown,Severe,Observed,display_lane,system
+avalanche,System,Error,Unknown,Severe,Likely,delivery,offline_only
+avalanche,System,Error,Unknown,Severe,Likely,authority_verification,unverified
+avalanche,System,Error,Unknown,Severe,Likely,human_review,required
+avalanche,System,Error,Unknown,Severe,Likely,status_label,System
+avalanche,System,Error,Unknown,Severe,Likely,message_label,Error
+avalanche,System,Error,Unknown,Severe,Likely,urgency_label,Unknown
+avalanche,System,Error,Unknown,Severe,Likely,severity_label,Severe
+avalanche,System,Error,Unknown,Severe,Likely,certainty_label,Likely
+avalanche,System,Error,Unknown,Severe,Likely,reference_check,required
+avalanche,System,Error,Unknown,Severe,Likely,display_lane,system
