@@ -129,3 +129,13 @@ debris_flow,System,Ack,Expected,Moderate,Possible,severity_label,Moderate
 debris_flow,System,Ack,Expected,Moderate,Possible,certainty_label,Possible
 debris_flow,System,Ack,Expected,Moderate,Possible,reference_check,required
 debris_flow,System,Ack,Expected,Moderate,Possible,display_lane,system
+debris_flow,System,Ack,Expected,Moderate,Unlikely,delivery,offline_only
+debris_flow,System,Ack,Expected,Moderate,Unlikely,authority_verification,unverified
+debris_flow,System,Ack,Expected,Moderate,Unlikely,human_review,required
+debris_flow,System,Ack,Expected,Moderate,Unlikely,status_label,System
+debris_flow,System,Ack,Expected,Moderate,Unlikely,message_label,Ack
+debris_flow,System,Ack,Expected,Moderate,Unlikely,urgency_label,Expected
+debris_flow,System,Ack,Expected,Moderate,Unlikely,severity_label,Moderate
+debris_flow,System,Ack,Expected,Moderate,Unlikely,certainty_label,Unlikely
+debris_flow,System,Ack,Expected,Moderate,Unlikely,reference_check,required
+debris_flow,System,Ack,Expected,Moderate,Unlikely,display_lane,system
