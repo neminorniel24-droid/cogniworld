@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149081,Xi Ujimgin,24345,Valid,L/LL6-an,"5,900",Fell,1980,44.666670,117.500000,"(44.66667, 117.5)"
 149082,Xingyang,24346,Valid,H6,"75,500",Fell,1977,32.333330,114.316670,"(32.33333, 114.31667)"
 149083,Yafa,24351,Valid,H5,"5,700",Fell,2000,13.711110,45.170000,"(13.71111, 45.17)"
+149084,Yambo,30345,Valid,H5,4,Fell,1951,1.000000,22.500000,"(1.0, 22.5)"
