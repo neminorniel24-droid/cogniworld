@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148268,Dyalpur,7757,Valid,Ureilite,300,Fell,1872,26.250000,82.000000,"(26.25, 82.0)"
 148269,Dyarrl Island,7758,Valid,Mesosiderite-A1,188,Fell,1933,-3.000000,151.000000,"(-3.0, 151.0)"
 148270,Eagle,7760,Valid,EL6,"10,000",Fell,1947,40.781670,-96.471670,"(40.78167, -96.47167)"
+148271,Ehole,7774,Valid,H5,"2,400",Fell,1961,-17.300000,15.833330,"(-17.3, 15.83333)"
