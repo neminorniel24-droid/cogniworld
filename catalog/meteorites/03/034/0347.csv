@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165359,Kingfisher,12317,Valid,L5,"8,180",Found,1950,35.833330,-97.933330,"(35.83333, -97.93333)"
 165360,Kingston,12318,Valid,"Iron, ungrouped","12,900",Found,1891,32.900000,-107.733330,"(32.9, -107.73333)"
 165361,Kinley,12319,Valid,L6,"2,000",Found,1965,52.046670,-107.233330,"(52.04667, -107.23333)"
+165362,Kinsella,12320,Valid,"Iron, IIIAB","3,720",Found,1946,53.200000,-111.433330,"(53.2, -111.43333)"
