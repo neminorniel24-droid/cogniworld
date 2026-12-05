@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165628,LaPaz Icefield 02345,12612,Valid,LL5,9.3699999999999992,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
 165629,LaPaz Icefield 02346,12613,Valid,L5,14.08,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
 165630,LaPaz Icefield 02347,12614,Valid,LL5,41.01,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
+165631,LaPaz Icefield 02348,12615,Valid,CM2,6.86,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
