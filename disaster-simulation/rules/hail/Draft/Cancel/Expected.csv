@@ -29,3 +29,13 @@ hail,Draft,Cancel,Expected,Extreme,Possible,severity_label,Extreme
 hail,Draft,Cancel,Expected,Extreme,Possible,certainty_label,Possible
 hail,Draft,Cancel,Expected,Extreme,Possible,reference_check,required
 hail,Draft,Cancel,Expected,Extreme,Possible,display_lane,draft
+hail,Draft,Cancel,Expected,Extreme,Unlikely,delivery,offline_only
+hail,Draft,Cancel,Expected,Extreme,Unlikely,authority_verification,unverified
+hail,Draft,Cancel,Expected,Extreme,Unlikely,human_review,required
+hail,Draft,Cancel,Expected,Extreme,Unlikely,status_label,Draft
+hail,Draft,Cancel,Expected,Extreme,Unlikely,message_label,Cancel
+hail,Draft,Cancel,Expected,Extreme,Unlikely,urgency_label,Expected
+hail,Draft,Cancel,Expected,Extreme,Unlikely,severity_label,Extreme
+hail,Draft,Cancel,Expected,Extreme,Unlikely,certainty_label,Unlikely
+hail,Draft,Cancel,Expected,Extreme,Unlikely,reference_check,required
+hail,Draft,Cancel,Expected,Extreme,Unlikely,display_lane,draft
