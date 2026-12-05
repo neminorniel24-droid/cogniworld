@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174145,Milly Milly,16688,Valid,"Iron, IIIAB","26,500",Found,1921,-26.116670,116.666670,"(-26.11667, 116.66667)"
 174146,Milnesand (stone),16690,Valid,L6,34,Found,1981,33.633330,-103.333330,"(33.63333, -103.33333)"
 174147,Milton,16691,Valid,"Pallasite, ungrouped","2,040",Found,2000,40.287500,-95.376670,"(40.2875, -95.37667)"
+174148,Minas Gerais,16693,Valid,L6,"1,224",Found,1888,-18.500000,-44.000000,"(-18.5, -44.0)"
