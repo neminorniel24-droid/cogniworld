@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154829,Deakin 001,6625,Valid,Chondrite-ung,109.5,Found,1978,-30.883330,128.966670,"(-30.88333, 128.96667)"
 154830,Deakin 002,6626,Valid,H4,4.5,Found,1978,-30.883330,128.975000,"(-30.88333, 128.975)"
 154831,Deakin 003,6627,Valid,H5,82.6,Found,1986,-30.883330,128.666670,"(-30.88333, 128.66667)"
+154832,Deakin 004,6628,Valid,H4,127.9,Found,1986,-30.470000,128.745000,"(-30.47, 128.745)"
