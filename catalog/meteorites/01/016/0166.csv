@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156320,Djebel In-Azzene,7655,Valid,"Iron, IIIAB","12,500",Found,1990,27.866670,0.450000,"(27.86667, 0.45)"
 156321,Dolores,7660,Valid,"Iron, IIIAB","4,333",Found,2001,-19.650000,-69.950000,"(-19.65, -69.95)"
 156322,Dominion Range 03180,32536,Valid,H5,219.9,Found,2002,,,
+156323,Dominion Range 03181,34565,Valid,L3,"5,363.9",Found,2003,,,
