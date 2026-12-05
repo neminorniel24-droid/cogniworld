@@ -129,3 +129,13 @@ mudflow,Actual,Update,Past,Moderate,Possible,severity_label,Moderate
 mudflow,Actual,Update,Past,Moderate,Possible,certainty_label,Possible
 mudflow,Actual,Update,Past,Moderate,Possible,reference_check,required
 mudflow,Actual,Update,Past,Moderate,Possible,display_lane,simulation_inbox
+mudflow,Actual,Update,Past,Moderate,Unlikely,delivery,offline_only
+mudflow,Actual,Update,Past,Moderate,Unlikely,authority_verification,unverified
+mudflow,Actual,Update,Past,Moderate,Unlikely,human_review,required
+mudflow,Actual,Update,Past,Moderate,Unlikely,status_label,Actual
+mudflow,Actual,Update,Past,Moderate,Unlikely,message_label,Update
+mudflow,Actual,Update,Past,Moderate,Unlikely,urgency_label,Past
+mudflow,Actual,Update,Past,Moderate,Unlikely,severity_label,Moderate
+mudflow,Actual,Update,Past,Moderate,Unlikely,certainty_label,Unlikely
+mudflow,Actual,Update,Past,Moderate,Unlikely,reference_check,required
+mudflow,Actual,Update,Past,Moderate,Unlikely,display_lane,simulation_inbox
