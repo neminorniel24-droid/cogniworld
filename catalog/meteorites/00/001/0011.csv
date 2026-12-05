@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148587,Maria Linden,15418,Valid,L4,114,Fell,1925,,,
 148588,Mariaville,15419,Valid,Iron,340,Fell,1898,42.716670,-99.383330,"(42.71667, -99.38333)"
 148589,Maribo,48973,Valid,CM2,25.81,Fell,2009,54.761830,11.467450,"(54.76183, 11.46745)"
+148590,Maridi,15421,Valid,H6,"3,200",Fell,1941,4.666670,29.250000,"(4.66667, 29.25)"
