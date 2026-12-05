@@ -189,3 +189,13 @@ urban_flood,System,Cancel,Immediate,Minor,Unlikely,severity_label,Minor
 urban_flood,System,Cancel,Immediate,Minor,Unlikely,certainty_label,Unlikely
 urban_flood,System,Cancel,Immediate,Minor,Unlikely,reference_check,required
 urban_flood,System,Cancel,Immediate,Minor,Unlikely,display_lane,system
+urban_flood,System,Cancel,Immediate,Minor,Unknown,delivery,offline_only
+urban_flood,System,Cancel,Immediate,Minor,Unknown,authority_verification,unverified
+urban_flood,System,Cancel,Immediate,Minor,Unknown,human_review,required
+urban_flood,System,Cancel,Immediate,Minor,Unknown,status_label,System
+urban_flood,System,Cancel,Immediate,Minor,Unknown,message_label,Cancel
+urban_flood,System,Cancel,Immediate,Minor,Unknown,urgency_label,Immediate
+urban_flood,System,Cancel,Immediate,Minor,Unknown,severity_label,Minor
+urban_flood,System,Cancel,Immediate,Minor,Unknown,certainty_label,Unknown
+urban_flood,System,Cancel,Immediate,Minor,Unknown,reference_check,required
+urban_flood,System,Cancel,Immediate,Minor,Unknown,display_lane,system
