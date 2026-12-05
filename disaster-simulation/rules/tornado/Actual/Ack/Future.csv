@@ -99,3 +99,13 @@ tornado,Actual,Ack,Future,Severe,Unknown,severity_label,Severe
 tornado,Actual,Ack,Future,Severe,Unknown,certainty_label,Unknown
 tornado,Actual,Ack,Future,Severe,Unknown,reference_check,required
 tornado,Actual,Ack,Future,Severe,Unknown,display_lane,simulation_inbox
+tornado,Actual,Ack,Future,Moderate,Observed,delivery,offline_only
+tornado,Actual,Ack,Future,Moderate,Observed,authority_verification,unverified
+tornado,Actual,Ack,Future,Moderate,Observed,human_review,required
+tornado,Actual,Ack,Future,Moderate,Observed,status_label,Actual
+tornado,Actual,Ack,Future,Moderate,Observed,message_label,Ack
+tornado,Actual,Ack,Future,Moderate,Observed,urgency_label,Future
+tornado,Actual,Ack,Future,Moderate,Observed,severity_label,Moderate
+tornado,Actual,Ack,Future,Moderate,Observed,certainty_label,Observed
+tornado,Actual,Ack,Future,Moderate,Observed,reference_check,required
+tornado,Actual,Ack,Future,Moderate,Observed,display_lane,simulation_inbox
