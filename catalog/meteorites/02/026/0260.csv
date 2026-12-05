@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 161001,Great Sand Sea 007,11187,Valid,H6,"1,450",Found,1996,26.910280,26.151670,"(26.91028, 26.15167)"
+161002,Great Sand Sea 008,11188,Valid,LL3-6,450,Found,1996,26.594440,25.622220,"(26.59444, 25.62222)"
