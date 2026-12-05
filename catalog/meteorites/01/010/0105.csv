@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153282,Calcalong Creek,5194,Valid,Lunar (anorth),19,Found,1960,-26.450000,120.366670,"(-26.45, 120.36667)"
 153283,Caldera,5196,Valid,Eucrite-mmict,500,Found,1967,-27.050000,-70.800000,"(-27.05, -70.8)"
 153284,Caldwell,5197,Valid,L-imp melt,"12,900",Found,1961,37.033330,-97.625000,"(37.03333, -97.625)"
+153285,Caleta el Cobre 001,54446,Valid,H6,9,Found,2010,-24.266000,-70.033330,"(-24.266, -70.03333)"
