@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148203,Chicora,5349,Valid,LL6,303,Fell,1938,40.933330,-79.733330,"(40.93333, -79.73333)"
 148204,Chisenga,5355,Valid,"Iron, IIIAB","3,920",Fell,1988,-10.059440,33.395000,"(-10.05944, 33.395)"
 148205,Chitado,5356,Valid,L6,,Fell,1966,-17.350000,13.966670,"(-17.35, 13.96667)"
+148206,Chitenay,5357,Valid,L6,"4,000",Fell,1978,47.470830,0.976670,"(47.47083, 0.97667)"
