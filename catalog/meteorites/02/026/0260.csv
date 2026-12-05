@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161013,Great Sand Sea 031,51000,Valid,H5,62.26,Found,2006,25.436170,25.486500,"(25.43617, 25.4865)"
 161014,Great Sand Sea 032,51057,Valid,Acapulcoite,8.3000000000000007,Found,2006,26.186670,25.455670,"(26.18667, 25.45567)"
 161015,Great Sand Sea 033,51001,Valid,L5,80.099999999999994,Found,2006,26.186670,25.455670,"(26.18667, 25.45567)"
+161016,Great Sand Sea 034,51002,Valid,L5/6,7.72,Found,2006,26.186670,25.455670,"(26.18667, 25.45567)"
