@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 165451,Lahmada 014,12427,Valid,H5,312,Found,1998,27.236330,-9.741330,"(27.23633, -9.74133)"
+165452,Lahmada 015,12428,Valid,H6,"1,455",Found,1998,27.233500,-9.757670,"(27.2335, -9.75767)"
