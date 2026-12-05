@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148275,El Idrissia,7807,Valid,L6,"10,000",Fell,1989,34.416670,3.250000,"(34.41667, 3.25)"
 148276,El Paso de Aguila,45977,Valid,H5,"17,226",Fell,1977,25.370000,-97.370000,"(25.37, -97.37)"
 148277,El Tigre,7819,Valid,L6,"5,000",Fell,1993,19.967220,-103.051670,"(19.96722, -103.05167)"
+148278,Elbert,7822,Valid,LL6,680.5,Fell,1998,39.246670,-104.588170,"(39.24667, -104.58817)"
