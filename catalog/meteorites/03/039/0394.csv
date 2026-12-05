@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167747,Lewis Cliff 85300,12773,Valid,Eucrite-pmict,210.3,Found,1985,-84.291850,161.313340,"(-84.29185, 161.31334)"
 167748,Lewis Cliff 85301,12774,Valid,H6,13.1,Found,1985,-84.284020,161.371300,"(-84.28402, 161.3713)"
 167749,Lewis Cliff 85302,12775,Valid,Eucrite-pmict,114.5,Found,1985,-84.267190,161.365270,"(-84.26719, 161.36527)"
+167750,Lewis Cliff 85303,12776,Valid,Eucrite-pmict,408,Found,1985,-84.266060,161.377820,"(-84.26606, 161.37782)"
