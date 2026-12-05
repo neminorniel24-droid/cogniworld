@@ -179,3 +179,13 @@ lightning,Exercise,Error,Unknown,Minor,Possible,severity_label,Minor
 lightning,Exercise,Error,Unknown,Minor,Possible,certainty_label,Possible
 lightning,Exercise,Error,Unknown,Minor,Possible,reference_check,required
 lightning,Exercise,Error,Unknown,Minor,Possible,display_lane,exercise
+lightning,Exercise,Error,Unknown,Minor,Unlikely,delivery,offline_only
+lightning,Exercise,Error,Unknown,Minor,Unlikely,authority_verification,unverified
+lightning,Exercise,Error,Unknown,Minor,Unlikely,human_review,required
+lightning,Exercise,Error,Unknown,Minor,Unlikely,status_label,Exercise
+lightning,Exercise,Error,Unknown,Minor,Unlikely,message_label,Error
+lightning,Exercise,Error,Unknown,Minor,Unlikely,urgency_label,Unknown
+lightning,Exercise,Error,Unknown,Minor,Unlikely,severity_label,Minor
+lightning,Exercise,Error,Unknown,Minor,Unlikely,certainty_label,Unlikely
+lightning,Exercise,Error,Unknown,Minor,Unlikely,reference_check,required
+lightning,Exercise,Error,Unknown,Minor,Unlikely,display_lane,exercise
