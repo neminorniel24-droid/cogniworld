@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148584,Mangwendi,15405,Valid,LL6,"22,300",Fell,1934,-17.650000,31.600000,"(-17.65, 31.6)"
 148585,Manych,15409,Valid,LL3.4,"3,555",Fell,1951,45.816670,44.633330,"(45.81667, 44.63333)"
 148586,Mardan,15414,Valid,H5,"4,500",Fell,1948,34.233330,72.083330,"(34.23333, 72.08333)"
+148587,Maria Linden,15418,Valid,L4,114,Fell,1925,,,
