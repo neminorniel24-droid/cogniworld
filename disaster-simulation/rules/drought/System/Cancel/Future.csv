@@ -219,3 +219,13 @@ drought,System,Cancel,Future,Unknown,Likely,severity_label,Unknown
 drought,System,Cancel,Future,Unknown,Likely,certainty_label,Likely
 drought,System,Cancel,Future,Unknown,Likely,reference_check,required
 drought,System,Cancel,Future,Unknown,Likely,display_lane,system
+drought,System,Cancel,Future,Unknown,Possible,delivery,offline_only
+drought,System,Cancel,Future,Unknown,Possible,authority_verification,unverified
+drought,System,Cancel,Future,Unknown,Possible,human_review,required
+drought,System,Cancel,Future,Unknown,Possible,status_label,System
+drought,System,Cancel,Future,Unknown,Possible,message_label,Cancel
+drought,System,Cancel,Future,Unknown,Possible,urgency_label,Future
+drought,System,Cancel,Future,Unknown,Possible,severity_label,Unknown
+drought,System,Cancel,Future,Unknown,Possible,certainty_label,Possible
+drought,System,Cancel,Future,Unknown,Possible,reference_check,required
+drought,System,Cancel,Future,Unknown,Possible,display_lane,system
