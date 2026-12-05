@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177968,Northwest Africa 6581,52984,Valid,LL6,146.5,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
 177969,Northwest Africa 6582,53500,Valid,LL3.8,49,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
 177970,Northwest Africa 6583,52985,Valid,"Iron, ungrouped","1,825",Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177971,Northwest Africa 6587,53494,Valid,H6,307,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
