@@ -139,3 +139,13 @@ heatwave,Test,Error,Past,Moderate,Unlikely,severity_label,Moderate
 heatwave,Test,Error,Past,Moderate,Unlikely,certainty_label,Unlikely
 heatwave,Test,Error,Past,Moderate,Unlikely,reference_check,required
 heatwave,Test,Error,Past,Moderate,Unlikely,display_lane,test
+heatwave,Test,Error,Past,Moderate,Unknown,delivery,offline_only
+heatwave,Test,Error,Past,Moderate,Unknown,authority_verification,unverified
+heatwave,Test,Error,Past,Moderate,Unknown,human_review,required
+heatwave,Test,Error,Past,Moderate,Unknown,status_label,Test
+heatwave,Test,Error,Past,Moderate,Unknown,message_label,Error
+heatwave,Test,Error,Past,Moderate,Unknown,urgency_label,Past
+heatwave,Test,Error,Past,Moderate,Unknown,severity_label,Moderate
+heatwave,Test,Error,Past,Moderate,Unknown,certainty_label,Unknown
+heatwave,Test,Error,Past,Moderate,Unknown,reference_check,required
+heatwave,Test,Error,Past,Moderate,Unknown,display_lane,test
