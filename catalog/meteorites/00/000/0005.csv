@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148266,Duwun,7754,Valid,L6,"2,117",Fell,1943,33.433330,127.266670,"(33.43333, 127.26667)"
 148267,Dwaleni,7755,Valid,H4-6,"3,230",Fell,1970,-27.200000,31.316670,"(-27.2, 31.31667)"
 148268,Dyalpur,7757,Valid,Ureilite,300,Fell,1872,26.250000,82.000000,"(26.25, 82.0)"
+148269,Dyarrl Island,7758,Valid,Mesosiderite-A1,188,Fell,1933,-3.000000,151.000000,"(-3.0, 151.0)"
