@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151440,Arabian Peninsula 004,44873,Valid,Diogenite,31,Found,2006,,,
 151441,Arabian Peninsula 005,44874,Valid,Eucrite-mmict,146,Found,2005,,,
 151442,Arabian Peninsula 006,44875,Valid,Eucrite-mmict,67,Found,2005,,,
+151443,Arapahoe,2323,Valid,L5,"19,083",Found,1940,38.800000,-102.200000,"(38.8, -102.2)"
