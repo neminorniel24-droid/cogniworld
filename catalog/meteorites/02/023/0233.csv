@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159668,Eunice,10064,Valid,H5,"2,300",Found,1961,34.470000,-101.758330,"(34.47, -101.75833)"
 159669,Eustis,10065,Valid,H4,502,Found,1918,28.833330,-81.683330,"(28.83333, -81.68333)"
 159670,Eva,10066,Valid,H5,"6,700",Found,1965,36.816670,-101.908330,"(36.81667, -101.90833)"
+159671,Fairburn,56565,Valid,"Iron, IAB-ung",445,Found,1907,43.603000,-103.026000,"(43.603, -103.026)"
