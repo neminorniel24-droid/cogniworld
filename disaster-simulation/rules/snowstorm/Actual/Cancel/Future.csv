@@ -19,3 +19,13 @@ snowstorm,Actual,Cancel,Future,Extreme,Likely,severity_label,Extreme
 snowstorm,Actual,Cancel,Future,Extreme,Likely,certainty_label,Likely
 snowstorm,Actual,Cancel,Future,Extreme,Likely,reference_check,required
 snowstorm,Actual,Cancel,Future,Extreme,Likely,display_lane,simulation_inbox
+snowstorm,Actual,Cancel,Future,Extreme,Possible,delivery,offline_only
+snowstorm,Actual,Cancel,Future,Extreme,Possible,authority_verification,unverified
+snowstorm,Actual,Cancel,Future,Extreme,Possible,human_review,required
+snowstorm,Actual,Cancel,Future,Extreme,Possible,status_label,Actual
+snowstorm,Actual,Cancel,Future,Extreme,Possible,message_label,Cancel
+snowstorm,Actual,Cancel,Future,Extreme,Possible,urgency_label,Future
+snowstorm,Actual,Cancel,Future,Extreme,Possible,severity_label,Extreme
+snowstorm,Actual,Cancel,Future,Extreme,Possible,certainty_label,Possible
+snowstorm,Actual,Cancel,Future,Extreme,Possible,reference_check,required
+snowstorm,Actual,Cancel,Future,Extreme,Possible,display_lane,simulation_inbox
