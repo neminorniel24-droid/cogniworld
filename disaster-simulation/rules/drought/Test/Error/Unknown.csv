@@ -179,3 +179,13 @@ drought,Test,Error,Unknown,Minor,Possible,severity_label,Minor
 drought,Test,Error,Unknown,Minor,Possible,certainty_label,Possible
 drought,Test,Error,Unknown,Minor,Possible,reference_check,required
 drought,Test,Error,Unknown,Minor,Possible,display_lane,test
+drought,Test,Error,Unknown,Minor,Unlikely,delivery,offline_only
+drought,Test,Error,Unknown,Minor,Unlikely,authority_verification,unverified
+drought,Test,Error,Unknown,Minor,Unlikely,human_review,required
+drought,Test,Error,Unknown,Minor,Unlikely,status_label,Test
+drought,Test,Error,Unknown,Minor,Unlikely,message_label,Error
+drought,Test,Error,Unknown,Minor,Unlikely,urgency_label,Unknown
+drought,Test,Error,Unknown,Minor,Unlikely,severity_label,Minor
+drought,Test,Error,Unknown,Minor,Unlikely,certainty_label,Unlikely
+drought,Test,Error,Unknown,Minor,Unlikely,reference_check,required
+drought,Test,Error,Unknown,Minor,Unlikely,display_lane,test
