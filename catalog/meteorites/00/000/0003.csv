@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148170,Carancas,45817,Valid,H4-5,342,Fell,2007,-16.664440,-69.043890,"(-16.66444, -69.04389)"
 148171,Caratash,5265,Valid,LL6,8,Fell,1902,38.500000,27.000000,"(38.5, 27.0)"
 148172,Castalia,5291,Valid,H5,"7,300",Fell,1874,36.083330,-78.066670,"(36.08333, -78.06667)"
+148173,Castel Berardenga,5292,Valid,Stone-uncl,,Fell,1791,43.350000,11.500000,"(43.35, 11.5)"
