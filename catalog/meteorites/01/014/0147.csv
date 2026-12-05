@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155379,Dhofar 1566,51571,Valid,LL5-6,605,Found,2008,18.242330,54.106500,"(18.24233, 54.1065)"
 155380,Dhofar 1567,52433,Valid,L4,341,Found,2009,18.962170,54.189670,"(18.96217, 54.18967)"
 155381,Dhofar 1568,52434,Valid,H4,"1,460",Found,2009,18.883330,54.683830,"(18.88333, 54.68383)"
+155382,Dominion Range 03251,32603,Valid,LL5,674.8,Found,2002,,,
