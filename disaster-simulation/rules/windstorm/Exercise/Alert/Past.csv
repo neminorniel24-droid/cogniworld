@@ -19,3 +19,13 @@ windstorm,Exercise,Alert,Past,Extreme,Likely,severity_label,Extreme
 windstorm,Exercise,Alert,Past,Extreme,Likely,certainty_label,Likely
 windstorm,Exercise,Alert,Past,Extreme,Likely,reference_check,optional
 windstorm,Exercise,Alert,Past,Extreme,Likely,display_lane,exercise
+windstorm,Exercise,Alert,Past,Extreme,Possible,delivery,offline_only
+windstorm,Exercise,Alert,Past,Extreme,Possible,authority_verification,unverified
+windstorm,Exercise,Alert,Past,Extreme,Possible,human_review,required
+windstorm,Exercise,Alert,Past,Extreme,Possible,status_label,Exercise
+windstorm,Exercise,Alert,Past,Extreme,Possible,message_label,Alert
+windstorm,Exercise,Alert,Past,Extreme,Possible,urgency_label,Past
+windstorm,Exercise,Alert,Past,Extreme,Possible,severity_label,Extreme
+windstorm,Exercise,Alert,Past,Extreme,Possible,certainty_label,Possible
+windstorm,Exercise,Alert,Past,Extreme,Possible,reference_check,optional
+windstorm,Exercise,Alert,Past,Extreme,Possible,display_lane,exercise
