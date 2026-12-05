@@ -119,3 +119,13 @@ ice_storm,System,Cancel,Immediate,Moderate,Likely,severity_label,Moderate
 ice_storm,System,Cancel,Immediate,Moderate,Likely,certainty_label,Likely
 ice_storm,System,Cancel,Immediate,Moderate,Likely,reference_check,required
 ice_storm,System,Cancel,Immediate,Moderate,Likely,display_lane,system
+ice_storm,System,Cancel,Immediate,Moderate,Possible,delivery,offline_only
+ice_storm,System,Cancel,Immediate,Moderate,Possible,authority_verification,unverified
+ice_storm,System,Cancel,Immediate,Moderate,Possible,human_review,required
+ice_storm,System,Cancel,Immediate,Moderate,Possible,status_label,System
+ice_storm,System,Cancel,Immediate,Moderate,Possible,message_label,Cancel
+ice_storm,System,Cancel,Immediate,Moderate,Possible,urgency_label,Immediate
+ice_storm,System,Cancel,Immediate,Moderate,Possible,severity_label,Moderate
+ice_storm,System,Cancel,Immediate,Moderate,Possible,certainty_label,Possible
+ice_storm,System,Cancel,Immediate,Moderate,Possible,reference_check,required
+ice_storm,System,Cancel,Immediate,Moderate,Possible,display_lane,system
