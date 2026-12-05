@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148485,Killeter,12309,Valid,H6,140,Fell,1844,54.666670,-7.666670,"(54.66667, -7.66667)"
 148486,Kingai,12316,Valid,H6,67.400000000000006,Fell,1967,11.633330,24.683330,"(11.63333, 24.68333)"
 148487,Kirbyville,12321,Valid,Eucrite-mmict,97.7,Fell,1906,30.750000,-95.950000,"(30.75, -95.95)"
+148488,Kisvarsány,12325,Valid,L6,"1,550",Fell,1914,48.166670,22.308330,"(48.16667, 22.30833)"
