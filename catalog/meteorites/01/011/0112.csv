@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153601,Coyote Dry Lake 230,30495,Valid,H6,16.36,Found,2004,35.089580,-116.750070,"(35.08958, -116.75007)"
+153602,Coyote Dry Lake 235,30496,Valid,LL6,81.400000000000006,Found,2004,35.056280,-116.733770,"(35.05628, -116.73377)"
