@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153712,D'Angelo Bluff 06002,47365,Valid,LL6,4.4000000000000004,Found,2006,,,
 153713,D'Angelo Bluff 06003,47366,Valid,L6,12.5,Found,2006,,,
 153714,D'Angelo Bluff 06004,45012,Valid,CM2,47.4,Found,2006,,,
+153715,Daoura,5516,Valid,L4,35,Found,1952,29.583330,-3.750000,"(29.58333, -3.75)"
