@@ -199,3 +199,13 @@ dust_storm,Test,Ack,Unknown,Minor,Unknown,severity_label,Minor
 dust_storm,Test,Ack,Unknown,Minor,Unknown,certainty_label,Unknown
 dust_storm,Test,Ack,Unknown,Minor,Unknown,reference_check,required
 dust_storm,Test,Ack,Unknown,Minor,Unknown,display_lane,test
+dust_storm,Test,Ack,Unknown,Unknown,Observed,delivery,offline_only
+dust_storm,Test,Ack,Unknown,Unknown,Observed,authority_verification,unverified
+dust_storm,Test,Ack,Unknown,Unknown,Observed,human_review,required
+dust_storm,Test,Ack,Unknown,Unknown,Observed,status_label,Test
+dust_storm,Test,Ack,Unknown,Unknown,Observed,message_label,Ack
+dust_storm,Test,Ack,Unknown,Unknown,Observed,urgency_label,Unknown
+dust_storm,Test,Ack,Unknown,Unknown,Observed,severity_label,Unknown
+dust_storm,Test,Ack,Unknown,Unknown,Observed,certainty_label,Observed
+dust_storm,Test,Ack,Unknown,Unknown,Observed,reference_check,required
+dust_storm,Test,Ack,Unknown,Unknown,Observed,display_lane,test
