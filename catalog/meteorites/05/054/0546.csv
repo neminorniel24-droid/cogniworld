@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 175301,Northwest Africa 2238,17633,Valid,L4,"12,000",Found,2003,,,
 175302,Northwest Africa 2239,17634,Valid,L3-6,"100,000",Found,2002,,,
+175303,Northwest Africa 224,17635,Valid,H3.7,148,Found,2000,,,
