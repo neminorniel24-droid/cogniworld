@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 176101,Northwest Africa 3200,33524,Valid,"Iron, IAB-sHL",512,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
+176102,Northwest Africa 3201,33525,Valid,"Iron, IIAB","1,896",Found,2004,0.000000,0.000000,"(0.0, 0.0)"
