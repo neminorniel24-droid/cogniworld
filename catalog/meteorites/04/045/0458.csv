@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170918,Mayday,15448,Valid,H4,"6,900",Found,1955,39.474440,-96.925000,"(39.47444, -96.925)"
 170919,Mayerthorpe,15449,Valid,"Iron, IAB complex","12,610",Found,1964,53.775000,-115.033330,"(53.775, -115.03333)"
 170920,Mayfield,15450,Valid,H4,"38,400",Found,1972,37.308330,-97.545000,"(37.30833, -97.545)"
+170921,Mayodan,15452,Valid,"Iron, IIAB","15,400",Found,1920,36.383330,-79.866670,"(36.38333, -79.86667)"
