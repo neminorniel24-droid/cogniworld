@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148704,Noblesville,16985,Valid,H4-6,483.7,Fell,1991,40.085280,-86.055000,"(40.08528, -86.055)"
 148705,Nogata,16988,Valid,L6,472,Fell,0860,33.725000,130.750000,"(33.725, 130.75)"
 148706,Nogoya,16989,Valid,CM2,"4,000",Fell,1879,-32.366670,-59.833330,"(-32.36667, -59.83333)"
+148707,Norfork,16994,Valid,"Iron, IIIAB","1,050",Fell,1918,36.216670,-92.266670,"(36.21667, -92.26667)"
