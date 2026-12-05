@@ -219,3 +219,13 @@ cold_wave,System,Ack,Unknown,Unknown,Likely,severity_label,Unknown
 cold_wave,System,Ack,Unknown,Unknown,Likely,certainty_label,Likely
 cold_wave,System,Ack,Unknown,Unknown,Likely,reference_check,required
 cold_wave,System,Ack,Unknown,Unknown,Likely,display_lane,system
+cold_wave,System,Ack,Unknown,Unknown,Possible,delivery,offline_only
+cold_wave,System,Ack,Unknown,Unknown,Possible,authority_verification,unverified
+cold_wave,System,Ack,Unknown,Unknown,Possible,human_review,required
+cold_wave,System,Ack,Unknown,Unknown,Possible,status_label,System
+cold_wave,System,Ack,Unknown,Unknown,Possible,message_label,Ack
+cold_wave,System,Ack,Unknown,Unknown,Possible,urgency_label,Unknown
+cold_wave,System,Ack,Unknown,Unknown,Possible,severity_label,Unknown
+cold_wave,System,Ack,Unknown,Unknown,Possible,certainty_label,Possible
+cold_wave,System,Ack,Unknown,Unknown,Possible,reference_check,required
+cold_wave,System,Ack,Unknown,Unknown,Possible,display_lane,system
