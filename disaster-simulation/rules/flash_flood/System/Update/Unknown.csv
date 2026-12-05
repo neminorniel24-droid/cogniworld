@@ -179,3 +179,13 @@ flash_flood,System,Update,Unknown,Minor,Possible,severity_label,Minor
 flash_flood,System,Update,Unknown,Minor,Possible,certainty_label,Possible
 flash_flood,System,Update,Unknown,Minor,Possible,reference_check,required
 flash_flood,System,Update,Unknown,Minor,Possible,display_lane,system
+flash_flood,System,Update,Unknown,Minor,Unlikely,delivery,offline_only
+flash_flood,System,Update,Unknown,Minor,Unlikely,authority_verification,unverified
+flash_flood,System,Update,Unknown,Minor,Unlikely,human_review,required
+flash_flood,System,Update,Unknown,Minor,Unlikely,status_label,System
+flash_flood,System,Update,Unknown,Minor,Unlikely,message_label,Update
+flash_flood,System,Update,Unknown,Minor,Unlikely,urgency_label,Unknown
+flash_flood,System,Update,Unknown,Minor,Unlikely,severity_label,Minor
+flash_flood,System,Update,Unknown,Minor,Unlikely,certainty_label,Unlikely
+flash_flood,System,Update,Unknown,Minor,Unlikely,reference_check,required
+flash_flood,System,Update,Unknown,Minor,Unlikely,display_lane,system
