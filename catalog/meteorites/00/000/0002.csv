@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148132,Borgo San Donino,5110,Valid,LL6,"1,676",Fell,1808,44.866670,10.050000,"(44.86667, 10.05)"
 148133,Bori,5111,Valid,L6,"8,600",Fell,1894,21.950000,78.033330,"(21.95, 78.03333)"
 148134,Boriskino,5112,Valid,CM2,"1,342",Fell,1930,54.233330,52.483330,"(54.23333, 52.48333)"
+148135,Borkut,5113,Valid,L5,"7,000",Fell,1852,48.150000,24.283330,"(48.15, 24.28333)"
