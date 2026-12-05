@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153443,Cerro La Tiza,44877,Valid,H4,"3,740",Found,2002,-14.533210,-75.775110,"(-14.53321, -75.77511)"
 153444,Cerro los Calvos,5310,Valid,H4-an,68,Found,1986,24.333330,-102.133330,"(24.33333, -102.13333)"
 153445,Chamberlin,5317,Valid,H5,"2,400",Found,1941,36.200000,-102.450000,"(36.2, -102.45)"
+153446,Chambord,5318,Valid,"Iron, IIIAB","6,600",Found,1904,48.450000,-72.066670,"(48.45, -72.06667)"
