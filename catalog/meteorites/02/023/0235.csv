@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159759,Frankel City,10175,Valid,L6,"4,700",Found,1977,32.333330,-102.745000,"(32.33333, -102.745)"
 159760,Frankfort (iron),10176,Valid,"Iron, IIIAB","10,900",Found,1866,38.200000,-84.833330,"(38.2, -84.83333)"
 159761,Franklin,10178,Valid,H5,"9,062",Found,1921,36.716670,-86.566670,"(36.71667, -86.56667)"
+159762,Franklinville,10179,Valid,L6,108,Found,1888,38.500000,-100.000000,"(38.5, -100.0)"
