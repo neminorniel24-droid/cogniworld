@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 164551,Jdiriya,12076,Valid,L5,343,Found,1999,27.233330,-10.450000,"(27.23333, -10.45)"
 164552,Jeedamya,12077,Valid,H6,914,Found,1971,-29.583330,121.166670,"(-29.58333, 121.16667)"
+164553,Jenkins,12080,Valid,"Iron, IAB-MG","55,400",Found,1946,36.824440,-93.761110,"(36.82444, -93.76111)"
