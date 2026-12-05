@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174392,Norcateur,16991,Valid,L6,"3,200",Found,1940,39.816670,-100.200000,"(39.81667, -100.2)"
 174393,Nordheim,16992,Valid,"Iron, ungrouped","15,150",Found,1932,28.866670,-97.616670,"(28.86667, -97.61667)"
 174394,Norfolk,16993,Valid,"Iron, IIIAB","23,000",Found,1907,36.900000,-76.300000,"(36.9, -76.3)"
+174395,Norin-Shibir,16995,Valid,"Iron, ungrouped",3.5,Found,1900,51.850000,107.916670,"(51.85, 107.91667)"
