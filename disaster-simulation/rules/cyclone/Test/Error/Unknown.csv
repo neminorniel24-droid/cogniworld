@@ -219,3 +219,13 @@ cyclone,Test,Error,Unknown,Unknown,Likely,severity_label,Unknown
 cyclone,Test,Error,Unknown,Unknown,Likely,certainty_label,Likely
 cyclone,Test,Error,Unknown,Unknown,Likely,reference_check,required
 cyclone,Test,Error,Unknown,Unknown,Likely,display_lane,test
+cyclone,Test,Error,Unknown,Unknown,Possible,delivery,offline_only
+cyclone,Test,Error,Unknown,Unknown,Possible,authority_verification,unverified
+cyclone,Test,Error,Unknown,Unknown,Possible,human_review,required
+cyclone,Test,Error,Unknown,Unknown,Possible,status_label,Test
+cyclone,Test,Error,Unknown,Unknown,Possible,message_label,Error
+cyclone,Test,Error,Unknown,Unknown,Possible,urgency_label,Unknown
+cyclone,Test,Error,Unknown,Unknown,Possible,severity_label,Unknown
+cyclone,Test,Error,Unknown,Unknown,Possible,certainty_label,Possible
+cyclone,Test,Error,Unknown,Unknown,Possible,reference_check,required
+cyclone,Test,Error,Unknown,Unknown,Possible,display_lane,test
