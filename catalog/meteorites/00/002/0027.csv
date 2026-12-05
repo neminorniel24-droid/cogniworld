@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149391,Acfer 275,283,Valid,H5-6,429,Found,1991,27.633610,4.173060,"(27.63361, 4.17306)"
 149392,Acfer 276,284,Valid,H5,99,Found,1991,27.639720,4.145280,"(27.63972, 4.14528)"
 149393,Acfer 277,285,Valid,Ureilite,41,Found,1991,27.639170,4.142780,"(27.63917, 4.14278)"
+149394,Acfer 278,286,Valid,H5,72,Found,1991,27.638610,4.127220,"(27.63861, 4.12722)"
