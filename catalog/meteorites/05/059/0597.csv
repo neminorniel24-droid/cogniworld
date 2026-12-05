@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177862,Northwest Africa 6369,52636,Valid,"Iron, IAB complex","14,830",Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177863,Northwest Africa 6396,52466,Valid,CK4/5,162,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177864,Northwest Africa 6397,52467,Valid,LL6,215.8,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177865,Northwest Africa 6398,52468,Valid,LL6,372.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
