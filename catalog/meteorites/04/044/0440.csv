@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170025,MacAlpine Hills 02704,15000,Valid,H5,12.55,Found,2002,-84.216670,160.500000,"(-84.21667, 160.5)"
 170026,MacAlpine Hills 02705,15001,Valid,H5,57.97,Found,2002,-84.216670,160.500000,"(-84.21667, 160.5)"
 170027,MacAlpine Hills 02706,15002,Valid,LL5,17.010000000000002,Found,2002,-84.216670,160.500000,"(-84.21667, 160.5)"
+170028,MacAlpine Hills 02707,15003,Valid,LL5,7.94,Found,2002,-84.216670,160.500000,"(-84.21667, 160.5)"
