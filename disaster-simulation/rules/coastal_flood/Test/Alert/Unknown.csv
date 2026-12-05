@@ -169,3 +169,13 @@ coastal_flood,Test,Alert,Unknown,Minor,Likely,severity_label,Minor
 coastal_flood,Test,Alert,Unknown,Minor,Likely,certainty_label,Likely
 coastal_flood,Test,Alert,Unknown,Minor,Likely,reference_check,optional
 coastal_flood,Test,Alert,Unknown,Minor,Likely,display_lane,test
+coastal_flood,Test,Alert,Unknown,Minor,Possible,delivery,offline_only
+coastal_flood,Test,Alert,Unknown,Minor,Possible,authority_verification,unverified
+coastal_flood,Test,Alert,Unknown,Minor,Possible,human_review,required
+coastal_flood,Test,Alert,Unknown,Minor,Possible,status_label,Test
+coastal_flood,Test,Alert,Unknown,Minor,Possible,message_label,Alert
+coastal_flood,Test,Alert,Unknown,Minor,Possible,urgency_label,Unknown
+coastal_flood,Test,Alert,Unknown,Minor,Possible,severity_label,Minor
+coastal_flood,Test,Alert,Unknown,Minor,Possible,certainty_label,Possible
+coastal_flood,Test,Alert,Unknown,Minor,Possible,reference_check,optional
+coastal_flood,Test,Alert,Unknown,Minor,Possible,display_lane,test
