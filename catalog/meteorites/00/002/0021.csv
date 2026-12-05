@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149060,Visuni,24189,Valid,H6,594,Fell,1915,25.450000,70.000000,"(25.45, 70.0)"
 149061,Vouillé,24191,Valid,L6,"20,000",Fell,1831,46.633330,0.166670,"(46.63333, 0.16667)"
 149062,Walters,24210,Valid,L6,"28,100",Fell,1946,34.333330,-98.300000,"(34.33333, -98.3)"
+149063,Warrenton,24215,Valid,CO3.7,"1,600",Fell,1877,38.683330,-91.150000,"(38.68333, -91.15)"
