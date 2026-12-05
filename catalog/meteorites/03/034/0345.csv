@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165263,Jiddat Arkad 002,12170,Valid,H3-5,581,Found,2000,18.425400,56.822620,"(18.4254, 56.82262)"
 165264,Jiddat Arkad 003,56529,Valid,L5,148,Found,,18.968890,56.426110,"(18.96889, 56.42611)"
 165265,Jilong,12172,Valid,Stone-uncl,,Found,1930,,,
+165266,Joe Wright Mountain,12174,Valid,"Iron, IIIAB","42,600",Found,1884,35.766670,-91.500000,"(35.76667, -91.5)"
