@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148874,Salem,23107,Valid,L6,61.4,Fell,1981,44.979170,-122.969440,"(44.97917, -122.96944)"
 148875,Salles,23111,Valid,L5,"9,000",Fell,1798,46.050000,4.633330,"(46.05, 4.63333)"
 148876,Salzwedel,23114,Valid,LL5,43,Fell,1985,52.750000,11.050000,"(52.75, 11.05)"
+148877,Samelia,23115,Valid,"Iron, IIIAB","2,462",Fell,1921,25.666670,74.866670,"(25.66667, 74.86667)"
