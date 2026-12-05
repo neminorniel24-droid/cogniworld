@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149005,Torino,24029,Valid,H6,977,Fell,1988,45.066670,7.666670,"(45.06667, 7.66667)"
 149006,Torrington,24032,Valid,H6,259.10000000000002,Fell,1944,42.066670,-104.166670,"(42.06667, -104.16667)"
 149007,Toulouse,24036,Valid,H6,"1,030",Fell,1812,43.600000,1.400000,"(43.6, 1.4)"
+149008,Tounkin,24037,Valid,OC,"2,000",Fell,1824,51.733330,102.533330,"(51.73333, 102.53333)"
