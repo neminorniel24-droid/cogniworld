@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+heatwave,Actual,Ack,Unknown,Extreme,Observed,delivery,offline_only
+heatwave,Actual,Ack,Unknown,Extreme,Observed,authority_verification,unverified
+heatwave,Actual,Ack,Unknown,Extreme,Observed,human_review,required
+heatwave,Actual,Ack,Unknown,Extreme,Observed,status_label,Actual
+heatwave,Actual,Ack,Unknown,Extreme,Observed,message_label,Ack
+heatwave,Actual,Ack,Unknown,Extreme,Observed,urgency_label,Unknown
+heatwave,Actual,Ack,Unknown,Extreme,Observed,severity_label,Extreme
+heatwave,Actual,Ack,Unknown,Extreme,Observed,certainty_label,Observed
+heatwave,Actual,Ack,Unknown,Extreme,Observed,reference_check,required
+heatwave,Actual,Ack,Unknown,Extreme,Observed,display_lane,simulation_inbox
