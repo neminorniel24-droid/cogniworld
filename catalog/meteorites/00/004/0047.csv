@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150360,Allan Hills 88119,1163,Valid,H7,5.0599999999999996,Found,1988,-76.694580,159.287250,"(-76.69458, 159.28725)"
 150361,Allan Hills 88124,1168,Valid,H5,5.39,Found,1988,-76.680520,159.329690,"(-76.68052, 159.32969)"
 150362,Allan Hills 88129,1173,Valid,L/LL3,4.68,Found,1988,-76.694580,159.287250,"(-76.69458, 159.28725)"
+150363,Allan Hills 88135,1179,Valid,Howardite,4.75,Found,1988,-76.691060,159.281690,"(-76.69106, 159.28169)"
