@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148863,Rowton,22773,Valid,"Iron, IIIAB","3,500",Fell,1876,52.766670,-2.516670,"(52.76667, -2.51667)"
 148864,Ruhobobo,22780,Valid,L6,465.5,Fell,1976,-1.450000,29.833330,"(-1.45, 29.83333)"
 148865,Rumuruti,22782,Valid,R3.8-6,67,Fell,1934,0.266670,36.533330,"(0.26667, 36.53333)"
+148866,Rupota,22783,Valid,L4-6,"6,000",Fell,1949,-10.266670,38.766670,"(-10.26667, 38.76667)"
