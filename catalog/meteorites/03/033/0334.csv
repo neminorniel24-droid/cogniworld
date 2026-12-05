@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164728,Jiddat al Harasis 265,35582,Valid,L6,886.3,Found,2005,19.967650,56.479650,"(19.96765, 56.47965)"
 164729,Jiddat al Harasis 266,35583,Valid,Mesosiderite,150.1,Found,2005,19.973620,56.419670,"(19.97362, 56.41967)"
 164730,Jiddat al Harasis 267,35584,Valid,Mesosiderite,"16,005.5",Found,2005,19.999700,56.411080,"(19.9997, 56.41108)"
+164731,LaPaz Icefield 031122,35791,Valid,L5,6.1,Found,2003,,,
