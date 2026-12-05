@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165331,Karagai,12255,Valid,L6,115,Found,1900,51.116670,57.916670,"(51.11667, 57.91667)"
 165332,Karasburg,12257,Valid,"Iron, IIIAB?","12,000",Found,1964,-27.666670,18.966670,"(-27.66667, 18.96667)"
 165333,Karavannoe,56567,Valid,"Pallasite, PES","132,000",Found,,57.781170,47.679670,"(57.78117, 47.67967)"
+165334,Karee Kloof,12259,Valid,"Iron, IAB-sLL","92,100",Found,1914,-31.600000,25.800000,"(-31.6, 25.8)"
