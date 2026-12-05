@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154847,Delphos (a),6645,Valid,L4,"1,244.7",Found,1968,34.083330,-103.525000,"(34.08333, -103.525)"
 154848,Delphos (b),6646,Valid,OC,548,Found,1968,34.090000,-103.611670,"(34.09, -103.61167)"
 154849,Delphos (c),6647,Valid,L5,885,Found,1977,34.050000,-103.633330,"(34.05, -103.63333)"
+154850,Delphos (d),6648,Valid,H5,276,Found,1969,34.050000,-103.550000,"(34.05, -103.55)"
