@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164503,Ilafegh 015,12020,Valid,L6,72,Found,1989,21.716670,1.500000,"(21.71667, 1.5)"
 164504,Ilafegh 016,12021,Valid,H4,96,Found,1989,21.716670,1.600000,"(21.71667, 1.6)"
 164505,Ilafegh 017,44890,Valid,H5,"1,063",Found,2004,21.590670,1.524170,"(21.59067, 1.52417)"
+164506,Ilimaes (iron),12022,Valid,"Iron, IIIAB","51,700",Found,1870,-26.000000,-70.000000,"(-26.0, -70.0)"
