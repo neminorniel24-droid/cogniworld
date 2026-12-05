@@ -39,3 +39,13 @@ ice_storm,Test,Update,Past,Extreme,Unlikely,severity_label,Extreme
 ice_storm,Test,Update,Past,Extreme,Unlikely,certainty_label,Unlikely
 ice_storm,Test,Update,Past,Extreme,Unlikely,reference_check,required
 ice_storm,Test,Update,Past,Extreme,Unlikely,display_lane,test
+ice_storm,Test,Update,Past,Extreme,Unknown,delivery,offline_only
+ice_storm,Test,Update,Past,Extreme,Unknown,authority_verification,unverified
+ice_storm,Test,Update,Past,Extreme,Unknown,human_review,required
+ice_storm,Test,Update,Past,Extreme,Unknown,status_label,Test
+ice_storm,Test,Update,Past,Extreme,Unknown,message_label,Update
+ice_storm,Test,Update,Past,Extreme,Unknown,urgency_label,Past
+ice_storm,Test,Update,Past,Extreme,Unknown,severity_label,Extreme
+ice_storm,Test,Update,Past,Extreme,Unknown,certainty_label,Unknown
+ice_storm,Test,Update,Past,Extreme,Unknown,reference_check,required
+ice_storm,Test,Update,Past,Extreme,Unknown,display_lane,test
