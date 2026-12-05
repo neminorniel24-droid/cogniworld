@@ -189,3 +189,13 @@ tornado,Exercise,Cancel,Immediate,Minor,Unlikely,severity_label,Minor
 tornado,Exercise,Cancel,Immediate,Minor,Unlikely,certainty_label,Unlikely
 tornado,Exercise,Cancel,Immediate,Minor,Unlikely,reference_check,required
 tornado,Exercise,Cancel,Immediate,Minor,Unlikely,display_lane,exercise
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,delivery,offline_only
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,authority_verification,unverified
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,human_review,required
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,status_label,Exercise
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,message_label,Cancel
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,urgency_label,Immediate
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,severity_label,Minor
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,certainty_label,Unknown
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,reference_check,required
+tornado,Exercise,Cancel,Immediate,Minor,Unknown,display_lane,exercise
