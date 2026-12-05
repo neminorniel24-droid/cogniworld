@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148951,St. Michel,23093,Valid,L6,"17,000",Fell,1910,61.650000,27.200000,"(61.65, 27.2)"
 148952,St.-Chinian,23097,Valid,L6,134.30000000000001,Fell,1959,43.433330,2.950000,"(43.43333, 2.95)"
 148953,Ställdalen,23712,Valid,H5,"34,000",Fell,1876,59.933330,14.950000,"(59.93333, 14.95)"
+148954,Stannern,23713,Valid,Eucrite-mmict,"52,000",Fell,1808,49.283330,15.566670,"(49.28333, 15.56667)"
