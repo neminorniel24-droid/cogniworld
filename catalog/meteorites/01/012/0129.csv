@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154469,Dar al Gani 697,6244,Valid,H6,586,Found,1999,27.116670,16.050000,"(27.11667, 16.05)"
 154470,Dar al Gani 698,6245,Valid,LL5,"10,400",Found,1999,,,
 154471,Dar al Gani 699,6246,Valid,L6,244,Found,1999,27.400000,16.200000,"(27.4, 16.2)"
+154472,Dar al Gani 700,6247,Valid,L6,81,Found,1999,26.966670,16.433330,"(26.96667, 16.43333)"
