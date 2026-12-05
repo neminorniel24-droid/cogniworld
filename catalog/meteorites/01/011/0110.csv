@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153542,Cordes,44707,Valid,H4,54.5,Found,1998,34.303330,-112.166170,"(34.30333, -112.16617)"
 153543,Corn,54859,Valid,H5,"5,176",Found,1994,35.405000,-98.748890,"(35.405, -98.74889)"
 153544,Coronel Arnold,5445,Valid,L,450,Found,1962,-33.066670,-61.000000,"(-33.06667, -61.0)"
+153545,Corowa,5446,Valid,"Iron, IIF","11,340",Found,1964,-36.000000,146.366670,"(-36.0, 146.36667)"
