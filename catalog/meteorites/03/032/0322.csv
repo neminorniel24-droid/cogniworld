@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164102,Hammadah al Hamra 126,11609,Valid,Ureilite,"1,998",Found,1995,28.475000,12.946500,"(28.475, 12.9465)"
 164103,Hammadah al Hamra 127,11610,Valid,LL6,186,Found,1995,28.484330,12.857500,"(28.48433, 12.8575)"
 164104,Hammadah al Hamra 128,11611,Valid,L4/5,968,Found,1995,28.501500,13.032330,"(28.5015, 13.03233)"
+164105,Hammadah al Hamra 129,11612,Valid,H5/6,590,Found,1995,28.461830,13.198500,"(28.46183, 13.1985)"
