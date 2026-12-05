@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174295,Mulga (north),16847,Valid,H6,"19,900",Found,1964,-30.183330,126.366670,"(-30.18333, 126.36667)"
 174296,Mulga (south),16848,Valid,H4,894,Found,1963,-30.200000,126.366670,"(-30.2, 126.36667)"
 174297,Mulga (west),16849,Valid,C5/6-ung,169.2,Found,1971,-30.183330,126.366670,"(-30.18333, 126.36667)"
+174298,Mundrabilla,16852,Valid,"Iron, IAB-ung","24,000,000",Found,1911,-30.783330,127.550000,"(-30.78333, 127.55)"
