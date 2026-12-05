@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148258,Drake Creek,7728,Valid,L6,"5,000",Fell,1827,36.400000,-86.500000,"(36.4, -86.5)"
 148259,Dresden (Ontario),7731,Valid,H6,"47,700",Fell,1939,42.520000,-82.260000,"(42.52, -82.26)"
 148260,Dubrovnik,7736,Valid,L3-6,"1,900",Fell,1951,42.458330,18.441670,"(42.45833, 18.44167)"
+148261,Dunbogan,7743,Valid,L6,30,Fell,1999,-31.666670,152.833330,"(-31.66667, 152.83333)"
