@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159961,Frontier Mountain 03025,30583,Valid,H6,3,Found,2003,-72.952610,160.445470,"(-72.95261, 160.44547)"
 159962,Frontier Mountain 03026,30584,Valid,L6,7.76,Found,2003,-72.954220,160.450970,"(-72.95422, 160.45097)"
 159963,Frontier Mountain 03027,30585,Valid,L3-6,5,Found,2003,-72.952750,160.498190,"(-72.95275, 160.49819)"
+159964,Frontier Mountain 03028,30586,Valid,H5,10.17,Found,2003,-72.952750,160.498330,"(-72.95275, 160.49833)"
