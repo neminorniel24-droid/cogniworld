@@ -159,3 +159,13 @@ tornado,System,Ack,Past,Minor,Observed,severity_label,Minor
 tornado,System,Ack,Past,Minor,Observed,certainty_label,Observed
 tornado,System,Ack,Past,Minor,Observed,reference_check,required
 tornado,System,Ack,Past,Minor,Observed,display_lane,system
+tornado,System,Ack,Past,Minor,Likely,delivery,offline_only
+tornado,System,Ack,Past,Minor,Likely,authority_verification,unverified
+tornado,System,Ack,Past,Minor,Likely,human_review,required
+tornado,System,Ack,Past,Minor,Likely,status_label,System
+tornado,System,Ack,Past,Minor,Likely,message_label,Ack
+tornado,System,Ack,Past,Minor,Likely,urgency_label,Past
+tornado,System,Ack,Past,Minor,Likely,severity_label,Minor
+tornado,System,Ack,Past,Minor,Likely,certainty_label,Likely
+tornado,System,Ack,Past,Minor,Likely,reference_check,required
+tornado,System,Ack,Past,Minor,Likely,display_lane,system
