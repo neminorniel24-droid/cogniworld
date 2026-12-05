@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148307,Forsbach,10163,Valid,H6,240,Fell,1900,50.950000,7.316670,"(50.95, 7.31667)"
 148308,Forsyth,10164,Valid,L6,"16,300",Fell,1829,33.016670,-83.966670,"(33.01667, -83.96667)"
 148309,Fort Flatters,10166,Valid,Stone-uncl,,Fell,1944,28.250000,7.000000,"(28.25, 7.0)"
+148310,Frankfort (stone),10177,Valid,Howardite,650,Fell,1868,34.483330,-87.833330,"(34.48333, -87.83333)"
