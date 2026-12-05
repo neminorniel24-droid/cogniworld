@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+mudflow,Test,Alert,Immediate,Extreme,Observed,delivery,offline_only
+mudflow,Test,Alert,Immediate,Extreme,Observed,authority_verification,unverified
+mudflow,Test,Alert,Immediate,Extreme,Observed,human_review,required
+mudflow,Test,Alert,Immediate,Extreme,Observed,status_label,Test
+mudflow,Test,Alert,Immediate,Extreme,Observed,message_label,Alert
+mudflow,Test,Alert,Immediate,Extreme,Observed,urgency_label,Immediate
+mudflow,Test,Alert,Immediate,Extreme,Observed,severity_label,Extreme
+mudflow,Test,Alert,Immediate,Extreme,Observed,certainty_label,Observed
+mudflow,Test,Alert,Immediate,Extreme,Observed,reference_check,optional
+mudflow,Test,Alert,Immediate,Extreme,Observed,display_lane,test
