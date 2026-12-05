@@ -9,3 +9,13 @@ tornado,System,Alert,Past,Extreme,Observed,severity_label,Extreme
 tornado,System,Alert,Past,Extreme,Observed,certainty_label,Observed
 tornado,System,Alert,Past,Extreme,Observed,reference_check,optional
 tornado,System,Alert,Past,Extreme,Observed,display_lane,system
+tornado,System,Alert,Past,Extreme,Likely,delivery,offline_only
+tornado,System,Alert,Past,Extreme,Likely,authority_verification,unverified
+tornado,System,Alert,Past,Extreme,Likely,human_review,required
+tornado,System,Alert,Past,Extreme,Likely,status_label,System
+tornado,System,Alert,Past,Extreme,Likely,message_label,Alert
+tornado,System,Alert,Past,Extreme,Likely,urgency_label,Past
+tornado,System,Alert,Past,Extreme,Likely,severity_label,Extreme
+tornado,System,Alert,Past,Extreme,Likely,certainty_label,Likely
+tornado,System,Alert,Past,Extreme,Likely,reference_check,optional
+tornado,System,Alert,Past,Extreme,Likely,display_lane,system
