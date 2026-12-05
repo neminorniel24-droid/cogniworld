@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160689,Graves Nunataks 06137,47386,Valid,L5,198.7,Found,2006,,,
 160690,Graves Nunataks 06138,47387,Valid,L6,134.6,Found,2006,,,
 160691,Graves Nunataks 06139,47388,Valid,LL5,148,Found,2006,,,
+160692,Graves Nunataks 06140,49529,Valid,L5,139.30000000000001,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
