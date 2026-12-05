@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151402,Allan Hills A81312,2270,Valid,CM2,0.7,Found,1981,-76.688610,159.383050,"(-76.68861, 159.38305)"
 151403,Allan Hills A81313,2271,Valid,Eucrite-pmict,0.5,Found,1981,-76.689170,159.364170,"(-76.68917, 159.36417)"
 151404,Allan Hills A81314,2272,Valid,H5,2.9,Found,1981,-76.688610,159.368890,"(-76.68861, 159.36889)"
+151405,Allan Hills A81315,2273,Valid,Acapulcoite,2.5,Found,1981,-76.688610,159.368890,"(-76.68861, 159.36889)"
