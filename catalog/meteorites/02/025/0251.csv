@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160572,Gebel Kamil,52031,Valid,"Iron, ungrouped","1,600,000",Found,2009,22.018330,26.087780,"(22.01833, 26.08778)"
 160573,Genichesk,10871,Valid,L5/6,531,Found,1927,46.700000,32.600000,"(46.7, 32.6)"
 160574,Geologists Range 85700,10872,Valid,L6,"2,409",Found,1985,-82.500000,155.500000,"(-82.5, 155.5)"
+160575,Geologists Range 85701,10873,Valid,L6,438.6,Found,1985,-82.500000,155.500000,"(-82.5, 155.5)"
