@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148678,Naragh,16909,Valid,H6,"2,700",Fell,1974,33.750000,51.500000,"(33.75, 51.5)"
 148679,Narellan,16912,Valid,L6,367.5,Fell,1928,-34.050000,150.688890,"(-34.05, 150.68889)"
 148680,Narni,16914,Valid,Stone-uncl,,Fell,0920,42.516670,12.516670,"(42.51667, 12.51667)"
+148681,Nassirah,16922,Valid,H4,347,Fell,1936,-21.733330,165.900000,"(-21.73333, 165.9)"
