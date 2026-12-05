@@ -219,3 +219,13 @@ hail,Actual,Error,Future,Unknown,Likely,severity_label,Unknown
 hail,Actual,Error,Future,Unknown,Likely,certainty_label,Likely
 hail,Actual,Error,Future,Unknown,Likely,reference_check,required
 hail,Actual,Error,Future,Unknown,Likely,display_lane,simulation_inbox
+hail,Actual,Error,Future,Unknown,Possible,delivery,offline_only
+hail,Actual,Error,Future,Unknown,Possible,authority_verification,unverified
+hail,Actual,Error,Future,Unknown,Possible,human_review,required
+hail,Actual,Error,Future,Unknown,Possible,status_label,Actual
+hail,Actual,Error,Future,Unknown,Possible,message_label,Error
+hail,Actual,Error,Future,Unknown,Possible,urgency_label,Future
+hail,Actual,Error,Future,Unknown,Possible,severity_label,Unknown
+hail,Actual,Error,Future,Unknown,Possible,certainty_label,Possible
+hail,Actual,Error,Future,Unknown,Possible,reference_check,required
+hail,Actual,Error,Future,Unknown,Possible,display_lane,simulation_inbox
