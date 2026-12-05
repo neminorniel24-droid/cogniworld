@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174108,Miller Range 11291,57132,Valid,Eucrite-br,102.1,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
 174109,Miller Range 11292,57133,Valid,Eucrite-br,40.299999999999997,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
 174110,Miller Range 11294,57134,Valid,Howardite,3.8,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
+174111,Miller Range 11296,57135,Valid,Howardite,74.2,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
