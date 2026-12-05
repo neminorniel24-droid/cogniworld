@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151296,Allan Hills A81205,2165,Valid,L6,2.8,Found,1981,-76.695000,159.386110,"(-76.695, 159.38611)"
 151297,Allan Hills A81206,2166,Valid,H4,3.8,Found,1981,-76.681110,159.346110,"(-76.68111, 159.34611)"
 151298,Allan Hills A81207,2167,Valid,H5,14.1,Found,1981,-76.710490,158.784810,"(-76.71049, 158.78481)"
+151299,Allan Hills A81208,2168,Valid,Mesosiderite,1.6,Found,1981,-76.684170,159.357500,"(-76.68417, 159.3575)"
