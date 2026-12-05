@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157197,El Atchane 002,7779,Valid,H6,164,Found,1991,29.698890,4.058890,"(29.69889, 4.05889)"
 157198,El Atchane 003,7780,Valid,L6,"9,000",Found,1991,29.759440,4.208610,"(29.75944, 4.20861)"
 157199,El Atchane 004,7781,Valid,H4/5,133,Found,1991,29.763060,4.235280,"(29.76306, 4.23528)"
+157200,El Atchane 005,7782,Valid,H5,132,Found,1991,29.537220,4.226390,"(29.53722, 4.22639)"
