@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173588,Miller Range 090508,55006,Valid,H5,1.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173589,Miller Range 090509,55007,Valid,H6,0.9,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173590,Miller Range 090510,54302,Valid,H6,0.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173591,Miller Range 090511,54303,Valid,H6,0.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
