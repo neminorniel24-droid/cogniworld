@@ -139,3 +139,13 @@ coastal_flood,Actual,Ack,Expected,Moderate,Unlikely,severity_label,Moderate
 coastal_flood,Actual,Ack,Expected,Moderate,Unlikely,certainty_label,Unlikely
 coastal_flood,Actual,Ack,Expected,Moderate,Unlikely,reference_check,required
 coastal_flood,Actual,Ack,Expected,Moderate,Unlikely,display_lane,simulation_inbox
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,delivery,offline_only
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,authority_verification,unverified
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,human_review,required
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,status_label,Actual
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,message_label,Ack
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,urgency_label,Expected
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,severity_label,Moderate
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,certainty_label,Unknown
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,reference_check,required
+coastal_flood,Actual,Ack,Expected,Moderate,Unknown,display_lane,simulation_inbox
