@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177977,Northwest Africa 6593,53729,Valid,L3,635.79999999999995,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177978,Northwest Africa 6594,53501,Valid,Eucrite,"3,050",Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177979,Northwest Africa 6600,53623,Valid,Ureilite,439,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177980,Northwest Africa 6601,53624,Valid,Eucrite,276.2,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
