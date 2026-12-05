@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148210,Colby (Wisconsin),5395,Valid,L6,"104,000",Fell,1917,44.900000,-90.283330,"(44.9, -90.28333)"
 148211,Cold Bokkeveld,5397,Valid,CM2,"5,200",Fell,1838,-33.133330,19.383330,"(-33.13333, 19.38333)"
 148212,Coleman,5401,Valid,L6,469,Fell,1994,43.761110,-84.507780,"(43.76111, -84.50778)"
+148213,Collescipoli,5403,Valid,H5,"5,000",Fell,1890,42.533330,12.616670,"(42.53333, 12.61667)"
