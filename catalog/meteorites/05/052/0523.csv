@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174192,Motpena (b),16761,Valid,Chondrite-ung,304,Found,1972,-31.200000,138.300000,"(-31.2, 138.3)"
 174193,Mount Ayliff,16763,Valid,"Iron, IAB-MG","13,600",Found,1907,-30.816670,29.350000,"(-30.81667, 29.35)"
 174194,Mount Baldr A76001,16764,Valid,H6,"4,108",Found,1976,-77.583890,160.326390,"(-77.58389, 160.32639)"
+174195,Mount Baldr A76002,16765,Valid,H6,"13,773",Found,1976,-77.583890,160.373610,"(-77.58389, 160.37361)"
