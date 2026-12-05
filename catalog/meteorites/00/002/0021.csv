@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149065,Werdama,47344,Valid,H5,"4,000",Fell,2006,32.797320,21.787130,"(32.79732, 21.78713)"
 149066,Wessely,24244,Valid,H5,"3,750",Fell,1831,48.950000,17.383330,"(48.95, 17.38333)"
 149067,Weston,24249,Valid,H4,"150,000",Fell,1807,41.266667,-73.266667,"(41.266667, -73.266667)"
+149068,Wethersfield (1971),24250,Valid,L6,350,Fell,1971,41.700000,-72.650000,"(41.7, -72.65)"
