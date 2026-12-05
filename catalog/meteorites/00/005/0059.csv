@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150970,Allan Hills A78229,1842,Valid,H6,1.9,Found,1978,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150971,Cumulus Hills 04052,46010,Valid,LL5,"1,511.2",Found,2004,,,
 150972,Allan Hills A78230,1843,Valid,Acapulcoite,3.87,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150973,Allan Hills A78231,1844,Valid,H6,1.9,Found,1978,-76.716670,159.666670,"(-76.71667, 159.66667)"
