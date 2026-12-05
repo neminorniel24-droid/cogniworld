@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153866,Dar al Gani 1048,44881,Valid,Lunar (feldsp. breccia),0.8,Found,2001,27.201670,16.311170,"(27.20167, 16.31117)"
 153867,Dar al Gani 1049 ,47348,Valid,H5,88,Found,2007,27.266330,16.357830,"(27.26633, 16.35783)"
 153868,Dar al Gani 105,5655,Valid,H6,85,Found,1996,27.133830,16.065330,"(27.13383, 16.06533)"
+153869,Dar al Gani 1050 ,47349,Valid,H6,265,Found,2007,28.214170,15.550830,"(28.21417, 15.55083)"
