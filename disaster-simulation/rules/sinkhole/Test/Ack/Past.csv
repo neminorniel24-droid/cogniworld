@@ -29,3 +29,13 @@ sinkhole,Test,Ack,Past,Extreme,Possible,severity_label,Extreme
 sinkhole,Test,Ack,Past,Extreme,Possible,certainty_label,Possible
 sinkhole,Test,Ack,Past,Extreme,Possible,reference_check,required
 sinkhole,Test,Ack,Past,Extreme,Possible,display_lane,test
+sinkhole,Test,Ack,Past,Extreme,Unlikely,delivery,offline_only
+sinkhole,Test,Ack,Past,Extreme,Unlikely,authority_verification,unverified
+sinkhole,Test,Ack,Past,Extreme,Unlikely,human_review,required
+sinkhole,Test,Ack,Past,Extreme,Unlikely,status_label,Test
+sinkhole,Test,Ack,Past,Extreme,Unlikely,message_label,Ack
+sinkhole,Test,Ack,Past,Extreme,Unlikely,urgency_label,Past
+sinkhole,Test,Ack,Past,Extreme,Unlikely,severity_label,Extreme
+sinkhole,Test,Ack,Past,Extreme,Unlikely,certainty_label,Unlikely
+sinkhole,Test,Ack,Past,Extreme,Unlikely,reference_check,required
+sinkhole,Test,Ack,Past,Extreme,Unlikely,display_lane,test
