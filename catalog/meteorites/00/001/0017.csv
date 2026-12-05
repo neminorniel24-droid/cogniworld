@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148895,Schönenberg,23460,Valid,L6,"8,000",Fell,1846,48.116670,10.466670,"(48.11667, 10.46667)"
 148896,Searsmont,23472,Valid,H5,"5,400",Fell,1871,44.366670,-69.200000,"(44.36667, -69.2)"
 148897,Sediköy,23473,Valid,L6,240,Fell,1917,38.300000,27.133330,"(38.3, 27.13333)"
+148898,Segowlie,23476,Valid,LL6,"6,930",Fell,1853,26.750000,84.783330,"(26.75, 84.78333)"
