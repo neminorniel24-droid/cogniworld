@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150519,Allan Hills A77080,1393,Valid,L3,1.1399999999999999,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150520,Allan Hills A77081,1394,Valid,Acapulcoite,8.6,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150521,Allan Hills A77082,1395,Valid,H5,12,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150522,Allan Hills A77083,1396,Valid,H4,9.07,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
