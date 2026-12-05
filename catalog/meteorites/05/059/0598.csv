@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177906,Northwest Africa 6485,52846,Valid,LL-melt rock,41.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177907,Northwest Africa 6486,52847,Valid,L-melt rock,4.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177908,Northwest Africa 6488,52849,Valid,Eucrite-br,"2,370",Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177909,Northwest Africa 6489,52850,Valid,Diogenite,3.2,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
