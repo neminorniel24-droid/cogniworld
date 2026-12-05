@@ -79,3 +79,13 @@ tsunami,Draft,Cancel,Unknown,Severe,Possible,severity_label,Severe
 tsunami,Draft,Cancel,Unknown,Severe,Possible,certainty_label,Possible
 tsunami,Draft,Cancel,Unknown,Severe,Possible,reference_check,required
 tsunami,Draft,Cancel,Unknown,Severe,Possible,display_lane,draft
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,delivery,offline_only
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,authority_verification,unverified
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,human_review,required
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,status_label,Draft
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,message_label,Cancel
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,urgency_label,Unknown
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,severity_label,Severe
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,certainty_label,Unlikely
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,reference_check,required
+tsunami,Draft,Cancel,Unknown,Severe,Unlikely,display_lane,draft
