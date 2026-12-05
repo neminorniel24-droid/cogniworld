@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165459,Lake Carnegie,55549,Valid,Eucrite-cm,12.1,Found,1992,-26.216670,122.500000,"(-26.21667, 122.5)"
 165460,Lake Frome 001,12438,Valid,H5,32.5,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
 165461,Lake Frome 002,12439,Valid,H5,201,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
+165462,Lake Frome 003,12440,Valid,H6,5,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
