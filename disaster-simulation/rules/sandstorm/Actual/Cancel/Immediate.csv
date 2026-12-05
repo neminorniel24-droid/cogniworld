@@ -149,3 +149,13 @@ sandstorm,Actual,Cancel,Immediate,Moderate,Unknown,severity_label,Moderate
 sandstorm,Actual,Cancel,Immediate,Moderate,Unknown,certainty_label,Unknown
 sandstorm,Actual,Cancel,Immediate,Moderate,Unknown,reference_check,required
 sandstorm,Actual,Cancel,Immediate,Moderate,Unknown,display_lane,simulation_inbox
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,delivery,offline_only
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,authority_verification,unverified
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,human_review,required
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,status_label,Actual
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,message_label,Cancel
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,urgency_label,Immediate
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,severity_label,Minor
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,certainty_label,Observed
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,reference_check,required
+sandstorm,Actual,Cancel,Immediate,Minor,Observed,display_lane,simulation_inbox
