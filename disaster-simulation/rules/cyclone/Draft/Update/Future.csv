@@ -159,3 +159,13 @@ cyclone,Draft,Update,Future,Minor,Observed,severity_label,Minor
 cyclone,Draft,Update,Future,Minor,Observed,certainty_label,Observed
 cyclone,Draft,Update,Future,Minor,Observed,reference_check,required
 cyclone,Draft,Update,Future,Minor,Observed,display_lane,draft
+cyclone,Draft,Update,Future,Minor,Likely,delivery,offline_only
+cyclone,Draft,Update,Future,Minor,Likely,authority_verification,unverified
+cyclone,Draft,Update,Future,Minor,Likely,human_review,required
+cyclone,Draft,Update,Future,Minor,Likely,status_label,Draft
+cyclone,Draft,Update,Future,Minor,Likely,message_label,Update
+cyclone,Draft,Update,Future,Minor,Likely,urgency_label,Future
+cyclone,Draft,Update,Future,Minor,Likely,severity_label,Minor
+cyclone,Draft,Update,Future,Minor,Likely,certainty_label,Likely
+cyclone,Draft,Update,Future,Minor,Likely,reference_check,required
+cyclone,Draft,Update,Future,Minor,Likely,display_lane,draft
