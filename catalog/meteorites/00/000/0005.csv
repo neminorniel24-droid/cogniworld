@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148278,Elbert,7822,Valid,LL6,680.5,Fell,1998,39.246670,-104.588170,"(39.24667, -104.58817)"
 148279,Elbogen,7823,Valid,"Iron, IID","107,000",Fell,1399,50.183330,12.733330,"(50.18333, 12.73333)"
 148280,Elenovka,7824,Valid,L5,"54,640",Fell,1951,47.833330,37.666670,"(47.83333, 37.66667)"
+148281,Ellemeet,10019,Valid,Diogenite,"1,470",Fell,1925,51.750000,4.000000,"(51.75, 4.0)"
