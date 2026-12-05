@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148382,Holetta,11895,Valid,Stone-uncl,"1,415",Fell,1923,9.066670,38.416670,"(9.06667, 38.41667)"
 148383,Homestead,11901,Valid,L5,"230,000",Fell,1875,41.800000,-91.866670,"(41.8, -91.86667)"
 148384,Honolulu,11904,Valid,L5,"2,420",Fell,1825,21.300000,-157.866670,"(21.3, -157.86667)"
+148385,Hotse,11913,Valid,L6,180,Fell,1956,35.666670,115.500000,"(35.66667, 115.5)"
