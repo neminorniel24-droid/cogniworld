@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177217,Northwest Africa 521,17771,Valid,CK4,376,Found,2000,,,
 177218,Northwest Africa 5210,47329,Valid,Lodranite,28.8,Found,2007,,,
 177219,Northwest Africa 5211,47330,Valid,CK,276,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+177220,Northwest Africa 5212,47331,Valid,CV3,181,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
