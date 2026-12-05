@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,delivery,offline_only
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,authority_verification,unverified
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,human_review,required
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,status_label,Actual
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,message_label,Cancel
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,urgency_label,Unknown
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,severity_label,Extreme
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,certainty_label,Observed
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,reference_check,required
+earthquake,Actual,Cancel,Unknown,Extreme,Observed,display_lane,simulation_inbox
