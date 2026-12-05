@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172084,Meteorite Hills A78026,16622,Valid,H6,75.2,Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
 172085,Meteorite Hills A78027,16623,Valid,H6,52.5,Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
 172086,Meteorite Hills A78028,16624,Valid,L6,"20,657",Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
+172087,Metsäkylä,16625,Valid,H4,"1,200",Found,1938,60.650000,27.066670,"(60.65, 27.06667)"
