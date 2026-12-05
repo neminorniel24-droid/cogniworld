@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148694,Nicorps,16970,Valid,Stone-uncl,,Fell,1750,49.033330,-1.433330,"(49.03333, -1.43333)"
 148695,Niger (L6),16974,Valid,L6,3.3,Fell,1967,,,
 148696,Niger (LL6),16975,Valid,LL6,3.3,Fell,1967,,,
+148697,Nikolaevka,16976,Valid,H4,"3,996",Fell,1935,52.450000,78.633330,"(52.45, 78.63333)"
