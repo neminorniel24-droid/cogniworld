@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153476,Clarion,5372,Valid,H4,20,Found,1986,12.500000,-137.700000,"(12.5, -137.7)"
 153477,Clark County,5373,Valid,"Iron, IIIF","11,300",Found,1937,38.000000,-84.166670,"(38.0, -84.16667)"
 153478,Claytonville,5375,Valid,L5,"15,600",Found,1964,34.346670,-101.490000,"(34.34667, -101.49)"
+153479,Claytonville (b),5376,Valid,OC,"5,136",Found,1978,34.348330,-101.658330,"(34.34833, -101.65833)"
