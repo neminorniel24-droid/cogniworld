@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176913,Northwest Africa 4726,45653,Valid,H/L5,488,Found,2006,,,
 176914,Northwest Africa 4727,45003,Valid,L6,605,Found,2006,,,
 176915,Northwest Africa 473,17741,Valid,L4,45.8,Found,2000,31.960000,-4.128330,"(31.96, -4.12833)"
+176916,Northwest Africa 4734,45660,Valid,Lunar,"1,372",Found,2006,,,
