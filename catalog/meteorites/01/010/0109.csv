@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153477,Clark County,5373,Valid,"Iron, IIIF","11,300",Found,1937,38.000000,-84.166670,"(38.0, -84.16667)"
 153478,Claytonville,5375,Valid,L5,"15,600",Found,1964,34.346670,-101.490000,"(34.34667, -101.49)"
 153479,Claytonville (b),5376,Valid,OC,"5,136",Found,1978,34.348330,-101.658330,"(34.34833, -101.65833)"
+153480,Cleburne,5377,Valid,"Iron, IVA","6,800",Found,1907,32.316670,-97.416670,"(32.31667, -97.41667)"
