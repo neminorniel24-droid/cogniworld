@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148565,Macau,15370,Valid,H5,"1,500",Fell,1836,-5.200000,-36.666670,"(-5.2, -36.66667)"
 148566,Machinga,15371,Valid,L6,"93,200",Fell,1981,-15.212220,35.242220,"(-15.21222, 35.24222)"
 148567,Macibini,15372,Valid,Eucrite-pmict,"1,995",Fell,1936,-28.833330,31.950000,"(-28.83333, 31.95)"
+148568,Madhipura,15379,Valid,L,"1,000",Fell,1950,25.916670,86.366670,"(25.91667, 86.36667)"
