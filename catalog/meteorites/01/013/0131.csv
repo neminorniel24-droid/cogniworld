@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 154551,Dar al Gani 779,6326,Valid,Howardite,"18,800",Found,1999,26.992330,16.437500,"(26.99233, 16.4375)"
 154552,Dar al Gani 780,6327,Valid,H5,56.7,Found,2000,26.987170,16.437170,"(26.98717, 16.43717)"
+154553,Dar al Gani 781,6328,Valid,L6,13.7,Found,2000,27.016170,16.468000,"(27.01617, 16.468)"
