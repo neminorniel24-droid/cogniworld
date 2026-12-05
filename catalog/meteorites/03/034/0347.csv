@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165357,King Solomon,12314,Valid,Iron,,Found,1952,-20.699440,139.804170,"(-20.69944, 139.80417)"
 165358,King Tut,12315,Valid,L5,19.510000000000002,Found,1997,35.923330,-114.101670,"(35.92333, -114.10167)"
 165359,Kingfisher,12317,Valid,L5,"8,180",Found,1950,35.833330,-97.933330,"(35.83333, -97.93333)"
+165360,Kingston,12318,Valid,"Iron, ungrouped","12,900",Found,1891,32.900000,-107.733330,"(32.9, -107.73333)"
