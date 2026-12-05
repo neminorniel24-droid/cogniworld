@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149604,Al Huwaysah 004,55406,Valid,H5,141.51,Found,2010,22.747330,55.395220,"(22.74733, 55.39522)"
 149605,Al Huwaysah 005,55636,Valid,L(LL)3.5-3.7,"1,228.0999999999999",Found,2010,22.733420,55.331220,"(22.73342, 55.33122)"
 149606,Al Huwaysah 006,55407,Valid,L6,16.41,Found,2010,22.737430,55.319100,"(22.73743, 55.3191)"
+149607,Al Huwaysah 007,55408,Valid,L6,1.56,Found,2010,22.733930,55.320400,"(22.73393, 55.3204)"
