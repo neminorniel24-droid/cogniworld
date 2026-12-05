@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157167,Dronino,7732,Valid,"Iron, ungrouped","40,000",Found,2000,54.746670,41.421670,"(54.74667, 41.42167)"
 157168,Drum Mountains,7733,Valid,"Iron, IIIAB","529,000",Found,1944,39.500000,-112.900000,"(39.5, -112.9)"
 157169,Dry Lake Valley,7734,Valid,L6,3.5,Found,2000,37.726830,-114.786500,"(37.72683, -114.7865)"
+157170,Duan,7735,Valid,Iron,,Found,,23.900000,108.100000,"(23.9, 108.1)"
