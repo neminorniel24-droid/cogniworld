@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150073,Cumulus Hills 04046,32512,Valid,L5,9,Found,2003,,,
 150074,Allan Hills 85011,877,Valid,CM2,10.7,Found,1985,-76.827280,156.166450,"(-76.82728, 156.16645)"
 150075,Allan Hills 85012,878,Valid,CM2,3.9,Found,1985,-77.035000,157.183330,"(-77.035, 157.18333)"
+150076,Allan Hills 85013,879,Valid,CM2,130.4,Found,1985,-76.890570,156.462680,"(-76.89057, 156.46268)"
