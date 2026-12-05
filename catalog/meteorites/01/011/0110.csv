@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153513,Commodore,5416,Valid,H6,304.3,Found,1972,-31.200000,138.300000,"(-31.2, 138.3)"
 153514,Conception Junction,53877,Valid,"Pallasite, PMG-an","17,000",Found,2006,40.266667,-94.683333,"(40.266667, -94.683333)"
 153515,Concho,5417,Valid,L6,"93,500",Found,1939,32.000000,-101.500000,"(32.0, -101.5)"
+153516,Contis-Plage,55768,Valid,H5,44,Found,2000,44.083330,-1.316670,"(44.08333, -1.31667)"
