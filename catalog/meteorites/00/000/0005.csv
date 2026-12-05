@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148289,Erxleben,10049,Valid,H6,"2,250",Fell,1812,52.216670,11.250000,"(52.21667, 11.25)"
 148290,Esnandes,10051,Valid,L6,"1,500",Fell,1837,46.250000,-1.100000,"(46.25, -1.1)"
 148291,Essebi,10055,Valid,C2-ung,500,Fell,1957,2.883330,30.833330,"(2.88333, 30.83333)"
+148292,Estherville,10059,Valid,Mesosiderite-A3/4,"320,000",Fell,1879,43.416670,-94.833330,"(43.41667, -94.83333)"
