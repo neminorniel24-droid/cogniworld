@@ -149,3 +149,13 @@ lightning,Exercise,Update,Unknown,Moderate,Unknown,severity_label,Moderate
 lightning,Exercise,Update,Unknown,Moderate,Unknown,certainty_label,Unknown
 lightning,Exercise,Update,Unknown,Moderate,Unknown,reference_check,required
 lightning,Exercise,Update,Unknown,Moderate,Unknown,display_lane,exercise
+lightning,Exercise,Update,Unknown,Minor,Observed,delivery,offline_only
+lightning,Exercise,Update,Unknown,Minor,Observed,authority_verification,unverified
+lightning,Exercise,Update,Unknown,Minor,Observed,human_review,required
+lightning,Exercise,Update,Unknown,Minor,Observed,status_label,Exercise
+lightning,Exercise,Update,Unknown,Minor,Observed,message_label,Update
+lightning,Exercise,Update,Unknown,Minor,Observed,urgency_label,Unknown
+lightning,Exercise,Update,Unknown,Minor,Observed,severity_label,Minor
+lightning,Exercise,Update,Unknown,Minor,Observed,certainty_label,Observed
+lightning,Exercise,Update,Unknown,Minor,Observed,reference_check,required
+lightning,Exercise,Update,Unknown,Minor,Observed,display_lane,exercise
