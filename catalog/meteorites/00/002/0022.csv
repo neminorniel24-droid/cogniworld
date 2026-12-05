@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149109,Zomba,30412,Valid,L6,"7,500",Fell,1899,-15.183330,35.283330,"(-15.18333, 35.28333)"
 149110,Zsadany,30413,Valid,H5,552,Fell,1875,46.933330,21.500000,"(46.93333, 21.5)"
 149111,Zvonkov,30415,Valid,H6,"2,568",Fell,1955,50.200000,30.250000,"(50.2, 30.25)"
+149112,Abajo,4,Valid,H5,331,Found,1982,26.800000,-105.416670,"(26.8, -105.41667)"
