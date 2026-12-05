@@ -169,3 +169,13 @@ drought,Draft,Ack,Immediate,Minor,Likely,severity_label,Minor
 drought,Draft,Ack,Immediate,Minor,Likely,certainty_label,Likely
 drought,Draft,Ack,Immediate,Minor,Likely,reference_check,required
 drought,Draft,Ack,Immediate,Minor,Likely,display_lane,draft
+drought,Draft,Ack,Immediate,Minor,Possible,delivery,offline_only
+drought,Draft,Ack,Immediate,Minor,Possible,authority_verification,unverified
+drought,Draft,Ack,Immediate,Minor,Possible,human_review,required
+drought,Draft,Ack,Immediate,Minor,Possible,status_label,Draft
+drought,Draft,Ack,Immediate,Minor,Possible,message_label,Ack
+drought,Draft,Ack,Immediate,Minor,Possible,urgency_label,Immediate
+drought,Draft,Ack,Immediate,Minor,Possible,severity_label,Minor
+drought,Draft,Ack,Immediate,Minor,Possible,certainty_label,Possible
+drought,Draft,Ack,Immediate,Minor,Possible,reference_check,required
+drought,Draft,Ack,Immediate,Minor,Possible,display_lane,draft
