@@ -129,3 +129,13 @@ heatwave,System,Ack,Future,Moderate,Possible,severity_label,Moderate
 heatwave,System,Ack,Future,Moderate,Possible,certainty_label,Possible
 heatwave,System,Ack,Future,Moderate,Possible,reference_check,required
 heatwave,System,Ack,Future,Moderate,Possible,display_lane,system
+heatwave,System,Ack,Future,Moderate,Unlikely,delivery,offline_only
+heatwave,System,Ack,Future,Moderate,Unlikely,authority_verification,unverified
+heatwave,System,Ack,Future,Moderate,Unlikely,human_review,required
+heatwave,System,Ack,Future,Moderate,Unlikely,status_label,System
+heatwave,System,Ack,Future,Moderate,Unlikely,message_label,Ack
+heatwave,System,Ack,Future,Moderate,Unlikely,urgency_label,Future
+heatwave,System,Ack,Future,Moderate,Unlikely,severity_label,Moderate
+heatwave,System,Ack,Future,Moderate,Unlikely,certainty_label,Unlikely
+heatwave,System,Ack,Future,Moderate,Unlikely,reference_check,required
+heatwave,System,Ack,Future,Moderate,Unlikely,display_lane,system
