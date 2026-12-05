@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148389,Hungen,11986,Valid,H6,112,Fell,1877,50.300000,8.916670,"(50.3, 8.91667)"
 148390,Hvittis,11989,Valid,EL6,"14,000",Fell,1901,61.183330,22.683330,"(61.18333, 22.68333)"
 148391,Ibbenbüren,11992,Valid,Diogenite,"2,000",Fell,1870,52.283330,7.700000,"(52.28333, 7.7)"
+148392,Ibitira,11993,Valid,Eucrite-mmict,"2,500",Fell,1957,-20.000000,-45.000000,"(-20.0, -45.0)"
