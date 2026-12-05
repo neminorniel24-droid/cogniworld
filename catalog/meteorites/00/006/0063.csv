@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151189,Allan Hills A81099,2059,Valid,L6,151.6,Found,1981,-76.731690,158.807150,"(-76.73169, 158.80715)"
 151190,Allan Hills A81100,2060,Valid,H5,154.6,Found,1981,-76.716670,159.666670,"(-76.71667, 159.66667)"
 151191,Allan Hills A81101,2061,Valid,Ureilite,119.2,Found,1981,-76.751390,159.333610,"(-76.75139, 159.33361)"
+151192,Allan Hills A81102,2062,Valid,H6,196,Found,1981,-76.698610,159.395830,"(-76.69861, 159.39583)"
