@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149723,Allan Hills 83010,530,Valid,LL3.3,395.2,Found,1983,-76.769910,158.140500,"(-76.76991, 158.1405)"
 149724,Allan Hills 83011,531,Valid,L5,213.3,Found,1983,-76.693890,159.387500,"(-76.69389, 159.3875)"
 149725,Allan Hills 83012,532,Valid,H5,202.7,Found,1983,-76.713560,158.777540,"(-76.71356, 158.77754)"
+149726,Allan Hills 83013,533,Valid,H6,246.3,Found,1983,-76.758890,159.346110,"(-76.75889, 159.34611)"
