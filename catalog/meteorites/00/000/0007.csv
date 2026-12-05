@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148364,Haraiya,11824,Valid,Eucrite-mmict,"1,000",Fell,1878,26.800000,82.533330,"(26.8, 82.53333)"
 148365,Haripura,11829,Valid,CM2,315,Fell,1921,28.383330,75.783330,"(28.38333, 75.78333)"
 148366,Harleton,11830,Valid,L6,"8,360",Fell,1961,32.675000,-94.511670,"(32.675, -94.51167)"
+148367,Harrison County,11842,Valid,L6,680,Fell,1859,38.250000,-86.166670,"(38.25, -86.16667)"
