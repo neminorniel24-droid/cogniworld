@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163947,Guizhou,11447,Valid,Iron,,Found,,25.400000,107.500000,"(25.4, 107.5)"
 163948,Gullhögen 001,44889,Relict,Relict OC,,Found,2000,58.383330,13.800000,"(58.38333, 13.8)"
 163949,Gun Creek,11451,Valid,"Iron, ungrouped","22,700",Found,1909,34.000000,-111.000000,"(34.0, -111.0)"
+163950,Gundaring,11452,Valid,"Iron, IIIAB","112,500",Found,1937,-33.300000,117.666670,"(-33.3, 117.66667)"
