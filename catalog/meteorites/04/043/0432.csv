@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169630,Lewis Cliff 99200,14641,Valid,L6,8.8000000000000007,Found,1999,-84.266670,161.500000,"(-84.26667, 161.5)"
 169631,Lewis Cliff 99201,14642,Valid,L6,30.2,Found,1999,-84.266670,161.500000,"(-84.26667, 161.5)"
 169632,Lewiston,14643,Valid,H4,"4,416",Found,1983,34.008330,-103.602780,"(34.00833, -103.60278)"
+169633,Lexington County,14644,Valid,"Iron, IAB-MG","4,760",Found,1880,34.000000,-81.250000,"(34.0, -81.25)"
