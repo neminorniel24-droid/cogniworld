@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157208,El Atchane 013,30561,Valid,H5,720,Found,2002,29.975000,4.666670,"(29.975, 4.66667)"
 157209,El Atchane 014,54593,Valid,L~5,13,Found,1997,29.166670,3.733330,"(29.16667, 3.73333)"
 157210,El Atchane 015,54594,Valid,H~4,717,Found,1997,28.900000,4.516670,"(28.9, 4.51667)"
+157211,Finger Ridge 01602,10099,Valid,H5,94.84,Found,2001,,,
