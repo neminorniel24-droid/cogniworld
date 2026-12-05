@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175809,Northwest Africa 2830,33304,Valid,H4,"1,130",Found,2005,,,
 175810,Northwest Africa 2831,33305,Valid,L4,429,Found,2005,,,
 175811,Northwest Africa 2832,33306,Valid,LL4,359,Found,2005,,,
+175812,Northwest Africa 2833,33307,Valid,L3.8,"2,112",Found,2005,,,
