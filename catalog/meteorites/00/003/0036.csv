@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149803,Allan Hills 84007,610,Valid,Aubrite,705.6,Found,1984,-76.877830,158.501930,"(-76.87783, 158.50193)"
 149804,Bouri,47701,Valid,H4,"9,100",Found,1996,10.266670,40.566670,"(10.26667, 40.56667)"
 149805,Allan Hills 84008,611,Valid,Aubrite,301.60000000000002,Found,1984,-76.882380,158.579310,"(-76.88238, 158.57931)"
+149806,Allan Hills 84009,612,Valid,Aubrite,335.6,Found,1984,-76.865690,158.524170,"(-76.86569, 158.52417)"
