@@ -229,3 +229,13 @@ tornado,Actual,Cancel,Immediate,Unknown,Possible,severity_label,Unknown
 tornado,Actual,Cancel,Immediate,Unknown,Possible,certainty_label,Possible
 tornado,Actual,Cancel,Immediate,Unknown,Possible,reference_check,required
 tornado,Actual,Cancel,Immediate,Unknown,Possible,display_lane,simulation_inbox
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,delivery,offline_only
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,authority_verification,unverified
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,human_review,required
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,status_label,Actual
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,message_label,Cancel
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,urgency_label,Immediate
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,severity_label,Unknown
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,certainty_label,Unlikely
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,reference_check,required
+tornado,Actual,Cancel,Immediate,Unknown,Unlikely,display_lane,simulation_inbox
