@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154435,Dar al Gani 663,6210,Valid,L6,532,Found,1999,27.116670,16.433330,"(27.11667, 16.43333)"
 154436,Dar al Gani 664,6211,Valid,L4,137,Found,2000,27.233330,16.116670,"(27.23333, 16.11667)"
 154437,Dar al Gani 665,6212,Valid,Ureilite-pmict,363,Found,1999,27.050000,16.350000,"(27.05, 16.35)"
+154438,Dar al Gani 666,6213,Valid,L/LL3,33,Found,1999,27.050000,16.050000,"(27.05, 16.05)"
