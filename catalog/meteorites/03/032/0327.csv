@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164375,Hebei,11866,Valid,L6,"1,910",Found,1981,,,
 164376,Hebron,11867,Valid,H6,"21,820",Found,1965,40.166670,-97.600000,"(40.16667, -97.6)"
 164377,Hechi,11868,Valid,Stone-uncl,,Found,1956,24.700000,108.000000,"(24.7, 108.0)"
+164378,Hejing,11871,Valid,Iron,,Found,1965,42.400000,86.300000,"(42.4, 86.3)"
