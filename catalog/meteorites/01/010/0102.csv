@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153108,Binda,5049,Valid,Eucrite-cm,"5,400",Found,1912,-34.316670,149.383330,"(-34.31667, 149.38333)"
 153109,Bingera,5050,Valid,"Iron, IIAB","10,841",Found,1880,-29.883330,150.566670,"(-29.88333, 150.56667)"
 153110,Binneringie,55546,Valid,H5,"9,056",Found,1946,-31.487500,122.123890,"(-31.4875, 122.12389)"
+153111,Binya,5052,Valid,"Iron, IIIF","11,300",Found,1981,-34.225000,146.381670,"(-34.225, 146.38167)"
