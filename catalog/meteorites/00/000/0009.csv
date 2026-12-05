@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148497,Krähenberg,12353,Valid,LL5,"16,500",Fell,1869,49.326940,7.464720,"(49.32694, 7.46472)"
 148498,Krasnoi-Ugol,12355,Valid,L6,"2,440",Fell,1829,54.033330,40.900000,"(54.03333, 40.9)"
 148499,Krasnyi Klyuch,12357,Valid,H5,"4,000",Fell,1946,54.333330,56.083330,"(54.33333, 56.08333)"
+148500,Krutikha,12363,Valid,OC,845.2,Fell,1906,56.800000,77.000000,"(56.8, 77.0)"
