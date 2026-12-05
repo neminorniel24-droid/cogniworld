@@ -179,3 +179,13 @@ tornado,Actual,Error,Unknown,Minor,Possible,severity_label,Minor
 tornado,Actual,Error,Unknown,Minor,Possible,certainty_label,Possible
 tornado,Actual,Error,Unknown,Minor,Possible,reference_check,required
 tornado,Actual,Error,Unknown,Minor,Possible,display_lane,simulation_inbox
+tornado,Actual,Error,Unknown,Minor,Unlikely,delivery,offline_only
+tornado,Actual,Error,Unknown,Minor,Unlikely,authority_verification,unverified
+tornado,Actual,Error,Unknown,Minor,Unlikely,human_review,required
+tornado,Actual,Error,Unknown,Minor,Unlikely,status_label,Actual
+tornado,Actual,Error,Unknown,Minor,Unlikely,message_label,Error
+tornado,Actual,Error,Unknown,Minor,Unlikely,urgency_label,Unknown
+tornado,Actual,Error,Unknown,Minor,Unlikely,severity_label,Minor
+tornado,Actual,Error,Unknown,Minor,Unlikely,certainty_label,Unlikely
+tornado,Actual,Error,Unknown,Minor,Unlikely,reference_check,required
+tornado,Actual,Error,Unknown,Minor,Unlikely,display_lane,simulation_inbox
