@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148846,Renca,22587,Valid,L5,300,Fell,1925,-32.750000,-65.283330,"(-32.75, -65.28333)"
 148847,Renqiu,22589,Valid,L6,355,Fell,1916,38.666670,116.133330,"(38.66667, 116.13333)"
 148848,Repeev Khutor,22590,Valid,"Iron, IIF","7,000",Fell,1933,48.600000,45.666670,"(48.6, 45.66667)"
+148849,Revelstoke,22592,Valid,CI1,1,Fell,1965,51.333330,-118.950000,"(51.33333, -118.95)"
