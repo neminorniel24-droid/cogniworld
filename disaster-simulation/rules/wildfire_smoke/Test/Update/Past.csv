@@ -99,3 +99,13 @@ wildfire_smoke,Test,Update,Past,Severe,Unknown,severity_label,Severe
 wildfire_smoke,Test,Update,Past,Severe,Unknown,certainty_label,Unknown
 wildfire_smoke,Test,Update,Past,Severe,Unknown,reference_check,required
 wildfire_smoke,Test,Update,Past,Severe,Unknown,display_lane,test
+wildfire_smoke,Test,Update,Past,Moderate,Observed,delivery,offline_only
+wildfire_smoke,Test,Update,Past,Moderate,Observed,authority_verification,unverified
+wildfire_smoke,Test,Update,Past,Moderate,Observed,human_review,required
+wildfire_smoke,Test,Update,Past,Moderate,Observed,status_label,Test
+wildfire_smoke,Test,Update,Past,Moderate,Observed,message_label,Update
+wildfire_smoke,Test,Update,Past,Moderate,Observed,urgency_label,Past
+wildfire_smoke,Test,Update,Past,Moderate,Observed,severity_label,Moderate
+wildfire_smoke,Test,Update,Past,Moderate,Observed,certainty_label,Observed
+wildfire_smoke,Test,Update,Past,Moderate,Observed,reference_check,required
+wildfire_smoke,Test,Update,Past,Moderate,Observed,display_lane,test
