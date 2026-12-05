@@ -39,3 +39,13 @@ tornado,Exercise,Cancel,Immediate,Extreme,Unlikely,severity_label,Extreme
 tornado,Exercise,Cancel,Immediate,Extreme,Unlikely,certainty_label,Unlikely
 tornado,Exercise,Cancel,Immediate,Extreme,Unlikely,reference_check,required
 tornado,Exercise,Cancel,Immediate,Extreme,Unlikely,display_lane,exercise
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,delivery,offline_only
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,authority_verification,unverified
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,human_review,required
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,status_label,Exercise
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,message_label,Cancel
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,urgency_label,Immediate
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,severity_label,Extreme
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,certainty_label,Unknown
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,reference_check,required
+tornado,Exercise,Cancel,Immediate,Extreme,Unknown,display_lane,exercise
