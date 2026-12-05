@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174183,Morrow County,51707,Valid,L6,"18,200",Found,1999,45.500000,-119.500000,"(45.5, -119.5)"
 174184,Morton,16753,Valid,H6,"6,400",Found,1980,33.716670,-102.766670,"(33.71667, -102.76667)"
 174185,Northwest Africa 1203,17155,Valid,H5,716,Found,1999,,,
+174186,Morven,16754,Valid,H4/5,"7,100",Found,1925,-44.816670,171.133330,"(-44.81667, 171.13333)"
