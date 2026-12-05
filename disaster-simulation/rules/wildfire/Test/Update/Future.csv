@@ -149,3 +149,13 @@ wildfire,Test,Update,Future,Moderate,Unknown,severity_label,Moderate
 wildfire,Test,Update,Future,Moderate,Unknown,certainty_label,Unknown
 wildfire,Test,Update,Future,Moderate,Unknown,reference_check,required
 wildfire,Test,Update,Future,Moderate,Unknown,display_lane,test
+wildfire,Test,Update,Future,Minor,Observed,delivery,offline_only
+wildfire,Test,Update,Future,Minor,Observed,authority_verification,unverified
+wildfire,Test,Update,Future,Minor,Observed,human_review,required
+wildfire,Test,Update,Future,Minor,Observed,status_label,Test
+wildfire,Test,Update,Future,Minor,Observed,message_label,Update
+wildfire,Test,Update,Future,Minor,Observed,urgency_label,Future
+wildfire,Test,Update,Future,Minor,Observed,severity_label,Minor
+wildfire,Test,Update,Future,Minor,Observed,certainty_label,Observed
+wildfire,Test,Update,Future,Minor,Observed,reference_check,required
+wildfire,Test,Update,Future,Minor,Observed,display_lane,test
