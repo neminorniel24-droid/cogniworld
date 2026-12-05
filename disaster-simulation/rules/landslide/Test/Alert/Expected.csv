@@ -179,3 +179,13 @@ landslide,Test,Alert,Expected,Minor,Possible,severity_label,Minor
 landslide,Test,Alert,Expected,Minor,Possible,certainty_label,Possible
 landslide,Test,Alert,Expected,Minor,Possible,reference_check,optional
 landslide,Test,Alert,Expected,Minor,Possible,display_lane,test
+landslide,Test,Alert,Expected,Minor,Unlikely,delivery,offline_only
+landslide,Test,Alert,Expected,Minor,Unlikely,authority_verification,unverified
+landslide,Test,Alert,Expected,Minor,Unlikely,human_review,required
+landslide,Test,Alert,Expected,Minor,Unlikely,status_label,Test
+landslide,Test,Alert,Expected,Minor,Unlikely,message_label,Alert
+landslide,Test,Alert,Expected,Minor,Unlikely,urgency_label,Expected
+landslide,Test,Alert,Expected,Minor,Unlikely,severity_label,Minor
+landslide,Test,Alert,Expected,Minor,Unlikely,certainty_label,Unlikely
+landslide,Test,Alert,Expected,Minor,Unlikely,reference_check,optional
+landslide,Test,Alert,Expected,Minor,Unlikely,display_lane,test
