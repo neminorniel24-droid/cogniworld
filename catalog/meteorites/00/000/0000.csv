@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148025,Aleppo,462,Valid,L6,"3,200",Fell,1873,36.233330,37.133330,"(36.23333, 37.13333)"
 148026,Alessandria,463,Valid,H5,908,Fell,1860,44.883330,8.750000,"(44.88333, 8.75)"
 148027,Alexandrovsky,465,Valid,H4,"9,251",Fell,1900,50.950000,31.816670,"(50.95, 31.81667)"
+148028,Alfianello,466,Valid,L6,"228,000",Fell,1883,45.266670,10.150000,"(45.26667, 10.15)"
