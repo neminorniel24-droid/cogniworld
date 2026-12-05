@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172820,Miller Range 07444,53217,Valid,CO3,15.8,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172821,Miller Range 07445,53218,Valid,CO3,16.399999999999999,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172822,Miller Range 07446,52280,Valid,L5,17.8,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+172823,Miller Range 07447,51368,Valid,Ureilite,32,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
