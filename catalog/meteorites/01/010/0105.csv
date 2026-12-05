@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153265,Burgavli,5168,Valid,"Iron, IAB-MG","24,900",Found,1941,66.400000,137.466670,"(66.4, 137.46667)"
 153266,Burkett,5170,Valid,"Iron, IAB-MG","8,400",Found,1913,32.033330,-99.250000,"(32.03333, -99.25)"
 153267,Burkhala,5171,Valid,"Iron, IAB-ung","1,825",Found,1983,63.800000,149.000000,"(63.8, 149.0)"
+153268,Burlington,5172,Valid,"Iron, IIIE","68,000",Found,1819,42.750000,-75.183330,"(42.75, -75.18333)"
