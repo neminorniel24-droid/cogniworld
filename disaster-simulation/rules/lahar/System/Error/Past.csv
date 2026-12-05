@@ -119,3 +119,13 @@ lahar,System,Error,Past,Moderate,Likely,severity_label,Moderate
 lahar,System,Error,Past,Moderate,Likely,certainty_label,Likely
 lahar,System,Error,Past,Moderate,Likely,reference_check,required
 lahar,System,Error,Past,Moderate,Likely,display_lane,system
+lahar,System,Error,Past,Moderate,Possible,delivery,offline_only
+lahar,System,Error,Past,Moderate,Possible,authority_verification,unverified
+lahar,System,Error,Past,Moderate,Possible,human_review,required
+lahar,System,Error,Past,Moderate,Possible,status_label,System
+lahar,System,Error,Past,Moderate,Possible,message_label,Error
+lahar,System,Error,Past,Moderate,Possible,urgency_label,Past
+lahar,System,Error,Past,Moderate,Possible,severity_label,Moderate
+lahar,System,Error,Past,Moderate,Possible,certainty_label,Possible
+lahar,System,Error,Past,Moderate,Possible,reference_check,required
+lahar,System,Error,Past,Moderate,Possible,display_lane,system
