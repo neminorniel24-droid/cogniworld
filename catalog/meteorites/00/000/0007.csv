@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148370,Hatford,11855,Valid,Stone-uncl,"29,000",Fell,1628,51.650000,-1.516670,"(51.65, -1.51667)"
 148371,Haverö,11859,Valid,Ureilite,"1,544",Fell,1971,60.245560,22.061940,"(60.24556, 22.06194)"
 148372,Hedeskoga,11869,Valid,H5,"3,500",Fell,1922,55.466670,13.783330,"(55.46667, 13.78333)"
+148373,Hedjaz,11870,Valid,L3.7-6,"6,100",Fell,1910,27.333330,35.666670,"(27.33333, 35.66667)"
