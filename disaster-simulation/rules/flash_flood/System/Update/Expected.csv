@@ -79,3 +79,13 @@ flash_flood,System,Update,Expected,Severe,Possible,severity_label,Severe
 flash_flood,System,Update,Expected,Severe,Possible,certainty_label,Possible
 flash_flood,System,Update,Expected,Severe,Possible,reference_check,required
 flash_flood,System,Update,Expected,Severe,Possible,display_lane,system
+flash_flood,System,Update,Expected,Severe,Unlikely,delivery,offline_only
+flash_flood,System,Update,Expected,Severe,Unlikely,authority_verification,unverified
+flash_flood,System,Update,Expected,Severe,Unlikely,human_review,required
+flash_flood,System,Update,Expected,Severe,Unlikely,status_label,System
+flash_flood,System,Update,Expected,Severe,Unlikely,message_label,Update
+flash_flood,System,Update,Expected,Severe,Unlikely,urgency_label,Expected
+flash_flood,System,Update,Expected,Severe,Unlikely,severity_label,Severe
+flash_flood,System,Update,Expected,Severe,Unlikely,certainty_label,Unlikely
+flash_flood,System,Update,Expected,Severe,Unlikely,reference_check,required
+flash_flood,System,Update,Expected,Severe,Unlikely,display_lane,system
