@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153861,Dar al Gani 1042,44710,Valid,Lunar,801,Found,1999,27.182000,16.300170,"(27.182, 16.30017)"
 153862,Dar al Gani 1043,44878,Valid,LL6,32.1,Found,2005,27.433330,16.000000,"(27.43333, 16.0)"
 153863,Dar al Gani 1044,44879,Valid,LL5,235,Found,2006,27.450560,16.191670,"(27.45056, 16.19167)"
+153864,Dar al Gani 1045,49488,Valid,L6,955,Found,2005,27.495830,16.258330,"(27.49583, 16.25833)"
