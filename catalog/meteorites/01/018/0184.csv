@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157221,El Djouf 001,7797,Valid,CR2,"1,250",Found,1989,23.433330,-1.416670,"(23.43333, -1.41667)"
 157222,El Djouf 002,7798,Valid,H5,"1,389",Found,1989,23.450000,-1.866670,"(23.45, -1.86667)"
 157223,El Djouf 003,7799,Valid,L6,"2,027",Found,1989,23.500000,-1.850000,"(23.5, -1.85)"
+157224,El Djouf 004,7800,Valid,H6,360,Found,1989,23.550000,-1.816670,"(23.55, -1.81667)"
