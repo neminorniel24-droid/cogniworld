@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159040,Elephant Moraine 92028,9430,Valid,L6,0.4,Found,1992,-76.011830,155.806820,"(-76.01183, 155.80682)"
 159041,Elephant Moraine 92029,9431,Valid,"Iron, ungrouped","2,434.1999999999998",Found,1992,-76.050860,156.005680,"(-76.05086, 156.00568)"
 159042,Elephant Moraine 92030,9432,Valid,L6,"1,151.2",Found,1992,-76.074410,155.927390,"(-76.07441, 155.92739)"
+159043,Elephant Moraine 92031,9433,Valid,L6,"1,316.6",Found,1992,-76.023190,155.887600,"(-76.02319, 155.8876)"
