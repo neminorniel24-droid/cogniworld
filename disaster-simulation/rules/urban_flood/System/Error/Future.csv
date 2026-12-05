@@ -179,3 +179,13 @@ urban_flood,System,Error,Future,Minor,Possible,severity_label,Minor
 urban_flood,System,Error,Future,Minor,Possible,certainty_label,Possible
 urban_flood,System,Error,Future,Minor,Possible,reference_check,required
 urban_flood,System,Error,Future,Minor,Possible,display_lane,system
+urban_flood,System,Error,Future,Minor,Unlikely,delivery,offline_only
+urban_flood,System,Error,Future,Minor,Unlikely,authority_verification,unverified
+urban_flood,System,Error,Future,Minor,Unlikely,human_review,required
+urban_flood,System,Error,Future,Minor,Unlikely,status_label,System
+urban_flood,System,Error,Future,Minor,Unlikely,message_label,Error
+urban_flood,System,Error,Future,Minor,Unlikely,urgency_label,Future
+urban_flood,System,Error,Future,Minor,Unlikely,severity_label,Minor
+urban_flood,System,Error,Future,Minor,Unlikely,certainty_label,Unlikely
+urban_flood,System,Error,Future,Minor,Unlikely,reference_check,required
+urban_flood,System,Error,Future,Minor,Unlikely,display_lane,system
