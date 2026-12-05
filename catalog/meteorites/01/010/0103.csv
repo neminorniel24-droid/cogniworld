@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153171,Bondoc,5103,Valid,Mesosiderite-B4,"888,600",Found,1956,13.516670,122.450000,"(13.51667, 122.45)"
 153172,Bonita Springs,5104,Valid,H5,"41,800",Found,1938,26.266670,-81.750000,"(26.26667, -81.75)"
 153173,Bonnie Claire 001,5105,Valid,H5,23.03,Found,1998,37.216670,-117.083330,"(37.21667, -117.08333)"
+153174,Bonnie Claire 002,5106,Valid,H5,80.8,Found,1998,37.216670,-117.083330,"(37.21667, -117.08333)"
