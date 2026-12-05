@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148057,Aubres,4893,Valid,Aubrite,800,Fell,1836,44.383330,5.166670,"(44.38333, 5.16667)"
 148058,Aumale,4899,Valid,L6,"50,000",Fell,1865,36.166670,3.666670,"(36.16667, 3.66667)"
 148059,Aumieres,4900,Valid,L6,"2,000",Fell,1842,44.333330,3.233330,"(44.33333, 3.23333)"
+148060,Ausson,4903,Valid,L5,"50,000",Fell,1858,43.083330,0.583330,"(43.08333, 0.58333)"
