@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164547,Jaralito,12073,Valid,"Iron, IAB-MG","11,138",Found,1977,26.265830,-103.885000,"(26.26583, -103.885)"
 164548,Jarud Qi,49715,Valid,L5,452,Found,2000,44.616670,120.933330,"(44.61667, 120.93333)"
 164549,Javorje,53489,Valid,"Iron, IIIAB","4,920",Found,2009,46.162440,14.191660,"(46.16244, 14.19166)"
+164550,Jay Bird Springs,47731,Valid,Pallasite,292,Found,2003,32.133333,-82.983333,"(32.133333, -82.983333)"
