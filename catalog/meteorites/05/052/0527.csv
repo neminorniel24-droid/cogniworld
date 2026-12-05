@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174383,Nicolás Levalle,52413,Valid,L5,"60,000",Found,1956,-38.850280,-62.878890,"(-38.85028, -62.87889)"
 174384,Nieder Finow,16971,Valid,"Iron, IAB complex",287,Found,1950,52.833330,13.933330,"(52.83333, 13.93333)"
 174385,Niger (C2),16973,Valid,CM2,20,Found,1969,,,
+174386,Nilpena,16978,Valid,Ureilite-pmict,173,Found,1975,-31.083330,138.300000,"(-31.08333, 138.3)"
