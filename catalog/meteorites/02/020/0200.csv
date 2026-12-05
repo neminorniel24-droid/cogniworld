@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 158001,Elephant Moraine 87846,8396,Valid,CR2,8.1,Found,1987,-76.055990,156.067130,"(-76.05599, 156.06713)"
+158002,Elephant Moraine 87847,8397,Valid,CR2,32.9,Found,1987,-76.045450,156.077270,"(-76.04545, 156.07727)"
