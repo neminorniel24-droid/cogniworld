@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159639,Elm Creek,10024,Valid,H4,"7,000",Found,1906,38.500000,-96.200000,"(38.5, -96.2)"
 159640,El-Oued,47729,Valid,H4,"2,305",Found,1952,31.533333,8.883333,"(31.533333, 8.883333)"
 159641,Elqui,10025,Valid,"Iron, IIAB",260,Found,1990,,,
+159642,El-Quss Abu Said,10026,Valid,CM2,53.1,Found,1999,27.314170,27.964670,"(27.31417, 27.96467)"
