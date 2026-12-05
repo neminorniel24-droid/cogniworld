@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148945,St. Denis Westrem,23083,Valid,L6,700,Fell,1855,51.050000,3.750000,"(51.05, 3.75)"
 148946,St. Germain-du-Pinel,23087,Valid,H6,"4,000",Fell,1890,48.016670,-1.150000,"(48.01667, -1.15)"
 148947,St. Louis,23089,Valid,H4,"1,000",Fell,1950,38.700000,-90.233330,"(38.7, -90.23333)"
+148948,St. Mark's,23090,Valid,EH5,"13,780",Fell,1903,-32.016670,27.416670,"(-32.01667, 27.41667)"
