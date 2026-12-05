@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148018,Al Rais,446,Valid,CR2-an,160,Fell,1957,24.416670,39.516670,"(24.41667, 39.51667)"
 148019,Al Zarnkh,447,Valid,LL5,700,Fell,2001,13.660330,28.960000,"(13.66033, 28.96)"
 148020,Alais,448,Valid,CI1,"6,000",Fell,1806,44.116670,4.083330,"(44.11667, 4.08333)"
+148021,Albareto,453,Valid,L/LL4,"2,000",Fell,1766,44.650000,11.016670,"(44.65, 11.01667)"
