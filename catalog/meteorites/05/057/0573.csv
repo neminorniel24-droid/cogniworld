@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176686,Northwest Africa 4470,44945,Valid,Eucrite-an,631,Found,2006,,,
 176687,Northwest Africa 4632,45575,Valid,L5,"6,500",Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176688,Northwest Africa 4471,45469,Valid,Ureilite,881,Found,2006,,,
+176689,Northwest Africa 4472,44783,Valid,Lunar,64.3,Found,2006,,,
