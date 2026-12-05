@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176089,Northwest Africa 3166,33493,Valid,LL5,135,Found,2005,,,
 176090,Northwest Africa 3169,33496,Valid,LL5,"4,500",Found,2003,,,
 176091,Northwest Africa 3170,33497,Valid,Lunar (gabbro),60,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+176092,Northwest Africa 3171,31273,Valid,Martian (shergottite),506,Found,2004,,,
