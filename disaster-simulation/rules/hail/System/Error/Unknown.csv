@@ -129,3 +129,13 @@ hail,System,Error,Unknown,Moderate,Possible,severity_label,Moderate
 hail,System,Error,Unknown,Moderate,Possible,certainty_label,Possible
 hail,System,Error,Unknown,Moderate,Possible,reference_check,required
 hail,System,Error,Unknown,Moderate,Possible,display_lane,system
+hail,System,Error,Unknown,Moderate,Unlikely,delivery,offline_only
+hail,System,Error,Unknown,Moderate,Unlikely,authority_verification,unverified
+hail,System,Error,Unknown,Moderate,Unlikely,human_review,required
+hail,System,Error,Unknown,Moderate,Unlikely,status_label,System
+hail,System,Error,Unknown,Moderate,Unlikely,message_label,Error
+hail,System,Error,Unknown,Moderate,Unlikely,urgency_label,Unknown
+hail,System,Error,Unknown,Moderate,Unlikely,severity_label,Moderate
+hail,System,Error,Unknown,Moderate,Unlikely,certainty_label,Unlikely
+hail,System,Error,Unknown,Moderate,Unlikely,reference_check,required
+hail,System,Error,Unknown,Moderate,Unlikely,display_lane,system
