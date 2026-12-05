@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157654,Elephant Moraine 87502,8053,Valid,L6,"1,810.1",Found,1987,-76.285030,156.497160,"(-76.28503, 156.49716)"
 157655,Elephant Moraine 87503,8054,Valid,Howardite,"1,734.5",Found,1987,-76.274680,156.491000,"(-76.27468, 156.491)"
 157656,Elephant Moraine 87504,8055,Valid,"Iron, IAB-ung",10.7,Found,1987,-76.183330,157.166670,"(-76.18333, 157.16667)"
+157657,Elephant Moraine 87505,8056,Valid,"Iron, IAB-ung",14.5,Found,1987,-76.183330,157.166670,"(-76.18333, 157.16667)"
