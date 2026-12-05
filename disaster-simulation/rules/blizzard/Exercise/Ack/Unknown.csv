@@ -229,3 +229,13 @@ blizzard,Exercise,Ack,Unknown,Unknown,Possible,severity_label,Unknown
 blizzard,Exercise,Ack,Unknown,Unknown,Possible,certainty_label,Possible
 blizzard,Exercise,Ack,Unknown,Unknown,Possible,reference_check,required
 blizzard,Exercise,Ack,Unknown,Unknown,Possible,display_lane,exercise
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,delivery,offline_only
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,authority_verification,unverified
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,human_review,required
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,status_label,Exercise
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,message_label,Ack
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,urgency_label,Unknown
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,severity_label,Unknown
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,certainty_label,Unlikely
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,reference_check,required
+blizzard,Exercise,Ack,Unknown,Unknown,Unlikely,display_lane,exercise
