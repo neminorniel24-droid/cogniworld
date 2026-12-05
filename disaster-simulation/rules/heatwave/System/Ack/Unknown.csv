@@ -39,3 +39,13 @@ heatwave,System,Ack,Unknown,Extreme,Unlikely,severity_label,Extreme
 heatwave,System,Ack,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 heatwave,System,Ack,Unknown,Extreme,Unlikely,reference_check,required
 heatwave,System,Ack,Unknown,Extreme,Unlikely,display_lane,system
+heatwave,System,Ack,Unknown,Extreme,Unknown,delivery,offline_only
+heatwave,System,Ack,Unknown,Extreme,Unknown,authority_verification,unverified
+heatwave,System,Ack,Unknown,Extreme,Unknown,human_review,required
+heatwave,System,Ack,Unknown,Extreme,Unknown,status_label,System
+heatwave,System,Ack,Unknown,Extreme,Unknown,message_label,Ack
+heatwave,System,Ack,Unknown,Extreme,Unknown,urgency_label,Unknown
+heatwave,System,Ack,Unknown,Extreme,Unknown,severity_label,Extreme
+heatwave,System,Ack,Unknown,Extreme,Unknown,certainty_label,Unknown
+heatwave,System,Ack,Unknown,Extreme,Unknown,reference_check,required
+heatwave,System,Ack,Unknown,Extreme,Unknown,display_lane,system
