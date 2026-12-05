@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157422,Elba,7821,Valid,H5,"4,175",Found,1966,39.833330,-103.216670,"(39.83333, -103.21667)"
 157423,Eldee 001,47703,Valid,L6,"4,514",Found,2006,-31.669970,141.242330,"(-31.66997, 141.24233)"
 157424,Eldee 002,47704,Valid,L6-melt breccia,101,Found,2006,-31.664170,141.233750,"(-31.66417, 141.23375)"
+157425,Elephant Moraine 82600,7825,Valid,Eucrite-pmict,247.1,Found,1982,-76.292500,157.240280,"(-76.2925, 157.24028)"
