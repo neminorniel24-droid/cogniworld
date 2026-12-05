@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148753,Palahatchie,18073,Valid,OC,,Fell,1910,32.316670,-89.716670,"(32.31667, -89.71667)"
 148754,Palca de Aparzo,18074,Valid,L5,"1,430",Fell,1988,-23.116670,-65.100000,"(-23.11667, -65.1)"
 148755,Palinshih,18077,Valid,Iron,"18,000",Fell,1914,43.483330,118.616670,"(43.48333, 118.61667)"
+148756,Palmyra,18079,Valid,L3,135,Fell,1926,39.800000,-91.500000,"(39.8, -91.5)"
