@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148103,Béréba,5028,Valid,Eucrite-mmict,"18,000",Fell,1924,11.650000,-3.650000,"(11.65, -3.65)"
 148104,Berlanguillas,5029,Valid,L6,"1,440",Fell,1811,41.683330,-3.800000,"(41.68333, -3.8)"
 148105,Berthoud,47355,Valid,Eucrite-mmict,960,Fell,2004,40.305830,-105.023250,"(40.30583, -105.02325)"
+148106,Bethlehem,5032,Valid,H,13.9,Fell,1859,42.533330,-73.833330,"(42.53333, -73.83333)"
