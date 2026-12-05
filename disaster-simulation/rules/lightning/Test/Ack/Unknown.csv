@@ -79,3 +79,13 @@ lightning,Test,Ack,Unknown,Severe,Possible,severity_label,Severe
 lightning,Test,Ack,Unknown,Severe,Possible,certainty_label,Possible
 lightning,Test,Ack,Unknown,Severe,Possible,reference_check,required
 lightning,Test,Ack,Unknown,Severe,Possible,display_lane,test
+lightning,Test,Ack,Unknown,Severe,Unlikely,delivery,offline_only
+lightning,Test,Ack,Unknown,Severe,Unlikely,authority_verification,unverified
+lightning,Test,Ack,Unknown,Severe,Unlikely,human_review,required
+lightning,Test,Ack,Unknown,Severe,Unlikely,status_label,Test
+lightning,Test,Ack,Unknown,Severe,Unlikely,message_label,Ack
+lightning,Test,Ack,Unknown,Severe,Unlikely,urgency_label,Unknown
+lightning,Test,Ack,Unknown,Severe,Unlikely,severity_label,Severe
+lightning,Test,Ack,Unknown,Severe,Unlikely,certainty_label,Unlikely
+lightning,Test,Ack,Unknown,Severe,Unlikely,reference_check,required
+lightning,Test,Ack,Unknown,Severe,Unlikely,display_lane,test
