@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172091,Millarville,16642,Valid,"Iron, IVA","15,636",Found,1977,50.797220,-114.309440,"(50.79722, -114.30944)"
 172092,Millen,16644,Valid,H4,"40,800",Found,1975,32.835280,-81.873890,"(32.83528, -81.87389)"
 172093,Miller (Kansas),16646,Valid,H4,970,Found,1950,38.625000,-96.022780,"(38.625, -96.02278)"
+172094,Miller Butte 01001,16647,Valid,L5,"6,260",Found,2001,-72.684170,161.315830,"(-72.68417, 161.31583)"
