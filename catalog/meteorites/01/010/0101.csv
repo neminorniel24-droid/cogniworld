@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153072,Belgica 7903,5000,Valid,L4,185.3,Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
 153073,Belgica 7904,5001,Valid,C2-ung,"1,234",Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
 153074,Belgica 7905,5002,Valid,L6,5.01,Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
+153075,Bella Roca,5003,Valid,"Iron, IIIAB","33,000",Found,1888,24.900000,-105.400000,"(24.9, -105.4)"
