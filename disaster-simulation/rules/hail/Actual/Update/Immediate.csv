@@ -179,3 +179,13 @@ hail,Actual,Update,Immediate,Minor,Possible,severity_label,Minor
 hail,Actual,Update,Immediate,Minor,Possible,certainty_label,Possible
 hail,Actual,Update,Immediate,Minor,Possible,reference_check,required
 hail,Actual,Update,Immediate,Minor,Possible,display_lane,simulation_inbox
+hail,Actual,Update,Immediate,Minor,Unlikely,delivery,offline_only
+hail,Actual,Update,Immediate,Minor,Unlikely,authority_verification,unverified
+hail,Actual,Update,Immediate,Minor,Unlikely,human_review,required
+hail,Actual,Update,Immediate,Minor,Unlikely,status_label,Actual
+hail,Actual,Update,Immediate,Minor,Unlikely,message_label,Update
+hail,Actual,Update,Immediate,Minor,Unlikely,urgency_label,Immediate
+hail,Actual,Update,Immediate,Minor,Unlikely,severity_label,Minor
+hail,Actual,Update,Immediate,Minor,Unlikely,certainty_label,Unlikely
+hail,Actual,Update,Immediate,Minor,Unlikely,reference_check,required
+hail,Actual,Update,Immediate,Minor,Unlikely,display_lane,simulation_inbox
