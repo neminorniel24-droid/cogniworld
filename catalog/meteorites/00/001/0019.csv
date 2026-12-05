@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148978,Tambakwatu,23795,Valid,L6,"10,500",Fell,1975,-7.750000,112.766670,"(-7.75, 112.76667)"
 148979,Tamdakht,48691,Valid,H5,"100,000",Fell,2008,31.163330,-7.015000,"(31.16333, -7.015)"
 148980,Tané,23801,Valid,L5,905,Fell,1918,35.433330,136.233330,"(35.43333, 136.23333)"
+148981,Taonan,23873,Valid,L5,"3,850",Fell,1965,45.400000,122.900000,"(45.4, 122.9)"
