@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148282,Emmaville,10033,Valid,Eucrite-mmict,127,Fell,1900,-29.466670,151.616670,"(-29.46667, 151.61667)"
 148283,Enshi,10038,Valid,H5,"8,000",Fell,1974,30.300000,109.500000,"(30.3, 109.5)"
 148284,Ensisheim,10039,Valid,LL6,"127,000",Fell,1491,47.866670,7.350000,"(47.86667, 7.35)"
+148285,Épinal,10041,Valid,H5,277,Fell,1822,48.183330,6.466670,"(48.18333, 6.46667)"
