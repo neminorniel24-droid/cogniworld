@@ -199,3 +199,13 @@ avalanche,System,Alert,Future,Minor,Unknown,severity_label,Minor
 avalanche,System,Alert,Future,Minor,Unknown,certainty_label,Unknown
 avalanche,System,Alert,Future,Minor,Unknown,reference_check,optional
 avalanche,System,Alert,Future,Minor,Unknown,display_lane,system
+avalanche,System,Alert,Future,Unknown,Observed,delivery,offline_only
+avalanche,System,Alert,Future,Unknown,Observed,authority_verification,unverified
+avalanche,System,Alert,Future,Unknown,Observed,human_review,required
+avalanche,System,Alert,Future,Unknown,Observed,status_label,System
+avalanche,System,Alert,Future,Unknown,Observed,message_label,Alert
+avalanche,System,Alert,Future,Unknown,Observed,urgency_label,Future
+avalanche,System,Alert,Future,Unknown,Observed,severity_label,Unknown
+avalanche,System,Alert,Future,Unknown,Observed,certainty_label,Observed
+avalanche,System,Alert,Future,Unknown,Observed,reference_check,optional
+avalanche,System,Alert,Future,Unknown,Observed,display_lane,system
