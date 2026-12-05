@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153381,Carichic,5270,Valid,H5,"17,000",Found,1983,27.933330,-107.050000,"(27.93333, -107.05)"
 153382,Carlisle Lakes,5271,Valid,R3.8,49.5,Found,1977,-29.166670,127.083330,"(-29.16667, 127.08333)"
 153383,Carlisle Lakes 002,5272,Valid,H4/5,410,Found,1977,-29.166670,127.166670,"(-29.16667, 127.16667)"
+153384,Carlisle Lakes 003,5273,Valid,H4/5,116,Found,1977,-29.150000,127.166670,"(-29.15, 127.16667)"
