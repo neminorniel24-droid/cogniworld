@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159691,Finger Ridge 01600,10097,Valid,H5,876.2,Found,2001,,,
 159692,Finmarken,10103,Valid,"Pallasite, PMG","78,300",Found,1902,70.000000,24.000000,"(70.0, 24.0)"
 159693,Finney,10104,Valid,L5,"10,700",Found,1962,34.266670,-101.566670,"(34.26667, -101.56667)"
+159694,Finney (c),10105,Valid,OC,492,Found,1978,34.298330,-101.683330,"(34.29833, -101.68333)"
