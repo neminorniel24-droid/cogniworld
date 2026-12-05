@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172097,Miller Butte 03003,16650,Valid,H3,11.7,Found,2003,-72.670000,160.242720,"(-72.67, 160.24272)"
 172098,Miller Butte 09001,55371,Valid,H5,0.1,Found,2009,-71.903550,160.489820,"(-71.90355, 160.48982)"
 172099,Miller Range 03330,35135,Valid,L5,"8,709.7999999999993",Found,2003,,,
+172100,Miller Range 03331,36396,Valid,H6,"1,550",Found,2003,,,
