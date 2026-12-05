@@ -139,3 +139,13 @@ cold_wave,System,Ack,Expected,Moderate,Unlikely,severity_label,Moderate
 cold_wave,System,Ack,Expected,Moderate,Unlikely,certainty_label,Unlikely
 cold_wave,System,Ack,Expected,Moderate,Unlikely,reference_check,required
 cold_wave,System,Ack,Expected,Moderate,Unlikely,display_lane,system
+cold_wave,System,Ack,Expected,Moderate,Unknown,delivery,offline_only
+cold_wave,System,Ack,Expected,Moderate,Unknown,authority_verification,unverified
+cold_wave,System,Ack,Expected,Moderate,Unknown,human_review,required
+cold_wave,System,Ack,Expected,Moderate,Unknown,status_label,System
+cold_wave,System,Ack,Expected,Moderate,Unknown,message_label,Ack
+cold_wave,System,Ack,Expected,Moderate,Unknown,urgency_label,Expected
+cold_wave,System,Ack,Expected,Moderate,Unknown,severity_label,Moderate
+cold_wave,System,Ack,Expected,Moderate,Unknown,certainty_label,Unknown
+cold_wave,System,Ack,Expected,Moderate,Unknown,reference_check,required
+cold_wave,System,Ack,Expected,Moderate,Unknown,display_lane,system
