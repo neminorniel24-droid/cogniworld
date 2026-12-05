@@ -199,3 +199,13 @@ cyclone,Exercise,Alert,Past,Minor,Unknown,severity_label,Minor
 cyclone,Exercise,Alert,Past,Minor,Unknown,certainty_label,Unknown
 cyclone,Exercise,Alert,Past,Minor,Unknown,reference_check,optional
 cyclone,Exercise,Alert,Past,Minor,Unknown,display_lane,exercise
+cyclone,Exercise,Alert,Past,Unknown,Observed,delivery,offline_only
+cyclone,Exercise,Alert,Past,Unknown,Observed,authority_verification,unverified
+cyclone,Exercise,Alert,Past,Unknown,Observed,human_review,required
+cyclone,Exercise,Alert,Past,Unknown,Observed,status_label,Exercise
+cyclone,Exercise,Alert,Past,Unknown,Observed,message_label,Alert
+cyclone,Exercise,Alert,Past,Unknown,Observed,urgency_label,Past
+cyclone,Exercise,Alert,Past,Unknown,Observed,severity_label,Unknown
+cyclone,Exercise,Alert,Past,Unknown,Observed,certainty_label,Observed
+cyclone,Exercise,Alert,Past,Unknown,Observed,reference_check,optional
+cyclone,Exercise,Alert,Past,Unknown,Observed,display_lane,exercise
