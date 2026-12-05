@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159681,Felt (b),10084,Valid,L3.5-5,"5,590",Found,1990,36.583330,-102.700000,"(36.58333, -102.7)"
 159682,Fenbark,10085,Valid,H5,"1,861",Found,1968,-30.440280,121.256940,"(-30.44028, 121.25694)"
 159683,Fengzhen,10087,Valid,"Iron, IIIAB",458,Found,,40.500000,113.000000,"(40.5, 113.0)"
+159684,Ferguson Switch,10089,Valid,H5,"1,700",Found,1937,34.000000,-101.500000,"(34.0, -101.5)"
