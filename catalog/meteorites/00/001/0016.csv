@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148832,Ramnagar,22384,Valid,L6,"3,766",Fell,1940,26.450000,82.900000,"(26.45, 82.9)"
 148833,Rampurhat,22385,Valid,LL,100,Fell,1916,24.166670,87.766670,"(24.16667, 87.76667)"
 148834,Ramsdorf,22386,Valid,L6,"4,682",Fell,1958,51.883330,6.933330,"(51.88333, 6.93333)"
+148835,Ranchapur,22387,Valid,H4,290.39999999999998,Fell,1917,23.983330,87.083330,"(23.98333, 87.08333)"
