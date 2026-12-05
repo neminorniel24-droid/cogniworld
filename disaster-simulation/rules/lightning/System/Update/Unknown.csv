@@ -39,3 +39,13 @@ lightning,System,Update,Unknown,Extreme,Unlikely,severity_label,Extreme
 lightning,System,Update,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 lightning,System,Update,Unknown,Extreme,Unlikely,reference_check,required
 lightning,System,Update,Unknown,Extreme,Unlikely,display_lane,system
+lightning,System,Update,Unknown,Extreme,Unknown,delivery,offline_only
+lightning,System,Update,Unknown,Extreme,Unknown,authority_verification,unverified
+lightning,System,Update,Unknown,Extreme,Unknown,human_review,required
+lightning,System,Update,Unknown,Extreme,Unknown,status_label,System
+lightning,System,Update,Unknown,Extreme,Unknown,message_label,Update
+lightning,System,Update,Unknown,Extreme,Unknown,urgency_label,Unknown
+lightning,System,Update,Unknown,Extreme,Unknown,severity_label,Extreme
+lightning,System,Update,Unknown,Extreme,Unknown,certainty_label,Unknown
+lightning,System,Update,Unknown,Extreme,Unknown,reference_check,required
+lightning,System,Update,Unknown,Extreme,Unknown,display_lane,system
