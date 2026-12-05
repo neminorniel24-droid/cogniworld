@@ -219,3 +219,13 @@ rockfall,Test,Update,Immediate,Unknown,Likely,severity_label,Unknown
 rockfall,Test,Update,Immediate,Unknown,Likely,certainty_label,Likely
 rockfall,Test,Update,Immediate,Unknown,Likely,reference_check,required
 rockfall,Test,Update,Immediate,Unknown,Likely,display_lane,test
+rockfall,Test,Update,Immediate,Unknown,Possible,delivery,offline_only
+rockfall,Test,Update,Immediate,Unknown,Possible,authority_verification,unverified
+rockfall,Test,Update,Immediate,Unknown,Possible,human_review,required
+rockfall,Test,Update,Immediate,Unknown,Possible,status_label,Test
+rockfall,Test,Update,Immediate,Unknown,Possible,message_label,Update
+rockfall,Test,Update,Immediate,Unknown,Possible,urgency_label,Immediate
+rockfall,Test,Update,Immediate,Unknown,Possible,severity_label,Unknown
+rockfall,Test,Update,Immediate,Unknown,Possible,certainty_label,Possible
+rockfall,Test,Update,Immediate,Unknown,Possible,reference_check,required
+rockfall,Test,Update,Immediate,Unknown,Possible,display_lane,test
