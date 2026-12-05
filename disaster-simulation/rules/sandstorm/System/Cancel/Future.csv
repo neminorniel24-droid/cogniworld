@@ -49,3 +49,13 @@ sandstorm,System,Cancel,Future,Extreme,Unknown,severity_label,Extreme
 sandstorm,System,Cancel,Future,Extreme,Unknown,certainty_label,Unknown
 sandstorm,System,Cancel,Future,Extreme,Unknown,reference_check,required
 sandstorm,System,Cancel,Future,Extreme,Unknown,display_lane,system
+sandstorm,System,Cancel,Future,Severe,Observed,delivery,offline_only
+sandstorm,System,Cancel,Future,Severe,Observed,authority_verification,unverified
+sandstorm,System,Cancel,Future,Severe,Observed,human_review,required
+sandstorm,System,Cancel,Future,Severe,Observed,status_label,System
+sandstorm,System,Cancel,Future,Severe,Observed,message_label,Cancel
+sandstorm,System,Cancel,Future,Severe,Observed,urgency_label,Future
+sandstorm,System,Cancel,Future,Severe,Observed,severity_label,Severe
+sandstorm,System,Cancel,Future,Severe,Observed,certainty_label,Observed
+sandstorm,System,Cancel,Future,Severe,Observed,reference_check,required
+sandstorm,System,Cancel,Future,Severe,Observed,display_lane,system
