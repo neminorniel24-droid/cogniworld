@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148784,Pervomaisky,18798,Valid,L6,"66,000",Fell,1933,56.633330,39.433330,"(56.63333, 39.43333)"
 148785,Pesyanoe,18799,Valid,Aubrite,"3,393",Fell,1933,55.500000,66.083330,"(55.5, 66.08333)"
 148786,Pétèlkolé,18800,Valid,H5,189,Fell,1995,14.052000,0.420000,"(14.052, 0.42)"
+148787,Petersburg,18801,Valid,Eucrite-pmict,"1,800",Fell,1855,35.300000,-86.633330,"(35.3, -86.63333)"
