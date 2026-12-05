@@ -129,3 +129,13 @@ volcanic_ash,Test,Cancel,Expected,Moderate,Possible,severity_label,Moderate
 volcanic_ash,Test,Cancel,Expected,Moderate,Possible,certainty_label,Possible
 volcanic_ash,Test,Cancel,Expected,Moderate,Possible,reference_check,required
 volcanic_ash,Test,Cancel,Expected,Moderate,Possible,display_lane,test
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,delivery,offline_only
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,authority_verification,unverified
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,human_review,required
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,status_label,Test
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,message_label,Cancel
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,urgency_label,Expected
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,severity_label,Moderate
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,certainty_label,Unlikely
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,reference_check,required
+volcanic_ash,Test,Cancel,Expected,Moderate,Unlikely,display_lane,test
