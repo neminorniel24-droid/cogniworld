@@ -99,3 +99,13 @@ sinkhole,Exercise,Alert,Past,Severe,Unknown,severity_label,Severe
 sinkhole,Exercise,Alert,Past,Severe,Unknown,certainty_label,Unknown
 sinkhole,Exercise,Alert,Past,Severe,Unknown,reference_check,optional
 sinkhole,Exercise,Alert,Past,Severe,Unknown,display_lane,exercise
+sinkhole,Exercise,Alert,Past,Moderate,Observed,delivery,offline_only
+sinkhole,Exercise,Alert,Past,Moderate,Observed,authority_verification,unverified
+sinkhole,Exercise,Alert,Past,Moderate,Observed,human_review,required
+sinkhole,Exercise,Alert,Past,Moderate,Observed,status_label,Exercise
+sinkhole,Exercise,Alert,Past,Moderate,Observed,message_label,Alert
+sinkhole,Exercise,Alert,Past,Moderate,Observed,urgency_label,Past
+sinkhole,Exercise,Alert,Past,Moderate,Observed,severity_label,Moderate
+sinkhole,Exercise,Alert,Past,Moderate,Observed,certainty_label,Observed
+sinkhole,Exercise,Alert,Past,Moderate,Observed,reference_check,optional
+sinkhole,Exercise,Alert,Past,Moderate,Observed,display_lane,exercise
