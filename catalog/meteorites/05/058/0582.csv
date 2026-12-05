@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 177101,Northwest Africa 503,17757,Valid,LL7,596,Found,2000,,,
 177102,Northwest Africa 5031,47048,Valid,L5,164.4,Found,2007,,,
+177103,Northwest Africa 5032,47049,Valid,L6,162,Found,2007,,,
