@@ -29,3 +29,13 @@ cyclone,Actual,Error,Unknown,Extreme,Possible,severity_label,Extreme
 cyclone,Actual,Error,Unknown,Extreme,Possible,certainty_label,Possible
 cyclone,Actual,Error,Unknown,Extreme,Possible,reference_check,required
 cyclone,Actual,Error,Unknown,Extreme,Possible,display_lane,simulation_inbox
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,delivery,offline_only
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,authority_verification,unverified
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,human_review,required
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,status_label,Actual
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,message_label,Error
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,urgency_label,Unknown
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,severity_label,Extreme
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,reference_check,required
+cyclone,Actual,Error,Unknown,Extreme,Unlikely,display_lane,simulation_inbox
