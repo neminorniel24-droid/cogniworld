@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148605,Mbale,15455,Valid,L5/6,"150,000",Fell,1992,1.066670,34.166670,"(1.06667, 34.16667)"
 148606,Medanitos,15467,Valid,Eucrite-cm,31,Fell,1953,-27.250000,-67.500000,"(-27.25, -67.5)"
 148607,Meerut,15469,Valid,H5,22,Fell,1861,29.016670,77.800000,"(29.01667, 77.8)"
+148608,Meester-Cornelis,15470,Valid,H5,"24,750",Fell,1915,-6.233330,106.883330,"(-6.23333, 106.88333)"
