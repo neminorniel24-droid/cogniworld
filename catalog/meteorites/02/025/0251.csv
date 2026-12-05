@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 160551,Fukang,34491,Valid,"Pallasite, PMG","1,003,000",Found,2000,44.433330,87.633330,"(44.43333, 87.63333)"
+160552,Fukue,10835,Valid,Iron,7.3,Found,1849,32.700000,128.850000,"(32.7, 128.85)"
