@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176365,Northwest Africa 4120,34392,Valid,L6,"15,200",Found,,,,
 176366,Northwest Africa 4121,34393,Valid,L6,750,Found,,,,
 176367,Northwest Africa 4122,34394,Valid,H6,681,Found,2004,,,
+176368,Northwest Africa 4123,34395,Valid,Eucrite-pmict,46.9,Found,2004,,,
