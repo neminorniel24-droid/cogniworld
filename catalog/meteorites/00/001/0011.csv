@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148571,Mafra,15383,Valid,L3-4,600,Fell,1941,-26.166670,-49.933330,"(-26.16667, -49.93333)"
 148572,Magnesia,15386,Valid,"Iron, IAB-sHL","5,000",Fell,1899,37.866670,27.516670,"(37.86667, 27.51667)"
 148573,Magombedze,15387,Valid,H3-5,666.6,Fell,1990,-19.483330,31.650000,"(-19.48333, 31.65)"
+148574,Mahadevpur,47361,Valid,H4/5,"70,500",Fell,2007,27.666670,95.783330,"(27.66667, 95.78333)"
