@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148353,Gujargaon,11448,Valid,H5,"2,449",Fell,1982,22.983330,76.050000,"(22.98333, 76.05)"
 148354,Gujba,11449,Valid,CBa,"100,000",Fell,1984,11.491670,11.658330,"(11.49167, 11.65833)"
 148355,Gumoschnik,11450,Valid,H5,"5,700",Fell,1904,42.900000,24.700000,"(42.9, 24.7)"
+148356,Gurram Konda,11464,Valid,L6,28,Fell,1814,13.783330,78.566670,"(13.78333, 78.56667)"
