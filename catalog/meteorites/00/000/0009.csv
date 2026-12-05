@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148473,Kheragur,12294,Valid,L6,450,Fell,1860,26.950000,77.883330,"(26.95, 77.88333)"
 148474,Khetri,12296,Valid,H6,100,Fell,1867,28.016670,75.816670,"(28.01667, 75.81667)"
 148475,Khmelevka,12297,Valid,L5,"6,109",Fell,1929,56.750000,75.333330,"(56.75, 75.33333)"
+148476,Khohar,12298,Valid,L3.6,"9,700",Fell,1910,25.100000,81.533330,"(25.1, 81.53333)"
