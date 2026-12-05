@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148323,Garland,10861,Valid,Diogenite-pm,102,Fell,1950,41.683330,-112.133330,"(41.68333, -112.13333)"
 148324,Gashua,44882,Valid,L6,"4,162",Fell,1984,12.850000,11.033330,"(12.85, 11.03333)"
 148325,Gasseltepaoua,10866,Valid,H5,,Fell,2000,14.150830,-2.041670,"(14.15083, -2.04167)"
+148326,Geidam,10870,Valid,H5,725,Fell,1950,12.916670,11.916670,"(12.91667, 11.91667)"
