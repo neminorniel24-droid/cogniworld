@@ -19,3 +19,13 @@ coastal_flood,Actual,Ack,Past,Extreme,Likely,severity_label,Extreme
 coastal_flood,Actual,Ack,Past,Extreme,Likely,certainty_label,Likely
 coastal_flood,Actual,Ack,Past,Extreme,Likely,reference_check,required
 coastal_flood,Actual,Ack,Past,Extreme,Likely,display_lane,simulation_inbox
+coastal_flood,Actual,Ack,Past,Extreme,Possible,delivery,offline_only
+coastal_flood,Actual,Ack,Past,Extreme,Possible,authority_verification,unverified
+coastal_flood,Actual,Ack,Past,Extreme,Possible,human_review,required
+coastal_flood,Actual,Ack,Past,Extreme,Possible,status_label,Actual
+coastal_flood,Actual,Ack,Past,Extreme,Possible,message_label,Ack
+coastal_flood,Actual,Ack,Past,Extreme,Possible,urgency_label,Past
+coastal_flood,Actual,Ack,Past,Extreme,Possible,severity_label,Extreme
+coastal_flood,Actual,Ack,Past,Extreme,Possible,certainty_label,Possible
+coastal_flood,Actual,Ack,Past,Extreme,Possible,reference_check,required
+coastal_flood,Actual,Ack,Past,Extreme,Possible,display_lane,simulation_inbox
