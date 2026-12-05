@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170932,Mejillones,15472,Valid,"Iron, IIAB","14,830",Found,1875,-23.100000,-70.500000,"(-23.1, -70.5)"
 170933,Mellenbye,15473,Valid,LL6,"1,181.5999999999999",Found,1929,-28.850000,116.283330,"(-28.85, 116.28333)"
 170934,Melnikovo,15474,Valid,LL6,545.6,Found,1983,49.783330,35.600000,"(49.78333, 35.6)"
+170935,Melrose (a),15475,Valid,L5,"36,400",Found,1933,34.383330,-103.616670,"(34.38333, -103.61667)"
