@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164360,Hasparos,11850,Valid,"Iron, IAB-MG","12,880",Found,1935,34.000000,-105.500000,"(34.0, -105.5)"
 164361,Hassayampa,11851,Valid,H4,"16,000",Found,1963,33.750000,-112.666670,"(33.75, -112.66667)"
 164362,Hat Creek,11853,Valid,H4,"8,900",Found,1939,42.916670,-104.416670,"(42.91667, -104.41667)"
+164363,Hatfield,11854,Valid,"Iron, IAB complex",21,Found,1941,34.483330,-94.450000,"(34.48333, -94.45)"
