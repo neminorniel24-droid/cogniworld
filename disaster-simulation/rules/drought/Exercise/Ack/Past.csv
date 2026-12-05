@@ -189,3 +189,13 @@ drought,Exercise,Ack,Past,Minor,Unlikely,severity_label,Minor
 drought,Exercise,Ack,Past,Minor,Unlikely,certainty_label,Unlikely
 drought,Exercise,Ack,Past,Minor,Unlikely,reference_check,required
 drought,Exercise,Ack,Past,Minor,Unlikely,display_lane,exercise
+drought,Exercise,Ack,Past,Minor,Unknown,delivery,offline_only
+drought,Exercise,Ack,Past,Minor,Unknown,authority_verification,unverified
+drought,Exercise,Ack,Past,Minor,Unknown,human_review,required
+drought,Exercise,Ack,Past,Minor,Unknown,status_label,Exercise
+drought,Exercise,Ack,Past,Minor,Unknown,message_label,Ack
+drought,Exercise,Ack,Past,Minor,Unknown,urgency_label,Past
+drought,Exercise,Ack,Past,Minor,Unknown,severity_label,Minor
+drought,Exercise,Ack,Past,Minor,Unknown,certainty_label,Unknown
+drought,Exercise,Ack,Past,Minor,Unknown,reference_check,required
+drought,Exercise,Ack,Past,Minor,Unknown,display_lane,exercise
