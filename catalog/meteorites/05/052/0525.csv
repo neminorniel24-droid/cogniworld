@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174266,Mount Wisting 95308,16818,Valid,LL6,123.2,Found,1995,-86.450000,-165.433330,"(-86.45, -165.43333)"
 174267,Mrirt,16819,Valid,Iron,"79,900",Found,1937,33.133330,-5.566670,"(33.13333, -5.56667)"
 174268,Muckera 001,16821,Valid,Howardite,513,Found,1950,-30.083330,130.033330,"(-30.08333, 130.03333)"
+174269,Muckera 002,16822,Valid,Howardite,98,Found,1991,-30.050000,130.216670,"(-30.05, 130.21667)"
