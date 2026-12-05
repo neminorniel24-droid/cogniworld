@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148116,Bilanga,5045,Valid,Diogenite,"25,000",Fell,1999,12.450000,-0.083330,"(12.45, -0.08333)"
 148117,Binningup,5051,Valid,H5,488.1,Fell,1984,-33.156390,115.676390,"(-33.15639, 115.67639)"
 148118,Birni N'konni,5056,Valid,H4,560,Fell,1923,13.766670,5.300000,"(13.76667, 5.3)"
+148119,Bishopville,5059,Valid,Aubrite,"6,000",Fell,1843,34.166670,-80.283330,"(34.16667, -80.28333)"
