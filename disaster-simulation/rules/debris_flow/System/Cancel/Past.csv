@@ -189,3 +189,13 @@ debris_flow,System,Cancel,Past,Minor,Unlikely,severity_label,Minor
 debris_flow,System,Cancel,Past,Minor,Unlikely,certainty_label,Unlikely
 debris_flow,System,Cancel,Past,Minor,Unlikely,reference_check,required
 debris_flow,System,Cancel,Past,Minor,Unlikely,display_lane,system
+debris_flow,System,Cancel,Past,Minor,Unknown,delivery,offline_only
+debris_flow,System,Cancel,Past,Minor,Unknown,authority_verification,unverified
+debris_flow,System,Cancel,Past,Minor,Unknown,human_review,required
+debris_flow,System,Cancel,Past,Minor,Unknown,status_label,System
+debris_flow,System,Cancel,Past,Minor,Unknown,message_label,Cancel
+debris_flow,System,Cancel,Past,Minor,Unknown,urgency_label,Past
+debris_flow,System,Cancel,Past,Minor,Unknown,severity_label,Minor
+debris_flow,System,Cancel,Past,Minor,Unknown,certainty_label,Unknown
+debris_flow,System,Cancel,Past,Minor,Unknown,reference_check,required
+debris_flow,System,Cancel,Past,Minor,Unknown,display_lane,system
