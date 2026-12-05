@@ -209,3 +209,13 @@ avalanche,Exercise,Ack,Future,Unknown,Observed,severity_label,Unknown
 avalanche,Exercise,Ack,Future,Unknown,Observed,certainty_label,Observed
 avalanche,Exercise,Ack,Future,Unknown,Observed,reference_check,required
 avalanche,Exercise,Ack,Future,Unknown,Observed,display_lane,exercise
+avalanche,Exercise,Ack,Future,Unknown,Likely,delivery,offline_only
+avalanche,Exercise,Ack,Future,Unknown,Likely,authority_verification,unverified
+avalanche,Exercise,Ack,Future,Unknown,Likely,human_review,required
+avalanche,Exercise,Ack,Future,Unknown,Likely,status_label,Exercise
+avalanche,Exercise,Ack,Future,Unknown,Likely,message_label,Ack
+avalanche,Exercise,Ack,Future,Unknown,Likely,urgency_label,Future
+avalanche,Exercise,Ack,Future,Unknown,Likely,severity_label,Unknown
+avalanche,Exercise,Ack,Future,Unknown,Likely,certainty_label,Likely
+avalanche,Exercise,Ack,Future,Unknown,Likely,reference_check,required
+avalanche,Exercise,Ack,Future,Unknown,Likely,display_lane,exercise
