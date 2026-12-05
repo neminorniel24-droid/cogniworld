@@ -159,3 +159,13 @@ flash_flood,System,Update,Future,Minor,Observed,severity_label,Minor
 flash_flood,System,Update,Future,Minor,Observed,certainty_label,Observed
 flash_flood,System,Update,Future,Minor,Observed,reference_check,required
 flash_flood,System,Update,Future,Minor,Observed,display_lane,system
+flash_flood,System,Update,Future,Minor,Likely,delivery,offline_only
+flash_flood,System,Update,Future,Minor,Likely,authority_verification,unverified
+flash_flood,System,Update,Future,Minor,Likely,human_review,required
+flash_flood,System,Update,Future,Minor,Likely,status_label,System
+flash_flood,System,Update,Future,Minor,Likely,message_label,Update
+flash_flood,System,Update,Future,Minor,Likely,urgency_label,Future
+flash_flood,System,Update,Future,Minor,Likely,severity_label,Minor
+flash_flood,System,Update,Future,Minor,Likely,certainty_label,Likely
+flash_flood,System,Update,Future,Minor,Likely,reference_check,required
+flash_flood,System,Update,Future,Minor,Likely,display_lane,system
