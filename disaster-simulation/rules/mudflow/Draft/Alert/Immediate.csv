@@ -119,3 +119,13 @@ mudflow,Draft,Alert,Immediate,Moderate,Likely,severity_label,Moderate
 mudflow,Draft,Alert,Immediate,Moderate,Likely,certainty_label,Likely
 mudflow,Draft,Alert,Immediate,Moderate,Likely,reference_check,optional
 mudflow,Draft,Alert,Immediate,Moderate,Likely,display_lane,draft
+mudflow,Draft,Alert,Immediate,Moderate,Possible,delivery,offline_only
+mudflow,Draft,Alert,Immediate,Moderate,Possible,authority_verification,unverified
+mudflow,Draft,Alert,Immediate,Moderate,Possible,human_review,required
+mudflow,Draft,Alert,Immediate,Moderate,Possible,status_label,Draft
+mudflow,Draft,Alert,Immediate,Moderate,Possible,message_label,Alert
+mudflow,Draft,Alert,Immediate,Moderate,Possible,urgency_label,Immediate
+mudflow,Draft,Alert,Immediate,Moderate,Possible,severity_label,Moderate
+mudflow,Draft,Alert,Immediate,Moderate,Possible,certainty_label,Possible
+mudflow,Draft,Alert,Immediate,Moderate,Possible,reference_check,optional
+mudflow,Draft,Alert,Immediate,Moderate,Possible,display_lane,draft
