@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163965,Haig,11471,Valid,"Iron, IIIAB","503,000",Found,1951,-31.383330,125.633330,"(-31.38333, 125.63333)"
 163966,Hainholz,11473,Valid,Mesosiderite-A4,"16,500",Found,1856,52.283330,8.916670,"(52.28333, 8.91667)"
 163967,Hajmah (a),11474,Valid,Ureilite,596,Found,1958,19.916670,56.250000,"(19.91667, 56.25)"
+163968,LaPaz Icefield 031050,34832,Valid,H6,30.5,Found,2003,,,
