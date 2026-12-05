@@ -89,3 +89,13 @@ lightning,Actual,Cancel,Past,Severe,Unlikely,severity_label,Severe
 lightning,Actual,Cancel,Past,Severe,Unlikely,certainty_label,Unlikely
 lightning,Actual,Cancel,Past,Severe,Unlikely,reference_check,required
 lightning,Actual,Cancel,Past,Severe,Unlikely,display_lane,simulation_inbox
+lightning,Actual,Cancel,Past,Severe,Unknown,delivery,offline_only
+lightning,Actual,Cancel,Past,Severe,Unknown,authority_verification,unverified
+lightning,Actual,Cancel,Past,Severe,Unknown,human_review,required
+lightning,Actual,Cancel,Past,Severe,Unknown,status_label,Actual
+lightning,Actual,Cancel,Past,Severe,Unknown,message_label,Cancel
+lightning,Actual,Cancel,Past,Severe,Unknown,urgency_label,Past
+lightning,Actual,Cancel,Past,Severe,Unknown,severity_label,Severe
+lightning,Actual,Cancel,Past,Severe,Unknown,certainty_label,Unknown
+lightning,Actual,Cancel,Past,Severe,Unknown,reference_check,required
+lightning,Actual,Cancel,Past,Severe,Unknown,display_lane,simulation_inbox
