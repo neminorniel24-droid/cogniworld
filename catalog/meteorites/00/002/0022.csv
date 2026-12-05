@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149117,Abu Moharek,9,Valid,H4,"4,500",Found,1997,27.239440,29.835830,"(27.23944, 29.83583)"
 149118,Acfer 001,11,Valid,L6,"6,700",Found,1989,27.500000,3.616670,"(27.5, 3.61667)"
 149119,Acfer 002,12,Valid,H5,228,Found,1989,27.616670,3.850000,"(27.61667, 3.85)"
+149120,Acfer 003,13,Valid,H5,145,Found,1989,27.816670,4.033330,"(27.81667, 4.03333)"
