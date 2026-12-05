@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151418,Amherst,2293,Valid,L6,"8,500",Found,1947,40.800000,-99.200000,"(40.8, -99.2)"
 151419,Andryushki,2297,Valid,L6,26.6,Found,1898,49.650000,29.633330,"(49.65, 29.63333)"
 151420,Angelica,2300,Valid,"Iron, IIIAB","14,800",Found,1916,44.250000,-88.250000,"(44.25, -88.25)"
+151421,Annaheim,2306,Valid,"Iron, IAB-sLL","13,500",Found,1916,52.333330,-104.866670,"(52.33333, -104.86667)"
