@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177483,Northwest Africa 5717,49399,Valid,Chondrite-ung,"7,310",Found,2008,0.000000,0.000000,"(0.0, 0.0)"
 177484,Northwest Africa 5718,49400,Valid,Martian (shergottite),90.5,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 177485,Northwest Africa 5719,49401,Valid,Eucrite,392,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
+177486,Northwest Africa 5720,49402,Valid,Mesosiderite,82,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
