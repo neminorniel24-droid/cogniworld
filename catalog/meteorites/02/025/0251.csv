@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160555,Gahanna,10842,Valid,"Iron, IAB-MG","1,201",Found,1950,40.016670,-82.866670,"(40.01667, -82.86667)"
 160556,Gail,10843,Valid,H4,"4,650",Found,1948,32.700000,-101.600000,"(32.7, -101.6)"
 160557,Gaines County Park,10844,Valid,H5,"13,700",Found,1977,32.833330,-102.733330,"(32.83333, -102.73333)"
+160558,Galatia,10847,Valid,L6,"23,900",Found,1971,38.641670,-98.883330,"(38.64167, -98.88333)"
