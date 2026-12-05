@@ -189,3 +189,13 @@ sinkhole,Exercise,Ack,Unknown,Minor,Unlikely,severity_label,Minor
 sinkhole,Exercise,Ack,Unknown,Minor,Unlikely,certainty_label,Unlikely
 sinkhole,Exercise,Ack,Unknown,Minor,Unlikely,reference_check,required
 sinkhole,Exercise,Ack,Unknown,Minor,Unlikely,display_lane,exercise
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,delivery,offline_only
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,authority_verification,unverified
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,human_review,required
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,status_label,Exercise
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,message_label,Ack
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,urgency_label,Unknown
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,severity_label,Minor
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,certainty_label,Unknown
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,reference_check,required
+sinkhole,Exercise,Ack,Unknown,Minor,Unknown,display_lane,exercise
