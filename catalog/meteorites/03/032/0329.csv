@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164478,Hugoton,11984,Valid,H5,"350,000",Found,1927,37.200000,-101.350000,"(37.2, -101.35)"
 164479,Huizopa,11985,Valid,"Iron, IVA","140,000",Found,1907,28.900000,-108.566670,"(28.9, -108.56667)"
 164480,Hunter,11987,Valid,LL5,"74,600",Found,1962,36.560000,-97.666670,"(36.56, -97.66667)"
+164481,Huntsman,11988,Valid,H4,"14,500",Found,1910,41.183330,-103.000000,"(41.18333, -103.0)"
