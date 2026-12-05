@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154247,Dar al Gani 474,6022,Valid,L6,68,Found,1998,27.786500,16.097170,"(27.7865, 16.09717)"
 154248,Dar al Gani 475,6023,Valid,H3.4,269,Found,1998,27.610670,16.218670,"(27.61067, 16.21867)"
 154249,Dar al Gani 476,6024,Valid,Martian (shergottite),"2,015",Found,1998,27.352670,16.200670,"(27.35267, 16.20067)"
+154250,Dar al Gani 477,6025,Valid,L6,"16,128",Found,1998,27.747670,16.003000,"(27.74767, 16.003)"
