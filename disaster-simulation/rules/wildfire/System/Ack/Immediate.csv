@@ -199,3 +199,13 @@ wildfire,System,Ack,Immediate,Minor,Unknown,severity_label,Minor
 wildfire,System,Ack,Immediate,Minor,Unknown,certainty_label,Unknown
 wildfire,System,Ack,Immediate,Minor,Unknown,reference_check,required
 wildfire,System,Ack,Immediate,Minor,Unknown,display_lane,system
+wildfire,System,Ack,Immediate,Unknown,Observed,delivery,offline_only
+wildfire,System,Ack,Immediate,Unknown,Observed,authority_verification,unverified
+wildfire,System,Ack,Immediate,Unknown,Observed,human_review,required
+wildfire,System,Ack,Immediate,Unknown,Observed,status_label,System
+wildfire,System,Ack,Immediate,Unknown,Observed,message_label,Ack
+wildfire,System,Ack,Immediate,Unknown,Observed,urgency_label,Immediate
+wildfire,System,Ack,Immediate,Unknown,Observed,severity_label,Unknown
+wildfire,System,Ack,Immediate,Unknown,Observed,certainty_label,Observed
+wildfire,System,Ack,Immediate,Unknown,Observed,reference_check,required
+wildfire,System,Ack,Immediate,Unknown,Observed,display_lane,system
