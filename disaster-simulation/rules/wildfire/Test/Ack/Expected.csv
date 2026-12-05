@@ -39,3 +39,13 @@ wildfire,Test,Ack,Expected,Extreme,Unlikely,severity_label,Extreme
 wildfire,Test,Ack,Expected,Extreme,Unlikely,certainty_label,Unlikely
 wildfire,Test,Ack,Expected,Extreme,Unlikely,reference_check,required
 wildfire,Test,Ack,Expected,Extreme,Unlikely,display_lane,test
+wildfire,Test,Ack,Expected,Extreme,Unknown,delivery,offline_only
+wildfire,Test,Ack,Expected,Extreme,Unknown,authority_verification,unverified
+wildfire,Test,Ack,Expected,Extreme,Unknown,human_review,required
+wildfire,Test,Ack,Expected,Extreme,Unknown,status_label,Test
+wildfire,Test,Ack,Expected,Extreme,Unknown,message_label,Ack
+wildfire,Test,Ack,Expected,Extreme,Unknown,urgency_label,Expected
+wildfire,Test,Ack,Expected,Extreme,Unknown,severity_label,Extreme
+wildfire,Test,Ack,Expected,Extreme,Unknown,certainty_label,Unknown
+wildfire,Test,Ack,Expected,Extreme,Unknown,reference_check,required
+wildfire,Test,Ack,Expected,Extreme,Unknown,display_lane,test
