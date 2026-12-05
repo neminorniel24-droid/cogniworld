@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156305,Dhofar 999,7639,Valid,H5,20.89,Found,2001,18.268170,54.150670,"(18.26817, 54.15067)"
 156306,Diablo Pass,35516,Valid,L6,246.6,Found,2004,33.663480,-114.292070,"(33.66348, -114.29207)"
 156307,Diamond Valley,7641,Valid,H5,440,Found,2001,40.081730,-115.936730,"(40.08173, -115.93673)"
+156308,Digor,49716,Valid,"Iron, IIIAB","3,800",Found,2006,42.333330,89.333330,"(42.33333, 89.33333)"
