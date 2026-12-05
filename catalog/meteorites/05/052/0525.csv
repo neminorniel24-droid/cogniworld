@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174278,Muckera 011,16831,Valid,L6,26,Found,1991,-30.366670,130.083330,"(-30.36667, 130.08333)"
 174279,Muckera 012,16832,Valid,H5,43,Found,1991,-30.350000,130.033330,"(-30.35, 130.03333)"
 174280,Muckera 013,16833,Valid,L6,73,Found,1991,-30.285830,129.957000,"(-30.28583, 129.957)"
+174281,Muckera 014,16834,Valid,L5/6,54,Found,1991,-30.066670,129.847500,"(-30.06667, 129.8475)"
