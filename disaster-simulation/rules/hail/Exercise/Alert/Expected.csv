@@ -149,3 +149,13 @@ hail,Exercise,Alert,Expected,Moderate,Unknown,severity_label,Moderate
 hail,Exercise,Alert,Expected,Moderate,Unknown,certainty_label,Unknown
 hail,Exercise,Alert,Expected,Moderate,Unknown,reference_check,optional
 hail,Exercise,Alert,Expected,Moderate,Unknown,display_lane,exercise
+hail,Exercise,Alert,Expected,Minor,Observed,delivery,offline_only
+hail,Exercise,Alert,Expected,Minor,Observed,authority_verification,unverified
+hail,Exercise,Alert,Expected,Minor,Observed,human_review,required
+hail,Exercise,Alert,Expected,Minor,Observed,status_label,Exercise
+hail,Exercise,Alert,Expected,Minor,Observed,message_label,Alert
+hail,Exercise,Alert,Expected,Minor,Observed,urgency_label,Expected
+hail,Exercise,Alert,Expected,Minor,Observed,severity_label,Minor
+hail,Exercise,Alert,Expected,Minor,Observed,certainty_label,Observed
+hail,Exercise,Alert,Expected,Minor,Observed,reference_check,optional
+hail,Exercise,Alert,Expected,Minor,Observed,display_lane,exercise
