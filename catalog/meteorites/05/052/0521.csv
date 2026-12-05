@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174080,Miller Range 091002,56050,Valid,LL6,46.9,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174081,Miller Range 091003,56051,Valid,LL6,9.3000000000000007,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174082,Miller Range 091004,56052,Valid,Lodranite,32.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+174083,Miller Range 091005,56053,Valid,LL6,31.4,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
