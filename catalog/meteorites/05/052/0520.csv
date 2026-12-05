@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174005,Miller Range 090927,56043,Valid,LL5,139.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174006,Miller Range 090928,56044,Valid,LL5,115.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174007,Miller Range 090929,56045,Valid,L5,170.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+174008,Miller Range 090930,56046,Valid,"Iron, IVA",150,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
