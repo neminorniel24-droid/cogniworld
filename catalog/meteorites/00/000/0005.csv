@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148297,Feid Chair,10080,Valid,H4,380,Fell,1875,36.883330,8.450000,"(36.88333, 8.45)"
 148298,Felix,10081,Valid,CO3.3,"3,200",Fell,1900,32.533330,-87.166670,"(32.53333, -87.16667)"
 148299,Fenghsien-Ku,10086,Valid,H5,82,Fell,1924,34.600000,116.750000,"(34.6, 116.75)"
+148300,Ferguson,10088,Valid,OC,220,Fell,1889,36.100000,-81.416670,"(36.1, -81.41667)"
