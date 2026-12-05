@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148168,Cape Girardeau,5260,Valid,H6,"2,300",Fell,1846,37.266670,-89.583330,"(37.26667, -89.58333)"
 148169,Capilla del Monte,5264,Valid,H6,750,Fell,1934,-30.883330,-64.550000,"(-30.88333, -64.55)"
 148170,Carancas,45817,Valid,H4-5,342,Fell,2007,-16.664440,-69.043890,"(-16.66444, -69.04389)"
+148171,Caratash,5265,Valid,LL6,8,Fell,1902,38.500000,27.000000,"(38.5, 27.0)"
