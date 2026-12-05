@@ -169,3 +169,13 @@ ice_storm,Test,Update,Unknown,Minor,Likely,severity_label,Minor
 ice_storm,Test,Update,Unknown,Minor,Likely,certainty_label,Likely
 ice_storm,Test,Update,Unknown,Minor,Likely,reference_check,required
 ice_storm,Test,Update,Unknown,Minor,Likely,display_lane,test
+ice_storm,Test,Update,Unknown,Minor,Possible,delivery,offline_only
+ice_storm,Test,Update,Unknown,Minor,Possible,authority_verification,unverified
+ice_storm,Test,Update,Unknown,Minor,Possible,human_review,required
+ice_storm,Test,Update,Unknown,Minor,Possible,status_label,Test
+ice_storm,Test,Update,Unknown,Minor,Possible,message_label,Update
+ice_storm,Test,Update,Unknown,Minor,Possible,urgency_label,Unknown
+ice_storm,Test,Update,Unknown,Minor,Possible,severity_label,Minor
+ice_storm,Test,Update,Unknown,Minor,Possible,certainty_label,Possible
+ice_storm,Test,Update,Unknown,Minor,Possible,reference_check,required
+ice_storm,Test,Update,Unknown,Minor,Possible,display_lane,test
