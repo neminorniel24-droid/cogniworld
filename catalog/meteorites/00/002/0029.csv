@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149487,Acfer 370,32783,Valid,Chondrite-ung,129,Found,2002,27.672500,4.356670,"(27.6725, 4.35667)"
 149488,Acfer 371,34017,Valid,L5,"9,608",Found,2002,27.678170,4.465330,"(27.67817, 4.46533)"
 149489,Acfer 372,30436,Valid,LL6,238,Found,2002,26.611670,3.887000,"(26.61167, 3.887)"
+149490,Acfer 373,30437,Valid,H5,128,Found,2002,26.625830,3.944330,"(26.62583, 3.94433)"
