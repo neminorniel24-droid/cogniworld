@@ -149,3 +149,13 @@ flash_flood,Exercise,Ack,Unknown,Moderate,Unknown,severity_label,Moderate
 flash_flood,Exercise,Ack,Unknown,Moderate,Unknown,certainty_label,Unknown
 flash_flood,Exercise,Ack,Unknown,Moderate,Unknown,reference_check,required
 flash_flood,Exercise,Ack,Unknown,Moderate,Unknown,display_lane,exercise
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,delivery,offline_only
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,authority_verification,unverified
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,human_review,required
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,status_label,Exercise
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,message_label,Ack
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,urgency_label,Unknown
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,severity_label,Minor
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,certainty_label,Observed
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,reference_check,required
+flash_flood,Exercise,Ack,Unknown,Minor,Observed,display_lane,exercise
