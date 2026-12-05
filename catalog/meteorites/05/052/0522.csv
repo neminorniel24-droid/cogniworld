@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174122,Miller Range 99309,16665,Valid,L5,273.60000000000002,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
 174123,Miller Range 99310,16666,Valid,H5,315.7,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
 174124,Miller Range 99311,16667,Valid,L5,287.60000000000002,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
+174125,Miller Range 99312,16668,Valid,L6,142.1,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
