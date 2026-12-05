@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151467,ash-Shalfah,2350,Valid,L4,935,Found,1961,21.875000,49.719440,"(21.875, 49.71944)"
 151468,Ashuwairif 001,51563,Valid,H4,"14,566",Found,2008,29.359440,14.255280,"(29.35944, 14.25528)"
 151469,Ashuwairif 002,51564,Valid,L5/6,"11,953",Found,2008,29.379720,14.269720,"(29.37972, 14.26972)"
+151470,Ashuwairif 003,53616,Valid,H4,"2,900",Found,2008,29.358330,14.248330,"(29.35833, 14.24833)"
