@@ -239,3 +239,13 @@ debris_flow,System,Error,Immediate,Unknown,Unlikely,severity_label,Unknown
 debris_flow,System,Error,Immediate,Unknown,Unlikely,certainty_label,Unlikely
 debris_flow,System,Error,Immediate,Unknown,Unlikely,reference_check,required
 debris_flow,System,Error,Immediate,Unknown,Unlikely,display_lane,system
+debris_flow,System,Error,Immediate,Unknown,Unknown,delivery,offline_only
+debris_flow,System,Error,Immediate,Unknown,Unknown,authority_verification,unverified
+debris_flow,System,Error,Immediate,Unknown,Unknown,human_review,required
+debris_flow,System,Error,Immediate,Unknown,Unknown,status_label,System
+debris_flow,System,Error,Immediate,Unknown,Unknown,message_label,Error
+debris_flow,System,Error,Immediate,Unknown,Unknown,urgency_label,Immediate
+debris_flow,System,Error,Immediate,Unknown,Unknown,severity_label,Unknown
+debris_flow,System,Error,Immediate,Unknown,Unknown,certainty_label,Unknown
+debris_flow,System,Error,Immediate,Unknown,Unknown,reference_check,required
+debris_flow,System,Error,Immediate,Unknown,Unknown,display_lane,system
