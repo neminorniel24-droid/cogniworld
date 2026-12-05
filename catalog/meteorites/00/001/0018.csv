@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148919,Shytal,23584,Valid,L6,"3,200",Fell,1863,24.333330,90.166670,"(24.33333, 90.16667)"
 148920,Siena,23586,Valid,LL5,"3,700",Fell,1794,43.116670,11.600000,"(43.11667, 11.6)"
 148921,Sikhote-Alin,23593,Valid,"Iron, IIAB","23,000,000",Fell,1947,46.160000,134.653330,"(46.16, 134.65333)"
+148922,Silao,23594,Valid,H5,"1,710",Fell,1995,20.933330,-101.383330,"(20.93333, -101.38333)"
