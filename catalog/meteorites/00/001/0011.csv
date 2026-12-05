@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148553,Lost City,14711,Valid,H5,"17,000",Fell,1970,36.008330,-95.150000,"(36.00833, -95.15)"
 148554,Louisville,14716,Valid,L6,"1,300",Fell,1977,38.250000,-85.750000,"(38.25, -85.75)"
 148555,Łowicz,14718,Valid,Mesosiderite-A3,"59,000",Fell,1935,52.000000,19.916670,"(52.0, 19.91667)"
+148556,Lua,14721,Valid,L5,"9,241",Fell,1926,24.950000,75.150000,"(24.95, 75.15)"
