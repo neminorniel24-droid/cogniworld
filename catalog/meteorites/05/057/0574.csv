@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176747,Northwest Africa 4551,45512,Valid,CO3.5,104,Found,2006,,,
 176748,Northwest Africa 4552,44969,Valid,LL6,280,Found,2006,,,
 176749,Northwest Africa 4553,45513,Valid,L3.7,531,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+176750,Northwest Africa 4554,44970,Valid,L5,500,Found,2006,,,
