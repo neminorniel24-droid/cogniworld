@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174333,Nahuel Niyeu,50766,Valid,H5,"10,540",Found,2005,-40.533330,-66.633330,"(-40.53333, -66.63333)"
 174334,Naifa,16895,Valid,Iron,8,Found,1932,19.933330,51.216670,"(19.93333, 51.21667)"
 174335,Naiman,16896,Valid,L6,"1,050",Found,1982,42.833330,120.666670,"(42.83333, 120.66667)"
+174336,Nainital,16897,Valid,L,"5,000",Found,1980,29.366670,79.433330,"(29.36667, 79.43333)"
