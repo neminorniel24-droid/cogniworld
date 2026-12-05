@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177732,Northwest Africa 6159,51749,Valid,CV3,662,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177733,Northwest Africa 6160,51750,Valid,L6,333,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177734,Northwest Africa 6161,51751,Valid,LL6,259,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+177735,Northwest Africa 6162,51752,Valid,Martian (shergottite),89,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
