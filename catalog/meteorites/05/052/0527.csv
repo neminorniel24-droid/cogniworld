@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174386,Nilpena,16978,Valid,Ureilite-pmict,173,Found,1975,-31.083330,138.300000,"(-31.08333, 138.3)"
 174387,Nimberrin,16979,Valid,L6,786,Found,1970,-31.516670,117.966670,"(-31.51667, 117.96667)"
 174388,Nochtuisk,16986,Valid,Iron,8,Found,1876,59.983330,117.583330,"(59.98333, 117.58333)"
+174389,Nocoleche,16987,Valid,"Iron, IC-an","20,000",Found,1895,-29.866670,144.216670,"(-29.86667, 144.21667)"
