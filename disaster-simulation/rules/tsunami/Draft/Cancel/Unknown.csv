@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,delivery,offline_only
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,authority_verification,unverified
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,human_review,required
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,status_label,Draft
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,message_label,Cancel
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,urgency_label,Unknown
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,severity_label,Extreme
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,certainty_label,Observed
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,reference_check,required
+tsunami,Draft,Cancel,Unknown,Extreme,Observed,display_lane,draft
