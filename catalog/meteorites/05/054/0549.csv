@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175461,Northwest Africa 2427,31019,Valid,H3,111.5,Found,2004,,,
 175462,Northwest Africa 2428,31020,Valid,"Iron, IAB-sHL","1,650",Found,2004,,,
 175463,Northwest Africa 2429,31021,Valid,LL4,206,Found,2004,,,
+175464,Northwest Africa 243,17656,Valid,H5,"3,142",Found,2000,,,
