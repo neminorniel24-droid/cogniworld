@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148238,Devri-Khera,6696,Valid,L6,"1,140",Fell,1994,24.225000,76.525000,"(24.225, 76.525)"
 148239,Dhajala,6698,Valid,H3.8,"45,000",Fell,1976,22.377780,71.427220,"(22.37778, 71.42722)"
 148240,Dharwar,6699,Valid,OC,"1,800",Fell,1848,14.883330,75.600000,"(14.88333, 75.6)"
+148241,Dhurmsala,7640,Valid,LL6,"32,000",Fell,1860,32.233330,76.466670,"(32.23333, 76.46667)"
