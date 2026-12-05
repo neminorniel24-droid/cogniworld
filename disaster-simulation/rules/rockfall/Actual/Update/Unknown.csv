@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+rockfall,Actual,Update,Unknown,Extreme,Observed,delivery,offline_only
+rockfall,Actual,Update,Unknown,Extreme,Observed,authority_verification,unverified
+rockfall,Actual,Update,Unknown,Extreme,Observed,human_review,required
+rockfall,Actual,Update,Unknown,Extreme,Observed,status_label,Actual
+rockfall,Actual,Update,Unknown,Extreme,Observed,message_label,Update
+rockfall,Actual,Update,Unknown,Extreme,Observed,urgency_label,Unknown
+rockfall,Actual,Update,Unknown,Extreme,Observed,severity_label,Extreme
+rockfall,Actual,Update,Unknown,Extreme,Observed,certainty_label,Observed
+rockfall,Actual,Update,Unknown,Extreme,Observed,reference_check,required
+rockfall,Actual,Update,Unknown,Extreme,Observed,display_lane,simulation_inbox
