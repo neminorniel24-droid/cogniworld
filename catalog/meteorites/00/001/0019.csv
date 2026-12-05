@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148996,Tirupati,24009,Valid,H6,230,Fell,1934,13.633330,79.416670,"(13.63333, 79.41667)"
 148997,Tissint,54823,Valid,Martian (shergottite),"7,000",Fell,2011,29.481950,-7.611230,"(29.48195, -7.61123)"
 148998,Tjabe,24011,Valid,H6,"20,000",Fell,1869,-7.083330,111.533330,"(-7.08333, 111.53333)"
+148999,Tjerebon,24012,Valid,L5,"16,500",Fell,1922,-6.666670,106.583330,"(-6.66667, 106.58333)"
