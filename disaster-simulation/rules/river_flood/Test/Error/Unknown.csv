@@ -169,3 +169,13 @@ river_flood,Test,Error,Unknown,Minor,Likely,severity_label,Minor
 river_flood,Test,Error,Unknown,Minor,Likely,certainty_label,Likely
 river_flood,Test,Error,Unknown,Minor,Likely,reference_check,required
 river_flood,Test,Error,Unknown,Minor,Likely,display_lane,test
+river_flood,Test,Error,Unknown,Minor,Possible,delivery,offline_only
+river_flood,Test,Error,Unknown,Minor,Possible,authority_verification,unverified
+river_flood,Test,Error,Unknown,Minor,Possible,human_review,required
+river_flood,Test,Error,Unknown,Minor,Possible,status_label,Test
+river_flood,Test,Error,Unknown,Minor,Possible,message_label,Error
+river_flood,Test,Error,Unknown,Minor,Possible,urgency_label,Unknown
+river_flood,Test,Error,Unknown,Minor,Possible,severity_label,Minor
+river_flood,Test,Error,Unknown,Minor,Possible,certainty_label,Possible
+river_flood,Test,Error,Unknown,Minor,Possible,reference_check,required
+river_flood,Test,Error,Unknown,Minor,Possible,display_lane,test
