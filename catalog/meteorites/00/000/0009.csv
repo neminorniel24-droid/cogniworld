@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148476,Khohar,12298,Valid,L3.6,"9,700",Fell,1910,25.100000,81.533330,"(25.1, 81.53333)"
 148477,Khor Temiki,12299,Valid,Aubrite,"3,200",Fell,1932,16.000000,36.000000,"(16.0, 36.0)"
 148478,Kidairat,12300,Valid,H6,"100,000",Fell,1983,14.000000,28.000000,"(14.0, 28.0)"
+148479,Kiel,12301,Valid,L6,737.6,Fell,1962,54.400000,10.150000,"(54.4, 10.15)"
