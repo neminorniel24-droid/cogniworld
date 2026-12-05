@@ -99,3 +99,13 @@ cold_wave,Exercise,Cancel,Past,Severe,Unknown,severity_label,Severe
 cold_wave,Exercise,Cancel,Past,Severe,Unknown,certainty_label,Unknown
 cold_wave,Exercise,Cancel,Past,Severe,Unknown,reference_check,required
 cold_wave,Exercise,Cancel,Past,Severe,Unknown,display_lane,exercise
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,delivery,offline_only
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,authority_verification,unverified
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,human_review,required
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,status_label,Exercise
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,message_label,Cancel
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,urgency_label,Past
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,severity_label,Moderate
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,certainty_label,Observed
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,reference_check,required
+cold_wave,Exercise,Cancel,Past,Moderate,Observed,display_lane,exercise
