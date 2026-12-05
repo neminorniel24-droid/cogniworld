@@ -139,3 +139,13 @@ river_flood,Test,Ack,Immediate,Moderate,Unlikely,severity_label,Moderate
 river_flood,Test,Ack,Immediate,Moderate,Unlikely,certainty_label,Unlikely
 river_flood,Test,Ack,Immediate,Moderate,Unlikely,reference_check,required
 river_flood,Test,Ack,Immediate,Moderate,Unlikely,display_lane,test
+river_flood,Test,Ack,Immediate,Moderate,Unknown,delivery,offline_only
+river_flood,Test,Ack,Immediate,Moderate,Unknown,authority_verification,unverified
+river_flood,Test,Ack,Immediate,Moderate,Unknown,human_review,required
+river_flood,Test,Ack,Immediate,Moderate,Unknown,status_label,Test
+river_flood,Test,Ack,Immediate,Moderate,Unknown,message_label,Ack
+river_flood,Test,Ack,Immediate,Moderate,Unknown,urgency_label,Immediate
+river_flood,Test,Ack,Immediate,Moderate,Unknown,severity_label,Moderate
+river_flood,Test,Ack,Immediate,Moderate,Unknown,certainty_label,Unknown
+river_flood,Test,Ack,Immediate,Moderate,Unknown,reference_check,required
+river_flood,Test,Ack,Immediate,Moderate,Unknown,display_lane,test
