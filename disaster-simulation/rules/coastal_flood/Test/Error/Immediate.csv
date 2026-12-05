@@ -29,3 +29,13 @@ coastal_flood,Test,Error,Immediate,Extreme,Possible,severity_label,Extreme
 coastal_flood,Test,Error,Immediate,Extreme,Possible,certainty_label,Possible
 coastal_flood,Test,Error,Immediate,Extreme,Possible,reference_check,required
 coastal_flood,Test,Error,Immediate,Extreme,Possible,display_lane,test
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,delivery,offline_only
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,authority_verification,unverified
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,human_review,required
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,status_label,Test
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,message_label,Error
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,urgency_label,Immediate
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,severity_label,Extreme
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,certainty_label,Unlikely
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,reference_check,required
+coastal_flood,Test,Error,Immediate,Extreme,Unlikely,display_lane,test
