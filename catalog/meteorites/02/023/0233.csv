@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159652,Enon,10037,Valid,"Iron, ungrouped",763,Found,1883,39.866670,-83.950000,"(39.86667, -83.95)"
 159653,Erg Tiferine,30562,Valid,H5/6,325,Found,2001,27.266670,6.766670,"(27.26667, 6.76667)"
 159654,Erie,10045,Valid,L6,"3,300",Found,1965,40.031670,-105.056670,"(40.03167, -105.05667)"
+159655,Erldunda,10046,Valid,H5,190,Found,1992,-25.296470,133.200060,"(-25.29647, 133.20006)"
