@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 176851,Northwest Africa 4649,44988,Valid,LL6,"3,200",Found,2006,,,
 176852,Northwest Africa 465,17733,Valid,H5,413.5,Found,2001,26.784000,-12.833500,"(26.784, -12.8335)"
+176853,Northwest Africa 4650,45591,Valid,EL6,339,Found,2006,,,
