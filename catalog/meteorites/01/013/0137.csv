@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154894,Devil Peak,6695,Valid,L6,34.700000000000003,Found,1999,35.659170,-115.372830,"(35.65917, -115.37283)"
 154895,Dexter,6697,Valid,"Iron, IIIAB","1,724",Found,1889,33.816670,-97.000000,"(33.81667, -97.0)"
 154896,Dhofar 001,6700,Valid,L6,46,Found,1999,18.165000,54.083330,"(18.165, 54.08333)"
+154897,Dhofar 002,6701,Valid,L5,36,Found,1999,18.166670,54.085000,"(18.16667, 54.085)"
