@@ -89,3 +89,13 @@ hail,System,Error,Expected,Severe,Unlikely,severity_label,Severe
 hail,System,Error,Expected,Severe,Unlikely,certainty_label,Unlikely
 hail,System,Error,Expected,Severe,Unlikely,reference_check,required
 hail,System,Error,Expected,Severe,Unlikely,display_lane,system
+hail,System,Error,Expected,Severe,Unknown,delivery,offline_only
+hail,System,Error,Expected,Severe,Unknown,authority_verification,unverified
+hail,System,Error,Expected,Severe,Unknown,human_review,required
+hail,System,Error,Expected,Severe,Unknown,status_label,System
+hail,System,Error,Expected,Severe,Unknown,message_label,Error
+hail,System,Error,Expected,Severe,Unknown,urgency_label,Expected
+hail,System,Error,Expected,Severe,Unknown,severity_label,Severe
+hail,System,Error,Expected,Severe,Unknown,certainty_label,Unknown
+hail,System,Error,Expected,Severe,Unknown,reference_check,required
+hail,System,Error,Expected,Severe,Unknown,display_lane,system
