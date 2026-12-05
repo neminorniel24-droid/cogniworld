@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148042,Anlong,2305,Valid,H5,"2,500",Fell,1971,25.150000,105.183330,"(25.15, 105.18333)"
 148043,Aomori,2313,Valid,L6,320,Fell,1984,40.810560,140.785560,"(40.81056, 140.78556)"
 148044,Appley Bridge,2318,Valid,LL6,"15,000",Fell,1914,53.583330,-2.716670,"(53.58333, -2.71667)"
+148045,Apt,2320,Valid,L6,"3,200",Fell,1803,43.866670,5.383330,"(43.86667, 5.38333)"
