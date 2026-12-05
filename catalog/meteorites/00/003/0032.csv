@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149627,Aldama (b),460,Valid,H5,66.5,Found,1996,25.050000,-106.000000,"(25.05, -106.0)"
 149628,Alexander County,464,Valid,"Iron, IAB complex",192,Found,1875,35.750000,-81.250000,"(35.75, -81.25)"
 149629,Algarrobo,467,Valid,"Iron, IAB-ung","1,280",Found,1959,-27.083330,-70.583330,"(-27.08333, -70.58333)"
+149630,al-Ghanim (iron),468,Valid,"Iron, IIIAB",500,Found,1960,19.833330,54.083330,"(19.83333, 54.08333)"
