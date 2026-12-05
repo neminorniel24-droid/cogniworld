@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149079,Wuan,24340,Valid,H6,"50,000",Fell,1986,36.750000,114.250000,"(36.75, 114.25)"
 149080,Wuzhi,24342,Valid,Stone-uncl,,Fell,1931,35.133330,113.333330,"(35.13333, 113.33333)"
 149081,Xi Ujimgin,24345,Valid,L/LL6-an,"5,900",Fell,1980,44.666670,117.500000,"(44.66667, 117.5)"
+149082,Xingyang,24346,Valid,H6,"75,500",Fell,1977,32.333330,114.316670,"(32.33333, 114.31667)"
