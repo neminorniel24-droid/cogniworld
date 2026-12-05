@@ -139,3 +139,13 @@ lightning,Exercise,Ack,Unknown,Moderate,Unlikely,severity_label,Moderate
 lightning,Exercise,Ack,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 lightning,Exercise,Ack,Unknown,Moderate,Unlikely,reference_check,required
 lightning,Exercise,Ack,Unknown,Moderate,Unlikely,display_lane,exercise
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,delivery,offline_only
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,authority_verification,unverified
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,human_review,required
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,status_label,Exercise
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,message_label,Ack
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,urgency_label,Unknown
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,severity_label,Moderate
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,certainty_label,Unknown
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,reference_check,required
+lightning,Exercise,Ack,Unknown,Moderate,Unknown,display_lane,exercise
