@@ -199,3 +199,13 @@ cold_wave,Test,Error,Unknown,Minor,Unknown,severity_label,Minor
 cold_wave,Test,Error,Unknown,Minor,Unknown,certainty_label,Unknown
 cold_wave,Test,Error,Unknown,Minor,Unknown,reference_check,required
 cold_wave,Test,Error,Unknown,Minor,Unknown,display_lane,test
+cold_wave,Test,Error,Unknown,Unknown,Observed,delivery,offline_only
+cold_wave,Test,Error,Unknown,Unknown,Observed,authority_verification,unverified
+cold_wave,Test,Error,Unknown,Unknown,Observed,human_review,required
+cold_wave,Test,Error,Unknown,Unknown,Observed,status_label,Test
+cold_wave,Test,Error,Unknown,Unknown,Observed,message_label,Error
+cold_wave,Test,Error,Unknown,Unknown,Observed,urgency_label,Unknown
+cold_wave,Test,Error,Unknown,Unknown,Observed,severity_label,Unknown
+cold_wave,Test,Error,Unknown,Unknown,Observed,certainty_label,Observed
+cold_wave,Test,Error,Unknown,Unknown,Observed,reference_check,required
+cold_wave,Test,Error,Unknown,Unknown,Observed,display_lane,test
