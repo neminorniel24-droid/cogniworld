@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174197,Mount Crean 01400,16767,Valid,Howardite,141.30000000000001,Found,2001,,,
 174198,Mount DeWitt 03001,16768,Valid,LL6,725.2,Found,2004,-77.209190,159.761170,"(-77.20919, 159.76117)"
 174199,Mount DeWitt 96600,16769,Valid,H6,"1,644.4",Found,1996,-77.200000,159.833330,"(-77.2, 159.83333)"
+174200,Mount DeWitt 96601,16770,Valid,H3.8,17.399999999999999,Found,1996,-77.200000,159.833330,"(-77.2, 159.83333)"
