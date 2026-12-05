@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153462,Chinautla,5352,Valid,"Iron, IVA-an","5,720",Found,1902,14.500000,-90.500000,"(14.5, -90.5)"
 153463,Chinga,5353,Valid,"Iron, ungrouped","209,400",Found,1913,51.058330,94.400000,"(51.05833, 94.4)"
 153464,Chinguetti,5354,Valid,Mesosiderite-B1,"4,050",Found,1920,20.250000,-12.683330,"(20.25, -12.68333)"
+153465,Chocolate Mountains,52013,Valid,Ureilite,699,Found,2004,33.012220,-114.866670,"(33.01222, -114.86667)"
