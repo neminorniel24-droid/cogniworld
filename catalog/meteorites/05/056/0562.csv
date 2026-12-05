@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176106,Northwest Africa 3206,33530,Valid,"Iron, IAB-sLH",174,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 176107,Northwest Africa 3208,33532,Valid,"Iron, IIIAB",159,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176108,Northwest Africa 3211,33535,Valid,Eucrite,89.2,Found,2005,,,
+176109,Northwest Africa 3212,33536,Valid,Eucrite,176.6,Found,2005,,,
