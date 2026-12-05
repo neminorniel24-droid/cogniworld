@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148618,Mhow,16629,Valid,L6,350,Fell,1827,25.900000,83.616670,"(25.9, 83.61667)"
 148619,Mianchi,16631,Valid,H5,"1,100",Fell,1980,34.800000,111.700000,"(34.8, 111.7)"
 148620,Middlesbrough,16632,Valid,L6,"1,600",Fell,1881,54.566670,-1.166670,"(54.56667, -1.16667)"
+148621,Mifflin,52090,Valid,L5,"3,584",Fell,2010,42.907500,-90.365560,"(42.9075, -90.36556)"
