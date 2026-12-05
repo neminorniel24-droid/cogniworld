@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153386,Carlisle Lakes 005,5275,Valid,H5,502,Found,1977,-29.183330,127.166670,"(-29.18333, 127.16667)"
 153387,Carlton,5277,Valid,"Iron, IAB-sLM","81,200",Found,1887,31.916670,-98.033330,"(31.91667, -98.03333)"
 153388,Carnegie,5278,Valid,L6,"132,700",Found,1963,35.166670,-98.643890,"(35.16667, -98.64389)"
+153389,Caroline,5279,Valid,H5,800,Found,1941,-37.983330,140.983330,"(-37.98333, 140.98333)"
