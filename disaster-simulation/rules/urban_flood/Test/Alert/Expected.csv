@@ -79,3 +79,13 @@ urban_flood,Test,Alert,Expected,Severe,Possible,severity_label,Severe
 urban_flood,Test,Alert,Expected,Severe,Possible,certainty_label,Possible
 urban_flood,Test,Alert,Expected,Severe,Possible,reference_check,optional
 urban_flood,Test,Alert,Expected,Severe,Possible,display_lane,test
+urban_flood,Test,Alert,Expected,Severe,Unlikely,delivery,offline_only
+urban_flood,Test,Alert,Expected,Severe,Unlikely,authority_verification,unverified
+urban_flood,Test,Alert,Expected,Severe,Unlikely,human_review,required
+urban_flood,Test,Alert,Expected,Severe,Unlikely,status_label,Test
+urban_flood,Test,Alert,Expected,Severe,Unlikely,message_label,Alert
+urban_flood,Test,Alert,Expected,Severe,Unlikely,urgency_label,Expected
+urban_flood,Test,Alert,Expected,Severe,Unlikely,severity_label,Severe
+urban_flood,Test,Alert,Expected,Severe,Unlikely,certainty_label,Unlikely
+urban_flood,Test,Alert,Expected,Severe,Unlikely,reference_check,optional
+urban_flood,Test,Alert,Expected,Severe,Unlikely,display_lane,test
