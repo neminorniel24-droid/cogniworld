@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159644,Eltanin,10028,Valid,Mesosiderite,"1,200",Found,1981,-57.786670,-90.793330,"(-57.78667, -90.79333)"
 159645,Elton,10029,Valid,"Iron, ungrouped","1,900",Found,1936,33.716670,-100.833330,"(33.71667, -100.83333)"
 159646,Elyria,10030,Valid,"Iron, IIIAB","10,900",Found,1971,38.280000,-97.365000,"(38.28, -97.365)"
+159647,Emery,10031,Valid,Mesosiderite-A3,"16,700",Found,1962,43.563330,-97.583330,"(43.56333, -97.58333)"
