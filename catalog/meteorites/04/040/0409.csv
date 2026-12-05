@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168455,Lewis Cliff 87002,13477,Valid,Eucrite-Mg rich,6.9,Found,1987,-84.363880,161.279770,"(-84.36388, 161.27977)"
 168456,Lewis Cliff 87003,13478,Valid,CM2,2.1,Found,1987,-84.343750,161.375540,"(-84.34375, 161.37554)"
 168457,Lewis Cliff 87004,13479,Valid,Eucrite-pmict,208.4,Found,1987,-84.360150,161.316540,"(-84.36015, 161.31654)"
+168458,Lewis Cliff 87005,13480,Valid,Howardite,17.7,Found,1987,-84.344150,161.409390,"(-84.34415, 161.40939)"
