@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 151101,Allan Hills A81011,1971,Valid,Eucrite-pmict,405.7,Found,1981,-76.726110,159.410280,"(-76.72611, 159.41028)"
+151102,Allan Hills A81012,1972,Valid,Eucrite-pmict,36.700000000000003,Found,1981,-76.705280,159.305000,"(-76.70528, 159.305)"
