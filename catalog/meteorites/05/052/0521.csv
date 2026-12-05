@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174089,Miller Range 11040,56058,Valid,CM2,6.8,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
 174090,Miller Range 11041,57127,Valid,Eucrite-br,42,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
 174091,Miller Range 11097,57128,Valid,CV3,69.599999999999994,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
+174092,Miller Range 11099,57129,Valid,Diogenite,6.9,Found,2011,0.000000,0.000000,"(0.0, 0.0)"
