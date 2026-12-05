@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164534,Istifane 001,44891,Valid,H4,131.6,Found,2005,31.498520,-5.717420,"(31.49852, -5.71742)"
 164535,Istifane 002,44892,Valid,H5,40,Found,2005,31.498480,-5.717400,"(31.49848, -5.7174)"
 164536,Istifane 003,44893,Valid,L5,18.5,Found,2005,31.485830,-5.717120,"(31.48583, -5.71712)"
+164537,Istifane 004,44894,Valid,H5,10.8,Found,2006,31.502750,-5.715270,"(31.50275, -5.71527)"
