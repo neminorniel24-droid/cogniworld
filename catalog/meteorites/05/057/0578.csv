@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176939,Northwest Africa 4776,45701,Valid,LL6,25.3,Found,,,,
 176940,Northwest Africa 4779,45704,Valid,H3,250,Found,2006,,,
 176941,Northwest Africa 478,17746,Valid,L4,724,Found,2000,32.036670,-4.195000,"(32.03667, -4.195)"
+176942,Northwest Africa 4780,45705,Valid,EL4,"1,100",Found,2006,,,
