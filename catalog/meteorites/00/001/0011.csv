@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148575,Maigatari-Danduma,30751,Valid,H5/6,"4,629",Fell,2004,12.833330,9.383330,"(12.83333, 9.38333)"
 148576,Malaga,15393,Valid,OC,150,Fell,1933,32.216670,-104.000000,"(32.21667, -104.0)"
 148577,Malakal,15394,Valid,L5,"2,000",Fell,1970,9.500000,31.750000,"(9.5, 31.75)"
+148578,Malampaka,15395,Valid,H,470,Fell,1930,-3.133330,33.516670,"(-3.13333, 33.51667)"
