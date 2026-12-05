@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148966,Sulagiri,48951,Valid,LL6,"110,000",Fell,2008,12.666670,78.033330,"(12.66667, 78.03333)"
 148967,Sultanpur,23741,Valid,L/LL6,"1,710.5",Fell,1916,25.933330,84.283330,"(25.93333, 84.28333)"
 148968,Sungach,23745,Valid,H5,637,Fell,1935,44.866670,133.166670,"(44.86667, 133.16667)"
+148969,Supuhee,23760,Valid,H6,"7,235",Fell,1865,26.716670,84.216670,"(26.71667, 84.21667)"
