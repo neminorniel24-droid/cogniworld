@@ -19,3 +19,13 @@ lightning,Draft,Alert,Past,Extreme,Likely,severity_label,Extreme
 lightning,Draft,Alert,Past,Extreme,Likely,certainty_label,Likely
 lightning,Draft,Alert,Past,Extreme,Likely,reference_check,optional
 lightning,Draft,Alert,Past,Extreme,Likely,display_lane,draft
+lightning,Draft,Alert,Past,Extreme,Possible,delivery,offline_only
+lightning,Draft,Alert,Past,Extreme,Possible,authority_verification,unverified
+lightning,Draft,Alert,Past,Extreme,Possible,human_review,required
+lightning,Draft,Alert,Past,Extreme,Possible,status_label,Draft
+lightning,Draft,Alert,Past,Extreme,Possible,message_label,Alert
+lightning,Draft,Alert,Past,Extreme,Possible,urgency_label,Past
+lightning,Draft,Alert,Past,Extreme,Possible,severity_label,Extreme
+lightning,Draft,Alert,Past,Extreme,Possible,certainty_label,Possible
+lightning,Draft,Alert,Past,Extreme,Possible,reference_check,optional
+lightning,Draft,Alert,Past,Extreme,Possible,display_lane,draft
