@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151491,Asuka 87029,2386,Valid,L4,"5,443.51",Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151492,Asuka 87031,2388,Valid,Ureilite,15.21,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151493,Asuka 87034,2391,Valid,L4,"19,064.5",Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
+151494,Asuka 87035,2392,Valid,L4,85.94,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
