@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164511,LaPaz Icefield 031055,34837,Valid,LL5,3.5,Found,2003,,,
 164512,Imlay,52855,Valid,L5,770,Found,2009,40.740180,-118.172850,"(40.74018, -118.17285)"
 164513,Imperial,12026,Valid,H4,4,Found,1908,32.866670,-115.583330,"(32.86667, -115.58333)"
+164514,Indian Valley,12029,Valid,"Iron, IIAB","14,100",Found,1887,36.933330,-80.500000,"(36.93333, -80.5)"
