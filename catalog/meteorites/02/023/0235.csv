@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159761,Franklin,10178,Valid,H5,"9,062",Found,1921,36.716670,-86.566670,"(36.71667, -86.56667)"
 159762,Franklinville,10179,Valid,L6,108,Found,1888,38.500000,-100.000000,"(38.5, -100.0)"
 159763,Freda,10180,Valid,"Iron, IAB-sLH",268,Found,1919,46.383330,-101.233330,"(46.38333, -101.23333)"
+159764,Fremont Butte,10181,Valid,L4,"6,647",Found,1963,38.500000,-105.500000,"(38.5, -105.5)"
