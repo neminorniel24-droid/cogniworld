@@ -79,3 +79,13 @@ earthquake,Actual,Alert,Past,Severe,Possible,severity_label,Severe
 earthquake,Actual,Alert,Past,Severe,Possible,certainty_label,Possible
 earthquake,Actual,Alert,Past,Severe,Possible,reference_check,optional
 earthquake,Actual,Alert,Past,Severe,Possible,display_lane,simulation_inbox
+earthquake,Actual,Alert,Past,Severe,Unlikely,delivery,offline_only
+earthquake,Actual,Alert,Past,Severe,Unlikely,authority_verification,unverified
+earthquake,Actual,Alert,Past,Severe,Unlikely,human_review,required
+earthquake,Actual,Alert,Past,Severe,Unlikely,status_label,Actual
+earthquake,Actual,Alert,Past,Severe,Unlikely,message_label,Alert
+earthquake,Actual,Alert,Past,Severe,Unlikely,urgency_label,Past
+earthquake,Actual,Alert,Past,Severe,Unlikely,severity_label,Severe
+earthquake,Actual,Alert,Past,Severe,Unlikely,certainty_label,Unlikely
+earthquake,Actual,Alert,Past,Severe,Unlikely,reference_check,optional
+earthquake,Actual,Alert,Past,Severe,Unlikely,display_lane,simulation_inbox
