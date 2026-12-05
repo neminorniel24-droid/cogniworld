@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159013,Elephant Moraine 92001,9403,Valid,Mesosiderite,"4,015.6",Found,1992,-76.037850,156.139640,"(-76.03785, 156.13964)"
 159014,Elephant Moraine 92002,9404,Valid,CK5,"1,041",Found,1992,-76.023530,155.797520,"(-76.02353, 155.79752)"
 159015,Elephant Moraine 92003,9405,Valid,Eucrite-br,66.400000000000006,Found,1992,-76.054360,156.258160,"(-76.05436, 156.25816)"
+159016,Elephant Moraine 92004,9406,Valid,Eucrite-unbr,34.700000000000003,Found,1992,-76.031650,156.019340,"(-76.03165, 156.01934)"
