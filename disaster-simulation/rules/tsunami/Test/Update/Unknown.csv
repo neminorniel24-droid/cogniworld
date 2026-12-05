@@ -29,3 +29,13 @@ tsunami,Test,Update,Unknown,Extreme,Possible,severity_label,Extreme
 tsunami,Test,Update,Unknown,Extreme,Possible,certainty_label,Possible
 tsunami,Test,Update,Unknown,Extreme,Possible,reference_check,required
 tsunami,Test,Update,Unknown,Extreme,Possible,display_lane,test
+tsunami,Test,Update,Unknown,Extreme,Unlikely,delivery,offline_only
+tsunami,Test,Update,Unknown,Extreme,Unlikely,authority_verification,unverified
+tsunami,Test,Update,Unknown,Extreme,Unlikely,human_review,required
+tsunami,Test,Update,Unknown,Extreme,Unlikely,status_label,Test
+tsunami,Test,Update,Unknown,Extreme,Unlikely,message_label,Update
+tsunami,Test,Update,Unknown,Extreme,Unlikely,urgency_label,Unknown
+tsunami,Test,Update,Unknown,Extreme,Unlikely,severity_label,Extreme
+tsunami,Test,Update,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+tsunami,Test,Update,Unknown,Extreme,Unlikely,reference_check,required
+tsunami,Test,Update,Unknown,Extreme,Unlikely,display_lane,test
