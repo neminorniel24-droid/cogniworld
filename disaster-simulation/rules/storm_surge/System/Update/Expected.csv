@@ -39,3 +39,13 @@ storm_surge,System,Update,Expected,Extreme,Unlikely,severity_label,Extreme
 storm_surge,System,Update,Expected,Extreme,Unlikely,certainty_label,Unlikely
 storm_surge,System,Update,Expected,Extreme,Unlikely,reference_check,required
 storm_surge,System,Update,Expected,Extreme,Unlikely,display_lane,system
+storm_surge,System,Update,Expected,Extreme,Unknown,delivery,offline_only
+storm_surge,System,Update,Expected,Extreme,Unknown,authority_verification,unverified
+storm_surge,System,Update,Expected,Extreme,Unknown,human_review,required
+storm_surge,System,Update,Expected,Extreme,Unknown,status_label,System
+storm_surge,System,Update,Expected,Extreme,Unknown,message_label,Update
+storm_surge,System,Update,Expected,Extreme,Unknown,urgency_label,Expected
+storm_surge,System,Update,Expected,Extreme,Unknown,severity_label,Extreme
+storm_surge,System,Update,Expected,Extreme,Unknown,certainty_label,Unknown
+storm_surge,System,Update,Expected,Extreme,Unknown,reference_check,required
+storm_surge,System,Update,Expected,Extreme,Unknown,display_lane,system
