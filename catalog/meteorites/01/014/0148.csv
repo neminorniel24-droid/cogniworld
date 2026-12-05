@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155428,Dhofar 1627,54672,Valid,Lunar (feldsp. breccia),86.1,Found,2010,19.010750,54.537430,"(19.01075, 54.53743)"
 155429,Dhofar 1629,54838,Valid,Lunar (bas/anor),2.5099999999999998,Found,2007,18.460000,54.058000,"(18.46, 54.058)"
 155430,Dhofar 163,6948,Valid,LL5,208,Found,2000,19.146110,54.401110,"(19.14611, 54.40111)"
+155431,Dhofar 1630,55278,Valid,H5,"1,357",Found,2004,18.696670,54.371670,"(18.69667, 54.37167)"
