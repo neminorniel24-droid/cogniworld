@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153211,Bronco,5147,Valid,OC,972,Found,1971,33.283330,-102.966670,"(33.28333, -102.96667)"
 153212,Bronco (b),5148,Valid,OC,101,Found,1980,33.275000,-102.960000,"(33.275, -102.96)"
 153213,Bronco (c),5149,Valid,OC,53,Found,1980,33.275000,-102.960000,"(33.275, -102.96)"
+153214,Brownell,5150,Valid,L6,"2,000",Found,1971,38.696670,-99.708330,"(38.69667, -99.70833)"
