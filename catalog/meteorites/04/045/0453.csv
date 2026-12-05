@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170688,MacAlpine Hills 87305,15248,Valid,L4,"1,244.2",Found,1987,-84.216670,160.500000,"(-84.21667, 160.5)"
 170689,MacAlpine Hills 87306,15249,Valid,L4,"1,198.7",Found,1987,-84.216670,160.500000,"(-84.21667, 160.5)"
 170690,MacAlpine Hills 87307,15250,Valid,H4,"1,055.5999999999999",Found,1987,-84.216670,160.500000,"(-84.21667, 160.5)"
+170691,MacAlpine Hills 87308,15251,Valid,L6,770.8,Found,1987,-84.216670,160.500000,"(-84.21667, 160.5)"
