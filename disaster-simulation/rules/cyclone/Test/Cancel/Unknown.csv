@@ -9,3 +9,13 @@ cyclone,Test,Cancel,Unknown,Extreme,Observed,severity_label,Extreme
 cyclone,Test,Cancel,Unknown,Extreme,Observed,certainty_label,Observed
 cyclone,Test,Cancel,Unknown,Extreme,Observed,reference_check,required
 cyclone,Test,Cancel,Unknown,Extreme,Observed,display_lane,test
+cyclone,Test,Cancel,Unknown,Extreme,Likely,delivery,offline_only
+cyclone,Test,Cancel,Unknown,Extreme,Likely,authority_verification,unverified
+cyclone,Test,Cancel,Unknown,Extreme,Likely,human_review,required
+cyclone,Test,Cancel,Unknown,Extreme,Likely,status_label,Test
+cyclone,Test,Cancel,Unknown,Extreme,Likely,message_label,Cancel
+cyclone,Test,Cancel,Unknown,Extreme,Likely,urgency_label,Unknown
+cyclone,Test,Cancel,Unknown,Extreme,Likely,severity_label,Extreme
+cyclone,Test,Cancel,Unknown,Extreme,Likely,certainty_label,Likely
+cyclone,Test,Cancel,Unknown,Extreme,Likely,reference_check,required
+cyclone,Test,Cancel,Unknown,Extreme,Likely,display_lane,test
