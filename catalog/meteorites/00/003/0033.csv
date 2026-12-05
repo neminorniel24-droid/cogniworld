@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149654,Allan Hills 09002,55347,Valid,L6,71.599999999999994,Found,2009,-76.742450,159.374580,"(-76.74245, 159.37458)"
 149655,Allan Hills 09003,55348,Valid,L6,15.5,Found,2009,-76.742450,159.374580,"(-76.74245, 159.37458)"
 149656,Allan Hills 09004,52119,Valid,Howardite,221.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+149657,Allan Hills 09005,55797,Valid,L5,122.3,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
