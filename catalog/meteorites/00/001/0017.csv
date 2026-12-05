@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148887,Saratov,23176,Valid,L4,"200,000",Fell,1918,52.550000,46.550000,"(52.55, 46.55)"
 148888,Sasagase,23187,Valid,H,695,Fell,1688,34.716670,137.783330,"(34.71667, 137.78333)"
 148889,Sauguis,23188,Valid,L6,"4,000",Fell,1868,43.150000,-0.850000,"(43.15, -0.85)"
+148890,Savtschenskoje,23190,Valid,LL4,"2,500",Fell,1894,47.216670,29.866670,"(47.21667, 29.86667)"
