@@ -129,3 +129,13 @@ sandstorm,Exercise,Error,Future,Moderate,Possible,severity_label,Moderate
 sandstorm,Exercise,Error,Future,Moderate,Possible,certainty_label,Possible
 sandstorm,Exercise,Error,Future,Moderate,Possible,reference_check,required
 sandstorm,Exercise,Error,Future,Moderate,Possible,display_lane,exercise
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,delivery,offline_only
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,authority_verification,unverified
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,human_review,required
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,status_label,Exercise
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,message_label,Error
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,urgency_label,Future
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,severity_label,Moderate
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,certainty_label,Unlikely
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,reference_check,required
+sandstorm,Exercise,Error,Future,Moderate,Unlikely,display_lane,exercise
