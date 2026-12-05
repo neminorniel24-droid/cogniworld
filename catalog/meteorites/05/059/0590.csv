@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177537,Northwest Africa 5804,49482,Valid,"Iron, IAB-ung",726,Found,2005,0.000000,0.000000,"(0.0, 0.0)"
 177538,Northwest Africa 5805,50683,Valid,Diogenite-pm,"1,880",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 177539,Northwest Africa 5806,50684,Valid,Diogenite,33.5,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
+177540,Northwest Africa 5807,50685,Valid,H3,50,Found,,0.000000,0.000000,"(0.0, 0.0)"
