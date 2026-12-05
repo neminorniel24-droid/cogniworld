@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148328,Girgenti,10917,Valid,L6,"18,000",Fell,1853,37.316670,13.566670,"(37.31667, 13.56667)"
 148329,Git-Git,10919,Valid,L6,480,Fell,1947,9.600000,9.916670,"(9.6, 9.91667)"
 148330,Glanerbrug,10923,Valid,L/LL5,670,Fell,1990,52.200000,6.866670,"(52.2, 6.86667)"
+148331,Glanggang,10924,Valid,H5-6,"1,303",Fell,1939,-7.250000,107.700000,"(-7.25, 107.7)"
