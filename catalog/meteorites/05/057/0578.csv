@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176944,Northwest Africa 4782,45707,Valid,LL3,"1,500",Found,2006,,,
 176945,Northwest Africa 479,17747,Valid,Lunar (basalt),156,Found,2000,30.666670,-4.983330,"(30.66667, -4.98333)"
 176946,Northwest Africa 4796,45721,Valid,L4-6,"2,559",Found,2006,,,
+176947,Northwest Africa 4797,45722,Valid,Martian (shergottite),15,Found,2001,,,
