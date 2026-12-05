@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159774,Frontier Mountain 01008,10192,Valid,L3,3.2,Found,2001,-72.951940,160.509440,"(-72.95194, 160.50944)"
 159775,Frontier Mountain 01009,10193,Valid,H6,6.7,Found,2001,-72.952780,160.511390,"(-72.95278, 160.51139)"
 159776,Frontier Mountain 01010,10194,Valid,H5,0.7,Found,2001,-72.952500,160.507500,"(-72.9525, 160.5075)"
+159777,Frontier Mountain 01011,10195,Valid,H5,11.6,Found,2001,-72.963610,160.536670,"(-72.96361, 160.53667)"
