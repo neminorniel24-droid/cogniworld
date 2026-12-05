@@ -39,3 +39,13 @@ windstorm,System,Ack,Future,Extreme,Unlikely,severity_label,Extreme
 windstorm,System,Ack,Future,Extreme,Unlikely,certainty_label,Unlikely
 windstorm,System,Ack,Future,Extreme,Unlikely,reference_check,required
 windstorm,System,Ack,Future,Extreme,Unlikely,display_lane,system
+windstorm,System,Ack,Future,Extreme,Unknown,delivery,offline_only
+windstorm,System,Ack,Future,Extreme,Unknown,authority_verification,unverified
+windstorm,System,Ack,Future,Extreme,Unknown,human_review,required
+windstorm,System,Ack,Future,Extreme,Unknown,status_label,System
+windstorm,System,Ack,Future,Extreme,Unknown,message_label,Ack
+windstorm,System,Ack,Future,Extreme,Unknown,urgency_label,Future
+windstorm,System,Ack,Future,Extreme,Unknown,severity_label,Extreme
+windstorm,System,Ack,Future,Extreme,Unknown,certainty_label,Unknown
+windstorm,System,Ack,Future,Extreme,Unknown,reference_check,required
+windstorm,System,Ack,Future,Extreme,Unknown,display_lane,system
