@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148274,Ekh Khera,7777,Valid,H6,840,Fell,1916,28.266670,78.783330,"(28.26667, 78.78333)"
 148275,El Idrissia,7807,Valid,L6,"10,000",Fell,1989,34.416670,3.250000,"(34.41667, 3.25)"
 148276,El Paso de Aguila,45977,Valid,H5,"17,226",Fell,1977,25.370000,-97.370000,"(25.37, -97.37)"
+148277,El Tigre,7819,Valid,L6,"5,000",Fell,1993,19.967220,-103.051670,"(19.96722, -103.05167)"
