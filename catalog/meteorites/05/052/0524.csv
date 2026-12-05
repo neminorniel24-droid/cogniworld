@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 174201,Mount Dooling,16771,Valid,"Iron, IC","734,000",Found,1909,-29.450000,119.716670,"(-29.45, 119.71667)"
+174202,Mount Dyrring,16772,Valid,Pallasite,"11,300",Found,1903,-32.333330,151.200000,"(-32.33333, 151.2)"
