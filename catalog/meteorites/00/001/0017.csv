@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148870,Sagan,22796,Valid,Stone-uncl,,Fell,1636,51.533330,14.883330,"(51.53333, 14.88333)"
 148871,Saint-Sauveur,23101,Valid,EH5,"14,000",Fell,1914,43.733330,1.383330,"(43.73333, 1.38333)"
 148872,Saint-Séverin,23102,Valid,LL6,"271,000",Fell,1966,45.300000,0.233330,"(45.3, 0.23333)"
+148873,Sakauchi,23103,Valid,Iron,"4,180",Fell,1913,35.666670,136.300000,"(35.66667, 136.3)"
