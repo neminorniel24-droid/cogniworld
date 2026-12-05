@@ -219,3 +219,13 @@ sinkhole,Draft,Cancel,Expected,Unknown,Likely,severity_label,Unknown
 sinkhole,Draft,Cancel,Expected,Unknown,Likely,certainty_label,Likely
 sinkhole,Draft,Cancel,Expected,Unknown,Likely,reference_check,required
 sinkhole,Draft,Cancel,Expected,Unknown,Likely,display_lane,draft
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,delivery,offline_only
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,authority_verification,unverified
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,human_review,required
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,status_label,Draft
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,message_label,Cancel
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,urgency_label,Expected
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,severity_label,Unknown
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,certainty_label,Possible
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,reference_check,required
+sinkhole,Draft,Cancel,Expected,Unknown,Possible,display_lane,draft
