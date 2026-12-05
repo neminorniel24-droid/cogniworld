@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148139,Boumdeid (2011),57167,Valid,L6,"3,599",Fell,2011,17.174930,-11.341330,"(17.17493, -11.34133)"
 148140,Bovedy,5121,Valid,L3,"5,460",Fell,1969,54.566670,-6.333330,"(54.56667, -6.33333)"
 148141,Bradford Woods,5128,Valid,L,762,Fell,1886,40.500000,-80.083330,"(40.5, -80.08333)"
+148142,Braunau,5133,Valid,"Iron, IIAB","39,000",Fell,1847,50.600000,16.300000,"(50.6, 16.3)"
