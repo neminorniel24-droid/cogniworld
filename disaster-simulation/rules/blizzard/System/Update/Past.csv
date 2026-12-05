@@ -159,3 +159,13 @@ blizzard,System,Update,Past,Minor,Observed,severity_label,Minor
 blizzard,System,Update,Past,Minor,Observed,certainty_label,Observed
 blizzard,System,Update,Past,Minor,Observed,reference_check,required
 blizzard,System,Update,Past,Minor,Observed,display_lane,system
+blizzard,System,Update,Past,Minor,Likely,delivery,offline_only
+blizzard,System,Update,Past,Minor,Likely,authority_verification,unverified
+blizzard,System,Update,Past,Minor,Likely,human_review,required
+blizzard,System,Update,Past,Minor,Likely,status_label,System
+blizzard,System,Update,Past,Minor,Likely,message_label,Update
+blizzard,System,Update,Past,Minor,Likely,urgency_label,Past
+blizzard,System,Update,Past,Minor,Likely,severity_label,Minor
+blizzard,System,Update,Past,Minor,Likely,certainty_label,Likely
+blizzard,System,Update,Past,Minor,Likely,reference_check,required
+blizzard,System,Update,Past,Minor,Likely,display_lane,system
