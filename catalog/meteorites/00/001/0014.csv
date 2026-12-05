@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148729,Okniny,18002,Valid,LL6,"12,000",Fell,1834,50.833330,25.500000,"(50.83333, 25.5)"
 148730,Oldenburg (1930),18009,Valid,L6,"16,570",Fell,1930,52.950000,8.166670,"(52.95, 8.16667)"
 148731,Oliva-Gandia,18012,Valid,Stone-uncl,,Fell,1519,39.000000,-0.033330,"(39.0, -0.03333)"
+148732,Olivenza,18013,Valid,LL5,"150,000",Fell,1924,38.716670,-7.066670,"(38.71667, -7.06667)"
