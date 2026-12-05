@@ -199,3 +199,13 @@ earthquake,System,Alert,Immediate,Minor,Unknown,severity_label,Minor
 earthquake,System,Alert,Immediate,Minor,Unknown,certainty_label,Unknown
 earthquake,System,Alert,Immediate,Minor,Unknown,reference_check,optional
 earthquake,System,Alert,Immediate,Minor,Unknown,display_lane,system
+earthquake,System,Alert,Immediate,Unknown,Observed,delivery,offline_only
+earthquake,System,Alert,Immediate,Unknown,Observed,authority_verification,unverified
+earthquake,System,Alert,Immediate,Unknown,Observed,human_review,required
+earthquake,System,Alert,Immediate,Unknown,Observed,status_label,System
+earthquake,System,Alert,Immediate,Unknown,Observed,message_label,Alert
+earthquake,System,Alert,Immediate,Unknown,Observed,urgency_label,Immediate
+earthquake,System,Alert,Immediate,Unknown,Observed,severity_label,Unknown
+earthquake,System,Alert,Immediate,Unknown,Observed,certainty_label,Observed
+earthquake,System,Alert,Immediate,Unknown,Observed,reference_check,optional
+earthquake,System,Alert,Immediate,Unknown,Observed,display_lane,system
