@@ -149,3 +149,13 @@ lahar,Actual,Alert,Immediate,Moderate,Unknown,severity_label,Moderate
 lahar,Actual,Alert,Immediate,Moderate,Unknown,certainty_label,Unknown
 lahar,Actual,Alert,Immediate,Moderate,Unknown,reference_check,optional
 lahar,Actual,Alert,Immediate,Moderate,Unknown,display_lane,simulation_inbox
+lahar,Actual,Alert,Immediate,Minor,Observed,delivery,offline_only
+lahar,Actual,Alert,Immediate,Minor,Observed,authority_verification,unverified
+lahar,Actual,Alert,Immediate,Minor,Observed,human_review,required
+lahar,Actual,Alert,Immediate,Minor,Observed,status_label,Actual
+lahar,Actual,Alert,Immediate,Minor,Observed,message_label,Alert
+lahar,Actual,Alert,Immediate,Minor,Observed,urgency_label,Immediate
+lahar,Actual,Alert,Immediate,Minor,Observed,severity_label,Minor
+lahar,Actual,Alert,Immediate,Minor,Observed,certainty_label,Observed
+lahar,Actual,Alert,Immediate,Minor,Observed,reference_check,optional
+lahar,Actual,Alert,Immediate,Minor,Observed,display_lane,simulation_inbox
