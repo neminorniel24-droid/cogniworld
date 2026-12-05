@@ -179,3 +179,13 @@ sinkhole,Exercise,Cancel,Future,Minor,Possible,severity_label,Minor
 sinkhole,Exercise,Cancel,Future,Minor,Possible,certainty_label,Possible
 sinkhole,Exercise,Cancel,Future,Minor,Possible,reference_check,required
 sinkhole,Exercise,Cancel,Future,Minor,Possible,display_lane,exercise
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,delivery,offline_only
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,authority_verification,unverified
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,human_review,required
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,status_label,Exercise
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,message_label,Cancel
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,urgency_label,Future
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,severity_label,Minor
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,certainty_label,Unlikely
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,reference_check,required
+sinkhole,Exercise,Cancel,Future,Minor,Unlikely,display_lane,exercise
