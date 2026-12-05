@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148941,Sopot,23670,Valid,OC,958,Fell,1927,44.416670,23.500000,"(44.41667, 23.5)"
 148942,Soroti,23671,Valid,"Iron, ungrouped","2,050",Fell,1945,1.700000,33.633330,"(1.7, 33.63333)"
 148943,St. Caprais-de-Quinsac,23081,Valid,L6,360,Fell,1883,44.750000,0.050000,"(44.75, 0.05)"
+148944,St. Christophe-la-Chartreuse,23082,Valid,L6,"5,500",Fell,1841,46.950000,-1.500000,"(46.95, -1.5)"
