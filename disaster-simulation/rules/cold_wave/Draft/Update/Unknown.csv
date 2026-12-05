@@ -69,3 +69,13 @@ cold_wave,Draft,Update,Unknown,Severe,Likely,severity_label,Severe
 cold_wave,Draft,Update,Unknown,Severe,Likely,certainty_label,Likely
 cold_wave,Draft,Update,Unknown,Severe,Likely,reference_check,required
 cold_wave,Draft,Update,Unknown,Severe,Likely,display_lane,draft
+cold_wave,Draft,Update,Unknown,Severe,Possible,delivery,offline_only
+cold_wave,Draft,Update,Unknown,Severe,Possible,authority_verification,unverified
+cold_wave,Draft,Update,Unknown,Severe,Possible,human_review,required
+cold_wave,Draft,Update,Unknown,Severe,Possible,status_label,Draft
+cold_wave,Draft,Update,Unknown,Severe,Possible,message_label,Update
+cold_wave,Draft,Update,Unknown,Severe,Possible,urgency_label,Unknown
+cold_wave,Draft,Update,Unknown,Severe,Possible,severity_label,Severe
+cold_wave,Draft,Update,Unknown,Severe,Possible,certainty_label,Possible
+cold_wave,Draft,Update,Unknown,Severe,Possible,reference_check,required
+cold_wave,Draft,Update,Unknown,Severe,Possible,display_lane,draft
