@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174233,Mount Pratt 04415,44566,Valid,LL6,106.8,Found,2004,,,
 174234,Mount Pratt 04416,44567,Valid,LL5,69.8,Found,2004,,,
 174235,Mount Pratt 04417,44568,Valid,LL5,87.5,Found,2004,,,
+174236,Mount Prestrud 95400,16786,Valid,H5,"2,431.8000000000002",Found,1995,-86.566670,-165.116670,"(-86.56667, -165.11667)"
