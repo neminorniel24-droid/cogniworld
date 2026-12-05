@@ -1,0 +1,248 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World laboratory · CogniWorld</title><style>
+*{box-sizing:border-box}body{margin:0;background:#111e27;color:#edf0e8;font:15px/1.55 'Segoe UI',sans-serif;color-scheme:dark}main,header{max-width:1220px;margin:auto;padding:20px clamp(14px,4vw,44px)}header{border-bottom:1px solid #46606a;display:flex;align-items:center;justify-content:space-between}strong,h1,h2{font-family:Georgia,serif;font-weight:500}strong{font-size:24px}h1{font-size:clamp(32px,4.6vw,62px);margin:14px 0 0;letter-spacing:-.05em}h2{font-size:24px;line-height:1.2;margin:0 0 10px}h3{font-size:15px;color:#edd2aa}p,small{color:#c4d5d7}a{color:#95dfdf}nav,.tools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}nav{margin-bottom:20px}button,input,select{font:inherit;accent-color:#f1bd81}button,select,input:not([type=range]){color:#edf1ef;padding:6px 10px;background:#203743;border:1px solid #647d86;border-radius:6px;max-width:100%}button,select{cursor:pointer}button[aria-pressed=true],.primary{background:#ebc797;color:#1c2b32}button:disabled{opacity:.5}input[type=range]{flex:1}article{padding:18px;background:#1a2b35;border:1px solid #3b5059;border-radius:12px;margin:12px 0}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.scene{width:100%;height:clamp(200px,23vw,305px);cursor:grab;touch-action:none}canvas{display:block}#plot{width:100%;height:auto;aspect-ratio:2.6;background:#0a1720;cursor:crosshair}#time{font-variant-numeric:tabular-nums}#trace,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.75 ui-monospace,monospace}#life{display:flex;gap:3px;flex-wrap:wrap}#life button{font-size:12px;padding:2px 5px}label{display:inline-block}output{font-variant-numeric:tabular-nums;color:#fad89c}meter{width:100%}.bar{background:#13232d;border-radius:3px;overflow:hidden;height:5px}.bar i{display:block;height:100%;background:#7dcbd1}.signals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;font-size:11px}#q{min-width:180px}summary{cursor:pointer}@media(max-width:690px){.pair{grid-template-columns:1fr;gap:0}.scene{height:200px}article{padding:12px}}
+</style></head><body><header><strong>CogniWorld</strong><a href="https://github.com/neminorniel24-droid/cogniworld">Repository ↗</a></header><main>
+<nav aria-label="Laboratory areas"><button data-page="worlds" aria-pressed="true">Paired worlds</button><button data-page="catalog" aria-pressed="false">Earth &amp; sky</button><button data-page="knowledge" aria-pressed="false">Knowledge sharing</button></nav>
+<section id="worlds"><h1>One seed, two worlds</h1><p id="status" role="status">Opening the recorded experiment…</p>
+<div class="tools"><button class="primary" id="play" disabled>Play</button><input type="range" id="slider" min="1" max="32" value="1" aria-label="Replay step"><output id="time"></output><button id="event">Jump to famine</button></div>
+<div class="pair"><article><h2>Control</h2><canvas id="control" class="scene" aria-label="Control terrain"></canvas><output id="controlStats"></output></article><article><h2>Food shock</h2><canvas id="famine" class="scene" aria-label="Famine terrain"></canvas><output id="famineStats"></output></article></div>
+<small>Drag either world to orbit both. Click a resident to inspect their route. Energy and refills are recorded after reproduction, with residents drawn at the end of their action.</small>
+<div class="pair"><article><h2>Resident timeline</h2><div class="tools"><select aria-label="Experiment" id="arm"><option value="control">Control</option><option value="famine">Food shock</option></select><select id="person" aria-label="Resident life"></select></div><p id="story"></p><div id="life"></div><p id="action"></p></article>
+<article><h2>Neural decision</h2><p id="choice"></p><details open><summary>Sensor inputs</summary><div id="inputs" class="signals"></div></details><details><summary>Hidden activations</summary><div id="hidden" class="signals"></div></details><details open><summary>Output scores</summary><div id="scores" class="signals"></div></details></article></div>
+<article><h2>Rule activity at a tile</h2><div class="tools"><label>Column <input id="col" type="number" min="0" max="17" value="9"></label><label>Row <input id="row" type="number" min="0" max="17" value="9"></label></div><p id="sample"></p><div id="trace"></div></article>
+</section>
+<section id="catalog" hidden><h1>Earth &amp; sky</h1><p>Explore 30,000 meteorite records and 70,000 stellar entries by coordinates, name, class or source ID.</p>
+<article><div class="tools"><select id="domain" aria-label="Catalog"><option value="meteorites">Meteorites on Earth</option><option value="stars">Stellar sky</option></select><input id="q" aria-label="Search records" placeholder="Search names, classes or IDs"><button id="rare">Find a rare class</button><button id="next">Next match</button></div><p id="count" role="status"></p><canvas id="plot" width="900" height="350" aria-label="Catalog coordinate plot"></canvas><p id="axis"></p><h2 id="object"></h2><pre id="record"></pre></article>
+<small>Class frequencies describe this archived subset. Several finds can belong to one fall. The map omits missing coordinates and ambiguous meteorite locations at (0, 0). First 30,000 rows of <a href="https://data.nasa.gov/dataset/meteorite-landings">Meteoritical Society via NASA</a> and first 70,000 after Sol in <a href="https://github.com/astronexus/HYG-Database">David Nash’s HYG v4.1</a>. Selected stellar fields and derived stellar data are <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small>
+<div class="pair"><article><h2>How much ocean water came from comets?</h2><p>Dust can affect isotope readings near comet 67P. Reinterpreting the measurements changes how plausible comets are as contributors to Earth’s water. Their contribution remains an open question.</p><a href="https://science.nasa.gov/solar-system/comets/nasa-led-team-links-comet-water-to-earths-oceans/">Read the NASA study summary ↗</a></article><article><h2>What makes up dark matter?</h2><p>Gravitational effects offer evidence for unseen mass. Identifying its composition remains an open problem. The stellar catalog gives positions and observed properties of luminous objects.</p><a href="https://science.nasa.gov/universe/glossary/">Read NASA’s definitions ↗</a></article></div></section>
+<section id="knowledge" hidden><h1>Who hears the claim?</h1><p>A fictional network of 200,000 people starts with 1,000 aware of a claim (0.5%). Choose who can relay it and how many initially have access to evidence. These are experimental assumptions.</p>
+<article><div class="tools"><label>Evidence access <select id="access"><option value="1">0.1% of the aware group · 1 person</option><option value="200">0.1% of everyone · 200 people</option></select></label><label>Relay permission <select id="policy"><option value="all">Everyone aware</option><option value="access">Evidence holders</option><option value="gate">One designated broadcaster</option></select></label></div><p>Each permitted sender contacts up to three random recipients per round, with repeats possible. Receiving a claim increases awareness. Evidence access stays with its original holders. Changing a setting resets the network.</p><div class="tools"><button class="primary" id="round">Advance one round</button><button id="reset">Reset</button></div><p id="info"></p><meter id="reach" min="0" max="200000" aria-label="People aware"></meter></article></section>
+</main><script type="application/json" id="archive">{}</script><script>
+const el=id=>document.getElementById(id);
+const embedded=JSON.parse(el('archive').textContent);
+async function unpack(key){
+  let txt=embedded[key];
+  if(!txt){
+    const r=await fetch('./lab-data/'+key+'.txt');
+    if(!r.ok)throw Error(key+' HTTP '+r.status);
+    txt=await r.text();
+  }
+  const bytes=Uint8Array.from(atob(txt.trim()),c=>c.charCodeAt(0));
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+}
+let data,step=1,yaw=-.6,timer=null;
+const arms=['control','famine'], pick={},lifeMaps={};
+const moves=['North','South','East','West'], outputs=[...moves,'Share','Attack','Defend','Wait'];
+const sensors=['Food here','Shelter','Energy / 200','Food N','Food S','Food E','Food W','Bias'];
+const palette=[[104,147,97],[62,143,160],[157,151,136],[203,169,104],[100,82,75]];
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function lives(arm){return lifeMaps[arm]}
+function setup(arm){
+  const map=lifeMaps[arm]=new Map();
+  for(const f of data[arm])for(const p of f.people){
+    if(!map.has(p.id))map.set(p.id,[]);
+    map.get(p.id).push({...p,step:f.step});
+  }
+}
+function options(id){
+  const arm=el('arm').value;
+  el('person').replaceChildren(...Array.from(lives(arm).keys(),key=>new Option('Resident '+key,key)));
+  if(id && lives(arm).has(id))el('person').value=id;
+}
+function draw(arm){
+  const cv=el(arm),w=cv.clientWidth,h=cv.clientHeight;
+  if(!w)return;
+  const dpr=Math.min(devicePixelRatio,2);
+  cv.width=w*dpr;cv.height=h*dpr;
+  const pen=cv.getContext('2d');pen.scale(dpr,dpr);
+  const {elevation:E,biome:B}=data.terrain,n=E.length,mid=(n-1)/2;
+  const scale=Math.min(w/(n*1.5),h/(n*.98)),c=Math.cos(yaw),s=Math.sin(yaw);
+  function project(x,z,extra=0){
+    const depth=(z-mid)*c-(x-mid)*s;
+    const height=(E[z][x]-.5)*6+extra;
+    return [w/2+scale*((x-mid)*c+(z-mid)*s),h*.51+scale*(.55*depth-.84*height),depth];
+  }
+  const layers=[];
+  function line(points){pen.beginPath();points.forEach(([x,y],i)=>i?pen.lineTo(x,y):pen.moveTo(x,y));}
+  for(let z=0;z<n-1;z++)for(let x=0;x<n-1;x++){
+    const pts=[[x,z],[x+1,z],[x+1,z+1],[x,z+1]].map(([a,b])=>project(a,b));
+    const light=Math.max(.55,Math.min(1.3,.95+2.6*(E[z][x]-E[z+1][x])+1.6*(E[z][x]-E[z][x+1])));
+    const fill='rgb('+palette[B[z][x]].map(v=>Math.round(v*light)).join(',')+')';
+    layers.push([pts[0][2]/2+pts[2][2]/2,()=>{line(pts);pen.closePath();pen.fillStyle=pen.strokeStyle=fill;pen.lineWidth=.6;pen.fill();pen.stroke()}]);
+  }
+  const f=data[arm][step-1],selected=el('arm').value===arm?el('person').value:null;
+  const trail=lives(arm).get(selected)?.filter(p=>p.step<=step)??[];
+  for(const p of trail){
+    const start=project(...p.origin,.04),end=project(...p.pos,.04);
+    layers.push([Math.max(start[2],end[2])+1,()=>{line([start,end]);pen.strokeStyle='#ffe08f';pen.lineWidth=2.2;pen.stroke()}]);
+  }
+  pick[arm]=[];
+  for(const p of f.people){
+    const [x,y,z]=project(...p.pos),r=Math.max(1.8,scale*.17);
+    pick[arm].push([x,y-3*r,p.id]);
+    layers.push([z+.8,()=>{
+      pen.fillStyle='#0005';pen.beginPath();pen.ellipse(x+r,y,2*r,r*.55,0,0,7);pen.fill();
+      pen.strokeStyle='#313946';pen.lineWidth=r*.75;line([[x-r*.6,y],[x,y-2*r],[x+r*.6,y]]);pen.stroke();
+      pen.fillStyle=p.id===selected?'#ffce63':p.died?'#c96b61':'#f0ead6';pen.fillRect(x-r,y-r*4,r*2,r*2.5);
+      pen.fillStyle='#c89470';pen.beginPath();pen.arc(x,y-5*r,r*.92,0,7);pen.fill();
+      if(p.id===selected){pen.strokeStyle='#ffdb83';pen.lineWidth=1.6;pen.beginPath();pen.ellipse(x,y,3*r,r*1.3,0,0,7);pen.stroke()}
+    }]);
+  }
+  layers.sort((a,b)=>a[0]-b[0]).forEach(item=>item[1]());
+  el(arm+'Stats').textContent='Mean energy '+(f.energy??'—')+' · '+f.refills+' refills';
+}
+function bars(id,values,names){
+  const size=Math.max(.00001,...values.map(Math.abs));
+  el(id).replaceChildren(...values.map((v,i)=>{
+    const box=document.createElement('div'),bar=document.createElement('div'),fill=document.createElement('i');
+    box.textContent=(names?.[i]??('H'+(i+1)))+' '+v.toFixed(3);bar.className='bar';fill.style.width=Math.abs(v)/size*100+'%';
+    if(v<0)fill.style.background='#efb288';bar.append(fill);box.append(bar);return box;
+  }));
+}
+function inspect(){
+  const life=lives(el('arm').value).get(el('person').value)??[];
+  const p=life.find(x=>x.step===step),last=life.at(-1);
+  el('story').textContent=life.length?'Born at step '+life[0].born+' · '+(last.died?'Died at step '+last.step:'Tracked through step '+last.step)+'. Select a step to revisit its decision.':'No recorded action';
+  el('life').replaceChildren(...life.map(x=>{
+    const button=document.createElement('button');button.textContent=x.step;button.title='Food '+x.food+' · energy '+x.energy;
+    button.setAttribute('aria-pressed',String(x.step===step));button.onclick=()=>jump(x.step);return button;
+  }));
+  el('action').textContent=p?'Tile ('+p.origin+') → ('+p.pos+') · food '+p.food+' · energy '+p.energy:'Outside this resident’s recorded actions.';
+  bars('inputs',p?.sensors??[],sensors);bars('hidden',p?.hidden??[]);bars('scores',p?.scores??[],outputs);
+  el('choice').textContent=p?moves[p.move]+' selected by the highest of four movement scores. Bars show relative magnitude within each layer.':'Select a recorded decision.';
+}
+function rules(){
+  if(!data)return;
+  const n=data.terrain.elevation.length, x=el('col').valueAsNumber,y=el('row').valueAsNumber;
+  if(![x,y].every(v=>Number.isInteger(v)&&v>=0&&v<n)){el('trace').textContent='Choose a tile within the terrain.';return}
+  const at=Math.max(...Object.keys(data.traces).map(Number).filter(v=>v<=step)),idx=y*n+x;
+  el('sample').textContent='Control · sampled step '+at+' · changes across eight monitored fields, rounded to five decimals.';
+  el('trace').textContent=data.traces[at].filter(t=>t.before[idx]!==t.after[idx]).map(t=>t.rule.replace('logic_','').replaceAll('_',' ')+' · '+t.field+' '+t.before[idx]+' → '+t.after[idx]).join('\n')||'No visible changes in sampled fields.';
+}
+function show(){
+  if(!data)return;
+  el('slider').value=step;el('time').textContent=step+' / '+data.control.length;
+  arms.forEach(draw);inspect();rules();
+}
+function jump(at){stop();step=at;show()}
+for(const arm of arms){
+  const cv=el(arm);let drag;
+  cv.onpointerdown=e=>{drag=[e.clientX,yaw];cv.setPointerCapture(e.pointerId)};
+  cv.onpointermove=e=>{if(drag&&data){yaw=drag[1]+(e.clientX-drag[0])*.014;arms.forEach(draw)}};
+  cv.onpointercancel=()=>drag=null;
+  cv.onpointerup=e=>{
+    if(drag&&data&&Math.abs(drag[0]-e.clientX)<4){
+      const rect=cv.getBoundingClientRect();let dist=16,who;
+      for(const [x,y,id] of pick[arm]){const d=Math.hypot(x-e.clientX+rect.left,y-e.clientY+rect.top);if(d<dist){dist=d;who=id}}
+      if(who){el('arm').value=arm;options(who);show()}
+    }
+    drag=null;
+  };
+}
+el('row').oninput=el('col').oninput=rules;
+el('slider').oninput=e=>jump(Number(e.target.value));
+el('event').onclick=()=>data&&jump(data.terrain.intervention);
+el('arm').onchange=()=>{if(data){options(el('person').value);show()}};
+el('person').onchange=()=>{const life=lives(el('arm').value).get(el('person').value);if(life)jump(life[0].step)};
+el('play').onclick=()=>{
+  if(timer){stop();return}
+  if(step===data.control.length)jump(1);
+  el('play').textContent='Pause';
+  timer=setInterval(()=>{step++;show();if(step>=data.control.length)stop()},450);
+};
+addEventListener('resize',()=>{if(data)arms.forEach(draw)});
+unpack('replay').then(d=>{
+  data=d;arms.forEach(setup);options();show();el('play').disabled=false;
+  el('status').textContent='Recorded PyTorch run · seed '+d.terrain.seed+' · 16 initial residents · 12 environmental rules · food cleared once at step 9.';
+}).catch(e=>el('status').textContent='Replay unavailable. '+e.message);
+const cache={};let catalogRows=[],hits=[],which=0,coords=[],loadId=0;
+async function collection(key){
+  if(!cache[key]){
+    cache[key]=Promise.all(Array.from({length:key==='stars'?7:3},(_,i)=>unpack(key+i))).then(parts=>{
+      let index=key==='stars'?178000:148000;
+      return parts.flatMap(([names,rows])=>rows.map(row=>{
+        const entry=Object.fromEntries(names.map((n,j)=>[n,row[j]]));
+        entry.catalog_number=++index;return entry;
+      }));
+    }).catch(err=>{delete cache[key];throw err});
+  }
+  return cache[key];
+}
+async function loadCatalog(){
+  const id=++loadId;
+  catalogRows=[];el('q').value='';filter();el('count').textContent='Reading archived catalog…';
+  try{
+    const result=await collection(el('domain').value);
+    if(id!==loadId)return;
+    catalogRows=result;filter();
+  }catch(e){if(id===loadId)el('count').textContent=e.message+' · reopen this tab to retry.'}
+}
+const group=r=>r.recclass??r.spect;
+function filter(){
+  const term=el('q').value.trim().toLowerCase();
+  hits=term?catalogRows.filter(r=>[r.catalog_number,r.id,r.name,r.proper,r.hip,r.con,group(r)].some(v=>String(v??'').toLowerCase().includes(term))):catalogRows;
+  which=0;plot();
+}
+function plot(){
+  const star=el('domain').value==='stars',cv=el('plot'),ctx=cv.getContext('2d'),w=cv.width,h=cv.height;
+  ctx.clearRect(0,0,w,h);ctx.strokeStyle='#263944';ctx.beginPath();
+  for(let i=1;i<12;i++){ctx.moveTo(i*w/12,0);ctx.lineTo(i*w/12,h)}
+  for(let i=1;i<6;i++){ctx.moveTo(0,i*h/6);ctx.lineTo(w,i*h/6)}
+  ctx.stroke();coords=[];
+  for(let i=0;i<hits.length;i++){
+    const r=hits[i],lon=star?r.ra:r.reclong,lat=star?r.dec:r.reclat;
+    if(!String(lon??'').trim()||!String(lat??'').trim()||!Number.isFinite(+lon)||!Number.isFinite(+lat)||Math.abs(+lat)>90)continue;
+    if(star?(+lon<0||+lon>24):(Math.abs(+lon)>180||(+lon===0&&+lat===0)))continue;
+    const x=(star?lon/24:(+lon+180)/360)*(w-1),y=(90-lat)/180*(h-1);
+    coords.push([x,y,i]);
+    ctx.fillStyle=star?'#b4deff9c':'#ffbc79a2';
+    const size=star?(+r.mag<4?2.8:1.1):2.1;
+    ctx.fillRect(x,y,size,size);
+  }
+  el('count').textContent=hits.length.toLocaleString()+' matches · '+coords.length.toLocaleString()+' plotted · click a point to inspect';
+  el('axis').textContent=star?'Right ascension 0–24 h → · Declination +90° to −90° ↓':'Longitude 180° W to 180° E → · Latitude 90° N to 90° S ↓';
+  const r=hits[which];el('object').textContent=r?(r.name||r.proper||(r.hip?'HIP '+r.hip:'HYG '+r.id)):'';
+  el('record').textContent=r?Object.entries(r).map(([k,v])=>k+'  '+(v||'—')).join('\n'):'';
+  const selected=coords.find(p=>p[2]===which);
+  if(selected){ctx.strokeStyle='#ffe485';ctx.lineWidth=2;ctx.beginPath();ctx.arc(selected[0],selected[1],7,0,Math.PI*2);ctx.stroke()}
+}
+el('plot').onclick=e=>{
+  const cv=el('plot'),b=cv.getBoundingClientRect(),x=(e.clientX-b.left)*cv.width/b.width,y=(e.clientY-b.top)*cv.height/b.height;
+  let best=18;for(const [px,py,i] of coords){const d=Math.hypot(px-x,py-y);if(d<best){best=d;which=i}}
+  plot();
+};
+el('domain').onchange=loadCatalog;el('q').oninput=filter;
+el('next').onclick=()=>{if(hits.length){which=(which+1)%hits.length;plot()}};
+el('rare').onclick=()=>{
+  const counts=new Map();
+  for(const r of catalogRows){const c=group(r);if(c)counts.set(c,(counts.get(c)||0)+1)}
+  const ranked=[...counts].sort((a,b)=>a[1]-b[1]);
+  if(!ranked.length)return;
+  const [cls,n]=ranked[Math.floor(Math.random()*ranked.filter(a=>a[1]===ranked[0][1]).length)];
+  el('q').value=cls;hits=catalogRows.filter(r=>group(r)===cls);which=0;plot();
+  el('count').textContent='Exact class '+cls+' · '+n+' of '+catalogRows.length+' records in this subset';
+};
+let aware,seed,round;
+function info(){
+  el('reach').value=aware.size;
+  el('info').textContent='Round '+round+' · '+aware.size.toLocaleString()+' aware ('+(aware.size/2000).toFixed(3)+'%) · '+el('access').value+' with evidence access.';
+}
+function reset(){aware=new Set(Array.from({length:1000},(_,i)=>i));seed=42;round=0;info()}
+el('round').onclick=()=>{
+  const policy=el('policy').value;
+  const senders=policy==='all'?aware.size:policy==='gate'?1:Number(el('access').value);
+  for(let i=0;i<senders*3;i++){
+    seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+    aware.add(Math.floor(seed/4294967296*200000));
+  }
+  round++;info();
+};
+el('policy').onchange=el('access').onchange=el('reset').onclick=reset;reset();
+const tabs=[...document.querySelectorAll('[data-page]')];
+for(const b of tabs)b.onclick=()=>{
+  stop();
+  for(const t of tabs){el(t.dataset.page).hidden=t!==b;t.setAttribute('aria-pressed',String(b===t))}
+  if(b.dataset.page==='catalog'&&!catalogRows.length)loadCatalog();
+  if(b.dataset.page==='worlds')show();
+};
+</script></body></html>
+
