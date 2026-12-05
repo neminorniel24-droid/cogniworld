@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174352,Nazareth (a),16928,Valid,L6,44,Found,1938,34.500000,-102.250000,"(34.5, -102.25)"
 174353,Nazareth (b),16929,Valid,L6,"3,600",Found,1967,34.500000,-102.250000,"(34.5, -102.25)"
 174354,Nazareth (c),16930,Valid,H5,222,Found,1970,34.583330,-102.083330,"(34.58333, -102.08333)"
+174355,Nazareth (d),16931,Valid,H6,"1,500",Found,1968,34.583330,-102.083330,"(34.58333, -102.08333)"
