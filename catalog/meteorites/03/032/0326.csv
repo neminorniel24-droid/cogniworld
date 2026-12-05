@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164328,Happy (b),11819,Valid,OC,"2,505",Found,1972,34.593330,-101.993330,"(34.59333, -101.99333)"
 164329,Happy (c),11820,Valid,OC,884.3,Found,1971,34.583330,-102.050000,"(34.58333, -102.05)"
 164330,Happy Canyon,11821,Valid,EL6/7,"16,300",Found,1971,34.801670,-101.566670,"(34.80167, -101.56667)"
+164331,Happy Draw (a),11822,Valid,L4,224.2,Found,1981,,,
