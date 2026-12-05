@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156290,Dhofar 975,33777,Valid,L4,"4,230",Found,2004,19.219390,54.918580,"(19.21939, 54.91858)"
 156291,Dhofar 977,30548,Valid,H3,"1,728",Found,2004,19.221190,54.959610,"(19.22119, 54.95961)"
 156292,Dhofar 978,30549,Valid,L4,"2,467",Found,2004,19.228780,54.939530,"(19.22878, 54.93953)"
+156293,Dhofar 979,30550,Valid,Ureilite,"1,063",Found,2004,19.756670,54.936670,"(19.75667, 54.93667)"
