@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148881,San Pedro Jacuaro,34063,Valid,LL6,460,Fell,1968,19.766670,-100.650000,"(19.76667, -100.65)"
 148882,Santa Barbara,23161,Valid,L4,400,Fell,1873,-29.200000,-51.866670,"(-29.2, -51.86667)"
 148883,Santa Cruz,23164,Valid,CM2,60,Fell,1939,24.166670,-99.333330,"(24.16667, -99.33333)"
+148884,Santa Isabel,23165,Valid,L6,"5,500",Fell,1924,-33.900000,-61.700000,"(-33.9, -61.7)"
