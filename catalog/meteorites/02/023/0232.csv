@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159632,Elizabeth,56566,Valid,"Iron, IAB-ung",732,Found,,42.318000,-90.221000,"(42.318, -90.221)"
 159633,Elkhart,10017,Valid,H5,573,Found,1936,37.016670,-101.883330,"(37.01667, -101.88333)"
 159634,Ella Island,10018,Valid,L6,"7,500",Found,1971,72.883330,-25.116670,"(72.88333, -25.11667)"
+159635,Ellerslie,10020,Valid,L5,"10,200",Found,1905,-28.900000,146.766670,"(-28.9, 146.76667)"
