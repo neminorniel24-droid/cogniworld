@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157239,El Médano 009,54457,Valid,L6,65,Found,2010,-24.850000,-70.533330,"(-24.85, -70.53333)"
 157240,El Médano 010,54458,Valid,H4,7,Found,2010,-24.850000,-70.533330,"(-24.85, -70.53333)"
 157241,El Médano 011,54459,Valid,H6,87,Found,2010,-24.850000,-70.533330,"(-24.85, -70.53333)"
+157242,El Médano 012,54460,Valid,H6,54,Found,2010,-24.850000,-70.533330,"(-24.85, -70.53333)"
