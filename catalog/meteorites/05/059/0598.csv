@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177924,Northwest Africa 6508,52879,Valid,EL3,146,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177925,Northwest Africa 6509,52880,Valid,LL3.6,106.6,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177926,Northwest Africa 6510,52881,Valid,L4,433.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177927,Northwest Africa 6511,52882,Valid,L3.9,725,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
