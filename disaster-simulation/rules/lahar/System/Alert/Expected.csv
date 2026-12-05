@@ -39,3 +39,13 @@ lahar,System,Alert,Expected,Extreme,Unlikely,severity_label,Extreme
 lahar,System,Alert,Expected,Extreme,Unlikely,certainty_label,Unlikely
 lahar,System,Alert,Expected,Extreme,Unlikely,reference_check,optional
 lahar,System,Alert,Expected,Extreme,Unlikely,display_lane,system
+lahar,System,Alert,Expected,Extreme,Unknown,delivery,offline_only
+lahar,System,Alert,Expected,Extreme,Unknown,authority_verification,unverified
+lahar,System,Alert,Expected,Extreme,Unknown,human_review,required
+lahar,System,Alert,Expected,Extreme,Unknown,status_label,System
+lahar,System,Alert,Expected,Extreme,Unknown,message_label,Alert
+lahar,System,Alert,Expected,Extreme,Unknown,urgency_label,Expected
+lahar,System,Alert,Expected,Extreme,Unknown,severity_label,Extreme
+lahar,System,Alert,Expected,Extreme,Unknown,certainty_label,Unknown
+lahar,System,Alert,Expected,Extreme,Unknown,reference_check,optional
+lahar,System,Alert,Expected,Extreme,Unknown,display_lane,system
