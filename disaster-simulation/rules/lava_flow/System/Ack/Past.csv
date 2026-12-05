@@ -169,3 +169,13 @@ lava_flow,System,Ack,Past,Minor,Likely,severity_label,Minor
 lava_flow,System,Ack,Past,Minor,Likely,certainty_label,Likely
 lava_flow,System,Ack,Past,Minor,Likely,reference_check,required
 lava_flow,System,Ack,Past,Minor,Likely,display_lane,system
+lava_flow,System,Ack,Past,Minor,Possible,delivery,offline_only
+lava_flow,System,Ack,Past,Minor,Possible,authority_verification,unverified
+lava_flow,System,Ack,Past,Minor,Possible,human_review,required
+lava_flow,System,Ack,Past,Minor,Possible,status_label,System
+lava_flow,System,Ack,Past,Minor,Possible,message_label,Ack
+lava_flow,System,Ack,Past,Minor,Possible,urgency_label,Past
+lava_flow,System,Ack,Past,Minor,Possible,severity_label,Minor
+lava_flow,System,Ack,Past,Minor,Possible,certainty_label,Possible
+lava_flow,System,Ack,Past,Minor,Possible,reference_check,required
+lava_flow,System,Ack,Past,Minor,Possible,display_lane,system
