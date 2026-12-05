@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 174151,Minnesota (iron),16698,Valid,Iron,6.1,Found,1950,,,
 174152,Minnesota (stone),16699,Valid,L,1.8,Found,1950,,,
+174153,Minqar Abd el Nabi,44722,Valid,H6,362,Found,1992,29.908890,29.908330,"(29.90889, 29.90833)"
