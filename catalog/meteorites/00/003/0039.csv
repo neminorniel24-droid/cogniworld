@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149987,Allan Hills 84190,792,Valid,Acapulcoite,7.9,Found,1984,-76.683610,159.337830,"(-76.68361, 159.33783)"
 149988,Allan Hills 84191,793,Valid,CM2,14,Found,1984,-76.822190,158.327750,"(-76.82219, 158.32775)"
 149989,Allan Hills 84192,794,Valid,H5,4.2,Found,1984,-76.680290,159.342960,"(-76.68029, 159.34296)"
+149990,Allan Hills 84193,795,Valid,L6,9.4,Found,1984,-76.906740,156.824250,"(-76.90674, 156.82425)"
