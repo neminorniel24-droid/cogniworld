@@ -189,3 +189,13 @@ avalanche,Test,Error,Future,Minor,Unlikely,severity_label,Minor
 avalanche,Test,Error,Future,Minor,Unlikely,certainty_label,Unlikely
 avalanche,Test,Error,Future,Minor,Unlikely,reference_check,required
 avalanche,Test,Error,Future,Minor,Unlikely,display_lane,test
+avalanche,Test,Error,Future,Minor,Unknown,delivery,offline_only
+avalanche,Test,Error,Future,Minor,Unknown,authority_verification,unverified
+avalanche,Test,Error,Future,Minor,Unknown,human_review,required
+avalanche,Test,Error,Future,Minor,Unknown,status_label,Test
+avalanche,Test,Error,Future,Minor,Unknown,message_label,Error
+avalanche,Test,Error,Future,Minor,Unknown,urgency_label,Future
+avalanche,Test,Error,Future,Minor,Unknown,severity_label,Minor
+avalanche,Test,Error,Future,Minor,Unknown,certainty_label,Unknown
+avalanche,Test,Error,Future,Minor,Unknown,reference_check,required
+avalanche,Test,Error,Future,Minor,Unknown,display_lane,test
