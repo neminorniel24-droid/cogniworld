@@ -19,3 +19,13 @@ urban_flood,Exercise,Error,Expected,Extreme,Likely,severity_label,Extreme
 urban_flood,Exercise,Error,Expected,Extreme,Likely,certainty_label,Likely
 urban_flood,Exercise,Error,Expected,Extreme,Likely,reference_check,required
 urban_flood,Exercise,Error,Expected,Extreme,Likely,display_lane,exercise
+urban_flood,Exercise,Error,Expected,Extreme,Possible,delivery,offline_only
+urban_flood,Exercise,Error,Expected,Extreme,Possible,authority_verification,unverified
+urban_flood,Exercise,Error,Expected,Extreme,Possible,human_review,required
+urban_flood,Exercise,Error,Expected,Extreme,Possible,status_label,Exercise
+urban_flood,Exercise,Error,Expected,Extreme,Possible,message_label,Error
+urban_flood,Exercise,Error,Expected,Extreme,Possible,urgency_label,Expected
+urban_flood,Exercise,Error,Expected,Extreme,Possible,severity_label,Extreme
+urban_flood,Exercise,Error,Expected,Extreme,Possible,certainty_label,Possible
+urban_flood,Exercise,Error,Expected,Extreme,Possible,reference_check,required
+urban_flood,Exercise,Error,Expected,Extreme,Possible,display_lane,exercise
