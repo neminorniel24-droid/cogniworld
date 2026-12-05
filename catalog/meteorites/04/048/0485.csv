@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 172251,Miller Range 05040,44441,Valid,L5,305.39999999999998,Found,2005,,,
 172252,Miller Range 05041,44442,Valid,Eucrite-br,239.8,Found,2005,,,
+172253,Miller Range 05042,44443,Valid,LL5,262.60000000000002,Found,2005,,,
