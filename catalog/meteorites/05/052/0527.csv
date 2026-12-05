@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174388,Nochtuisk,16986,Valid,Iron,8,Found,1876,59.983330,117.583330,"(59.98333, 117.58333)"
 174389,Nocoleche,16987,Valid,"Iron, IC-an","20,000",Found,1895,-29.866670,144.216670,"(-29.86667, 144.21667)"
 174390,Noktat Addagmar,47710,Valid,LL5,779,Found,2006,25.702500,-10.781670,"(25.7025, -10.78167)"
+174391,Nora Creina,16990,Valid,L4,283.5,Found,1962,-37.316670,139.850000,"(-37.31667, 139.85)"
