@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154697,Dar al Gani 931,6472,Valid,L6,140,Found,2000,27.116670,16.466670,"(27.11667, 16.46667)"
 154698,Dar al Gani 932,6473,Valid,Howardite,23,Found,2000,27.400000,16.233330,"(27.4, 16.23333)"
 154699,Dar al Gani 933,6474,Valid,H4,170,Found,2000,27.083330,16.066670,"(27.08333, 16.06667)"
+154700,Dar al Gani 934,6475,Valid,H6,54,Found,2000,27.083330,16.016670,"(27.08333, 16.01667)"
