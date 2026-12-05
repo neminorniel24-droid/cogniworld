@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148724,Ohaba,17995,Valid,H5,"16,250",Fell,1857,46.066670,23.583330,"(46.06667, 23.58333)"
 148725,Ohuma,17996,Valid,L5,"7,700",Fell,1963,6.750000,8.500000,"(6.75, 8.5)"
 148726,Ojuelos Altos,17997,Valid,L6,"5,850",Fell,1926,38.183330,-5.400000,"(38.18333, -5.4)"
+148727,Okabe,17998,Valid,H5,194,Fell,1958,36.183330,139.216670,"(36.18333, 139.21667)"
