@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150026,Allan Hills 84229,831,Valid,L6,6.9,Found,1984,-76.732280,158.816630,"(-76.73228, 158.81663)"
 150027,Allan Hills 84230,832,Valid,H4,2.4,Found,1984,-76.756470,158.914250,"(-76.75647, 158.91425)"
 150028,Cumulus Hills 04045,32511,Valid,L6,31.6,Found,2003,,,
+150029,Allan Hills 84231,833,Valid,L6,42.6,Found,1984,-76.902800,156.953730,"(-76.9028, 156.95373)"
