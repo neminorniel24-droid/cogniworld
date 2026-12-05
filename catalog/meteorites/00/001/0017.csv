@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148897,Sediköy,23473,Valid,L6,240,Fell,1917,38.300000,27.133330,"(38.3, 27.13333)"
 148898,Segowlie,23476,Valid,LL6,"6,930",Fell,1853,26.750000,84.783330,"(26.75, 84.78333)"
 148899,Selakopi,23481,Valid,H5,"1,590",Fell,1939,-7.233330,107.333330,"(-7.23333, 107.33333)"
+148900,Seldebourak,23483,Valid,H5,150,Fell,1947,22.833330,4.983330,"(22.83333, 4.98333)"
