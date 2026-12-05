@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153391,Carthage,5282,Valid,"Iron, IIIAB","127,000",Found,1840,36.266670,-85.983330,"(36.26667, -85.98333)"
 153392,Cartoonkana,5283,Valid,L6,294,Found,1914,-29.750000,141.033330,"(-29.75, 141.03333)"
 153393,Carver,5284,Valid,"Iron, IIAB","94,000",Found,1935,32.000000,-86.000000,"(32.0, -86.0)"
+153394,Casas Grandes,5285,Valid,"Iron, IIIAB","1,545,000",Found,1867,30.400000,-107.800000,"(30.4, -107.8)"
