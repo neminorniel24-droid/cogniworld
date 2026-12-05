@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154902,Dhofar 007,6706,Valid,Eucrite-cm,"21,270",Found,1999,18.335000,54.181670,"(18.335, 54.18167)"
 154903,Dhofar 008,6707,Valid,L3.3,"2,200",Found,1999,18.341670,54.188330,"(18.34167, 54.18833)"
 154904,Dhofar 009,6708,Valid,L6,"2,102",Found,1999,18.281670,54.110000,"(18.28167, 54.11)"
+154905,Dhofar 010,6709,Valid,H6,"3,527.6",Found,1999,18.338330,54.198330,"(18.33833, 54.19833)"
