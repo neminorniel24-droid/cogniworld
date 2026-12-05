@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 160101,Frontier Mountain 84006,10368,Valid,H5,7.1,Found,1984,-72.954880,160.473280,"(-72.95488, 160.47328)"
 160102,Frontier Mountain 84007,10369,Valid,H6,23.5,Found,1984,-72.954880,160.473280,"(-72.95488, 160.47328)"
+160103,Frontier Mountain 84008,10370,Valid,H5,3.3,Found,1984,-72.954880,160.473280,"(-72.95488, 160.47328)"
