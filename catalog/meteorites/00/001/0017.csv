@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148865,Rumuruti,22782,Valid,R3.8-6,67,Fell,1934,0.266670,36.533330,"(0.26667, 36.53333)"
 148866,Rupota,22783,Valid,L4-6,"6,000",Fell,1949,-10.266670,38.766670,"(-10.26667, 38.76667)"
 148867,Ryechki,22791,Valid,L5,"13,000",Fell,1914,51.133330,34.500000,"(51.13333, 34.5)"
+148868,Sabetmahet,22792,Valid,H5,"1,250",Fell,1855,27.433330,82.083330,"(27.43333, 82.08333)"
