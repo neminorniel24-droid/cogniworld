@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148175,Castrovillari,5295,Valid,Stone-uncl,"15,000",Fell,1583,39.800000,16.200000,"(39.8, 16.2)"
 148176,Caswell County,5296,Valid,OC,"1,360",Fell,1810,36.500000,-79.250000,"(36.5, -79.25)"
 148177,Ceniceros,5306,Valid,L3.7,"1,025",Fell,1988,26.466670,-105.233330,"(26.46667, -105.23333)"
+148178,Centerville,5307,Valid,H5,45.6,Fell,1956,43.200000,-96.916670,"(43.2, -96.91667)"
