@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167724,Laundry East,12737,Valid,H3.7,43.1,Found,1967,-31.533330,127.100000,"(-31.53333, 127.1)"
 167725,Laundry Rockhole,12738,Valid,H5,"1,443",Found,1967,-31.533330,127.016670,"(-31.53333, 127.01667)"
 167726,Laundry West,12739,Valid,L4,"4,002",Found,1967,-31.466670,126.933330,"(-31.46667, 126.93333)"
+167727,Laurens County,12741,Valid,"Iron, ungrouped","2,150",Found,1857,34.500000,-82.033330,"(34.5, -82.03333)"
