@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Population insights · CogniWorld</title><link href="/web/field.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Segoe UI",sans-serif}main{max-width:1180px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;font-weight:500;margin:0}h1{font-size:clamp(34px,5vw,58px)}h2{font-size:25px}header,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}button,select{font:inherit;padding:6px 11px;border-radius:6px;background:var(--card);color:var(--ink);border:1px solid #778979;cursor:pointer}button:disabled{opacity:.55}#pin{background:var(--pine);color:white}p{margin:6px 0;color:var(--sub)}section{background:var(--card);padding:20px;border:1px solid var(--line);border-radius:10px;margin-top:16px}.pair,#cards{display:grid;gap:14px}.pair{grid-template-columns:1fr 1fr}#cards{grid-template-columns:repeat(4,1fr)}#cards section{border-top:3px solid #859c7d}output{display:block;font:33px Georgia,serif;margin-top:7px}canvas{display:block;width:100%;height:150px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}meter{width:100%}small{color:var(--sub)}@media(max-width:650px){main{padding:12px}#cards{grid-template-columns:repeat(2,1fr);gap:6px}.pair{grid-template-columns:1fr;gap:0}}
+.analyst{background:#17382e;color:#eef1e4;border-color:#214b3d}.analyst p,.analyst small{color:#c7d9ca}.analyst output{color:#efcf91}.analyst details{margin-top:12px;border-top:1px solid #527165;padding-top:10px}.analyst summary{cursor:pointer}.analyst select{max-width:100%}.analyst h2{font-size:29px}.analyst label{display:grid;gap:4px}</style></head><body><nav class="cw-nav" aria-label="CogniWorld navigation"><a class="cw-brand" href="/">CogniWorld</a><div class="cw-links"><a href="/">Field station</a><a href="/atlas">Atlas</a><a href="/3d">3D world</a><a href="/insights" aria-current="page">Insights</a></div></nav><main>
+<header><div><h1>Population insights</h1><p id="status" role="status">Waiting for the first snapshot…</p></div><div class="controls"><button id="pin" disabled>Pin baseline</button><button id="export" disabled>Export history CSV</button></div></header>
+<section class="analyst" aria-label="CogniWorld analyst">
+<header><h2>CogniWorld analyst</h2><label>Ask about this run
+<select id="question"><option value="forecast">Where is mean energy heading?</option><option value="habitat">Where are residents finding food?</option><option value="turnover">How much turnover occurred?</option><option value="goals">Which goal is most common?</option></select></label></header>
+<p id="source">Waiting for simulation data</p><output id="estimate"></output><p id="answer"></p>
+<details id="evaluation"><summary>How reliable is the forecast?</summary><p id="score"></p><p id="signals"></p>
+<small>The browser fits a regularized linear model to this run’s recent snapshots. It learns the change in mean energy over two simulation steps. Each historical prediction is scored before its outcome enters training. Errors are in energy units, and smaller is better. An intervention may change the pattern.</small></details>
+</section>
+<div id="cards"></div>
+<section><header><h2>Population trend</h2><label>Measure <select id="metric"></select></label></header><p id="baseline">Pin a snapshot to compare it with later steps in this run.</p><canvas id="trend" aria-label="Selected population metric over simulation steps"></canvas><small id="range"></small></section>
+<section><h2>Foraging by habitat</h2><p>Food and energy change are averages per recorded decision, grouped by the resident’s destination. Newly refilled slots contribute after their first decision.</p><div class="scroll"><table><thead><tr><th>Habitat</th><th>Residents</th><th>Decisions</th><th>Food collected</th><th>Energy change</th><th>Moved %</th></tr></thead><tbody id="habitats"></tbody></table></div></section>
+<div class="pair"><section><h2>Current goals</h2><div id="goals"></div></section><section><h2>Selected strategies</h2><div id="strategies"></div></section></div>
+<p>Refills count slots restored by reproduction since startup. Neural activation measures the mean absolute hidden response per recorded decision on a 0–1 scale. The server retains the latest 120 published steps.</p>
+</main><script type="module">
+import {forecast,observation,minimumPairs} from '/web/analyst.mjs';
+function analyst(){
+  if(!data)return;
+  const step=data.summary.totals.step;
+  const question=el('question').value;
+  const predictive=question==='forecast';
+  el('evaluation').hidden=!predictive;
+  el('estimate').textContent='';
+  el('source').textContent=(predictive?'Model forecast':'Observed data')+' · snapshot at step '+step;
+  if(!predictive){
+    el('answer').textContent=observation(question,data);
+    return;
+  }
+  const f=forecast(data.samples);
+  el('signals').textContent='';
+  el('score').textContent=f.scored
+    ? 'Mean absolute error over '+f.scored+' chronological predictions · model '+fmt(f.mae)+' · holding energy constant '+fmt(f.baseline)+'.'
+    : 'Waiting for outcomes to score after training.';
+  if(!f.ready){
+    el('answer').textContent=f.hasInputs
+      ? 'Learning from this run · '+f.pairs+' of '+minimumPairs+' training pairs collected.'
+      : 'Waiting for two snapshots two steps apart with current decision readings.';
+    return;
+  }
+  el('estimate').textContent=fmt(f.estimate)+' energy at step '+f.step;
+  const evidence=f.scored<8 ? 'Early estimate, with '+f.scored+' outcomes scored.'
+    : f.mae<f.baseline ? 'Lower recent error than holding energy constant.'
+    : 'Holding energy constant was at least as accurate in this window.';
+  el('answer').textContent='Predicted change '+(f.delta>0?'+':'')+fmt(f.delta)+' from '+fmt(data.summary.totals.energy)+'. '+evidence;
+  const signals=f.signals.filter(s=>Math.abs(s.impact)>=.0001).slice(0,2);
+  if(signals.length) el('signals').textContent='Largest model contributions relative to typical inputs in this window · '+signals.map(s=>s.label+' ('+(s.impact>0?'+':'')+fmt(s.impact)+')').join(', ')+'. These describe associations.';
+}
+document.getElementById('question').onchange=analyst;
+
+const fields={residents:'Residents',energy:'Mean energy',slots_refilled:'Slots refilled',activation:'Neural activation',food:'Food per decision',energy_change:'Energy change per decision',moved_pct:'Moved (%)',decisions:'Recorded decisions'};
+const el=id=>document.getElementById(id);
+const node=(tag,value)=>{const n=document.createElement(tag);n.textContent=value;return n};
+const fmt=v=>Number.isFinite(v)?Number(v.toFixed(4)).toLocaleString(undefined,{maximumFractionDigits:4}):'—';
+let data=null,base=null;
+for(const [key,label] of Object.entries(fields))el('metric').add(new Option(label,key));
+el('metric').value='energy';
+function trend(){
+  if(!data)return;
+  const key=el('metric').value, samples=data.samples, latest=data.summary.totals;
+  const before=base?.[key],after=latest[key];
+  if(base){
+    const delta=Number.isFinite(before)&&Number.isFinite(after)?after-before:null;
+    el('baseline').textContent='Pinned step '+base.step+' · '+fmt(before)+' → '+fmt(after)+' · Change '+(delta>0?'+':'')+fmt(delta);
+  }else el('baseline').textContent='Pin a snapshot to compare it with later steps in this run.';
+  const chart=el('trend'),ctx=chart.getContext('2d'),w=chart.clientWidth,h=150;
+  const ratio=Math.min(devicePixelRatio,2);
+  chart.width=w*ratio;chart.height=h*ratio;ctx.scale(ratio,ratio);
+  const values=samples.map(s=>s[key]).filter(Number.isFinite);
+  if(!values.length){el('range').textContent='Waiting for readings';return}
+  const lo=Math.min(...values),hi=Math.max(...values);
+  const first=samples[0].step,last=samples.at(-1).step;
+  el('range').textContent='Steps '+first+'–'+last+' · Range '+fmt(lo)+' to '+fmt(hi)+' · '+samples.length+' snapshots';
+  ctx.strokeStyle='#d5dece';ctx.beginPath();
+  for(const y of [18,75,132]){ctx.moveTo(0,y);ctx.lineTo(w,y)}ctx.stroke();
+  ctx.strokeStyle='#2d7058';ctx.fillStyle=ctx.strokeStyle;ctx.lineWidth=2.5;ctx.beginPath();
+  let connected=false;
+  for(const row of samples){
+    if(!Number.isFinite(row[key])){connected=false;continue}
+    const x=6+(w-12)*(row.step-first)/Math.max(1,last-first);
+    const y=hi===lo?75:132-114*(row[key]-lo)/(hi-lo);
+    if(connected)ctx.lineTo(x,y);else ctx.moveTo(x,y);
+    ctx.fillRect(x-1.5,y-1.5,3,3);connected=true;
+  }
+  ctx.stroke();
+}
+function distribution(key){
+  const pairs=Object.entries(data.summary[key]).sort((a,b)=>b[1]-a[1]);
+  const total=pairs.reduce((sum,p)=>sum+p[1],0),out=el(key);
+  out.replaceChildren();
+  if(!total)out.append(node('p','No readings in this snapshot'));
+  for(const [name,n] of pairs){
+    const bar=document.createElement('meter');bar.max=total;bar.value=n;bar.setAttribute('aria-label',name);
+    out.append(node('p',name+' · '+n+' ('+Math.round(100*n/total)+'%)'),bar);
+  }
+}
+function show(frame){
+  if(data?.run!==frame.run)base=null;
+  data=frame;
+  analyst();
+  const {totals,habitats}=data.summary;
+  el('status').textContent=(data.paused?'Paused · ':'')+'Completed steps '+totals.step+' · '+totals.decisions+' decisions sampled';
+  el('pin').disabled=el('export').disabled=false;
+  el('cards').replaceChildren(...Object.keys(fields).slice(0,4).map(k=>{
+    const item=node('section',fields[k]);item.append(node('output',fmt(totals[k])));return item;
+  }));
+  el('habitats').replaceChildren(...Object.entries(habitats).map(([name,row])=>{
+    const tr=node('tr','');tr.append(node('th',name));
+    for(const k of ['residents','decisions','food','energy_change','moved_pct'])tr.append(node('td',fmt(row[k])));
+    return tr;
+  }));
+  trend();distribution('goals');distribution('strategies');
+}
+el('metric').onchange=trend;
+window.addEventListener('resize',trend);
+el('pin').onclick=()=>{base=data.summary.totals;trend()};
+el('export').onclick=()=>{
+  const keys=['step',...Object.keys(fields)];
+  const lines=[['run',...keys].join(','),...data.samples.map(s=>[data.run,...keys.map(k=>s[k]??'')].join(','))];
+  const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv'}));
+  const a=document.createElement('a');a.href=url;a.download='cogniworld-'+data.run+'-'+data.summary.totals.step+'.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+async function refresh(){
+  try{
+    const r=await fetch('/insights/data',{cache:'no-store'});
+    if(!r.ok)throw Error(r.status===503?'Waiting for first snapshot':'Server returned '+r.status);
+    show(await r.json());
+  }catch(e){el('status').textContent=e.message+' · retrying';el('pin').disabled=true}
+  finally{setTimeout(refresh,1200)}
+}
+refresh();
+</script></body></html>

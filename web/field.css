@@ -1,0 +1,24 @@
+/* Shared field instruments */
+:root{--paper:#eeeae0;--card:#faf7ee;--ink:#1c332d;--sub:#55665a;--line:#c5c8b8;--pine:#1b473a;--brass:#a27236}
+.cw-nav{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#132e27;color:#f4f0dd;padding:0 clamp(14px,3vw,48px);height:56px;border:0;font:500 14px/1.2 "Segoe UI",sans-serif}
+.cw-nav a{color:inherit;text-decoration:none}.cw-brand{font:600 22px/1 Georgia,serif;letter-spacing:-.045em;display:flex;align-items:center;gap:9px}
+.cw-brand::before{content:"";width:20px;height:20px;border-radius:50%;background:repeating-radial-gradient(ellipse at 30% 80%,transparent 0 3px,#cfb886 3px 4px);border:1px solid #cfb886}
+.cw-links{display:flex;align-self:stretch;align-items:stretch;gap:clamp(9px,3vw,32px)}.cw-links a{display:grid;align-items:center;color:#cbd8c9;border-bottom:3px solid transparent;padding:3px 1px 0}
+.cw-links a[aria-current=page]{color:white;border-color:#dec48c}.cw-links a:hover{color:#fff}.cw-nav a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #b98944;outline-offset:2px}
+body.station,body.atlas{background:var(--paper);color:var(--ink);font-family:"Segoe UI",sans-serif}
+.station{--bg:var(--paper);--panel:var(--card);--panel-border:var(--line);--text-primary:var(--ink);--text-secondary:var(--sub);--text-muted:#546554;--moss:#557339;--teal:#266b5d;--font-display:Georgia,serif;--font-mono:"Segoe UI",sans-serif}
+.station .app{height:calc(100dvh - 56px);gap:14px;padding:16px;max-width:1700px;margin:auto}
+.station .main,.station .god-panel,.station .sidebar,.atlas main>section,.atlas aside{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 14px #3749370c}
+.station .god-panel{width:clamp(165px,16vw,240px)}.station .sidebar{width:clamp(185px,21vw,310px)}
+.station .topbar{flex-wrap:wrap;gap:8px;padding:14px 20px}.station .topbar h1,.station h2,.atlas h1,.atlas h2{letter-spacing:-.04em}
+.station .topbar h1{font-size:clamp(24px,3vw,38px);font-weight:500}.station .stats{gap:12px}.station .stats b{display:block;color:var(--pine);font-size:18px;font-variant-numeric:tabular-nums}
+.station .canvas-wrap{min-height:0;background:#d9dfcf;overflow:hidden}.station #world{width:min(100%,calc(100dvh - 240px));height:auto;aspect-ratio:1;border:0;box-shadow:0 5px 18px #1a35252b;touch-action:none}
+.station .legend{flex-wrap:wrap;gap:8px 15px}.station .god-row{flex-wrap:wrap}.station .god-btn,.station .god-num,.atlas select,.atlas button{background:#f3f0e6;color:var(--ink);border:1px solid #bac2af;border-radius:6px;padding:7px 9px}
+.station .god-btn.active,.atlas #freeze[aria-pressed=true]{background:var(--pine);color:white}.station .sidebar h2,.station .god-panel h2{font-size:23px;font-weight:500}
+.station .bar-track,.station .energy-track{background:#dce1d2}.station .thought{font-size:17px;background:#edf0e4}
+body.atlas{max-width:none;padding:0;min-height:100vh;color-scheme:light}.atlas>main,.atlas>h1{max-width:1160px;width:calc(100% - 48px);margin-inline:auto}.atlas>h1{padding:18px 0 6px;font-size:clamp(35px,5vw,62px)}
+.atlas main{padding-bottom:28px;grid-template-columns:minmax(0,1.55fr) minmax(230px,.7fr)}.atlas small,.atlas p{color:var(--sub)}.atlas .toolbar{justify-content:space-between}.atlas .map{border:1px solid var(--line)}.atlas #value{font:500 48px Georgia,serif}.atlas #trend{background:#eef1e6;border-color:var(--line)}.atlas #status{border-top:1px solid var(--line);padding-top:12px}
+.viewer .cw-nav{position:fixed;inset:0 0 auto;z-index:4;background:rgba(17,41,34,.96)}.viewer #hud,.viewer #god{top:68px}.viewer #hud,.viewer #inspector,.viewer #god{border-color:#91a18c88;background:rgba(21,42,35,.93)}.viewer #hud h1{font-size:22px;margin-bottom:9px}
+.viewer #detail-control{display:block;padding:5px 0;color:#dbe6d6}.viewer #detail-control input{vertical-align:middle;accent-color:#c6ad78}
+@media(max-width:800px){.station .app{height:auto;display:grid;grid-template-columns:1fr 1fr;padding:10px;gap:10px}.station .main{grid-column:1/-1;grid-row:1}.station .god-panel,.station .sidebar{width:auto}.station .canvas-wrap{padding:10px}.station #world{width:min(100%,65vh)}}
+@media(max-width:580px){.cw-nav{gap:8px;height:50px;padding:0 10px;font-size:12px}.cw-brand{font-size:18px}.cw-brand::before{width:14px;height:14px}.cw-links{gap:9px}.station .app,.atlas main{grid-template-columns:1fr}.station .legend{padding:8px 12px}.atlas>main,.atlas>h1{width:calc(100% - 24px)}.viewer #hud,.viewer #god{top:57px}.viewer #hud h1{font-size:16px}.atlas main{gap:12px}}

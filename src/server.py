@@ -10,6 +10,8 @@ Then open http://localhost:8000 in a browser.
 import sys
 import os
 import mimetypes
+from collections import deque
+from uuid import uuid4
 import threading
 import time
 
@@ -21,6 +23,7 @@ from fastapi.staticfiles import StaticFiles
 
 sys.path.insert(0, os.path.dirname(__file__))
 
+from population_stats import summarize
 from world.biome import World
 from genome.agents import Agents
 from brain.batched_brain import BatchedBrain
@@ -57,6 +60,25 @@ def terrain_payload(world) -> dict:
     }
 
 STATE_LOCK = threading.Lock()
+run_id = None
+latest_summary = None
+recent_samples = deque(maxlen=120)
+
+
+@app.get("/insights")
+def insights_page():
+    return FileResponse(os.path.join(WEB_DIR, "insights.html"))
+
+
+@app.get("/insights/data")
+def insights_data():
+    with STATE_LOCK:
+        if latest_summary is None:
+            raise HTTPException(status_code=503, detail="Waiting for first snapshot")
+        return {"run": run_id, "summary": latest_summary, "samples": list(recent_samples),
+                "paused": STATE["controls"]["paused"]}
+
+
 ENVIRONMENT_FIELDS = ("humidity", "cloud", "rain", "soil_moisture", "surface_water", "vegetation", "temperature", "food")
 environment_snapshot = None
 
@@ -102,7 +124,7 @@ def load_config(path=None):
         return yaml.safe_load(f)
 
 
-def publish_snapshot(step, agents, world, brain, emotions, disease):
+def publish_snapshot(step, agents, world, brain, emotions, disease, decision=None, turnover=0, completed=None):
     """Build and store the /state payload from current tensors. Recomputes
     goals from emotions.values (cheap -- no new sensing needed) so this can
     be called right after a god command too, not just on the normal per-tick
@@ -117,12 +139,23 @@ def publish_snapshot(step, agents, world, brain, emotions, disease):
     y_coord = agents.pos[alive_idx, 1].cpu().tolist()
     biome_grid = world.biome
 
+    decision_rows = None
+    if decision is not None:
+        displaced, replaced = decision
+        readings = torch.stack((
+            brain.last_hidden.abs().mean(dim=1), agents.last_action,
+            agents.last_strategy_action, agents.last_food, agents.last_energy_delta,
+            displaced, replaced,
+        ), dim=1)
+        decision_rows = readings[alive_idx].cpu().tolist()
+
     agent_records = []
     for j, real_idx in enumerate(alive_idx.tolist()):
         bx, by = int(x_coord[j]), int(y_coord[j])
         biome_id = int(biome_grid[by, bx].item())
         agent_records.append({
             "id": real_idx,
+            "biome_id": biome_id,
             "x": bx, "y": by,
             "energy": round(energy[j], 1),
             "goal": GOAL_NAMES[goal_ids[j]],
@@ -130,15 +163,40 @@ def publish_snapshot(step, agents, world, brain, emotions, disease):
             "thought": generate_thought(goal_ids[j], biome_id),
             "infection": DISEASE_NAMES[int(infection_ids[j])],
         })
+        if decision_rows is not None:
+            activation, move, strategy, food, delta, moved, replaced = decision_rows[j]
+            if not replaced:
+                agent_records[-1]["decision"] = {
+                    "activation": round(activation, 4),
+                    "move": ("north", "south", "east", "west")[int(move)],
+                    "moved": bool(moved),
+                    "strategy": ("share", "attack", "defend", "wait")[int(strategy)] if brain.n_actions >= 8 else None,
+                    "food": round(food, 3), "energy_change": round(delta, 2),
+                }
 
+    global latest_summary
+    summary = summarize(step if completed is None else completed, agent_records, turnover)
+    sample = summary["totals"]
     with STATE_LOCK:
+        latest_summary = summary
+        if recent_samples and recent_samples[-1]["step"] == sample["step"]:
+            recent_samples.pop()
+        recent_samples.append(sample)
         STATE["step"] = step
         STATE["alive"] = int(agents.alive.sum().item())
         STATE["agents"] = agent_records
+        if decision is not None:
+            STATE["network"] = [brain.n_sensors, brain.hidden, brain.n_actions]
         STATE["disease"] = disease.counts(agents)
 
 
 def sim_loop():
+    global run_id, latest_summary
+    turnover = 0
+    with STATE_LOCK:
+        run_id = uuid4().hex
+        latest_summary = None
+        recent_samples.clear()
     config = load_config()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"[sim] using device: {device}")
@@ -178,7 +236,7 @@ def sim_loop():
                 # otherwise a kill/spawn/famine/feast while paused wouldn't
                 # show up in /state until you resume -- caught by manually
                 # exercising every /control/* endpoint against a live server
-                publish_snapshot(step, agents, world, brain, emotions, disease)
+                publish_snapshot(step, agents, world, brain, emotions, disease, turnover=turnover)
                 publish_environment(step, world)
             time.sleep(0.05)
             continue
@@ -187,6 +245,7 @@ def sim_loop():
 
         sensors = agents.sense(world)
         action_logits = brain.forward(sensors)
+        previous_positions = agents.pos
         move_cost = compute_move_cost(agents, config["move_cost"], config)
         ate_food = agents.act(
             action_logits, world, move_cost, config["metabolism_cost"], config["max_energy"], config["food_energy_value"]
@@ -208,12 +267,16 @@ def sim_loop():
             memory.log_many(ate_idx.tolist()[:50], step, "ate food")  # cap logging cost
 
         reproduce(agents, brain, config, device)
+        turnover += int(agents.alive[newly_dead].sum().item()) if len(newly_dead) else 0
         for i in newly_dead.tolist():
             memory.resize_slot(i)
 
         # publish a lightweight snapshot every few steps (avoid locking every tick)
-        if step % 2 == 0:
-            publish_snapshot(step, agents, world, brain, emotions, disease)
+        if step % 2 == 0 or step + 1 == config["max_steps"]:
+            replaced = torch.zeros_like(agents.alive)
+            replaced[newly_dead] = True
+            displaced = (agents.pos != previous_positions).any(dim=1)
+            publish_snapshot(step, agents, world, brain, emotions, disease, (displaced, replaced), turnover, step + 1)
             publish_environment(step + 1, world)
 
         step += 1
@@ -224,7 +287,8 @@ def sim_loop():
 def get_state():
     with STATE_LOCK:
         return {"step": STATE["step"], "alive": STATE["alive"], "agents": STATE["agents"],
-                "disease": STATE["disease"], "controls": STATE["controls"], "events": STATE["events"]}
+                "disease": STATE["disease"], "controls": STATE["controls"], "events": STATE["events"],
+                "network": STATE.get("network")}
 
 
 # ---- god controls: HTTP handlers only ever queue/set flags. The actual

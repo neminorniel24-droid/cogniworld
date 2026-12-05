@@ -32,6 +32,7 @@ class BatchedBrain:
         # [N, 1, S] @ [N, S, H] -> [N, 1, H] -> [N, H]
         h = torch.bmm(sensors.unsqueeze(1), self.W1).squeeze(1) + self.b1
         h = torch.tanh(h)
+        self.last_hidden = h.detach()
         out = torch.bmm(h.unsqueeze(1), self.W2).squeeze(1) + self.b2
         return out
 
