@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 149051,Vernon County,24168,Valid,H6,"1,500",Fell,1865,43.500000,-91.166670,"(43.5, -91.16667)"
 149052,Vetluga,24169,Valid,Eucrite-mmict,750,Fell,1949,57.800000,45.800000,"(57.8, 45.8)"
+149053,Vigarano,24174,Valid,CV3,"15,000",Fell,1910,44.850000,11.400000,"(44.85, 11.4)"
