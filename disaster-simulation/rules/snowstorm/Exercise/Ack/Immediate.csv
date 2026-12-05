@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,delivery,offline_only
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,authority_verification,unverified
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,human_review,required
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,status_label,Exercise
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,message_label,Ack
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,urgency_label,Immediate
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,severity_label,Extreme
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,certainty_label,Observed
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,reference_check,required
+snowstorm,Exercise,Ack,Immediate,Extreme,Observed,display_lane,exercise
