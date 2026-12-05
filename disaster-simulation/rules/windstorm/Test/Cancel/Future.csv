@@ -219,3 +219,13 @@ windstorm,Test,Cancel,Future,Unknown,Likely,severity_label,Unknown
 windstorm,Test,Cancel,Future,Unknown,Likely,certainty_label,Likely
 windstorm,Test,Cancel,Future,Unknown,Likely,reference_check,required
 windstorm,Test,Cancel,Future,Unknown,Likely,display_lane,test
+windstorm,Test,Cancel,Future,Unknown,Possible,delivery,offline_only
+windstorm,Test,Cancel,Future,Unknown,Possible,authority_verification,unverified
+windstorm,Test,Cancel,Future,Unknown,Possible,human_review,required
+windstorm,Test,Cancel,Future,Unknown,Possible,status_label,Test
+windstorm,Test,Cancel,Future,Unknown,Possible,message_label,Cancel
+windstorm,Test,Cancel,Future,Unknown,Possible,urgency_label,Future
+windstorm,Test,Cancel,Future,Unknown,Possible,severity_label,Unknown
+windstorm,Test,Cancel,Future,Unknown,Possible,certainty_label,Possible
+windstorm,Test,Cancel,Future,Unknown,Possible,reference_check,required
+windstorm,Test,Cancel,Future,Unknown,Possible,display_lane,test
