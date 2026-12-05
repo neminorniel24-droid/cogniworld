@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149044,Valdinoce,24146,Valid,Stone-uncl,,Fell,1495,44.066670,12.100000,"(44.06667, 12.1)"
 149045,Valera,24149,Valid,L5,"50,000",Fell,1972,9.316670,-70.628330,"(9.31667, -70.62833)"
 149046,Varre-Sai,53633,Valid,L5,"2,500",Fell,2010,-20.850010,-41.733560,"(-20.85001, -41.73356)"
+149047,Vavilovka,24154,Valid,LL6,"1,932",Fell,1876,46.150000,32.833330,"(46.15, 32.83333)"
