@@ -19,3 +19,13 @@ avalanche,Draft,Cancel,Immediate,Extreme,Likely,severity_label,Extreme
 avalanche,Draft,Cancel,Immediate,Extreme,Likely,certainty_label,Likely
 avalanche,Draft,Cancel,Immediate,Extreme,Likely,reference_check,required
 avalanche,Draft,Cancel,Immediate,Extreme,Likely,display_lane,draft
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,delivery,offline_only
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,authority_verification,unverified
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,human_review,required
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,status_label,Draft
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,message_label,Cancel
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,urgency_label,Immediate
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,severity_label,Extreme
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,certainty_label,Possible
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,reference_check,required
+avalanche,Draft,Cancel,Immediate,Extreme,Possible,display_lane,draft
