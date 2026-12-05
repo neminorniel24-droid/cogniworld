@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149608,Al Huwaysah 008,55409,Valid,H4,356.2,Found,2010,22.737970,55.321250,"(22.73797, 55.32125)"
 149609,Al Huwaysah 009,55410,Valid,H6,"3,407.8",Found,2010,22.757470,55.414020,"(22.75747, 55.41402)"
 149610,Al Huwaysah 010,55637,Valid,Achondrite-ung,"1,411.8",Found,2010,22.748680,55.472180,"(22.74868, 55.47218)"
+149611,Al Huwaysah 011,55411,Valid,L4-5,112.76,Found,2010,22.759780,55.390800,"(22.75978, 55.3908)"
