@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148009,Aguada,398,Valid,L6,"1,620",Fell,1930,-31.600000,-65.233330,"(-31.6, -65.23333)"
 148010,Aguila Blanca,417,Valid,L,"1,440",Fell,1920,-30.866670,-64.550000,"(-30.86667, -64.55)"
 148011,Aioun el Atrouss,423,Valid,Diogenite-pm,"1,000",Fell,1974,16.398060,-9.570280,"(16.39806, -9.57028)"
+148012,Aïr,424,Valid,L6,"24,000",Fell,1925,19.083330,8.383330,"(19.08333, 8.38333)"
