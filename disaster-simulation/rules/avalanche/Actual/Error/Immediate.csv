@@ -169,3 +169,13 @@ avalanche,Actual,Error,Immediate,Minor,Likely,severity_label,Minor
 avalanche,Actual,Error,Immediate,Minor,Likely,certainty_label,Likely
 avalanche,Actual,Error,Immediate,Minor,Likely,reference_check,required
 avalanche,Actual,Error,Immediate,Minor,Likely,display_lane,simulation_inbox
+avalanche,Actual,Error,Immediate,Minor,Possible,delivery,offline_only
+avalanche,Actual,Error,Immediate,Minor,Possible,authority_verification,unverified
+avalanche,Actual,Error,Immediate,Minor,Possible,human_review,required
+avalanche,Actual,Error,Immediate,Minor,Possible,status_label,Actual
+avalanche,Actual,Error,Immediate,Minor,Possible,message_label,Error
+avalanche,Actual,Error,Immediate,Minor,Possible,urgency_label,Immediate
+avalanche,Actual,Error,Immediate,Minor,Possible,severity_label,Minor
+avalanche,Actual,Error,Immediate,Minor,Possible,certainty_label,Possible
+avalanche,Actual,Error,Immediate,Minor,Possible,reference_check,required
+avalanche,Actual,Error,Immediate,Minor,Possible,display_lane,simulation_inbox
