@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165327,Kansas University,12249,Valid,L6,"2,800",Found,1900,,,
 165328,Kanzaki,12250,Valid,H,483,Found,1905,33.300000,130.366670,"(33.3, 130.36667)"
 165329,Kappakoola,12252,Valid,H6,392.5,Found,1929,-33.250000,135.533330,"(-33.25, 135.53333)"
+165330,Kapunda,12254,Valid,"Iron, IIIAB",542,Found,1965,-34.316670,138.933330,"(-34.31667, 138.93333)"
