@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148906,Serra de Magé,23502,Valid,Eucrite-cm,"1,800",Fell,1923,-8.383330,-36.766670,"(-8.38333, -36.76667)"
 148907,Sete Lagoas,23504,Valid,H4,350,Fell,1908,-19.466670,-44.216670,"(-19.46667, -44.21667)"
 148908,Sevilla,23508,Valid,LL4,180,Fell,1862,37.416670,-6.000000,"(37.41667, -6.0)"
+148909,Sevrukovo,23509,Valid,L5,"101,000",Fell,1874,50.616670,36.600000,"(50.61667, 36.6)"
