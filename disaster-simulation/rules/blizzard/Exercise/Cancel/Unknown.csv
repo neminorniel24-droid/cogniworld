@@ -169,3 +169,13 @@ blizzard,Exercise,Cancel,Unknown,Minor,Likely,severity_label,Minor
 blizzard,Exercise,Cancel,Unknown,Minor,Likely,certainty_label,Likely
 blizzard,Exercise,Cancel,Unknown,Minor,Likely,reference_check,required
 blizzard,Exercise,Cancel,Unknown,Minor,Likely,display_lane,exercise
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,delivery,offline_only
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,authority_verification,unverified
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,human_review,required
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,status_label,Exercise
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,message_label,Cancel
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,urgency_label,Unknown
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,severity_label,Minor
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,certainty_label,Possible
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,reference_check,required
+blizzard,Exercise,Cancel,Unknown,Minor,Possible,display_lane,exercise
