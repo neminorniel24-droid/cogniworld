@@ -189,3 +189,13 @@ storm_surge,Test,Error,Immediate,Minor,Unlikely,severity_label,Minor
 storm_surge,Test,Error,Immediate,Minor,Unlikely,certainty_label,Unlikely
 storm_surge,Test,Error,Immediate,Minor,Unlikely,reference_check,required
 storm_surge,Test,Error,Immediate,Minor,Unlikely,display_lane,test
+storm_surge,Test,Error,Immediate,Minor,Unknown,delivery,offline_only
+storm_surge,Test,Error,Immediate,Minor,Unknown,authority_verification,unverified
+storm_surge,Test,Error,Immediate,Minor,Unknown,human_review,required
+storm_surge,Test,Error,Immediate,Minor,Unknown,status_label,Test
+storm_surge,Test,Error,Immediate,Minor,Unknown,message_label,Error
+storm_surge,Test,Error,Immediate,Minor,Unknown,urgency_label,Immediate
+storm_surge,Test,Error,Immediate,Minor,Unknown,severity_label,Minor
+storm_surge,Test,Error,Immediate,Minor,Unknown,certainty_label,Unknown
+storm_surge,Test,Error,Immediate,Minor,Unknown,reference_check,required
+storm_surge,Test,Error,Immediate,Minor,Unknown,display_lane,test
