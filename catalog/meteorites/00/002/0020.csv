@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149040,Utzenstorf,24136,Valid,H5,"3,422",Fell,1928,47.116670,7.550000,"(47.11667, 7.55)"
 149041,Vago,24143,Valid,H6,40,Fell,1668,45.416670,11.133330,"(45.41667, 11.13333)"
 149042,Valdavur,24144,Valid,H6,"2,799",Fell,1944,11.983330,79.750000,"(11.98333, 79.75)"
+149043,Valdinizza,24145,Valid,L6,"1,004",Fell,1903,44.866670,9.150000,"(44.86667, 9.15)"
