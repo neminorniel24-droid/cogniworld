@@ -39,3 +39,13 @@ cyclone,Draft,Ack,Future,Extreme,Unlikely,severity_label,Extreme
 cyclone,Draft,Ack,Future,Extreme,Unlikely,certainty_label,Unlikely
 cyclone,Draft,Ack,Future,Extreme,Unlikely,reference_check,required
 cyclone,Draft,Ack,Future,Extreme,Unlikely,display_lane,draft
+cyclone,Draft,Ack,Future,Extreme,Unknown,delivery,offline_only
+cyclone,Draft,Ack,Future,Extreme,Unknown,authority_verification,unverified
+cyclone,Draft,Ack,Future,Extreme,Unknown,human_review,required
+cyclone,Draft,Ack,Future,Extreme,Unknown,status_label,Draft
+cyclone,Draft,Ack,Future,Extreme,Unknown,message_label,Ack
+cyclone,Draft,Ack,Future,Extreme,Unknown,urgency_label,Future
+cyclone,Draft,Ack,Future,Extreme,Unknown,severity_label,Extreme
+cyclone,Draft,Ack,Future,Extreme,Unknown,certainty_label,Unknown
+cyclone,Draft,Ack,Future,Extreme,Unknown,reference_check,required
+cyclone,Draft,Ack,Future,Extreme,Unknown,display_lane,draft
