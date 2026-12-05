@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165465,Lake Grace,12443,Valid,L6,"10,500",Found,1956,-33.066670,118.216670,"(-33.06667, 118.21667)"
 165466,Lake Labyrinth,12444,Valid,LL6,"25,850",Found,1924,-30.533330,134.750000,"(-30.53333, 134.75)"
 165467,Lake Machattie,12445,Valid,H5,"2,600",Found,1988,-24.833330,139.800000,"(-24.83333, 139.8)"
+165468,Lake Murray,12446,Valid,"Iron, IIAB","270,000",Found,1933,34.100000,-97.000000,"(34.1, -97.0)"
