@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153441,Cee Vee,5305,Valid,H5,"3,600",Found,1959,34.200000,-100.483330,"(34.2, -100.48333)"
 153442,Cerro del Inca,5309,Valid,"Iron, IIIF","20,600",Found,1997,-22.216670,-68.908330,"(-22.21667, -68.90833)"
 153443,Cerro La Tiza,44877,Valid,H4,"3,740",Found,2002,-14.533210,-75.775110,"(-14.53321, -75.77511)"
+153444,Cerro los Calvos,5310,Valid,H4-an,68,Found,1986,24.333330,-102.133330,"(24.33333, -102.13333)"
