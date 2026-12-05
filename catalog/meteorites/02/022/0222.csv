@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159111,Elephant Moraine 92099,9501,Valid,LL5,0.2,Found,1992,-76.014940,155.847380,"(-76.01494, 155.84738)"
 159112,Elephant Moraine 92100,9502,Valid,L3.4,3.4,Found,1992,-76.041570,156.300300,"(-76.04157, 156.3003)"
 159113,Elephant Moraine 92101,9503,Valid,L6,3.3,Found,1992,-76.079370,156.057970,"(-76.07937, 156.05797)"
+159114,Elephant Moraine 92102,9504,Valid,L6,9.6,Found,1992,-76.047750,156.189650,"(-76.04775, 156.18965)"
