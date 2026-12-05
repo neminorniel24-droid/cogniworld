@@ -79,3 +79,13 @@ windstorm,System,Ack,Immediate,Severe,Possible,severity_label,Severe
 windstorm,System,Ack,Immediate,Severe,Possible,certainty_label,Possible
 windstorm,System,Ack,Immediate,Severe,Possible,reference_check,required
 windstorm,System,Ack,Immediate,Severe,Possible,display_lane,system
+windstorm,System,Ack,Immediate,Severe,Unlikely,delivery,offline_only
+windstorm,System,Ack,Immediate,Severe,Unlikely,authority_verification,unverified
+windstorm,System,Ack,Immediate,Severe,Unlikely,human_review,required
+windstorm,System,Ack,Immediate,Severe,Unlikely,status_label,System
+windstorm,System,Ack,Immediate,Severe,Unlikely,message_label,Ack
+windstorm,System,Ack,Immediate,Severe,Unlikely,urgency_label,Immediate
+windstorm,System,Ack,Immediate,Severe,Unlikely,severity_label,Severe
+windstorm,System,Ack,Immediate,Severe,Unlikely,certainty_label,Unlikely
+windstorm,System,Ack,Immediate,Severe,Unlikely,reference_check,required
+windstorm,System,Ack,Immediate,Severe,Unlikely,display_lane,system
