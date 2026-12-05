@@ -29,3 +29,13 @@ snowstorm,Test,Update,Immediate,Extreme,Possible,severity_label,Extreme
 snowstorm,Test,Update,Immediate,Extreme,Possible,certainty_label,Possible
 snowstorm,Test,Update,Immediate,Extreme,Possible,reference_check,required
 snowstorm,Test,Update,Immediate,Extreme,Possible,display_lane,test
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,delivery,offline_only
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,authority_verification,unverified
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,human_review,required
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,status_label,Test
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,message_label,Update
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,urgency_label,Immediate
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,severity_label,Extreme
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,certainty_label,Unlikely
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,reference_check,required
+snowstorm,Test,Update,Immediate,Extreme,Unlikely,display_lane,test
