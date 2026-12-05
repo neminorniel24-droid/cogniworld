@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153167,Bohumilitz,5099,Valid,"Iron, IAB-MG","59,000",Found,1829,49.050000,13.766670,"(49.05, 13.76667)"
 153168,Bolivia,5100,Valid,"Iron, IAB-MG","21,250",Found,1896,,,
 153169,Bolshaya Korta,5101,Valid,H5,"1,593",Found,1939,57.633330,83.366670,"(57.63333, 83.36667)"
+153170,Bond Springs,5102,Valid,H6,6.2,Found,1898,-23.500000,133.833330,"(-23.5, 133.83333)"
