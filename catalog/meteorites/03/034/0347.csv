@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165379,Korrelocking,12348,Valid,Unknown,,Found,1937,-26.000000,122.000000,"(-26.0, 122.0)"
 165380,Kossuth,12350,Valid,"Iron, IVA","5,900",Found,1975,40.666670,-84.350000,"(40.66667, -84.35)"
 165381,Kota-Kota,12351,Valid,EH3,334,Found,1905,-13.016670,34.200000,"(-13.01667, 34.2)"
+165382,Kouga Mountains,12352,Valid,"Iron, IIIAB","1,173,000",Found,1903,-33.616670,24.000000,"(-33.61667, 24.0)"
