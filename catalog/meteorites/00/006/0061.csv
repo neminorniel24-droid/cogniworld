@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151096,Allan Hills A81006,1966,Valid,Eucrite-pmict,254.9,Found,1981,-76.691940,159.268050,"(-76.69194, 159.26805)"
 151097,Allan Hills A81007,1967,Valid,Eucrite-pmict,163.5,Found,1981,-76.689720,159.249170,"(-76.68972, 159.24917)"
 151098,Allan Hills A81008,1968,Valid,Eucrite-pmict,43.8,Found,1981,-76.694440,159.391110,"(-76.69444, 159.39111)"
+151099,Allan Hills A81009,1969,Valid,Eucrite-pmict,229,Found,1981,-76.697780,159.303890,"(-76.69778, 159.30389)"
