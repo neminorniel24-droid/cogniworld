@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160608,Gerona,10906,Valid,H5,148,Found,1899,41.966670,2.816670,"(41.96667, 2.81667)"
 160609,Gerzeh,10907,Valid,Iron,,Found,1911,29.316670,31.283330,"(29.31667, 31.28333)"
 160610,Ghéizel,10908,Valid,H4,375,Found,1988,29.659720,20.086110,"(29.65972, 20.08611)"
+160611,Gheriat 001,10909,Valid,H5,20.8,Found,1990,30.658330,12.306670,"(30.65833, 12.30667)"
