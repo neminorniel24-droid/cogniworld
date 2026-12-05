@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149703,Allan Hills 82134,510,Valid,H5,28.2,Found,1982,-76.887610,156.937920,"(-76.88761, 156.93792)"
 149704,Allan Hills 82135,511,Valid,CK4,12.1,Found,1982,-76.912760,156.975590,"(-76.91276, 156.97559)"
 149705,Allan Hills 82136,512,Valid,H4,4.3,Found,1982,-76.906940,157.025480,"(-76.90694, 157.02548)"
+149706,Allan Hills 82137,513,Valid,L5,10.8,Found,1982,-77.027780,157.028330,"(-77.02778, 157.02833)"
