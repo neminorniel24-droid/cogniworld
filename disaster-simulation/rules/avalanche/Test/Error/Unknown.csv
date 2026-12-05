@@ -9,3 +9,13 @@ avalanche,Test,Error,Unknown,Extreme,Observed,severity_label,Extreme
 avalanche,Test,Error,Unknown,Extreme,Observed,certainty_label,Observed
 avalanche,Test,Error,Unknown,Extreme,Observed,reference_check,required
 avalanche,Test,Error,Unknown,Extreme,Observed,display_lane,test
+avalanche,Test,Error,Unknown,Extreme,Likely,delivery,offline_only
+avalanche,Test,Error,Unknown,Extreme,Likely,authority_verification,unverified
+avalanche,Test,Error,Unknown,Extreme,Likely,human_review,required
+avalanche,Test,Error,Unknown,Extreme,Likely,status_label,Test
+avalanche,Test,Error,Unknown,Extreme,Likely,message_label,Error
+avalanche,Test,Error,Unknown,Extreme,Likely,urgency_label,Unknown
+avalanche,Test,Error,Unknown,Extreme,Likely,severity_label,Extreme
+avalanche,Test,Error,Unknown,Extreme,Likely,certainty_label,Likely
+avalanche,Test,Error,Unknown,Extreme,Likely,reference_check,required
+avalanche,Test,Error,Unknown,Extreme,Likely,display_lane,test
