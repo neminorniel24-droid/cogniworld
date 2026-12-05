@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174379,New York,55760,Valid,"Iron, IIIAB","2,950",Found,1965,0.000000,0.000000,"(0.0, 0.0)"
 174380,Newport,16962,Valid,"Pallasite, PMG","5,600",Found,1923,35.600000,-91.266670,"(35.6, -91.26667)"
 174381,Newsom,16963,Valid,L6,892,Found,1939,37.600000,-105.833330,"(37.6, -105.83333)"
+174382,Niagara,16969,Valid,"Iron, IAB-sLL",115,Found,1879,48.000000,-97.933330,"(48.0, -97.93333)"
