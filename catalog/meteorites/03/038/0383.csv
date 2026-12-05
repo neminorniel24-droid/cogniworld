@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167163,Larkman Nunatak 06317,46236,Valid,CV3,167.2,Found,2006,,,
 167164,Larkman Nunatak 06318,46237,Valid,CM2,25,Found,2006,,,
 167165,Larkman Nunatak 06319,45332,Valid,Martian (shergottite),78.599999999999994,Found,2006,,,
+167166,Larkman Nunatak 06320,51069,Valid,LL3.8,161.19999999999999,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
