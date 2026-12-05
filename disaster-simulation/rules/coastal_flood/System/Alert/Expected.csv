@@ -189,3 +189,13 @@ coastal_flood,System,Alert,Expected,Minor,Unlikely,severity_label,Minor
 coastal_flood,System,Alert,Expected,Minor,Unlikely,certainty_label,Unlikely
 coastal_flood,System,Alert,Expected,Minor,Unlikely,reference_check,optional
 coastal_flood,System,Alert,Expected,Minor,Unlikely,display_lane,system
+coastal_flood,System,Alert,Expected,Minor,Unknown,delivery,offline_only
+coastal_flood,System,Alert,Expected,Minor,Unknown,authority_verification,unverified
+coastal_flood,System,Alert,Expected,Minor,Unknown,human_review,required
+coastal_flood,System,Alert,Expected,Minor,Unknown,status_label,System
+coastal_flood,System,Alert,Expected,Minor,Unknown,message_label,Alert
+coastal_flood,System,Alert,Expected,Minor,Unknown,urgency_label,Expected
+coastal_flood,System,Alert,Expected,Minor,Unknown,severity_label,Minor
+coastal_flood,System,Alert,Expected,Minor,Unknown,certainty_label,Unknown
+coastal_flood,System,Alert,Expected,Minor,Unknown,reference_check,optional
+coastal_flood,System,Alert,Expected,Minor,Unknown,display_lane,system
