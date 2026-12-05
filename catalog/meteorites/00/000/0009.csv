@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148468,Kernouve,12284,Valid,H6,"80,000",Fell,1869,48.116670,-3.083330,"(48.11667, -3.08333)"
 148469,Kesen,12286,Valid,H4,"135,000",Fell,1850,38.983330,141.616670,"(38.98333, 141.61667)"
 148470,Khairpur,12288,Valid,EL6,"13,600",Fell,1873,29.533330,72.300000,"(29.53333, 72.3)"
+148471,Khanpur,12289,Valid,LL5,"3,698",Fell,1932,25.550000,83.116670,"(25.55, 83.11667)"
