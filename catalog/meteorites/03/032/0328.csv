@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164443,Hughes 025,11949,Valid,L5,172,Found,1991,-30.701170,129.467170,"(-30.70117, 129.46717)"
 164444,Hughes 026,11950,Valid,Brachinite,360,Found,1995,-30.000000,129.166670,"(-30.0, 129.16667)"
 164445,Hughes 027,11951,Valid,H5,68,Found,1993,-30.556670,129.638670,"(-30.55667, 129.63867)"
+164446,Hughes 028,11952,Valid,H6,62,Found,1993,-30.608830,129.625670,"(-30.60883, 129.62567)"
