@@ -69,3 +69,13 @@ avalanche,Actual,Error,Unknown,Severe,Likely,severity_label,Severe
 avalanche,Actual,Error,Unknown,Severe,Likely,certainty_label,Likely
 avalanche,Actual,Error,Unknown,Severe,Likely,reference_check,required
 avalanche,Actual,Error,Unknown,Severe,Likely,display_lane,simulation_inbox
+avalanche,Actual,Error,Unknown,Severe,Possible,delivery,offline_only
+avalanche,Actual,Error,Unknown,Severe,Possible,authority_verification,unverified
+avalanche,Actual,Error,Unknown,Severe,Possible,human_review,required
+avalanche,Actual,Error,Unknown,Severe,Possible,status_label,Actual
+avalanche,Actual,Error,Unknown,Severe,Possible,message_label,Error
+avalanche,Actual,Error,Unknown,Severe,Possible,urgency_label,Unknown
+avalanche,Actual,Error,Unknown,Severe,Possible,severity_label,Severe
+avalanche,Actual,Error,Unknown,Severe,Possible,certainty_label,Possible
+avalanche,Actual,Error,Unknown,Severe,Possible,reference_check,required
+avalanche,Actual,Error,Unknown,Severe,Possible,display_lane,simulation_inbox
