@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170943,Menindee Lakes 006,15484,Valid,H6,68.2,Found,1969,-32.916670,141.883330,"(-32.91667, 141.88333)"
 170944,Mercedes,34496,Valid,H5,"3,301",Found,1994,-34.666670,-59.333330,"(-34.66667, -59.33333)"
 170945,Merceditas,15487,Valid,"Iron, IIIAB","42,900",Found,1884,-26.333330,-70.283330,"(-26.33333, -70.28333)"
+170946,Mereta,15488,Valid,H4,"1,417.5",Found,1941,31.426110,-100.133330,"(31.42611, -100.13333)"
