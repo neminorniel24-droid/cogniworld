@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169732,Lucerne Valley 008,14732,Valid,H4,2,Found,1964,34.500000,-116.950000,"(34.5, -116.95)"
 169733,Lucerne Valley 009,14733,Valid,H4,3,Found,1965,34.500000,-116.950000,"(34.5, -116.95)"
 169734,Lucerne Valley 010,14734,Valid,H4,6.4,Found,1965,34.500000,-116.950000,"(34.5, -116.95)"
+169735,Lucerne Valley 011,14735,Valid,L6,3.8,Found,1968,34.500000,-116.950000,"(34.5, -116.95)"
