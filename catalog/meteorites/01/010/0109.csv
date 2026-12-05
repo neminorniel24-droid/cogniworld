@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153480,Cleburne,5377,Valid,"Iron, IVA","6,800",Found,1907,32.316670,-97.416670,"(32.31667, -97.41667)"
 153481,Cleo Springs,5378,Valid,H4,"24,000",Found,1960,36.433330,-98.433330,"(36.43333, -98.43333)"
 153482,Cleveland,5379,Valid,"Iron, IIIAB","115,000",Found,1860,34.883330,-84.783330,"(34.88333, -84.78333)"
+153483,Clifford,5380,Valid,L6,"11,360",Found,1962,39.100000,-103.258330,"(39.1, -103.25833)"
