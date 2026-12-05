@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154837,Deakin 009,6633,Valid,H5,150,Found,1991,-30.733330,128.916670,"(-30.73333, 128.91667)"
 154838,Deakin 010,55718,Valid,Eucrite-mmict,438,Found,1988,-30.573000,128.563670,"(-30.573, 128.56367)"
 154839,Deán Funes,6635,Valid,H5,"9,260",Found,1977,-30.433330,-64.200000,"(-30.43333, -64.2)"
+154840,Deelfontein,6636,Valid,"Iron, IAB-MG","28,000",Found,1932,-30.183330,23.266670,"(-30.18333, 23.26667)"
