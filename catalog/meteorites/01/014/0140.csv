@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155021,Dhofar 1022,6824,Valid,H(L)3-an,271,Found,2001,19.249680,54.654950,"(19.24968, 54.65495)"
 155022,Dhofar 1023,6825,Valid,L(LL)3,69.7,Found,2001,19.288130,54.528320,"(19.28813, 54.52832)"
 155023,Dhofar 1024,6826,Valid,H5/6,"1,173",Found,2002,19.306180,54.494780,"(19.30618, 54.49478)"
+155024,Dhofar 1025,6827,Valid,L6,39,Found,2002,19.308750,54.501780,"(19.30875, 54.50178)"
