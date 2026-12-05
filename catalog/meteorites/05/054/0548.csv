@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175403,Northwest Africa 2348,33015,Valid,H5,365.3,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175404,Northwest Africa 2349,33016,Valid,L3/4,98,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175405,Northwest Africa 2350,30968,Valid,H4,141.5,Found,,,,
+175406,Northwest Africa 2351,30969,Valid,L4 ,189,Found,2003,,,
