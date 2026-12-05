@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148776,Pê,18179,Valid,L6,,Fell,1989,11.333670,-3.542170,"(11.33367, -3.54217)"
 148777,Peace River,18180,Valid,L6,"45,760",Fell,1963,56.133330,-117.933330,"(56.13333, -117.93333)"
 148778,Peckelsheim,18181,Valid,Diogenite-pm,117.8,Fell,1953,51.666670,9.250000,"(51.66667, 9.25)"
+148779,Peekskill,18782,Valid,H6,"12,570",Fell,1992,41.283330,-73.916670,"(41.28333, -73.91667)"
