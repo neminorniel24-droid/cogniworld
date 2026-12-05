@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175226,Northwest Africa 2142,32903,Valid,Eucrite,421,Found,2003,,,
 175227,Northwest Africa 2151,32912,Valid,"Iron, IAB-sHL",417.44,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175228,Northwest Africa 2152,30871,Valid,L5,226,Found,2004,,,
+175229,Northwest Africa 2153,30872,Valid,L6,353,Found,2004,,,
