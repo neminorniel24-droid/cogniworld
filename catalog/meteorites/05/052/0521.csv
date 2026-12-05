@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174058,Miller Range 090980,55243,Valid,Ureilite,98.1,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174059,Miller Range 090981,55244,Valid,CV3,38.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174060,Miller Range 090982,55245,Valid,CK6,1.1000000000000001,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+174061,Miller Range 090983,55246,Valid,CO3,1.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
