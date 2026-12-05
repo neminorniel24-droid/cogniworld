@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169790,Lueders,14750,Valid,"Iron, IAB-MG","35,400",Found,1973,32.836110,-99.604170,"(32.83611, -99.60417)"
 169791,Luis Lopez,14751,Valid,"Iron, IIIAB","7,000",Found,1896,34.000000,-106.966670,"(34.0, -106.96667)"
 169792,Lujan,14752,Valid,Iron,50,Found,1878,-34.666670,-59.366670,"(-34.66667, -59.36667)"
+169793,Lunar Dry Lake,30749,Valid,L5,32.5,Found,2003,38.399180,-115.996700,"(38.39918, -115.9967)"
