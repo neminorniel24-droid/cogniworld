@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165269,Johannessen Nunataks 01001,12176,Valid,H5,"1,058.7",Found,2001,-72.858330,161.136110,"(-72.85833, 161.13611)"
 165270,Johannessen Nunataks 03001,12177,Valid,H6,127.7,Found,2003,-72.896890,161.137470,"(-72.89689, 161.13747)"
 165271,Johannessen Nunataks 03002,12178,Valid,H6,50.2,Found,2003,-72.894860,161.145580,"(-72.89486, 161.14558)"
+165272,Johannessen Nunataks 03003,12179,Valid,H6,28.5,Found,2003,-72.894940,161.144810,"(-72.89494, 161.14481)"
