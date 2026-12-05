@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148060,Ausson,4903,Valid,L5,"50,000",Fell,1858,43.083330,0.583330,"(43.08333, 0.58333)"
 148061,Avanhandava,4905,Valid,H4,"9,330",Fell,1952,-21.460280,-49.950830,"(-21.46028, -49.95083)"
 148062,Avce,4906,Valid,"Iron, IIAB","1,230",Fell,1908,46.000000,13.500000,"(46.0, 13.5)"
+148063,Avilez,4907,Valid,H,146,Fell,1855,25.000000,-103.500000,"(25.0, -103.5)"
