@@ -59,3 +59,13 @@ tornado,System,Alert,Unknown,Severe,Observed,severity_label,Severe
 tornado,System,Alert,Unknown,Severe,Observed,certainty_label,Observed
 tornado,System,Alert,Unknown,Severe,Observed,reference_check,optional
 tornado,System,Alert,Unknown,Severe,Observed,display_lane,system
+tornado,System,Alert,Unknown,Severe,Likely,delivery,offline_only
+tornado,System,Alert,Unknown,Severe,Likely,authority_verification,unverified
+tornado,System,Alert,Unknown,Severe,Likely,human_review,required
+tornado,System,Alert,Unknown,Severe,Likely,status_label,System
+tornado,System,Alert,Unknown,Severe,Likely,message_label,Alert
+tornado,System,Alert,Unknown,Severe,Likely,urgency_label,Unknown
+tornado,System,Alert,Unknown,Severe,Likely,severity_label,Severe
+tornado,System,Alert,Unknown,Severe,Likely,certainty_label,Likely
+tornado,System,Alert,Unknown,Severe,Likely,reference_check,optional
+tornado,System,Alert,Unknown,Severe,Likely,display_lane,system
