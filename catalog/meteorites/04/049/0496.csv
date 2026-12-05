@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172822,Miller Range 07446,52280,Valid,L5,17.8,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172823,Miller Range 07447,51368,Valid,Ureilite,32,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172824,Miller Range 07448,47678,Valid,"Iron, IAB complex",42.4,Found,2007,,,
+172825,Miller Range 07449,52281,Valid,LL6,32,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
