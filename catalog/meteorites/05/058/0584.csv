@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177221,Northwest Africa 5213,47068,Valid,LL-melt rock,467,Found,2007,,,
 177222,Northwest Africa 5214,47332,Valid,Martian (shergottite),50.7,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 177223,Northwest Africa 5215,47333,Valid,Eucrite,198,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+177224,Northwest Africa 5217,47335,Valid,Aubrite,39.1,Found,2007,,,
