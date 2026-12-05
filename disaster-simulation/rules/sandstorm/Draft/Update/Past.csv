@@ -89,3 +89,13 @@ sandstorm,Draft,Update,Past,Severe,Unlikely,severity_label,Severe
 sandstorm,Draft,Update,Past,Severe,Unlikely,certainty_label,Unlikely
 sandstorm,Draft,Update,Past,Severe,Unlikely,reference_check,required
 sandstorm,Draft,Update,Past,Severe,Unlikely,display_lane,draft
+sandstorm,Draft,Update,Past,Severe,Unknown,delivery,offline_only
+sandstorm,Draft,Update,Past,Severe,Unknown,authority_verification,unverified
+sandstorm,Draft,Update,Past,Severe,Unknown,human_review,required
+sandstorm,Draft,Update,Past,Severe,Unknown,status_label,Draft
+sandstorm,Draft,Update,Past,Severe,Unknown,message_label,Update
+sandstorm,Draft,Update,Past,Severe,Unknown,urgency_label,Past
+sandstorm,Draft,Update,Past,Severe,Unknown,severity_label,Severe
+sandstorm,Draft,Update,Past,Severe,Unknown,certainty_label,Unknown
+sandstorm,Draft,Update,Past,Severe,Unknown,reference_check,required
+sandstorm,Draft,Update,Past,Severe,Unknown,display_lane,draft
