@@ -9,3 +9,13 @@ debris_flow,System,Update,Unknown,Extreme,Observed,severity_label,Extreme
 debris_flow,System,Update,Unknown,Extreme,Observed,certainty_label,Observed
 debris_flow,System,Update,Unknown,Extreme,Observed,reference_check,required
 debris_flow,System,Update,Unknown,Extreme,Observed,display_lane,system
+debris_flow,System,Update,Unknown,Extreme,Likely,delivery,offline_only
+debris_flow,System,Update,Unknown,Extreme,Likely,authority_verification,unverified
+debris_flow,System,Update,Unknown,Extreme,Likely,human_review,required
+debris_flow,System,Update,Unknown,Extreme,Likely,status_label,System
+debris_flow,System,Update,Unknown,Extreme,Likely,message_label,Update
+debris_flow,System,Update,Unknown,Extreme,Likely,urgency_label,Unknown
+debris_flow,System,Update,Unknown,Extreme,Likely,severity_label,Extreme
+debris_flow,System,Update,Unknown,Extreme,Likely,certainty_label,Likely
+debris_flow,System,Update,Unknown,Extreme,Likely,reference_check,required
+debris_flow,System,Update,Unknown,Extreme,Likely,display_lane,system
