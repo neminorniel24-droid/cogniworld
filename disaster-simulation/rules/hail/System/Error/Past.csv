@@ -139,3 +139,13 @@ hail,System,Error,Past,Moderate,Unlikely,severity_label,Moderate
 hail,System,Error,Past,Moderate,Unlikely,certainty_label,Unlikely
 hail,System,Error,Past,Moderate,Unlikely,reference_check,required
 hail,System,Error,Past,Moderate,Unlikely,display_lane,system
+hail,System,Error,Past,Moderate,Unknown,delivery,offline_only
+hail,System,Error,Past,Moderate,Unknown,authority_verification,unverified
+hail,System,Error,Past,Moderate,Unknown,human_review,required
+hail,System,Error,Past,Moderate,Unknown,status_label,System
+hail,System,Error,Past,Moderate,Unknown,message_label,Error
+hail,System,Error,Past,Moderate,Unknown,urgency_label,Past
+hail,System,Error,Past,Moderate,Unknown,severity_label,Moderate
+hail,System,Error,Past,Moderate,Unknown,certainty_label,Unknown
+hail,System,Error,Past,Moderate,Unknown,reference_check,required
+hail,System,Error,Past,Moderate,Unknown,display_lane,system
