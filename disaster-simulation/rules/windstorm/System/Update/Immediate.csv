@@ -89,3 +89,13 @@ windstorm,System,Update,Immediate,Severe,Unlikely,severity_label,Severe
 windstorm,System,Update,Immediate,Severe,Unlikely,certainty_label,Unlikely
 windstorm,System,Update,Immediate,Severe,Unlikely,reference_check,required
 windstorm,System,Update,Immediate,Severe,Unlikely,display_lane,system
+windstorm,System,Update,Immediate,Severe,Unknown,delivery,offline_only
+windstorm,System,Update,Immediate,Severe,Unknown,authority_verification,unverified
+windstorm,System,Update,Immediate,Severe,Unknown,human_review,required
+windstorm,System,Update,Immediate,Severe,Unknown,status_label,System
+windstorm,System,Update,Immediate,Severe,Unknown,message_label,Update
+windstorm,System,Update,Immediate,Severe,Unknown,urgency_label,Immediate
+windstorm,System,Update,Immediate,Severe,Unknown,severity_label,Severe
+windstorm,System,Update,Immediate,Severe,Unknown,certainty_label,Unknown
+windstorm,System,Update,Immediate,Severe,Unknown,reference_check,required
+windstorm,System,Update,Immediate,Severe,Unknown,display_lane,system
