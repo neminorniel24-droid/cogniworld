@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165470,Laketon,12448,Valid,L6,"3,600",Found,1937,35.566670,-100.666670,"(35.56667, -100.66667)"
 165471,Lakeview,12449,Valid,H4,"1,238",Found,1970,34.533330,-101.700000,"(34.53333, -101.7)"
 165472,Lakewood,12450,Valid,L6,"46,500",Found,1955,32.629720,-104.350000,"(32.62972, -104.35)"
+165473,Lamesa,12452,Valid,"Iron, IAB-sLM","16,900",Found,1981,32.883330,-101.883330,"(32.88333, -101.88333)"
