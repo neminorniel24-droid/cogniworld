@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177501,Northwest Africa 5741,49423,Valid,CK4,37,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177502,Northwest Africa 5742,49424,Valid,Diogenite,180,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177503,Northwest Africa 5743,49425,Valid,Howardite,216,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+177504,Northwest Africa 5744,48922,Valid,Lunar,170,Found,2009,,,
