@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177227,Northwest Africa 522,17772,Valid,H4,522,Found,2000,,,
 177228,Northwest Africa 5220,47338,Valid,LL4-6,135,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 177229,Northwest Africa 5221,47339,Valid,LL6,90,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+177230,Northwest Africa 5222,47340,Valid,Howardite,60,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
