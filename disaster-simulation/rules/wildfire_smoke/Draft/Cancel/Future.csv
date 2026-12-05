@@ -79,3 +79,13 @@ wildfire_smoke,Draft,Cancel,Future,Severe,Possible,severity_label,Severe
 wildfire_smoke,Draft,Cancel,Future,Severe,Possible,certainty_label,Possible
 wildfire_smoke,Draft,Cancel,Future,Severe,Possible,reference_check,required
 wildfire_smoke,Draft,Cancel,Future,Severe,Possible,display_lane,draft
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,delivery,offline_only
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,authority_verification,unverified
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,human_review,required
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,status_label,Draft
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,message_label,Cancel
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,urgency_label,Future
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,severity_label,Severe
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,certainty_label,Unlikely
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,reference_check,required
+wildfire_smoke,Draft,Cancel,Future,Severe,Unlikely,display_lane,draft
