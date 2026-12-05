@@ -29,3 +29,13 @@ drought,System,Alert,Past,Extreme,Possible,severity_label,Extreme
 drought,System,Alert,Past,Extreme,Possible,certainty_label,Possible
 drought,System,Alert,Past,Extreme,Possible,reference_check,optional
 drought,System,Alert,Past,Extreme,Possible,display_lane,system
+drought,System,Alert,Past,Extreme,Unlikely,delivery,offline_only
+drought,System,Alert,Past,Extreme,Unlikely,authority_verification,unverified
+drought,System,Alert,Past,Extreme,Unlikely,human_review,required
+drought,System,Alert,Past,Extreme,Unlikely,status_label,System
+drought,System,Alert,Past,Extreme,Unlikely,message_label,Alert
+drought,System,Alert,Past,Extreme,Unlikely,urgency_label,Past
+drought,System,Alert,Past,Extreme,Unlikely,severity_label,Extreme
+drought,System,Alert,Past,Extreme,Unlikely,certainty_label,Unlikely
+drought,System,Alert,Past,Extreme,Unlikely,reference_check,optional
+drought,System,Alert,Past,Extreme,Unlikely,display_lane,system
