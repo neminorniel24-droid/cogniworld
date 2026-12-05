@@ -39,3 +39,13 @@ tornado,Actual,Update,Past,Extreme,Unlikely,severity_label,Extreme
 tornado,Actual,Update,Past,Extreme,Unlikely,certainty_label,Unlikely
 tornado,Actual,Update,Past,Extreme,Unlikely,reference_check,required
 tornado,Actual,Update,Past,Extreme,Unlikely,display_lane,simulation_inbox
+tornado,Actual,Update,Past,Extreme,Unknown,delivery,offline_only
+tornado,Actual,Update,Past,Extreme,Unknown,authority_verification,unverified
+tornado,Actual,Update,Past,Extreme,Unknown,human_review,required
+tornado,Actual,Update,Past,Extreme,Unknown,status_label,Actual
+tornado,Actual,Update,Past,Extreme,Unknown,message_label,Update
+tornado,Actual,Update,Past,Extreme,Unknown,urgency_label,Past
+tornado,Actual,Update,Past,Extreme,Unknown,severity_label,Extreme
+tornado,Actual,Update,Past,Extreme,Unknown,certainty_label,Unknown
+tornado,Actual,Update,Past,Extreme,Unknown,reference_check,required
+tornado,Actual,Update,Past,Extreme,Unknown,display_lane,simulation_inbox
