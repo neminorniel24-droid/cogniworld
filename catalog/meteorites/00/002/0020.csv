@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149026,Uchkuduk,24098,Valid,L6,"1,000",Fell,1989,41.766670,62.516670,"(41.76667, 62.51667)"
 149027,Udaipur,24099,Valid,H3,"2,000",Fell,1976,,,
 149028,Udei Station,24101,Valid,"Iron, IAB-ung","103,000",Fell,1927,7.950000,8.083330,"(7.95, 8.08333)"
+149029,Uden,24103,Valid,LL7,710,Fell,1840,51.650000,5.616670,"(51.65, 5.61667)"
