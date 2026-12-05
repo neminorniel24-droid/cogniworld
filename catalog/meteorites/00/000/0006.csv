@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148309,Fort Flatters,10166,Valid,Stone-uncl,,Fell,1944,28.250000,7.000000,"(28.25, 7.0)"
 148310,Frankfort (stone),10177,Valid,Howardite,650,Fell,1868,34.483330,-87.833330,"(34.48333, -87.83333)"
 148311,Fuhe,52412,Valid,L5,"23,000",Fell,1945,31.475560,113.566940,"(31.47556, 113.56694)"
+148312,Fukutomi,10836,Valid,L5,"11,620",Fell,1882,33.183330,130.200000,"(33.18333, 130.2)"
