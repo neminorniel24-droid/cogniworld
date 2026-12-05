@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148351,Guibga,11442,Valid,L5,288,Fell,1972,13.500000,-0.683330,"(13.5, -0.68333)"
 148352,Guidder,11443,Valid,LL5,968,Fell,1949,9.916670,13.983330,"(9.91667, 13.98333)"
+148353,Gujargaon,11448,Valid,H5,"2,449",Fell,1982,22.983330,76.050000,"(22.98333, 76.05)"
