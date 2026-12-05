@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148331,Glanggang,10924,Valid,H5-6,"1,303",Fell,1939,-7.250000,107.700000,"(-7.25, 107.7)"
 148332,Glasatovo,10926,Valid,H4,"152,000",Fell,1918,57.350000,37.616670,"(57.35, 37.61667)"
 148333,Glatton,10930,Valid,L6,767,Fell,1991,52.459720,-0.300000,"(52.45972, -0.3)"
+148334,Gnadenfrei,10936,Valid,H5,"1,750",Fell,1879,50.666670,16.766670,"(50.66667, 16.76667)"
