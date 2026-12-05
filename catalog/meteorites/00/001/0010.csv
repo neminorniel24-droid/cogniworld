@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148504,Kuleschovka,12370,Valid,L6,"6,000",Fell,1811,50.750000,33.500000,"(50.75, 33.5)"
 148505,Kulp,12373,Valid,H6,"3,719",Fell,1906,41.116670,45.000000,"(41.11667, 45.0)"
 148506,Kunashak,12377,Valid,L6,"200,000",Fell,1949,55.783330,61.366670,"(55.78333, 61.36667)"
+148507,Kunya-Urgench,12379,Valid,H5,"1,100,000",Fell,1998,42.250000,59.200000,"(42.25, 59.2)"
