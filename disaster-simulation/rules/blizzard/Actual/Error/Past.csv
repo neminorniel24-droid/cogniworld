@@ -179,3 +179,13 @@ blizzard,Actual,Error,Past,Minor,Possible,severity_label,Minor
 blizzard,Actual,Error,Past,Minor,Possible,certainty_label,Possible
 blizzard,Actual,Error,Past,Minor,Possible,reference_check,required
 blizzard,Actual,Error,Past,Minor,Possible,display_lane,simulation_inbox
+blizzard,Actual,Error,Past,Minor,Unlikely,delivery,offline_only
+blizzard,Actual,Error,Past,Minor,Unlikely,authority_verification,unverified
+blizzard,Actual,Error,Past,Minor,Unlikely,human_review,required
+blizzard,Actual,Error,Past,Minor,Unlikely,status_label,Actual
+blizzard,Actual,Error,Past,Minor,Unlikely,message_label,Error
+blizzard,Actual,Error,Past,Minor,Unlikely,urgency_label,Past
+blizzard,Actual,Error,Past,Minor,Unlikely,severity_label,Minor
+blizzard,Actual,Error,Past,Minor,Unlikely,certainty_label,Unlikely
+blizzard,Actual,Error,Past,Minor,Unlikely,reference_check,required
+blizzard,Actual,Error,Past,Minor,Unlikely,display_lane,simulation_inbox
