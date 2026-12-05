@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155697,Dhofar 311,7094,Valid,Lunar (anorth),4,Found,2001,19.326670,54.783330,"(19.32667, 54.78333)"
 155698,Dhofar 312,7095,Valid,Acapulcoite,354,Found,2001,18.988330,54.605000,"(18.98833, 54.605)"
 155699,Dhofar 313,7096,Valid,H5,200,Found,2001,18.451670,54.031670,"(18.45167, 54.03167)"
+155700,Dhofar 314,7097,Valid,L6,501,Found,2001,19.318330,54.730000,"(19.31833, 54.73)"
