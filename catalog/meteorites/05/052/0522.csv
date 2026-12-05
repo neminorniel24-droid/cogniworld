@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174147,Milton,16691,Valid,"Pallasite, ungrouped","2,040",Found,2000,40.287500,-95.376670,"(40.2875, -95.37667)"
 174148,Minas Gerais,16693,Valid,L6,"1,224",Found,1888,-18.500000,-44.000000,"(-18.5, -44.0)"
 174149,Minas Gerais (b),36589,Valid,H4,42.6,Found,2001,,,
+174150,Mincy,16694,Valid,Mesosiderite-B4,"89,400",Found,1857,36.550000,-93.100000,"(36.55, -93.1)"
