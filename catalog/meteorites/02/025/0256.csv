@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160808,Graves Nunataks 98001,10993,Valid,H5,"7,296.7",Found,1998,-86.716670,-141.500000,"(-86.71667, -141.5)"
 160809,Graves Nunataks 98002,10994,Valid,H5,735.4,Found,1998,-86.716670,-141.500000,"(-86.71667, -141.5)"
 160810,Graves Nunataks 98003,10995,Valid,L5,426.7,Found,1998,-86.716670,-141.500000,"(-86.71667, -141.5)"
+160811,Graves Nunataks 98004,10996,Valid,H5,721.9,Found,1998,-86.716670,-141.500000,"(-86.71667, -141.5)"
