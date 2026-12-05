@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 162604,Grove Mountains 022969,48054,Valid,H5,1.1599999999999999,Found,2003,-72.773889,75.320000,"(-72.773889, 75.32)"
 162605,Grove Mountains 022971,48055,Valid,H4,1.0900000000000001,Found,2003,-72.773889,75.320000,"(-72.773889, 75.32)"
 162606,Grove Mountains 022975,50112,Valid,H5 ,0.87,Found,2003,-72.773890,75.320000,"(-72.77389, 75.32)"
+162607,Grove Mountains 022977,50113,Valid,H4,0.65,Found,2003,-72.773890,75.320560,"(-72.77389, 75.32056)"
