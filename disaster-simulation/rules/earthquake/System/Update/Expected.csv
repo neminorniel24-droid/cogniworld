@@ -119,3 +119,13 @@ earthquake,System,Update,Expected,Moderate,Likely,severity_label,Moderate
 earthquake,System,Update,Expected,Moderate,Likely,certainty_label,Likely
 earthquake,System,Update,Expected,Moderate,Likely,reference_check,required
 earthquake,System,Update,Expected,Moderate,Likely,display_lane,system
+earthquake,System,Update,Expected,Moderate,Possible,delivery,offline_only
+earthquake,System,Update,Expected,Moderate,Possible,authority_verification,unverified
+earthquake,System,Update,Expected,Moderate,Possible,human_review,required
+earthquake,System,Update,Expected,Moderate,Possible,status_label,System
+earthquake,System,Update,Expected,Moderate,Possible,message_label,Update
+earthquake,System,Update,Expected,Moderate,Possible,urgency_label,Expected
+earthquake,System,Update,Expected,Moderate,Possible,severity_label,Moderate
+earthquake,System,Update,Expected,Moderate,Possible,certainty_label,Possible
+earthquake,System,Update,Expected,Moderate,Possible,reference_check,required
+earthquake,System,Update,Expected,Moderate,Possible,display_lane,system
