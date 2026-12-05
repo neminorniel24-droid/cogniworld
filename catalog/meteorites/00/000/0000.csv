@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148033,Ambapur Nagla,2290,Valid,H5,"6,400",Fell,1895,27.666670,78.250000,"(27.66667, 78.25)"
 148034,Andhara,2294,Valid,Stone-uncl,"2,700",Fell,1880,26.583330,85.566670,"(26.58333, 85.56667)"
 148035,Andover,2295,Valid,L6,"3,200",Fell,1898,44.616670,-70.750000,"(44.61667, -70.75)"
+148036,Andreevka,2296,Valid,L3,600,Fell,1969,48.700000,37.500000,"(48.7, 37.5)"
