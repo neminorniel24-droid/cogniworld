@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148662,Muraid,16874,Valid,L6,"4,703",Fell,1924,24.500000,90.216670,"(24.5, 90.21667)"
 148663,Murchison,16875,Valid,CM2,"100,000",Fell,1969,-36.616670,145.200000,"(-36.61667, 145.2)"
 148664,Murray,16882,Valid,CM2,"12,600",Fell,1950,36.600000,-88.100000,"(36.6, -88.1)"
+148665,Muzaffarpur,16885,Valid,"Iron, IAB-sHL","1,245",Fell,1964,26.133330,85.533330,"(26.13333, 85.53333)"
