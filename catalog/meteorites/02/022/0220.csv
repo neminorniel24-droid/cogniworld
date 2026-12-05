@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159016,Elephant Moraine 92004,9406,Valid,Eucrite-unbr,34.700000000000003,Found,1992,-76.031650,156.019340,"(-76.03165, 156.01934)"
 159017,Elephant Moraine 92005,9407,Valid,CM2,5.4,Found,1992,-76.032980,156.298000,"(-76.03298, 156.298)"
 159018,Elephant Moraine 92006,9408,Valid,C2,0.8,Found,1992,-76.049720,156.454570,"(-76.04972, 156.45457)"
+159019,Elephant Moraine 92007,9409,Valid,CM2,0.6,Found,1992,-76.019420,155.981630,"(-76.01942, 155.98163)"
