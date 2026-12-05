@@ -39,3 +39,13 @@ debris_flow,Exercise,Alert,Unknown,Extreme,Unlikely,severity_label,Extreme
 debris_flow,Exercise,Alert,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 debris_flow,Exercise,Alert,Unknown,Extreme,Unlikely,reference_check,optional
 debris_flow,Exercise,Alert,Unknown,Extreme,Unlikely,display_lane,exercise
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,delivery,offline_only
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,authority_verification,unverified
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,human_review,required
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,status_label,Exercise
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,message_label,Alert
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,urgency_label,Unknown
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,severity_label,Extreme
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,certainty_label,Unknown
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,reference_check,optional
+debris_flow,Exercise,Alert,Unknown,Extreme,Unknown,display_lane,exercise
