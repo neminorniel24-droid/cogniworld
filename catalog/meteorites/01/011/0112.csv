@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153629,Cuddeback Dry Lake 004,5483,Valid,H6,40,Found,2000,35.302330,-117.460170,"(35.30233, -117.46017)"
 153630,Cuddeback Dry Lake 005,5484,Valid,H5,35,Found,2000,35.312320,-117.453150,"(35.31232, -117.45315)"
 153631,Cuddeback Dry Lake 006,5485,Valid,H6,0.5,Found,2000,35.312270,-117.453000,"(35.31227, -117.453)"
+153632,Cuddeback Dry Lake 007,5486,Valid,L4,96.7,Found,2000,35.311400,-117.453420,"(35.3114, -117.45342)"
