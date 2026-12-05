@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174158,Moctezuma,16710,Valid,"Iron, IAB-sLL","1,700",Found,1889,29.800000,-109.666670,"(29.8, -109.66667)"
 174159,Modoc (1948),16712,Valid,H6,"1,800",Found,1948,38.500000,-101.100000,"(38.5, -101.1)"
 174160,Mohawk,34059,Valid,"Iron, IAB complex",586,Found,2000,32.730000,-113.710000,"(32.73, -113.71)"
+174161,Mokrousovo,16714,Valid,L/LL4/5,789.2,Found,1968,55.900000,66.700000,"(55.9, 66.7)"
