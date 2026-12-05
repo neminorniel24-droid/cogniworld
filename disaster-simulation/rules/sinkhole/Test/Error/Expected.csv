@@ -139,3 +139,13 @@ sinkhole,Test,Error,Expected,Moderate,Unlikely,severity_label,Moderate
 sinkhole,Test,Error,Expected,Moderate,Unlikely,certainty_label,Unlikely
 sinkhole,Test,Error,Expected,Moderate,Unlikely,reference_check,required
 sinkhole,Test,Error,Expected,Moderate,Unlikely,display_lane,test
+sinkhole,Test,Error,Expected,Moderate,Unknown,delivery,offline_only
+sinkhole,Test,Error,Expected,Moderate,Unknown,authority_verification,unverified
+sinkhole,Test,Error,Expected,Moderate,Unknown,human_review,required
+sinkhole,Test,Error,Expected,Moderate,Unknown,status_label,Test
+sinkhole,Test,Error,Expected,Moderate,Unknown,message_label,Error
+sinkhole,Test,Error,Expected,Moderate,Unknown,urgency_label,Expected
+sinkhole,Test,Error,Expected,Moderate,Unknown,severity_label,Moderate
+sinkhole,Test,Error,Expected,Moderate,Unknown,certainty_label,Unknown
+sinkhole,Test,Error,Expected,Moderate,Unknown,reference_check,required
+sinkhole,Test,Error,Expected,Moderate,Unknown,display_lane,test
