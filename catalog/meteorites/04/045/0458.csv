@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170934,Melnikovo,15474,Valid,LL6,545.6,Found,1983,49.783330,35.600000,"(49.78333, 35.6)"
 170935,Melrose (a),15475,Valid,L5,"36,400",Found,1933,34.383330,-103.616670,"(34.38333, -103.61667)"
 170936,Melrose (b),15476,Valid,Howardite,50.5,Found,1971,34.398330,-103.605000,"(34.39833, -103.605)"
+170937,Melvern Lake,15477,Valid,H5,"7,746",Found,1950,38.525000,-95.780560,"(38.525, -95.78056)"
