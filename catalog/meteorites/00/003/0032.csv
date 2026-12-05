@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149630,al-Ghanim (iron),468,Valid,"Iron, IIIAB",500,Found,1960,19.833330,54.083330,"(19.83333, 54.08333)"
 149631,al-Ghanim (stone),469,Valid,L6,"3,755",Found,1960,19.700000,53.966670,"(19.7, 53.96667)"
 149632,Algoma,470,Valid,"Iron, IAB-sHL","4,100",Found,1887,44.650000,-87.466670,"(44.65, -87.46667)"
+149633,Alikatnima,471,Valid,"Iron, ungrouped","20,000",Found,1931,-23.333330,134.116670,"(-23.33333, 134.11667)"
