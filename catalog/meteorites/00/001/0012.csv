@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148608,Meester-Cornelis,15470,Valid,H5,"24,750",Fell,1915,-6.233330,106.883330,"(-6.23333, 106.88333)"
 148609,Menow,15485,Valid,H4,"10,500",Fell,1862,53.183330,13.150000,"(53.18333, 13.15)"
 148610,Menziswyl,15486,Valid,L5,28.9,Fell,1903,46.818670,7.218170,"(46.81867, 7.21817)"
+148611,Mern,15489,Valid,L6,"4,000",Fell,1878,55.050000,12.066670,"(55.05, 12.06667)"
