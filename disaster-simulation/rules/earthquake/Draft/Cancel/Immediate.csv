@@ -179,3 +179,13 @@ earthquake,Draft,Cancel,Immediate,Minor,Possible,severity_label,Minor
 earthquake,Draft,Cancel,Immediate,Minor,Possible,certainty_label,Possible
 earthquake,Draft,Cancel,Immediate,Minor,Possible,reference_check,required
 earthquake,Draft,Cancel,Immediate,Minor,Possible,display_lane,draft
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,delivery,offline_only
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,authority_verification,unverified
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,human_review,required
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,status_label,Draft
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,message_label,Cancel
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,urgency_label,Immediate
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,severity_label,Minor
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,certainty_label,Unlikely
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,reference_check,required
+earthquake,Draft,Cancel,Immediate,Minor,Unlikely,display_lane,draft
