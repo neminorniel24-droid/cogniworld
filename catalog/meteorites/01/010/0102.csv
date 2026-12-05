@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153117,Bir Zar 003,48906,Valid,H3,39,Found,2008,31.499720,9.877220,"(31.49972, 9.87722)"
 153118,Bir Zar 004,48907,Valid,H6,19,Found,2008,31.871640,10.193610,"(31.87164, 10.19361)"
 153119,Bir Zar 005,48908,Valid,H4,17,Found,2008,31.896890,10.195720,"(31.89689, 10.19572)"
+153120,Bir Zar 006,48909,Valid,H6,21,Found,2008,31.898310,10.195280,"(31.89831, 10.19528)"
