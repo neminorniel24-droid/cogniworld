@@ -9,3 +9,13 @@ drought,Test,Cancel,Past,Extreme,Observed,severity_label,Extreme
 drought,Test,Cancel,Past,Extreme,Observed,certainty_label,Observed
 drought,Test,Cancel,Past,Extreme,Observed,reference_check,required
 drought,Test,Cancel,Past,Extreme,Observed,display_lane,test
+drought,Test,Cancel,Past,Extreme,Likely,delivery,offline_only
+drought,Test,Cancel,Past,Extreme,Likely,authority_verification,unverified
+drought,Test,Cancel,Past,Extreme,Likely,human_review,required
+drought,Test,Cancel,Past,Extreme,Likely,status_label,Test
+drought,Test,Cancel,Past,Extreme,Likely,message_label,Cancel
+drought,Test,Cancel,Past,Extreme,Likely,urgency_label,Past
+drought,Test,Cancel,Past,Extreme,Likely,severity_label,Extreme
+drought,Test,Cancel,Past,Extreme,Likely,certainty_label,Likely
+drought,Test,Cancel,Past,Extreme,Likely,reference_check,required
+drought,Test,Cancel,Past,Extreme,Likely,display_lane,test
