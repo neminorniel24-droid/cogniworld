@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148891,Sayama,23192,Valid,CM2,430,Fell,1986,35.866670,139.400000,"(35.86667, 139.4)"
 148892,Sazovice,23455,Valid,L5,412,Fell,1934,49.233330,17.566670,"(49.23333, 17.56667)"
 148893,Schellin,23457,Valid,L,"7,000",Fell,1715,53.350000,15.050000,"(53.35, 15.05)"
+148894,Schenectady,23458,Valid,H5,283.3,Fell,1968,42.860830,-73.950280,"(42.86083, -73.95028)"
