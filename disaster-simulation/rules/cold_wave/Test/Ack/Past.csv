@@ -89,3 +89,13 @@ cold_wave,Test,Ack,Past,Severe,Unlikely,severity_label,Severe
 cold_wave,Test,Ack,Past,Severe,Unlikely,certainty_label,Unlikely
 cold_wave,Test,Ack,Past,Severe,Unlikely,reference_check,required
 cold_wave,Test,Ack,Past,Severe,Unlikely,display_lane,test
+cold_wave,Test,Ack,Past,Severe,Unknown,delivery,offline_only
+cold_wave,Test,Ack,Past,Severe,Unknown,authority_verification,unverified
+cold_wave,Test,Ack,Past,Severe,Unknown,human_review,required
+cold_wave,Test,Ack,Past,Severe,Unknown,status_label,Test
+cold_wave,Test,Ack,Past,Severe,Unknown,message_label,Ack
+cold_wave,Test,Ack,Past,Severe,Unknown,urgency_label,Past
+cold_wave,Test,Ack,Past,Severe,Unknown,severity_label,Severe
+cold_wave,Test,Ack,Past,Severe,Unknown,certainty_label,Unknown
+cold_wave,Test,Ack,Past,Severe,Unknown,reference_check,required
+cold_wave,Test,Ack,Past,Severe,Unknown,display_lane,test
