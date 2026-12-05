@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163782,Grove Mountains 054476,46998,Valid,H4,50.74,Found,2006,-72.916110,75.100280,"(-72.91611, 75.10028)"
 163783,Grove Mountains 054479,50630,Valid,H5,11.48,Found,2006,-72.916110,75.100280,"(-72.91611, 75.10028)"
 163784,Grove Mountains 054480,50631,Valid,L5,8.23,Found,2006,-72.916110,75.100300,"(-72.91611, 75.1003)"
+163785,Grove Mountains 054481,46999,Valid,H4,6.32,Found,2006,-72.916110,75.100280,"(-72.91611, 75.10028)"
