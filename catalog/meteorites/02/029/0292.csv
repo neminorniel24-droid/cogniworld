@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 162601,Grove Mountains 022966,50109,Valid,H5 ,0.91,Found,2003,-72.774170,75.315830,"(-72.77417, 75.31583)"
+162602,Grove Mountains 022967,50110,Valid,H4,0.47,Found,2003,-72.774170,75.316110,"(-72.77417, 75.31611)"
