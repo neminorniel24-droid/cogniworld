@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148375,Hessle,11878,Valid,H5,"20,000",Fell,1869,59.850000,17.666670,"(59.85, 17.66667)"
 148376,Higashi-koen,11883,Valid,H5,750,Fell,1897,33.600000,130.433330,"(33.6, 130.43333)"
 148377,High Possil,11884,Valid,L6,"4,500",Fell,1804,55.900000,-4.233330,"(55.9, -4.23333)"
+148378,Hiroshima,11889,Valid,H5,414,Fell,2003,34.450000,132.383330,"(34.45, 132.38333)"
