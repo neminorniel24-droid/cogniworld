@@ -239,3 +239,13 @@ tornado,System,Error,Unknown,Unknown,Unlikely,severity_label,Unknown
 tornado,System,Error,Unknown,Unknown,Unlikely,certainty_label,Unlikely
 tornado,System,Error,Unknown,Unknown,Unlikely,reference_check,required
 tornado,System,Error,Unknown,Unknown,Unlikely,display_lane,system
+tornado,System,Error,Unknown,Unknown,Unknown,delivery,offline_only
+tornado,System,Error,Unknown,Unknown,Unknown,authority_verification,unverified
+tornado,System,Error,Unknown,Unknown,Unknown,human_review,required
+tornado,System,Error,Unknown,Unknown,Unknown,status_label,System
+tornado,System,Error,Unknown,Unknown,Unknown,message_label,Error
+tornado,System,Error,Unknown,Unknown,Unknown,urgency_label,Unknown
+tornado,System,Error,Unknown,Unknown,Unknown,severity_label,Unknown
+tornado,System,Error,Unknown,Unknown,Unknown,certainty_label,Unknown
+tornado,System,Error,Unknown,Unknown,Unknown,reference_check,required
+tornado,System,Error,Unknown,Unknown,Unknown,display_lane,system
