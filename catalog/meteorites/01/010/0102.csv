@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153132,Blaine Lake,5070,Valid,L6,"1,896.4",Found,1974,52.770000,-106.896670,"(52.77, -106.89667)"
 153133,Blakeman,56564,Valid,L4,113.7,Found,1983,39.916670,-101.200000,"(39.91667, -101.2)"
 153134,Blanca Estela,45973,Valid,"Iron, IAB complex","15,600",Found,2002,-25.000000,-69.500000,"(-25.0, -69.5)"
+153135,Bledsoe,5074,Valid,H4,"30,500",Found,1970,33.591670,-103.026670,"(33.59167, -103.02667)"
