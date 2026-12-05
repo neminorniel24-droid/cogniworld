@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153556,Cowell,5457,Valid,"Iron, IIIAB","5,717",Found,1932,-33.300000,136.016670,"(-33.3, 136.01667)"
 153557,Cowra,5458,Valid,"Iron, ungrouped","5,560",Found,1888,-33.850000,148.683330,"(-33.85, 148.68333)"
 153558,Coyote Dry Lake 001,30452,Valid,H5,338,Found,1995,35.050170,-116.766830,"(35.05017, -116.76683)"
+153559,Coyote Dry Lake 002,30453,Valid,H5-6,106.7,Found,1998,35.047530,-116.730920,"(35.04753, -116.73092)"
