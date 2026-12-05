@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163842,Grove Mountains 055253,50668,Valid,L5,0.35,Found,2006,-72.998890,75.187220,"(-72.99889, 75.18722)"
 163843,Grove Mountains 055254,50669,Valid,L5,0.25,Found,2006,-72.998890,75.187200,"(-72.99889, 75.1872)"
 163844,Grove Mountains 055356,47006,Valid,H-metal,1.38,Found,2006,-72.998890,75.187220,"(-72.99889, 75.18722)"
+163845,Grove Mountains 055364,44888,Valid,Mesosiderite,396.4,Found,2006,-72.993330,75.218330,"(-72.99333, 75.21833)"
