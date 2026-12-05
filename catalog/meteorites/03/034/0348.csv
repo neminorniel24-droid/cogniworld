@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165440,Lahmada 003,12416,Valid,L6,374.5,Found,1999,27.166670,-9.500000,"(27.16667, -9.5)"
 165441,Lahmada 004,12417,Valid,H6,139.6,Found,1999,27.166670,-9.500000,"(27.16667, -9.5)"
 165442,Lahmada 005,12418,Valid,L4/5,103.1,Found,1999,27.166670,-9.500000,"(27.16667, -9.5)"
+165443,Lahmada 006,12419,Valid,L6,904.6,Found,1999,27.166670,-9.500000,"(27.16667, -9.5)"
