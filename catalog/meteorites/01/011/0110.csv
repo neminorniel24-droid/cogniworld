@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153545,Corowa,5446,Valid,"Iron, IIF","11,340",Found,1964,-36.000000,146.366670,"(-36.0, 146.36667)"
 153546,Correo,5447,Valid,H4,"1,400",Found,1979,34.950000,-107.166670,"(34.95, -107.16667)"
 153547,Corrizatillo,5448,Valid,"Iron, IAB complex","1,328",Found,1884,-26.033330,-70.333330,"(-26.03333, -70.33333)"
+153548,Cortez,5449,Valid,H6,715.6,Found,1940,37.350000,-108.683330,"(37.35, -108.68333)"
