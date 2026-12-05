@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156007,Dhofar 635,7392,Valid,L6,261,Found,2001,19.068200,54.775130,"(19.0682, 54.77513)"
 156008,Dhofar 636,7393,Valid,L5,718,Found,2001,19.198200,54.882270,"(19.1982, 54.88227)"
 156009,Dhofar 637,7394,Valid,L5,251,Found,2001,19.195800,54.861900,"(19.1958, 54.8619)"
+156010,Dhofar 638,7395,Valid,L6,103,Found,2001,19.202770,54.655620,"(19.20277, 54.65562)"
