@@ -229,3 +229,13 @@ wildfire,Actual,Alert,Immediate,Unknown,Possible,severity_label,Unknown
 wildfire,Actual,Alert,Immediate,Unknown,Possible,certainty_label,Possible
 wildfire,Actual,Alert,Immediate,Unknown,Possible,reference_check,optional
 wildfire,Actual,Alert,Immediate,Unknown,Possible,display_lane,simulation_inbox
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,delivery,offline_only
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,authority_verification,unverified
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,human_review,required
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,status_label,Actual
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,message_label,Alert
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,urgency_label,Immediate
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,severity_label,Unknown
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,certainty_label,Unlikely
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,reference_check,optional
+wildfire,Actual,Alert,Immediate,Unknown,Unlikely,display_lane,simulation_inbox
