@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172360,Miller Range 05147,45382,Valid,"Iron, IIIAB",4.9000000000000004,Found,2005,,,
 172361,Miller Range 05148,44531,Valid,L6,0.9,Found,2005,,,
 172362,Miller Range 05149,44532,Valid,L5,2.6,Found,2005,,,
+172363,Miller Range 05150,44533,Valid,L6,42.3,Found,2005,,,
