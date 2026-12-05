@@ -159,3 +159,13 @@ landslide,Exercise,Update,Past,Minor,Observed,severity_label,Minor
 landslide,Exercise,Update,Past,Minor,Observed,certainty_label,Observed
 landslide,Exercise,Update,Past,Minor,Observed,reference_check,required
 landslide,Exercise,Update,Past,Minor,Observed,display_lane,exercise
+landslide,Exercise,Update,Past,Minor,Likely,delivery,offline_only
+landslide,Exercise,Update,Past,Minor,Likely,authority_verification,unverified
+landslide,Exercise,Update,Past,Minor,Likely,human_review,required
+landslide,Exercise,Update,Past,Minor,Likely,status_label,Exercise
+landslide,Exercise,Update,Past,Minor,Likely,message_label,Update
+landslide,Exercise,Update,Past,Minor,Likely,urgency_label,Past
+landslide,Exercise,Update,Past,Minor,Likely,severity_label,Minor
+landslide,Exercise,Update,Past,Minor,Likely,certainty_label,Likely
+landslide,Exercise,Update,Past,Minor,Likely,reference_check,required
+landslide,Exercise,Update,Past,Minor,Likely,display_lane,exercise
