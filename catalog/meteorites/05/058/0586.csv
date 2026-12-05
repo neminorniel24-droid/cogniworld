@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 177301,Northwest Africa 5316,47723,Valid,H3.8,"1,500",Found,2007,,,
 177302,Northwest Africa 5317,49047,Valid,H5,72,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
+177303,Northwest Africa 5318,49048,Valid,H6,90,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
