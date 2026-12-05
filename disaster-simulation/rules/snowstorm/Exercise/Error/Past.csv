@@ -179,3 +179,13 @@ snowstorm,Exercise,Error,Past,Minor,Possible,severity_label,Minor
 snowstorm,Exercise,Error,Past,Minor,Possible,certainty_label,Possible
 snowstorm,Exercise,Error,Past,Minor,Possible,reference_check,required
 snowstorm,Exercise,Error,Past,Minor,Possible,display_lane,exercise
+snowstorm,Exercise,Error,Past,Minor,Unlikely,delivery,offline_only
+snowstorm,Exercise,Error,Past,Minor,Unlikely,authority_verification,unverified
+snowstorm,Exercise,Error,Past,Minor,Unlikely,human_review,required
+snowstorm,Exercise,Error,Past,Minor,Unlikely,status_label,Exercise
+snowstorm,Exercise,Error,Past,Minor,Unlikely,message_label,Error
+snowstorm,Exercise,Error,Past,Minor,Unlikely,urgency_label,Past
+snowstorm,Exercise,Error,Past,Minor,Unlikely,severity_label,Minor
+snowstorm,Exercise,Error,Past,Minor,Unlikely,certainty_label,Unlikely
+snowstorm,Exercise,Error,Past,Minor,Unlikely,reference_check,required
+snowstorm,Exercise,Error,Past,Minor,Unlikely,display_lane,exercise
