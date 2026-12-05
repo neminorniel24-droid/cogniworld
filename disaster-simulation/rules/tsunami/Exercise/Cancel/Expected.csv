@@ -139,3 +139,13 @@ tsunami,Exercise,Cancel,Expected,Moderate,Unlikely,severity_label,Moderate
 tsunami,Exercise,Cancel,Expected,Moderate,Unlikely,certainty_label,Unlikely
 tsunami,Exercise,Cancel,Expected,Moderate,Unlikely,reference_check,required
 tsunami,Exercise,Cancel,Expected,Moderate,Unlikely,display_lane,exercise
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,delivery,offline_only
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,authority_verification,unverified
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,human_review,required
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,status_label,Exercise
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,message_label,Cancel
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,urgency_label,Expected
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,severity_label,Moderate
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,certainty_label,Unknown
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,reference_check,required
+tsunami,Exercise,Cancel,Expected,Moderate,Unknown,display_lane,exercise
