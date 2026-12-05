@@ -149,3 +149,13 @@ hail,Actual,Update,Expected,Moderate,Unknown,severity_label,Moderate
 hail,Actual,Update,Expected,Moderate,Unknown,certainty_label,Unknown
 hail,Actual,Update,Expected,Moderate,Unknown,reference_check,required
 hail,Actual,Update,Expected,Moderate,Unknown,display_lane,simulation_inbox
+hail,Actual,Update,Expected,Minor,Observed,delivery,offline_only
+hail,Actual,Update,Expected,Minor,Observed,authority_verification,unverified
+hail,Actual,Update,Expected,Minor,Observed,human_review,required
+hail,Actual,Update,Expected,Minor,Observed,status_label,Actual
+hail,Actual,Update,Expected,Minor,Observed,message_label,Update
+hail,Actual,Update,Expected,Minor,Observed,urgency_label,Expected
+hail,Actual,Update,Expected,Minor,Observed,severity_label,Minor
+hail,Actual,Update,Expected,Minor,Observed,certainty_label,Observed
+hail,Actual,Update,Expected,Minor,Observed,reference_check,required
+hail,Actual,Update,Expected,Minor,Observed,display_lane,simulation_inbox
