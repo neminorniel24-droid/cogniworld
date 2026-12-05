@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148284,Ensisheim,10039,Valid,LL6,"127,000",Fell,1491,47.866670,7.350000,"(47.86667, 7.35)"
 148285,Épinal,10041,Valid,H5,277,Fell,1822,48.183330,6.466670,"(48.18333, 6.46667)"
 148286,Erakot,10042,Valid,CM2,113,Fell,1940,19.033330,81.891670,"(19.03333, 81.89167)"
+148287,Erevan,10043,Valid,Howardite,107.2,Fell,1911,40.300000,44.500000,"(40.3, 44.5)"
