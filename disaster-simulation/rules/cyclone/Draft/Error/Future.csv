@@ -199,3 +199,13 @@ cyclone,Draft,Error,Future,Minor,Unknown,severity_label,Minor
 cyclone,Draft,Error,Future,Minor,Unknown,certainty_label,Unknown
 cyclone,Draft,Error,Future,Minor,Unknown,reference_check,required
 cyclone,Draft,Error,Future,Minor,Unknown,display_lane,draft
+cyclone,Draft,Error,Future,Unknown,Observed,delivery,offline_only
+cyclone,Draft,Error,Future,Unknown,Observed,authority_verification,unverified
+cyclone,Draft,Error,Future,Unknown,Observed,human_review,required
+cyclone,Draft,Error,Future,Unknown,Observed,status_label,Draft
+cyclone,Draft,Error,Future,Unknown,Observed,message_label,Error
+cyclone,Draft,Error,Future,Unknown,Observed,urgency_label,Future
+cyclone,Draft,Error,Future,Unknown,Observed,severity_label,Unknown
+cyclone,Draft,Error,Future,Unknown,Observed,certainty_label,Observed
+cyclone,Draft,Error,Future,Unknown,Observed,reference_check,required
+cyclone,Draft,Error,Future,Unknown,Observed,display_lane,draft
