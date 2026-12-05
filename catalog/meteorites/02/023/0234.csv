@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159702,Floyd,10113,Valid,L4,"13,000",Found,1966,34.193330,-103.575000,"(34.19333, -103.575)"
 159703,Floydada,10114,Valid,"Iron, IIIAB","12,500",Found,1912,33.983330,-101.283330,"(33.98333, -101.28333)"
 159704,Floydada (b),10115,Valid,H5,"6,266",Found,1999,33.983330,-101.333330,"(33.98333, -101.33333)"
+159705,Fluvanna (a),10116,Valid,L5,"9,500",Found,1967,32.800000,-101.116670,"(32.8, -101.11667)"
