@@ -199,3 +199,13 @@ river_flood,System,Alert,Unknown,Minor,Unknown,severity_label,Minor
 river_flood,System,Alert,Unknown,Minor,Unknown,certainty_label,Unknown
 river_flood,System,Alert,Unknown,Minor,Unknown,reference_check,optional
 river_flood,System,Alert,Unknown,Minor,Unknown,display_lane,system
+river_flood,System,Alert,Unknown,Unknown,Observed,delivery,offline_only
+river_flood,System,Alert,Unknown,Unknown,Observed,authority_verification,unverified
+river_flood,System,Alert,Unknown,Unknown,Observed,human_review,required
+river_flood,System,Alert,Unknown,Unknown,Observed,status_label,System
+river_flood,System,Alert,Unknown,Unknown,Observed,message_label,Alert
+river_flood,System,Alert,Unknown,Unknown,Observed,urgency_label,Unknown
+river_flood,System,Alert,Unknown,Unknown,Observed,severity_label,Unknown
+river_flood,System,Alert,Unknown,Unknown,Observed,certainty_label,Observed
+river_flood,System,Alert,Unknown,Unknown,Observed,reference_check,optional
+river_flood,System,Alert,Unknown,Unknown,Observed,display_lane,system
