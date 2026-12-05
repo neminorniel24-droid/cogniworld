@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148639,Molteno,16717,Valid,Howardite,150,Fell,1953,-31.250000,26.466670,"(-31.25, 26.46667)"
 148640,Monahans (1998),16719,Valid,H5,"2,587",Fell,1998,31.608330,-102.858330,"(31.60833, -102.85833)"
 148641,Monroe,16720,Valid,H4,"8,600",Fell,1849,35.250000,-80.500000,"(35.25, -80.5)"
+148642,Monte das Fortes,16725,Valid,L5,"4,885",Fell,1950,38.016670,-8.250000,"(38.01667, -8.25)"
