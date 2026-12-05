@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+sinkhole,Draft,Ack,Future,Extreme,Observed,delivery,offline_only
+sinkhole,Draft,Ack,Future,Extreme,Observed,authority_verification,unverified
+sinkhole,Draft,Ack,Future,Extreme,Observed,human_review,required
+sinkhole,Draft,Ack,Future,Extreme,Observed,status_label,Draft
+sinkhole,Draft,Ack,Future,Extreme,Observed,message_label,Ack
+sinkhole,Draft,Ack,Future,Extreme,Observed,urgency_label,Future
+sinkhole,Draft,Ack,Future,Extreme,Observed,severity_label,Extreme
+sinkhole,Draft,Ack,Future,Extreme,Observed,certainty_label,Observed
+sinkhole,Draft,Ack,Future,Extreme,Observed,reference_check,required
+sinkhole,Draft,Ack,Future,Extreme,Observed,display_lane,draft
