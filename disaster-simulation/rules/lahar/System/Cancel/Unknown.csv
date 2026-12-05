@@ -139,3 +139,13 @@ lahar,System,Cancel,Unknown,Moderate,Unlikely,severity_label,Moderate
 lahar,System,Cancel,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 lahar,System,Cancel,Unknown,Moderate,Unlikely,reference_check,required
 lahar,System,Cancel,Unknown,Moderate,Unlikely,display_lane,system
+lahar,System,Cancel,Unknown,Moderate,Unknown,delivery,offline_only
+lahar,System,Cancel,Unknown,Moderate,Unknown,authority_verification,unverified
+lahar,System,Cancel,Unknown,Moderate,Unknown,human_review,required
+lahar,System,Cancel,Unknown,Moderate,Unknown,status_label,System
+lahar,System,Cancel,Unknown,Moderate,Unknown,message_label,Cancel
+lahar,System,Cancel,Unknown,Moderate,Unknown,urgency_label,Unknown
+lahar,System,Cancel,Unknown,Moderate,Unknown,severity_label,Moderate
+lahar,System,Cancel,Unknown,Moderate,Unknown,certainty_label,Unknown
+lahar,System,Cancel,Unknown,Moderate,Unknown,reference_check,required
+lahar,System,Cancel,Unknown,Moderate,Unknown,display_lane,system
