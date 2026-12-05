@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150523,Dominion Range 03245,32597,Valid,LL5,262.39999999999998,Found,2002,,,
 150524,Allan Hills A77084,1397,Valid,H5,44.1,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150525,Allan Hills A77085,1398,Valid,H5,45.9,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150526,Allan Hills A77086,1399,Valid,H5,19.399999999999999,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
