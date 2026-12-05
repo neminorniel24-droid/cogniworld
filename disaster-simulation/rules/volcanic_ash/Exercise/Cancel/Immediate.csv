@@ -139,3 +139,13 @@ volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unlikely,severity_label,Moderate
 volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unlikely,certainty_label,Unlikely
 volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unlikely,reference_check,required
 volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unlikely,display_lane,exercise
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,delivery,offline_only
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,authority_verification,unverified
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,human_review,required
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,status_label,Exercise
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,message_label,Cancel
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,urgency_label,Immediate
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,severity_label,Moderate
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,certainty_label,Unknown
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,reference_check,required
+volcanic_ash,Exercise,Cancel,Immediate,Moderate,Unknown,display_lane,exercise
