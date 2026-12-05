@@ -189,3 +189,13 @@ dust_storm,Test,Error,Expected,Minor,Unlikely,severity_label,Minor
 dust_storm,Test,Error,Expected,Minor,Unlikely,certainty_label,Unlikely
 dust_storm,Test,Error,Expected,Minor,Unlikely,reference_check,required
 dust_storm,Test,Error,Expected,Minor,Unlikely,display_lane,test
+dust_storm,Test,Error,Expected,Minor,Unknown,delivery,offline_only
+dust_storm,Test,Error,Expected,Minor,Unknown,authority_verification,unverified
+dust_storm,Test,Error,Expected,Minor,Unknown,human_review,required
+dust_storm,Test,Error,Expected,Minor,Unknown,status_label,Test
+dust_storm,Test,Error,Expected,Minor,Unknown,message_label,Error
+dust_storm,Test,Error,Expected,Minor,Unknown,urgency_label,Expected
+dust_storm,Test,Error,Expected,Minor,Unknown,severity_label,Minor
+dust_storm,Test,Error,Expected,Minor,Unknown,certainty_label,Unknown
+dust_storm,Test,Error,Expected,Minor,Unknown,reference_check,required
+dust_storm,Test,Error,Expected,Minor,Unknown,display_lane,test
