@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175273,Northwest Africa 2202,32942,Valid,Eucrite-pmict,140,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175274,Northwest Africa 2204,32944,Valid,LL3.8,"5,587",Found,2005,,,
 175275,Northwest Africa 2205,32945,Valid,LL5,"1,247",Found,2005,,,
+175276,Northwest Africa 2206,32946,Valid,LL6,182,Found,2005,,,
