@@ -19,3 +19,13 @@ windstorm,System,Update,Past,Extreme,Likely,severity_label,Extreme
 windstorm,System,Update,Past,Extreme,Likely,certainty_label,Likely
 windstorm,System,Update,Past,Extreme,Likely,reference_check,required
 windstorm,System,Update,Past,Extreme,Likely,display_lane,system
+windstorm,System,Update,Past,Extreme,Possible,delivery,offline_only
+windstorm,System,Update,Past,Extreme,Possible,authority_verification,unverified
+windstorm,System,Update,Past,Extreme,Possible,human_review,required
+windstorm,System,Update,Past,Extreme,Possible,status_label,System
+windstorm,System,Update,Past,Extreme,Possible,message_label,Update
+windstorm,System,Update,Past,Extreme,Possible,urgency_label,Past
+windstorm,System,Update,Past,Extreme,Possible,severity_label,Extreme
+windstorm,System,Update,Past,Extreme,Possible,certainty_label,Possible
+windstorm,System,Update,Past,Extreme,Possible,reference_check,required
+windstorm,System,Update,Past,Extreme,Possible,display_lane,system
