@@ -89,3 +89,13 @@ river_flood,Draft,Update,Immediate,Severe,Unlikely,severity_label,Severe
 river_flood,Draft,Update,Immediate,Severe,Unlikely,certainty_label,Unlikely
 river_flood,Draft,Update,Immediate,Severe,Unlikely,reference_check,required
 river_flood,Draft,Update,Immediate,Severe,Unlikely,display_lane,draft
+river_flood,Draft,Update,Immediate,Severe,Unknown,delivery,offline_only
+river_flood,Draft,Update,Immediate,Severe,Unknown,authority_verification,unverified
+river_flood,Draft,Update,Immediate,Severe,Unknown,human_review,required
+river_flood,Draft,Update,Immediate,Severe,Unknown,status_label,Draft
+river_flood,Draft,Update,Immediate,Severe,Unknown,message_label,Update
+river_flood,Draft,Update,Immediate,Severe,Unknown,urgency_label,Immediate
+river_flood,Draft,Update,Immediate,Severe,Unknown,severity_label,Severe
+river_flood,Draft,Update,Immediate,Severe,Unknown,certainty_label,Unknown
+river_flood,Draft,Update,Immediate,Severe,Unknown,reference_check,required
+river_flood,Draft,Update,Immediate,Severe,Unknown,display_lane,draft
