@@ -19,3 +19,13 @@ flash_flood,Actual,Alert,Immediate,Extreme,Likely,severity_label,Extreme
 flash_flood,Actual,Alert,Immediate,Extreme,Likely,certainty_label,Likely
 flash_flood,Actual,Alert,Immediate,Extreme,Likely,reference_check,optional
 flash_flood,Actual,Alert,Immediate,Extreme,Likely,display_lane,simulation_inbox
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,delivery,offline_only
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,authority_verification,unverified
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,human_review,required
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,status_label,Actual
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,message_label,Alert
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,urgency_label,Immediate
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,severity_label,Extreme
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,certainty_label,Possible
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,reference_check,optional
+flash_flood,Actual,Alert,Immediate,Extreme,Possible,display_lane,simulation_inbox
