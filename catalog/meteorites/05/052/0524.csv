@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174217,Mount Ouray,16784,Valid,"Iron, IID",900,Found,1898,38.416670,-106.216670,"(38.41667, -106.21667)"
 174218,Mount Padbury,16785,Valid,Mesosiderite-A1,"272,000",Found,1964,-25.666670,118.100000,"(-25.66667, 118.1)"
 174219,Mount Pratt 04401,44553,Valid,Howardite,55,Found,2004,,,
+174220,Mount Pratt 04402,44554,Valid,Howardite,37.799999999999997,Found,2004,,,
