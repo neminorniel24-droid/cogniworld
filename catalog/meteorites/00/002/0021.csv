@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149052,Vetluga,24169,Valid,Eucrite-mmict,750,Fell,1949,57.800000,45.800000,"(57.8, 45.8)"
 149053,Vigarano,24174,Valid,CV3,"15,000",Fell,1910,44.850000,11.400000,"(44.85, 11.4)"
 149054,Villalbeto de la Peña,24179,Valid,L6,"3,500",Fell,2004,42.800000,-4.666670,"(42.8, -4.66667)"
+149055,Villarrica,24181,Valid,Stone-uncl,,Fell,1925,-25.833330,-56.500000,"(-25.83333, -56.5)"
