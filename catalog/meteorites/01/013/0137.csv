@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154851,Deming,55792,Valid,H5,784,Found,2009,32.225480,-107.904590,"(32.22548, -107.90459)"
 154852,Dengli,6650,Valid,H3.8,243.5,Found,1976,39.066670,58.866670,"(39.06667, 58.86667)"
 154853,Denman 001,6651,Valid,L5,,Found,1991,-30.596940,130.086940,"(-30.59694, 130.08694)"
+154854,Denman 002,6652,Valid,CV3,30,Found,1991,-30.600000,130.066670,"(-30.6, 130.06667)"
