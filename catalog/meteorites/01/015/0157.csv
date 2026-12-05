@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155876,Dhofar 500,7261,Valid,Achondrite-ung,116,Found,2000,18.386670,54.203330,"(18.38667, 54.20333)"
 155877,Dhofar 501,7262,Valid,H4,104,Found,2000,18.350000,54.195000,"(18.35, 54.195)"
 155878,Dhofar 502,7263,Valid,H5,240,Found,2000,18.388330,54.291670,"(18.38833, 54.29167)"
+155879,Dhofar 503,7264,Valid,H3.9,320,Found,2000,18.581670,54.405000,"(18.58167, 54.405)"
