@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148516,La Colina,12395,Valid,H5,"2,000",Fell,1924,-37.333330,-61.533330,"(-37.33333, -61.53333)"
 148517,La Criolla,12396,Valid,L6,"45,000",Fell,1985,-31.233330,-58.166670,"(-31.23333, -58.16667)"
 148518,Laborel,12408,Valid,H5,"3,833",Fell,1871,44.283330,5.583330,"(44.28333, 5.58333)"
+148519,Lahrauli,12433,Valid,Ureilite,900,Fell,1955,26.783330,82.716670,"(26.78333, 82.71667)"
