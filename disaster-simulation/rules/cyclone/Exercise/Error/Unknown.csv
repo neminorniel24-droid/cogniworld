@@ -129,3 +129,13 @@ cyclone,Exercise,Error,Unknown,Moderate,Possible,severity_label,Moderate
 cyclone,Exercise,Error,Unknown,Moderate,Possible,certainty_label,Possible
 cyclone,Exercise,Error,Unknown,Moderate,Possible,reference_check,required
 cyclone,Exercise,Error,Unknown,Moderate,Possible,display_lane,exercise
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,delivery,offline_only
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,authority_verification,unverified
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,human_review,required
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,status_label,Exercise
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,message_label,Error
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,urgency_label,Unknown
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,severity_label,Moderate
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,certainty_label,Unlikely
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,reference_check,required
+cyclone,Exercise,Error,Unknown,Moderate,Unlikely,display_lane,exercise
