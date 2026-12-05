@@ -239,3 +239,13 @@ avalanche,System,Update,Unknown,Unknown,Unlikely,severity_label,Unknown
 avalanche,System,Update,Unknown,Unknown,Unlikely,certainty_label,Unlikely
 avalanche,System,Update,Unknown,Unknown,Unlikely,reference_check,required
 avalanche,System,Update,Unknown,Unknown,Unlikely,display_lane,system
+avalanche,System,Update,Unknown,Unknown,Unknown,delivery,offline_only
+avalanche,System,Update,Unknown,Unknown,Unknown,authority_verification,unverified
+avalanche,System,Update,Unknown,Unknown,Unknown,human_review,required
+avalanche,System,Update,Unknown,Unknown,Unknown,status_label,System
+avalanche,System,Update,Unknown,Unknown,Unknown,message_label,Update
+avalanche,System,Update,Unknown,Unknown,Unknown,urgency_label,Unknown
+avalanche,System,Update,Unknown,Unknown,Unknown,severity_label,Unknown
+avalanche,System,Update,Unknown,Unknown,Unknown,certainty_label,Unknown
+avalanche,System,Update,Unknown,Unknown,Unknown,reference_check,required
+avalanche,System,Update,Unknown,Unknown,Unknown,display_lane,system
