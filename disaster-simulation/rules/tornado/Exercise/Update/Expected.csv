@@ -199,3 +199,13 @@ tornado,Exercise,Update,Expected,Minor,Unknown,severity_label,Minor
 tornado,Exercise,Update,Expected,Minor,Unknown,certainty_label,Unknown
 tornado,Exercise,Update,Expected,Minor,Unknown,reference_check,required
 tornado,Exercise,Update,Expected,Minor,Unknown,display_lane,exercise
+tornado,Exercise,Update,Expected,Unknown,Observed,delivery,offline_only
+tornado,Exercise,Update,Expected,Unknown,Observed,authority_verification,unverified
+tornado,Exercise,Update,Expected,Unknown,Observed,human_review,required
+tornado,Exercise,Update,Expected,Unknown,Observed,status_label,Exercise
+tornado,Exercise,Update,Expected,Unknown,Observed,message_label,Update
+tornado,Exercise,Update,Expected,Unknown,Observed,urgency_label,Expected
+tornado,Exercise,Update,Expected,Unknown,Observed,severity_label,Unknown
+tornado,Exercise,Update,Expected,Unknown,Observed,certainty_label,Observed
+tornado,Exercise,Update,Expected,Unknown,Observed,reference_check,required
+tornado,Exercise,Update,Expected,Unknown,Observed,display_lane,exercise
