@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 177951,Northwest Africa 6552,52927,Valid,L6,"5,824",Found,2008,0.000000,0.000000,"(0.0, 0.0)"
+177952,Northwest Africa 6554,52929,Valid,Lunar (feldsp. breccia),138,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
