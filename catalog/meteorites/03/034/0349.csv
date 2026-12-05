@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165464,Lake Frome 005,12442,Valid,L5,54,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
 165465,Lake Grace,12443,Valid,L6,"10,500",Found,1956,-33.066670,118.216670,"(-33.06667, 118.21667)"
 165466,Lake Labyrinth,12444,Valid,LL6,"25,850",Found,1924,-30.533330,134.750000,"(-30.53333, 134.75)"
+165467,Lake Machattie,12445,Valid,H5,"2,600",Found,1988,-24.833330,139.800000,"(-24.83333, 139.8)"
