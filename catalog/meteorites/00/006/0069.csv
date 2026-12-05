@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151459,ar-Rakhbah,2338,Valid,Iron,462,Found,1955,20.600000,52.500000,"(20.6, 52.5)"
 151460,Arriba,2339,Valid,L5,"31,100",Found,1936,39.300000,-103.250000,"(39.3, -103.25)"
 151461,Artracoona,2341,Valid,L6,"20,810",Found,1914,-29.066670,139.916670,"(-29.06667, 139.91667)"
+151462,Asab,2343,Valid,H5,"1,530",Found,1999,-25.433330,17.916670,"(-25.43333, 17.91667)"
