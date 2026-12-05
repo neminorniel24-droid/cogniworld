@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177384,Northwest Africa 5432,49149,Valid,H5/6,580,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 177385,Northwest Africa 5435,49152,Valid,Brachinite,444,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177386,Northwest Africa 5438,47706,Valid,LL5,19.940000000000001,Found,2006,,,
+177387,Northwest Africa 544,17791,Valid,L3.8,320,Found,2000,31.100000,-5.183330,"(31.1, -5.18333)"
