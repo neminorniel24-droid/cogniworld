@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148744,Oued el Hadjar,18050,Valid,LL6,"1,215.5",Fell,1986,30.180000,-6.577170,"(30.18, -6.57717)"
 148745,Oum Dreyga,31282,Valid,H3-5,"17,000",Fell,2003,24.300000,-13.100000,"(24.3, -13.1)"
 148746,Ourique,18052,Valid,H4,"20,000",Fell,1998,37.608330,-8.280000,"(37.60833, -8.28)"
+148747,Ovambo,18055,Valid,L6,121.5,Fell,1900,-18.000000,16.000000,"(-18.0, 16.0)"
