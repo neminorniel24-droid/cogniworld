@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153225,Buck Mountains 003,44705,Valid,L6,"34,200",Found,2005,34.734500,-114.217170,"(34.7345, -114.21717)"
 153226,Buck Mountains 004,55342,Valid,H3-6,145.80000000000001,Found,2005,34.701080,-114.188450,"(34.70108, -114.18845)"
 153227,Buck Mountains 005,55334,Valid,L6,859.7,Found,2007,34.703370,-114.190970,"(34.70337, -114.19097)"
+153228,Buckleboo,5160,Valid,H6,992,Found,1963,-32.955560,136.137500,"(-32.95556, 136.1375)"
