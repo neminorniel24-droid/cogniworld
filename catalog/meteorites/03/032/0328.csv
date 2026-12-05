@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164414,Hub,11921,Valid,L5,"6,452",Found,1991,34.540000,-102.594330,"(34.54, -102.59433)"
 164415,Huckitta,11922,Valid,"Pallasite, PMG-an","2,300,000",Found,1924,-22.366670,135.766670,"(-22.36667, 135.76667)"
 164416,LaPaz Icefield 031054,34836,Valid,L5,9.5,Found,2003,,,
+164417,Hueco Tanks,11923,Valid,L6,314,Found,1985,31.916670,-106.150000,"(31.91667, -106.15)"
