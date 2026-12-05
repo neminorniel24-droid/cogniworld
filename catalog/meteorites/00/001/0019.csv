@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148956,Ste. Marguerite,23099,Valid,H4,"4,960",Fell,1962,50.766670,3.000000,"(50.76667, 3.0)"
 148957,Sterlitamak,23724,Valid,"Iron, IIIAB","325,000",Fell,1990,53.666670,55.983330,"(53.66667, 55.98333)"
 148958,Stolzenau,23726,Valid,Stone-uncl,,Fell,1647,52.533330,9.050000,"(52.53333, 9.05)"
+148959,Stratford,23728,Valid,L6,50,Fell,1974,41.200000,-73.133330,"(41.2, -73.13333)"
