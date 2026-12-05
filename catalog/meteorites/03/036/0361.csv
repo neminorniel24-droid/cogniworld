@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166070,LaPaz Icefield 031367,35949,Valid,LL6,3.7,Found,2003,,,
 166071,LaPaz Icefield 031368,35950,Valid,H5,10.1,Found,2003,,,
 166072,LaPaz Icefield 031369,35951,Valid,L6,3.2,Found,2003,,,
+166073,LaPaz Icefield 031370,12705,Valid,"Iron, ungrouped",8.67,Found,2003,,,
