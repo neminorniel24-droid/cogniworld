@@ -99,3 +99,13 @@ sandstorm,Exercise,Ack,Immediate,Severe,Unknown,severity_label,Severe
 sandstorm,Exercise,Ack,Immediate,Severe,Unknown,certainty_label,Unknown
 sandstorm,Exercise,Ack,Immediate,Severe,Unknown,reference_check,required
 sandstorm,Exercise,Ack,Immediate,Severe,Unknown,display_lane,exercise
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,delivery,offline_only
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,authority_verification,unverified
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,human_review,required
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,status_label,Exercise
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,message_label,Ack
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,urgency_label,Immediate
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,severity_label,Moderate
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,certainty_label,Observed
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,reference_check,required
+sandstorm,Exercise,Ack,Immediate,Moderate,Observed,display_lane,exercise
