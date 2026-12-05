@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149085,Yangchiang,30348,Valid,H5,"20,000",Fell,1954,21.833330,111.833330,"(21.83333, 111.83333)"
 149086,Yanzhuang,30350,Valid,H6,"3,500",Fell,1990,24.566670,114.166670,"(24.56667, 114.16667)"
 149087,Yardymly,30352,Valid,"Iron, IAB complex","150,200",Fell,1959,38.933330,48.250000,"(38.93333, 48.25)"
+149088,Yatoor,30358,Valid,H5,"13,600",Fell,1852,14.300000,79.766670,"(14.3, 79.76667)"
