@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173876,Miller Range 090797,55156,Valid,L6,43.1,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173877,Miller Range 090798,55157,Valid,L5,23.4,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173878,Miller Range 090799,56014,Valid,LL-melt rock,28.8,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173879,Miller Range 090800,54370,Valid,LL6,5.0999999999999996,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
