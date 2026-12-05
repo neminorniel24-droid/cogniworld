@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148559,Lunan,14754,Valid,H6,"2,520",Fell,1980,24.800000,103.300000,"(24.8, 103.3)"
 148560,Lundsgård,14755,Valid,L6,"11,000",Fell,1889,56.216670,13.033330,"(56.21667, 13.03333)"
 148561,Luotolax,14756,Valid,Howardite,885,Fell,1813,61.200000,27.700000,"(61.2, 27.7)"
+148562,Luponnas,14757,Valid,H3-5,"14,000",Fell,1753,46.216670,5.000000,"(46.21667, 5.0)"
