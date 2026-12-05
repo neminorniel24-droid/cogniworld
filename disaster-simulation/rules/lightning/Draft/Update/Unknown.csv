@@ -69,3 +69,13 @@ lightning,Draft,Update,Unknown,Severe,Likely,severity_label,Severe
 lightning,Draft,Update,Unknown,Severe,Likely,certainty_label,Likely
 lightning,Draft,Update,Unknown,Severe,Likely,reference_check,required
 lightning,Draft,Update,Unknown,Severe,Likely,display_lane,draft
+lightning,Draft,Update,Unknown,Severe,Possible,delivery,offline_only
+lightning,Draft,Update,Unknown,Severe,Possible,authority_verification,unverified
+lightning,Draft,Update,Unknown,Severe,Possible,human_review,required
+lightning,Draft,Update,Unknown,Severe,Possible,status_label,Draft
+lightning,Draft,Update,Unknown,Severe,Possible,message_label,Update
+lightning,Draft,Update,Unknown,Severe,Possible,urgency_label,Unknown
+lightning,Draft,Update,Unknown,Severe,Possible,severity_label,Severe
+lightning,Draft,Update,Unknown,Severe,Possible,certainty_label,Possible
+lightning,Draft,Update,Unknown,Severe,Possible,reference_check,required
+lightning,Draft,Update,Unknown,Severe,Possible,display_lane,draft
