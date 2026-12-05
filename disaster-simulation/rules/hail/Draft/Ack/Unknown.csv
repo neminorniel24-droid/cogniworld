@@ -179,3 +179,13 @@ hail,Draft,Ack,Unknown,Minor,Possible,severity_label,Minor
 hail,Draft,Ack,Unknown,Minor,Possible,certainty_label,Possible
 hail,Draft,Ack,Unknown,Minor,Possible,reference_check,required
 hail,Draft,Ack,Unknown,Minor,Possible,display_lane,draft
+hail,Draft,Ack,Unknown,Minor,Unlikely,delivery,offline_only
+hail,Draft,Ack,Unknown,Minor,Unlikely,authority_verification,unverified
+hail,Draft,Ack,Unknown,Minor,Unlikely,human_review,required
+hail,Draft,Ack,Unknown,Minor,Unlikely,status_label,Draft
+hail,Draft,Ack,Unknown,Minor,Unlikely,message_label,Ack
+hail,Draft,Ack,Unknown,Minor,Unlikely,urgency_label,Unknown
+hail,Draft,Ack,Unknown,Minor,Unlikely,severity_label,Minor
+hail,Draft,Ack,Unknown,Minor,Unlikely,certainty_label,Unlikely
+hail,Draft,Ack,Unknown,Minor,Unlikely,reference_check,required
+hail,Draft,Ack,Unknown,Minor,Unlikely,display_lane,draft
