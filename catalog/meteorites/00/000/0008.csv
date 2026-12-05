@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148428,Jumapalo,12209,Valid,L6,"32,490",Fell,1984,-7.716670,111.200000,"(-7.71667, 111.2)"
 148429,Junan,12210,Valid,L6,950,Fell,1976,35.200000,118.800000,"(35.2, 118.8)"
 148430,Juromenha,12213,Valid,"Iron, IIIAB","25,250",Fell,1968,38.740280,-7.270000,"(38.74028, -7.27)"
+148431,Juvinas,12214,Valid,Eucrite-mmict,"91,000",Fell,1821,44.716670,4.300000,"(44.71667, 4.3)"
