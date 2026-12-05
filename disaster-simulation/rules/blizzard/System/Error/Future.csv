@@ -59,3 +59,13 @@ blizzard,System,Error,Future,Severe,Observed,severity_label,Severe
 blizzard,System,Error,Future,Severe,Observed,certainty_label,Observed
 blizzard,System,Error,Future,Severe,Observed,reference_check,required
 blizzard,System,Error,Future,Severe,Observed,display_lane,system
+blizzard,System,Error,Future,Severe,Likely,delivery,offline_only
+blizzard,System,Error,Future,Severe,Likely,authority_verification,unverified
+blizzard,System,Error,Future,Severe,Likely,human_review,required
+blizzard,System,Error,Future,Severe,Likely,status_label,System
+blizzard,System,Error,Future,Severe,Likely,message_label,Error
+blizzard,System,Error,Future,Severe,Likely,urgency_label,Future
+blizzard,System,Error,Future,Severe,Likely,severity_label,Severe
+blizzard,System,Error,Future,Severe,Likely,certainty_label,Likely
+blizzard,System,Error,Future,Severe,Likely,reference_check,required
+blizzard,System,Error,Future,Severe,Likely,display_lane,system
