@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172086,Meteorite Hills A78028,16624,Valid,L6,"20,657",Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
 172087,Metsäkylä,16625,Valid,H4,"1,200",Found,1938,60.650000,27.066670,"(60.65, 27.06667)"
 172088,Miami,16630,Valid,H5,"57,700",Found,1930,35.666670,-100.600000,"(35.66667, -100.6)"
+172089,Midland,16633,Valid,Iron,34,Found,1960,44.750000,-79.883330,"(44.75, -79.88333)"
