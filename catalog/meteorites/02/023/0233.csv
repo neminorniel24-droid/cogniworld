@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159694,Finney (c),10105,Valid,OC,492,Found,1978,34.298330,-101.683330,"(34.29833, -101.68333)"
 159695,Fish Canyon,10106,Valid,"Iron, IAB complex",27.3,Found,1992,31.735000,-110.753330,"(31.735, -110.75333)"
 159696,Fitzwater Pass,51738,Valid,"Iron, IIIF",65.400000000000006,Found,1974,42.038390,-120.589420,"(42.03839, -120.58942)"
+159697,Flagg,10108,Valid,L5,"7,000",Found,1954,34.433330,-102.516670,"(34.43333, -102.51667)"
