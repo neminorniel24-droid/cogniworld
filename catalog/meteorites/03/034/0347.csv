@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165395,Ksar Ghilane 003,54554,Valid,L6,299,Found,2010,32.801570,9.841100,"(32.80157, 9.8411)"
 165396,Ksar Ghilane 004,54555,Valid,H5,335,Found,2010,32.817550,9.955180,"(32.81755, 9.95518)"
 165397,Ksar Ghilane 005,54556,Valid,L6,73,Found,2010,32.840780,9.907050,"(32.84078, 9.90705)"
+165398,Ksar Ghilane 006,54557,Valid,H4,26,Found,2011,32.806280,9.837670,"(32.80628, 9.83767)"
