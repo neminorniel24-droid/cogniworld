@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149047,Vavilovka,24154,Valid,LL6,"1,932",Fell,1876,46.150000,32.833330,"(46.15, 32.83333)"
 149048,Vengerovo,24158,Valid,H5,"10,800",Fell,1950,56.133330,77.266670,"(56.13333, 77.26667)"
 149049,Veramin,24162,Valid,Mesosiderite-B2,"54,000",Fell,1880,35.333330,51.633330,"(35.33333, 51.63333)"
+149050,Verkhne Tschirskaia,24165,Valid,H5,"8,000",Fell,1843,48.416670,43.200000,"(48.41667, 43.2)"
