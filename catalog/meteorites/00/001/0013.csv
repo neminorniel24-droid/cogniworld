@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148684,Neagari,16934,Valid,L6,420,Fell,1995,36.449170,136.465280,"(36.44917, 136.46528)"
 148685,Nedagolla,16935,Valid,"Iron, ungrouped","4,500",Fell,1870,18.683330,83.483330,"(18.68333, 83.48333)"
 148686,Nejo,16941,Valid,L6,"2,450",Fell,1970,9.500000,35.333330,"(9.5, 35.33333)"
+148687,Nerft,16945,Valid,L6,"10,250",Fell,1864,56.500000,21.500000,"(56.5, 21.5)"
