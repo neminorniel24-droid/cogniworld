@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148252,Donga Kohrod,7707,Valid,H6,230,Fell,1899,21.866670,82.450000,"(21.86667, 82.45)"
 148253,Dongtai,7708,Valid,LL6,"5,500",Fell,1970,32.916670,120.783330,"(32.91667, 120.78333)"
 148254,Doroninsk,7718,Valid,H5-7,"3,891",Fell,1805,51.200000,112.300000,"(51.2, 112.3)"
+148255,Dosso,7722,Valid,L6,"1,250",Fell,1962,13.050000,3.166670,"(13.05, 3.16667)"
