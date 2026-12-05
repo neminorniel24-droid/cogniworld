@@ -139,3 +139,13 @@ avalanche,System,Update,Unknown,Moderate,Unlikely,severity_label,Moderate
 avalanche,System,Update,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 avalanche,System,Update,Unknown,Moderate,Unlikely,reference_check,required
 avalanche,System,Update,Unknown,Moderate,Unlikely,display_lane,system
+avalanche,System,Update,Unknown,Moderate,Unknown,delivery,offline_only
+avalanche,System,Update,Unknown,Moderate,Unknown,authority_verification,unverified
+avalanche,System,Update,Unknown,Moderate,Unknown,human_review,required
+avalanche,System,Update,Unknown,Moderate,Unknown,status_label,System
+avalanche,System,Update,Unknown,Moderate,Unknown,message_label,Update
+avalanche,System,Update,Unknown,Moderate,Unknown,urgency_label,Unknown
+avalanche,System,Update,Unknown,Moderate,Unknown,severity_label,Moderate
+avalanche,System,Update,Unknown,Moderate,Unknown,certainty_label,Unknown
+avalanche,System,Update,Unknown,Moderate,Unknown,reference_check,required
+avalanche,System,Update,Unknown,Moderate,Unknown,display_lane,system
