@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161942,Grove Mountains 021662,49857,Valid,H5,2.58,Found,2003,-72.773890,75.333610,"(-72.77389, 75.33361)"
 161943,Grove Mountains 021663,47835,Valid,Acapulcoite,2.19,Found,2003,-72.773611,75.339722,"(-72.773611, 75.339722)"
 161944,Grove Mountains 021665,47836,Valid,H6,1.29,Found,2003,-72.772778,75.337778,"(-72.772778, 75.337778)"
+161945,Grove Mountains 021668,46560,Valid,L4,88.53,Found,2003,-72.778610,75.330000,"(-72.77861, 75.33)"
