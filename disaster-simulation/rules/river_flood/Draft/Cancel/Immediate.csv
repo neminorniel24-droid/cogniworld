@@ -29,3 +29,13 @@ river_flood,Draft,Cancel,Immediate,Extreme,Possible,severity_label,Extreme
 river_flood,Draft,Cancel,Immediate,Extreme,Possible,certainty_label,Possible
 river_flood,Draft,Cancel,Immediate,Extreme,Possible,reference_check,required
 river_flood,Draft,Cancel,Immediate,Extreme,Possible,display_lane,draft
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,delivery,offline_only
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,authority_verification,unverified
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,human_review,required
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,status_label,Draft
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,message_label,Cancel
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,urgency_label,Immediate
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,severity_label,Extreme
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,certainty_label,Unlikely
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,reference_check,required
+river_flood,Draft,Cancel,Immediate,Extreme,Unlikely,display_lane,draft
