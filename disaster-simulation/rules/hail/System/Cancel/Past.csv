@@ -189,3 +189,13 @@ hail,System,Cancel,Past,Minor,Unlikely,severity_label,Minor
 hail,System,Cancel,Past,Minor,Unlikely,certainty_label,Unlikely
 hail,System,Cancel,Past,Minor,Unlikely,reference_check,required
 hail,System,Cancel,Past,Minor,Unlikely,display_lane,system
+hail,System,Cancel,Past,Minor,Unknown,delivery,offline_only
+hail,System,Cancel,Past,Minor,Unknown,authority_verification,unverified
+hail,System,Cancel,Past,Minor,Unknown,human_review,required
+hail,System,Cancel,Past,Minor,Unknown,status_label,System
+hail,System,Cancel,Past,Minor,Unknown,message_label,Cancel
+hail,System,Cancel,Past,Minor,Unknown,urgency_label,Past
+hail,System,Cancel,Past,Minor,Unknown,severity_label,Minor
+hail,System,Cancel,Past,Minor,Unknown,certainty_label,Unknown
+hail,System,Cancel,Past,Minor,Unknown,reference_check,required
+hail,System,Cancel,Past,Minor,Unknown,display_lane,system
