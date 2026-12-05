@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154915,Dominion Range 03248,32600,Valid,LL5,90,Found,2002,,,
 154916,Dhofar 020,6719,Valid,H4/5,"256,000",Found,2000,19.033330,54.516670,"(19.03333, 54.51667)"
 154917,Dhofar 021,6720,Valid,H5/6,"2,534",Found,2000,18.153330,54.178330,"(18.15333, 54.17833)"
+154918,Dhofar 022,6721,Valid,H3.9,110,Found,2000,19.028330,54.491670,"(19.02833, 54.49167)"
