@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176711,Northwest Africa 4497,44793,Valid,LL3.2,483,Found,2005,,,
 176712,Northwest Africa 4502,45481,Valid,CV3,"100,000",Found,2005,0.000000,0.000000,"(0.0, 0.0)"
 176713,Northwest Africa 4503,45482,Valid,Lunar,70,Found,2007,,,
+176714,Northwest Africa 4506,44954,Valid,"Pallasite, PMG",23.2,Found,2006,,,
