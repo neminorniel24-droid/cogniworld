@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165366,Kivesvaara,12328,Valid,CM2,164,Found,1968,64.450000,27.566670,"(64.45, 27.56667)"
 165367,Klamath Falls,12330,Valid,"Iron, IIIF","17,000",Found,1952,42.166670,-121.850000,"(42.16667, -121.85)"
 165368,Klein Glacier 98300,12331,Valid,EH3,33.6,Found,1998,-86.933330,-144.300000,"(-86.93333, -144.3)"
+165369,Knowles,12334,Valid,"Iron, IIIAB","161,000",Found,1903,36.900000,-100.216670,"(36.9, -100.21667)"
