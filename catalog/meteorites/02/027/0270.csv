@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161526,Grove Mountains 020087,46667,Valid,H5,2.0699999999999998,Found,2003,-73.002220,75.283060,"(-73.00222, 75.28306)"
 161527,Grove Mountains 020088,46668,Valid,H4,3.02,Found,2003,-73.003610,75.252780,"(-73.00361, 75.25278)"
 161528,Grove Mountains 020089,46669,Valid,H5,4.5599999999999996,Found,2003,-73.003610,75.251390,"(-73.00361, 75.25139)"
+161529,Grove Mountains 020090,30681,Valid,Martian (shergottite),7.5,Found,2003,-72.999440,75.261110,"(-72.99944, 75.26111)"
