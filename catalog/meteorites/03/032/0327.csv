@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164367,Haviland (a),11860,Valid,H5,"1,035",Found,1937,37.616670,-99.100000,"(37.61667, -99.1)"
 164368,Haviland (b),11861,Valid,H5,"2,092",Found,1976,37.596670,-99.125000,"(37.59667, -99.125)"
 164369,Hawk Springs,11862,Valid,H5,367,Found,1935,41.783330,-104.283330,"(41.78333, -104.28333)"
+164370,LaPaz Icefield 031053,34835,Valid,L5,5.9,Found,2003,,,
