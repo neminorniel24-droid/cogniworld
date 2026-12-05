@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169763,Lucerne Valley 042,31367,Valid,L6,2.17,Found,2004,34.485950,-116.963700,"(34.48595, -116.9637)"
 169764,Lucerne Valley 043,31368,Valid,L4,1.75,Found,2004,34.484570,-116.962550,"(34.48457, -116.96255)"
 169765,Lucerne Valley 044,31369,Valid,L6,106.22,Found,2004,34.484130,-116.960830,"(34.48413, -116.96083)"
+169766,Lucerne Valley 045,31370,Valid,L6,38.56,Found,2004,34.487000,-116.965120,"(34.487, -116.96512)"
