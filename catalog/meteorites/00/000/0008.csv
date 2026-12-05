@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148412,Jamkheir,12072,Valid,H6,22,Fell,1866,18.750000,75.333330,"(18.75, 75.33333)"
 148413,Jartai,12074,Valid,L6,"20,500",Fell,1979,39.700000,105.800000,"(39.7, 105.8)"
 148414,Jelica,12078,Valid,LL6,"34,000",Fell,1889,43.833330,20.441670,"(43.83333, 20.44167)"
+148415,Jemlapur,12079,Valid,L6,450,Fell,1901,,,
