@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153127,Bitburg,5062,Valid,"Iron, IAB complex","1,500,000",Found,1805,49.966670,6.533330,"(49.96667, 6.53333)"
 153128,Black Mountain,5066,Valid,"Iron, IAB-MG",800,Found,1839,35.583330,-82.350000,"(35.58333, -82.35)"
 153129,Black Rock 001,32765,Valid,L6,152,Found,2003,40.867170,-119.183520,"(40.86717, -119.18352)"
+153130,Blackwater Draw,5067,Valid,H4,"1,500",Found,1979,34.205830,-103.222220,"(34.20583, -103.22222)"
