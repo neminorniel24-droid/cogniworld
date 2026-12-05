@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174211,Mount Leake,45812,Valid,L5,"3,667",Found,1998,-25.876670,119.073330,"(-25.87667, 119.07333)"
 174212,Mount Magnet,16780,Valid,"Iron, IAB-sHH","16,600",Found,1916,-28.166670,118.500000,"(-28.16667, 118.5)"
 174213,Mount Margaret,16781,Valid,L5,850,Found,1972,-28.833330,122.183330,"(-28.83333, 122.18333)"
+174214,Mount Moroto,52858,Valid,L6,752,Found,1995,2.500000,34.750000,"(2.5, 34.75)"
