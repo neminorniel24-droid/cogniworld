@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151446,Arcadia,2326,Valid,LL6,"19,400",Found,1937,41.416670,-99.100000,"(41.41667, -99.1)"
 151447,Arch,2327,Valid,CV3,985.8,Found,1972,34.150000,-103.220000,"(34.15, -103.22)"
 151448,Arches,2328,Valid,L5,534,Found,2001,38.688670,-109.585170,"(38.68867, -109.58517)"
+151449,Areshima,2330,Valid,LL3.7,114.3,Found,1999,18.212330,10.177670,"(18.21233, 10.17767)"
