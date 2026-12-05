@@ -29,3 +29,13 @@ sandstorm,Actual,Ack,Expected,Extreme,Possible,severity_label,Extreme
 sandstorm,Actual,Ack,Expected,Extreme,Possible,certainty_label,Possible
 sandstorm,Actual,Ack,Expected,Extreme,Possible,reference_check,required
 sandstorm,Actual,Ack,Expected,Extreme,Possible,display_lane,simulation_inbox
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,delivery,offline_only
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,authority_verification,unverified
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,human_review,required
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,status_label,Actual
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,message_label,Ack
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,urgency_label,Expected
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,severity_label,Extreme
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,certainty_label,Unlikely
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,reference_check,required
+sandstorm,Actual,Ack,Expected,Extreme,Unlikely,display_lane,simulation_inbox
