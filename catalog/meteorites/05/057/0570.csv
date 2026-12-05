@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176509,Northwest Africa 4266,35389,Valid,L3.9,50,Found,2003,,,
 176510,Northwest Africa 4267,35390,Valid,L5,40,Found,2003,,,
 176511,Northwest Africa 4268,35391,Valid,L5,143,Found,2003,,,
+176512,Northwest Africa 4269,35392,Valid,Eucrite-mmict,54,Found,2004,27.983330,-7.583330,"(27.98333, -7.58333)"
