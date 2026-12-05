@@ -149,3 +149,13 @@ tsunami,System,Alert,Future,Moderate,Unknown,severity_label,Moderate
 tsunami,System,Alert,Future,Moderate,Unknown,certainty_label,Unknown
 tsunami,System,Alert,Future,Moderate,Unknown,reference_check,optional
 tsunami,System,Alert,Future,Moderate,Unknown,display_lane,system
+tsunami,System,Alert,Future,Minor,Observed,delivery,offline_only
+tsunami,System,Alert,Future,Minor,Observed,authority_verification,unverified
+tsunami,System,Alert,Future,Minor,Observed,human_review,required
+tsunami,System,Alert,Future,Minor,Observed,status_label,System
+tsunami,System,Alert,Future,Minor,Observed,message_label,Alert
+tsunami,System,Alert,Future,Minor,Observed,urgency_label,Future
+tsunami,System,Alert,Future,Minor,Observed,severity_label,Minor
+tsunami,System,Alert,Future,Minor,Observed,certainty_label,Observed
+tsunami,System,Alert,Future,Minor,Observed,reference_check,optional
+tsunami,System,Alert,Future,Minor,Observed,display_lane,system
