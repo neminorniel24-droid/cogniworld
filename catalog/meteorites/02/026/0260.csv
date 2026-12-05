@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161025,Greenbrier County,11194,Valid,"Iron, IIIAB","5,000",Found,1880,37.833330,-80.316670,"(37.83333, -80.31667)"
 161026,Greener Reservoir,30666,Valid,H4,45,Found,2004,39.491330,-112.942000,"(39.49133, -112.942)"
 161027,Greenwell Springs,11195,Valid,LL4,664,Found,1987,30.515280,-91.012220,"(30.51528, -91.01222)"
+161028,Grein 001,11197,Valid,H3,710.3,Found,1997,21.229000,10.756330,"(21.229, 10.75633)"
