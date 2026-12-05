@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163952,Gunnadorah,11454,Valid,H5,19.7,Found,1968,-31.000000,125.933330,"(-31.0, 125.93333)"
 163953,Gunnadorah 002,11455,Valid,L5,46,Found,1976,-30.466670,126.183330,"(-30.46667, 126.18333)"
 163954,Gunnadorah 003,11456,Valid,L6,2.81,Found,1994,-30.499670,126.221830,"(-30.49967, 126.22183)"
+163955,Gunnadorah 004,11457,Valid,H5,47.35,Found,1994,-30.467170,126.343670,"(-30.46717, 126.34367)"
