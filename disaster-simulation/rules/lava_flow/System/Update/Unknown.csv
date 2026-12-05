@@ -219,3 +219,13 @@ lava_flow,System,Update,Unknown,Unknown,Likely,severity_label,Unknown
 lava_flow,System,Update,Unknown,Unknown,Likely,certainty_label,Likely
 lava_flow,System,Update,Unknown,Unknown,Likely,reference_check,required
 lava_flow,System,Update,Unknown,Unknown,Likely,display_lane,system
+lava_flow,System,Update,Unknown,Unknown,Possible,delivery,offline_only
+lava_flow,System,Update,Unknown,Unknown,Possible,authority_verification,unverified
+lava_flow,System,Update,Unknown,Unknown,Possible,human_review,required
+lava_flow,System,Update,Unknown,Unknown,Possible,status_label,System
+lava_flow,System,Update,Unknown,Unknown,Possible,message_label,Update
+lava_flow,System,Update,Unknown,Unknown,Possible,urgency_label,Unknown
+lava_flow,System,Update,Unknown,Unknown,Possible,severity_label,Unknown
+lava_flow,System,Update,Unknown,Unknown,Possible,certainty_label,Possible
+lava_flow,System,Update,Unknown,Unknown,Possible,reference_check,required
+lava_flow,System,Update,Unknown,Unknown,Possible,display_lane,system
