@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151653,Asuka 87275,2632,Valid,H5,572.32000000000005,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151654,Asuka 87277,2634,Valid,H3.7,250.02,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
 151655,Asuka 87278,2635,Valid,H3.7,176,Found,1987,-72.000000,26.000000,"(-72.0, 26.0)"
+151656,Cumulus Hills 04058,32516,Valid,LL6,"1,006.1",Found,2003,,,
