@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+lightning,Test,Ack,Expected,Extreme,Observed,delivery,offline_only
+lightning,Test,Ack,Expected,Extreme,Observed,authority_verification,unverified
+lightning,Test,Ack,Expected,Extreme,Observed,human_review,required
+lightning,Test,Ack,Expected,Extreme,Observed,status_label,Test
+lightning,Test,Ack,Expected,Extreme,Observed,message_label,Ack
+lightning,Test,Ack,Expected,Extreme,Observed,urgency_label,Expected
+lightning,Test,Ack,Expected,Extreme,Observed,severity_label,Extreme
+lightning,Test,Ack,Expected,Extreme,Observed,certainty_label,Observed
+lightning,Test,Ack,Expected,Extreme,Observed,reference_check,required
+lightning,Test,Ack,Expected,Extreme,Observed,display_lane,test
