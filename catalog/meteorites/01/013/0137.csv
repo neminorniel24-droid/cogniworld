@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154856,Denman 004,6654,Valid,L6,113,Found,1991,-30.602170,129.966670,"(-30.60217, 129.96667)"
 154857,Densmore (1879),6656,Valid,L6,"37,200",Found,1879,39.650000,-99.683330,"(39.65, -99.68333)"
 154858,Densmore (1950),6657,Valid,H6,"11,300",Found,1950,39.565830,-99.647220,"(39.56583, -99.64722)"
+154859,Densmore (c),6658,Valid,OC,"3,900",Found,1956,,,
