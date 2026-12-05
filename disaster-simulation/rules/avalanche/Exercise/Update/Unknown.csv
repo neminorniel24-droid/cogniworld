@@ -199,3 +199,13 @@ avalanche,Exercise,Update,Unknown,Minor,Unknown,severity_label,Minor
 avalanche,Exercise,Update,Unknown,Minor,Unknown,certainty_label,Unknown
 avalanche,Exercise,Update,Unknown,Minor,Unknown,reference_check,required
 avalanche,Exercise,Update,Unknown,Minor,Unknown,display_lane,exercise
+avalanche,Exercise,Update,Unknown,Unknown,Observed,delivery,offline_only
+avalanche,Exercise,Update,Unknown,Unknown,Observed,authority_verification,unverified
+avalanche,Exercise,Update,Unknown,Unknown,Observed,human_review,required
+avalanche,Exercise,Update,Unknown,Unknown,Observed,status_label,Exercise
+avalanche,Exercise,Update,Unknown,Unknown,Observed,message_label,Update
+avalanche,Exercise,Update,Unknown,Unknown,Observed,urgency_label,Unknown
+avalanche,Exercise,Update,Unknown,Unknown,Observed,severity_label,Unknown
+avalanche,Exercise,Update,Unknown,Unknown,Observed,certainty_label,Observed
+avalanche,Exercise,Update,Unknown,Unknown,Observed,reference_check,required
+avalanche,Exercise,Update,Unknown,Unknown,Observed,display_lane,exercise
