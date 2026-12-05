@@ -39,3 +39,13 @@ sandstorm,Exercise,Alert,Unknown,Extreme,Unlikely,severity_label,Extreme
 sandstorm,Exercise,Alert,Unknown,Extreme,Unlikely,certainty_label,Unlikely
 sandstorm,Exercise,Alert,Unknown,Extreme,Unlikely,reference_check,optional
 sandstorm,Exercise,Alert,Unknown,Extreme,Unlikely,display_lane,exercise
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,delivery,offline_only
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,authority_verification,unverified
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,human_review,required
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,status_label,Exercise
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,message_label,Alert
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,urgency_label,Unknown
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,severity_label,Extreme
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,certainty_label,Unknown
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,reference_check,optional
+sandstorm,Exercise,Alert,Unknown,Extreme,Unknown,display_lane,exercise
