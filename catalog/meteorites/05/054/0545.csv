@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175290,Northwest Africa 222,17628,Valid,L6,164,Found,2000,,,
 175291,Northwest Africa 2220,32960,Valid,Eucrite,241,Found,2003,0.000000,0.000000,"(0.0, 0.0)"
 175292,Northwest Africa 2221,32961,Valid,Ureilite,37.6,Found,2005,,,
+175293,Northwest Africa 2225,32965,Valid,Ureilite,40,Found,2004,,,
