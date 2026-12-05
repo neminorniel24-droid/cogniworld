@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148137,Botschetschki,5117,Valid,L4,614,Fell,1823,51.333330,33.883330,"(51.33333, 33.88333)"
 148138,Boumdeid (2003),57168,Valid,L6,190,Fell,2003,17.710670,-11.371500,"(17.71067, -11.3715)"
 148139,Boumdeid (2011),57167,Valid,L6,"3,599",Fell,2011,17.174930,-11.341330,"(17.17493, -11.34133)"
+148140,Bovedy,5121,Valid,L3,"5,460",Fell,1969,54.566670,-6.333330,"(54.56667, -6.33333)"
