@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 177051,Northwest Africa 4937,47111,Valid,Winonaite,212,Found,2007,,,
+177052,Northwest Africa 4945,47119,Valid,EL6,"3,150",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
