@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157097,Dominion Range 10549,56918,Valid,L5,37.700000000000003,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 157098,Dominion Range 10566,56919,Valid,L5,38.5,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 157099,Dominion Range 10590,56920,Valid,L6,20.5,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+157100,Dominion Range 10591,56921,Valid,H6,39.200000000000003,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
