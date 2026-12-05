@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157157,Dora (pallasite),7712,Valid,"Pallasite, PMG","7,600",Found,1955,33.926670,-103.955000,"(33.92667, -103.955)"
 157158,Dora (stone),7713,Valid,OC,"1,570",Found,1970,33.923330,-103.350000,"(33.92333, -103.35)"
 157159,D'Orbigny,7714,Valid,Angrite,"16,550",Found,1979,-37.666670,-61.650000,"(-37.66667, -61.65)"
+157160,Dorofeevka,7717,Valid,"Iron, IIF","12,600",Found,1910,53.333330,70.066670,"(53.33333, 70.06667)"
