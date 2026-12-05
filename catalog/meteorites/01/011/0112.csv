@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153637,Cuddeback Dry Lake 012,5491,Valid,H5,0.72,Found,2002,35.312170,-117.453000,"(35.31217, -117.453)"
 153638,Cumulus Hills 04074,32530,Valid,Pallasite,325.7,Found,2003,,,
 153639,Cuddeback Dry Lake 013,52974,Valid,H4,1.6,Found,2008,35.312180,-117.453030,"(35.31218, -117.45303)"
+153640,Cuddeback Dry Lake 017,52978,Valid,H6,23.1,Found,2008,35.285280,-117.483050,"(35.28528, -117.48305)"
