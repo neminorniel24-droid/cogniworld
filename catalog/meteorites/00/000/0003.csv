@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148183,Chajari,5316,Valid,L5,"18,300",Fell,1933,-30.783330,-58.050000,"(-30.78333, -58.05)"
 148184,Chandakapur,5320,Valid,L5,"8,800",Fell,1838,20.266670,76.016670,"(20.26667, 76.01667)"
 148185,Chandpur,5321,Valid,L6,"1,100",Fell,1885,27.283330,79.050000,"(27.28333, 79.05)"
+148186,Changde,5322,Valid,H5,"1,810",Fell,1977,29.083330,111.750000,"(29.08333, 111.75)"
