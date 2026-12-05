@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148841,Ratyn,22398,Valid,Stone-uncl,910,Fell,1880,52.200000,17.983330,"(52.2, 17.98333)"
 148842,Red Canyon Lake,53502,Valid,H5,18.41,Fell,2007,38.137420,-119.758120,"(38.13742, -119.75812)"
 148843,Reliegos,22584,Valid,L5,"17,300",Fell,1947,42.475000,-5.333330,"(42.475, -5.33333)"
+148844,Rembang,22585,Valid,"Iron, IVA","10,000",Fell,1919,-6.733330,111.366670,"(-6.73333, 111.36667)"
