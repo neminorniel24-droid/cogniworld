@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148514,La Bécasse,12392,Valid,L6,"2,800",Fell,1879,47.083330,1.750000,"(47.08333, 1.75)"
 148515,La Charca,12394,Valid,OC,399,Fell,1878,20.666670,-101.283330,"(20.66667, -101.28333)"
 148516,La Colina,12395,Valid,H5,"2,000",Fell,1924,-37.333330,-61.533330,"(-37.33333, -61.53333)"
+148517,La Criolla,12396,Valid,L6,"45,000",Fell,1985,-31.233330,-58.166670,"(-31.23333, -58.16667)"
