@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149634,Aliskerovo,472,Valid,"Iron, IIIE-an","58,400",Found,1977,67.883330,167.500000,"(67.88333, 167.5)"
 149635,al-Jimshan,473,Valid,H4,"11,450",Found,1955,20.700000,52.833330,"(20.7, 52.83333)"
 149636,Alkali,474,Valid,H6,30.47,Found,1998,37.866670,-117.400000,"(37.86667, -117.4)"
+149637,Alkali Flat,55662,Valid,L5,28,Found,2011,32.306000,-108.903800,"(32.306, -108.9038)"
