@@ -89,3 +89,13 @@ storm_surge,Test,Update,Unknown,Severe,Unlikely,severity_label,Severe
 storm_surge,Test,Update,Unknown,Severe,Unlikely,certainty_label,Unlikely
 storm_surge,Test,Update,Unknown,Severe,Unlikely,reference_check,required
 storm_surge,Test,Update,Unknown,Severe,Unlikely,display_lane,test
+storm_surge,Test,Update,Unknown,Severe,Unknown,delivery,offline_only
+storm_surge,Test,Update,Unknown,Severe,Unknown,authority_verification,unverified
+storm_surge,Test,Update,Unknown,Severe,Unknown,human_review,required
+storm_surge,Test,Update,Unknown,Severe,Unknown,status_label,Test
+storm_surge,Test,Update,Unknown,Severe,Unknown,message_label,Update
+storm_surge,Test,Update,Unknown,Severe,Unknown,urgency_label,Unknown
+storm_surge,Test,Update,Unknown,Severe,Unknown,severity_label,Severe
+storm_surge,Test,Update,Unknown,Severe,Unknown,certainty_label,Unknown
+storm_surge,Test,Update,Unknown,Severe,Unknown,reference_check,required
+storm_surge,Test,Update,Unknown,Severe,Unknown,display_lane,test
