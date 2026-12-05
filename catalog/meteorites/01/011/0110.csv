@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153528,Cook 012,54926,Valid,H4,6.6,Found,2010,-30.913780,130.903860,"(-30.91378, 130.90386)"
 153529,Cook 013,54927,Valid,H6,46.8,Found,2010,-30.947750,130.908580,"(-30.94775, 130.90858)"
 153530,Cookeville,5431,Valid,"Iron, IAB-ung","2,300",Found,1913,36.166670,-85.516670,"(36.16667, -85.51667)"
+153531,Coolac,5432,Valid,"Iron, IAB-MG","19,280",Found,1874,-34.966670,148.125000,"(-34.96667, 148.125)"
