@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148960,Strathmore,23729,Valid,L6,"13,400",Fell,1917,56.583330,-3.250000,"(56.58333, -3.25)"
 148961,Stretchleigh,23732,Valid,Stone-uncl,"10,400",Fell,1623,50.383330,-3.950000,"(50.38333, -3.95)"
 148962,St-Robert,23733,Valid,H5,"25,400",Fell,1994,45.968610,-72.978060,"(45.96861, -72.97806)"
+148963,Success,23736,Valid,L6,"3,500",Fell,1924,36.483330,-90.666670,"(36.48333, -90.66667)"
