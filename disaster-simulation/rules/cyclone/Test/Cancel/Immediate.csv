@@ -119,3 +119,13 @@ cyclone,Test,Cancel,Immediate,Moderate,Likely,severity_label,Moderate
 cyclone,Test,Cancel,Immediate,Moderate,Likely,certainty_label,Likely
 cyclone,Test,Cancel,Immediate,Moderate,Likely,reference_check,required
 cyclone,Test,Cancel,Immediate,Moderate,Likely,display_lane,test
+cyclone,Test,Cancel,Immediate,Moderate,Possible,delivery,offline_only
+cyclone,Test,Cancel,Immediate,Moderate,Possible,authority_verification,unverified
+cyclone,Test,Cancel,Immediate,Moderate,Possible,human_review,required
+cyclone,Test,Cancel,Immediate,Moderate,Possible,status_label,Test
+cyclone,Test,Cancel,Immediate,Moderate,Possible,message_label,Cancel
+cyclone,Test,Cancel,Immediate,Moderate,Possible,urgency_label,Immediate
+cyclone,Test,Cancel,Immediate,Moderate,Possible,severity_label,Moderate
+cyclone,Test,Cancel,Immediate,Moderate,Possible,certainty_label,Possible
+cyclone,Test,Cancel,Immediate,Moderate,Possible,reference_check,required
+cyclone,Test,Cancel,Immediate,Moderate,Possible,display_lane,test
