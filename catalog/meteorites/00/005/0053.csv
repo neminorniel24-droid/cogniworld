@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150688,Allan Hills A77252,1563,Valid,L3-6,343.1,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150689,Allan Hills A77253,1564,Valid,H5,23.6,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150690,Allan Hills A77254,1565,Valid,L5,245.8,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150691,Allan Hills A77255,1566,Valid,"Iron, ungrouped",765.1,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
