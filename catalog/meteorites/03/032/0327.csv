@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164397,Holliday,11897,Valid,Iron,12,Found,1950,33.750000,-98.833330,"(33.75, -98.83333)"
 164398,Holly,11898,Valid,H4,299,Found,1937,38.066670,-102.100000,"(38.06667, -102.1)"
 164399,Holman Island,11899,Valid,LL,552,Found,1951,70.733330,-117.750000,"(70.73333, -117.75)"
+164400,Holyoke,11900,Valid,H4,"11,200",Found,1933,40.566670,-102.300000,"(40.56667, -102.3)"
