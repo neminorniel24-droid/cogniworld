@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149665,Allan Hills 09014,55796,Valid,L5,30.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 149666,Allan Hills 10910,56771,Valid,L5,444.1,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 149667,Allan Hills 10911,56772,Valid,L6,218.9,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+149668,Allan Hills 10912,56773,Valid,H6,60.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
