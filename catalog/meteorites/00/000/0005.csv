@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148254,Doroninsk,7718,Valid,H5-7,"3,891",Fell,1805,51.200000,112.300000,"(51.2, 112.3)"
 148255,Dosso,7722,Valid,L6,"1,250",Fell,1962,13.050000,3.166670,"(13.05, 3.16667)"
 148256,Douar Mghila,7723,Valid,LL6,"1,161",Fell,1932,32.333330,-6.300000,"(32.33333, -6.3)"
+148257,Dowa,7725,Valid,Stone-uncl,642,Fell,1976,-13.666670,33.916670,"(-13.66667, 33.91667)"
