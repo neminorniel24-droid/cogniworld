@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172058,Meteorite Hills 96537,16596,Valid,L6,31.5,Found,1996,-79.683330,159.750000,"(-79.68333, 159.75)"
 172059,Meteorite Hills A78001,16597,Valid,H4,624.4,Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
 172060,Meteorite Hills A78002,16598,Valid,L6,542.20000000000005,Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
+172061,Meteorite Hills A78003,16599,Valid,L6,"1,726",Found,1978,-79.683330,155.750000,"(-79.68333, 155.75)"
