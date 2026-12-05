@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174404,North Reid,17006,Valid,LL5,308.7,Found,1969,-30.000000,128.916670,"(-30.0, 128.91667)"
 174405,North West Forrest (E6),17007,Valid,EL6,"4,400",Found,1971,-30.600000,127.816670,"(-30.6, 127.81667)"
 174406,North West Forrest (H),17008,Valid,H4,238.4,Found,1969,-30.766670,128.016670,"(-30.76667, 128.01667)"
+174407,Northampton,17009,Valid,Iron,353,Found,1963,42.316670,-72.633330,"(42.31667, -72.63333)"
