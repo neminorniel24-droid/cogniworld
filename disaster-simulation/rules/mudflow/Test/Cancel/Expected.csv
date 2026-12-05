@@ -79,3 +79,13 @@ mudflow,Test,Cancel,Expected,Severe,Possible,severity_label,Severe
 mudflow,Test,Cancel,Expected,Severe,Possible,certainty_label,Possible
 mudflow,Test,Cancel,Expected,Severe,Possible,reference_check,required
 mudflow,Test,Cancel,Expected,Severe,Possible,display_lane,test
+mudflow,Test,Cancel,Expected,Severe,Unlikely,delivery,offline_only
+mudflow,Test,Cancel,Expected,Severe,Unlikely,authority_verification,unverified
+mudflow,Test,Cancel,Expected,Severe,Unlikely,human_review,required
+mudflow,Test,Cancel,Expected,Severe,Unlikely,status_label,Test
+mudflow,Test,Cancel,Expected,Severe,Unlikely,message_label,Cancel
+mudflow,Test,Cancel,Expected,Severe,Unlikely,urgency_label,Expected
+mudflow,Test,Cancel,Expected,Severe,Unlikely,severity_label,Severe
+mudflow,Test,Cancel,Expected,Severe,Unlikely,certainty_label,Unlikely
+mudflow,Test,Cancel,Expected,Severe,Unlikely,reference_check,required
+mudflow,Test,Cancel,Expected,Severe,Unlikely,display_lane,test
