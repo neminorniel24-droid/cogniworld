@@ -89,3 +89,13 @@ wildfire,System,Cancel,Future,Severe,Unlikely,severity_label,Severe
 wildfire,System,Cancel,Future,Severe,Unlikely,certainty_label,Unlikely
 wildfire,System,Cancel,Future,Severe,Unlikely,reference_check,required
 wildfire,System,Cancel,Future,Severe,Unlikely,display_lane,system
+wildfire,System,Cancel,Future,Severe,Unknown,delivery,offline_only
+wildfire,System,Cancel,Future,Severe,Unknown,authority_verification,unverified
+wildfire,System,Cancel,Future,Severe,Unknown,human_review,required
+wildfire,System,Cancel,Future,Severe,Unknown,status_label,System
+wildfire,System,Cancel,Future,Severe,Unknown,message_label,Cancel
+wildfire,System,Cancel,Future,Severe,Unknown,urgency_label,Future
+wildfire,System,Cancel,Future,Severe,Unknown,severity_label,Severe
+wildfire,System,Cancel,Future,Severe,Unknown,certainty_label,Unknown
+wildfire,System,Cancel,Future,Severe,Unknown,reference_check,required
+wildfire,System,Cancel,Future,Severe,Unknown,display_lane,system
