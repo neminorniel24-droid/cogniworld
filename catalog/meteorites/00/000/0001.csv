@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148080,Barntrup,4948,Valid,LL4,17,Fell,1886,52.000000,9.100000,"(52.0, 9.1)"
 148081,Baroti,4949,Valid,L6,"4,500",Fell,1910,31.616670,76.800000,"(31.61667, 76.8)"
 148082,Barwell,4954,Valid,L5,"44,000",Fell,1965,52.565280,-1.339720,"(52.56528, -1.33972)"
+148083,Bassikounou,44876,Valid,H5,"29,560",Fell,2006,15.783330,-5.900000,"(15.78333, -5.9)"
