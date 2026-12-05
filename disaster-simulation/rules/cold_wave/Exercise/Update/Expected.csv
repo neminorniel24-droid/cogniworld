@@ -49,3 +49,13 @@ cold_wave,Exercise,Update,Expected,Extreme,Unknown,severity_label,Extreme
 cold_wave,Exercise,Update,Expected,Extreme,Unknown,certainty_label,Unknown
 cold_wave,Exercise,Update,Expected,Extreme,Unknown,reference_check,required
 cold_wave,Exercise,Update,Expected,Extreme,Unknown,display_lane,exercise
+cold_wave,Exercise,Update,Expected,Severe,Observed,delivery,offline_only
+cold_wave,Exercise,Update,Expected,Severe,Observed,authority_verification,unverified
+cold_wave,Exercise,Update,Expected,Severe,Observed,human_review,required
+cold_wave,Exercise,Update,Expected,Severe,Observed,status_label,Exercise
+cold_wave,Exercise,Update,Expected,Severe,Observed,message_label,Update
+cold_wave,Exercise,Update,Expected,Severe,Observed,urgency_label,Expected
+cold_wave,Exercise,Update,Expected,Severe,Observed,severity_label,Severe
+cold_wave,Exercise,Update,Expected,Severe,Observed,certainty_label,Observed
+cold_wave,Exercise,Update,Expected,Severe,Observed,reference_check,required
+cold_wave,Exercise,Update,Expected,Severe,Observed,display_lane,exercise
