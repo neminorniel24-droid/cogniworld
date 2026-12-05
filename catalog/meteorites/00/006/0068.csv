@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151442,Arabian Peninsula 006,44875,Valid,Eucrite-mmict,67,Found,2005,,,
 151443,Arapahoe,2323,Valid,L5,"19,083",Found,1940,38.800000,-102.200000,"(38.8, -102.2)"
 151444,Ararki,45408,Valid,L5,"4,460",Found,2001,29.060000,74.440000,"(29.06, 74.44)"
+151445,Araslanovo,2324,Valid,L/LL5,"132,000",Found,1973,55.141670,48.200000,"(55.14167, 48.2)"
