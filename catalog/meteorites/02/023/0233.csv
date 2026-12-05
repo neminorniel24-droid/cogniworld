@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159670,Eva,10066,Valid,H5,"6,700",Found,1965,36.816670,-101.908330,"(36.81667, -101.90833)"
 159671,Fairburn,56565,Valid,"Iron, IAB-ung",445,Found,1907,43.603000,-103.026000,"(43.603, -103.026)"
 159672,Fairfield,10069,Valid,"Iron, IAB-MG","1,600",Found,1974,39.333330,-84.600000,"(39.33333, -84.6)"
+159673,Fairview,10070,Valid,"Iron, IIIAB","28,800",Found,1986,34.101390,-102.650000,"(34.10139, -102.65)"
