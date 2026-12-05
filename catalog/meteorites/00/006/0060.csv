@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 151001,Allan Hills A78260,1873,Valid,L6,2.72,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 151002,Allan Hills A78261,1874,Valid,CM2,5.0999999999999996,Found,1978,-76.716670,159.666670,"(-76.71667, 159.66667)"
+151003,Allan Hills A78262,1875,Valid,Ureilite,26.2,Found,1978,-76.716670,159.666670,"(-76.71667, 159.66667)"
