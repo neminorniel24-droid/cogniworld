@@ -159,3 +159,13 @@ wildfire,System,Update,Past,Minor,Observed,severity_label,Minor
 wildfire,System,Update,Past,Minor,Observed,certainty_label,Observed
 wildfire,System,Update,Past,Minor,Observed,reference_check,required
 wildfire,System,Update,Past,Minor,Observed,display_lane,system
+wildfire,System,Update,Past,Minor,Likely,delivery,offline_only
+wildfire,System,Update,Past,Minor,Likely,authority_verification,unverified
+wildfire,System,Update,Past,Minor,Likely,human_review,required
+wildfire,System,Update,Past,Minor,Likely,status_label,System
+wildfire,System,Update,Past,Minor,Likely,message_label,Update
+wildfire,System,Update,Past,Minor,Likely,urgency_label,Past
+wildfire,System,Update,Past,Minor,Likely,severity_label,Minor
+wildfire,System,Update,Past,Minor,Likely,certainty_label,Likely
+wildfire,System,Update,Past,Minor,Likely,reference_check,required
+wildfire,System,Update,Past,Minor,Likely,display_lane,system
