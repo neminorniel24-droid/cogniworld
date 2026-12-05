@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148044,Appley Bridge,2318,Valid,LL6,"15,000",Fell,1914,53.583330,-2.716670,"(53.58333, -2.71667)"
 148045,Apt,2320,Valid,L6,"3,200",Fell,1803,43.866670,5.383330,"(43.86667, 5.38333)"
 148046,Arbol Solo,2325,Valid,H5,810,Fell,1954,-33.000000,-66.000000,"(-33.0, -66.0)"
+148047,Archie,2329,Valid,H6,"5,070",Fell,1932,38.500000,-94.300000,"(38.5, -94.3)"
