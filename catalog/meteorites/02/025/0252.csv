@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160641,Gove,52859,Relict,Relict iron,0,Found,1979,-12.263330,136.838330,"(-12.26333, 136.83833)"
 160642,Governador Valadares,10950,Valid,Martian (nakhlite),158,Found,1958,-18.850000,-41.950000,"(-18.85, -41.95)"
 160643,Grady (1933),10951,Valid,L3-6,"4,230",Found,1933,34.800000,-103.316670,"(34.8, -103.31667)"
+160644,Grady (1937),10952,Valid,H3.7,"9,300",Found,1937,34.800000,-103.316670,"(34.8, -103.31667)"
