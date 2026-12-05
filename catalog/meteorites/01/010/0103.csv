@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153194,Bowesmont,5124,Valid,L6,"2,270",Found,1962,48.683330,-97.166670,"(48.68333, -97.16667)"
 153195,Bowesmont (b),5125,Valid,L5,"1,300",Found,1972,48.783330,-97.350000,"(48.78333, -97.35)"
 153196,Boxhole,5126,Valid,"Iron, IIIAB","500,000",Found,1937,-22.616670,135.200000,"(-22.61667, 135.2)"
+153197,Brachina,5127,Valid,Brachinite,202.9,Found,1974,-31.300000,138.383330,"(-31.3, 138.38333)"
