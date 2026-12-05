@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149018,Tugalin-Bulen,24062,Valid,H6,"10,000",Fell,1967,45.466670,105.383330,"(45.46667, 105.38333)"
 149019,Tulung Dzong,24071,Valid,Stone-uncl,,Fell,1944,30.000000,90.750000,"(30.0, 90.75)"
 149020,Turtle Lake,47343,Valid,L5,89.3,Fell,1996,45.345830,-92.051670,"(45.34583, -92.05167)"
+149021,Tuxtuac,24086,Valid,LL5,"30,000",Fell,1975,21.666670,-103.366670,"(21.66667, -103.36667)"
