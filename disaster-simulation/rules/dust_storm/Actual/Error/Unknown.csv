@@ -219,3 +219,13 @@ dust_storm,Actual,Error,Unknown,Unknown,Likely,severity_label,Unknown
 dust_storm,Actual,Error,Unknown,Unknown,Likely,certainty_label,Likely
 dust_storm,Actual,Error,Unknown,Unknown,Likely,reference_check,required
 dust_storm,Actual,Error,Unknown,Unknown,Likely,display_lane,simulation_inbox
+dust_storm,Actual,Error,Unknown,Unknown,Possible,delivery,offline_only
+dust_storm,Actual,Error,Unknown,Unknown,Possible,authority_verification,unverified
+dust_storm,Actual,Error,Unknown,Unknown,Possible,human_review,required
+dust_storm,Actual,Error,Unknown,Unknown,Possible,status_label,Actual
+dust_storm,Actual,Error,Unknown,Unknown,Possible,message_label,Error
+dust_storm,Actual,Error,Unknown,Unknown,Possible,urgency_label,Unknown
+dust_storm,Actual,Error,Unknown,Unknown,Possible,severity_label,Unknown
+dust_storm,Actual,Error,Unknown,Unknown,Possible,certainty_label,Possible
+dust_storm,Actual,Error,Unknown,Unknown,Possible,reference_check,required
+dust_storm,Actual,Error,Unknown,Unknown,Possible,display_lane,simulation_inbox
