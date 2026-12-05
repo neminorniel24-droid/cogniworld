@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174842,Northwest Africa 165,17383,Valid,L4,51.7,Found,1999,29.916670,-5.583330,"(29.91667, -5.58333)"
 174843,Northwest Africa 1650,17384,Valid,Eucrite-pmict,39,Found,2002,,,
 174844,Northwest Africa 1651,17385,Valid,LL6,19.8,Found,2002,,,
+174845,Northwest Africa 1652,17386,Valid,L-imp melt,68.3,Found,2002,,,
