@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 168001,Lewis Cliff 86086,13025,Valid,H5,104,Found,1986,-84.278940,161.613530,"(-84.27894, 161.61353)"
+168002,Lewis Cliff 86087,13026,Valid,H5,10.9,Found,1986,-84.273750,161.690710,"(-84.27375, 161.69071)"
