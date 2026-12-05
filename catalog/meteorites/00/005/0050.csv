@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150520,Allan Hills A77081,1394,Valid,Acapulcoite,8.6,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150521,Allan Hills A77082,1395,Valid,H5,12,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150522,Allan Hills A77083,1396,Valid,H4,9.07,Found,1977,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150523,Dominion Range 03245,32597,Valid,LL5,262.39999999999998,Found,2002,,,
