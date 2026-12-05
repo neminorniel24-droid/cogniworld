@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165504,LaPaz Icefield 02222,12489,Valid,LL5,450.5,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
 165505,LaPaz Icefield 02223,12490,Valid,LL5,138.80000000000001,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
 165506,LaPaz Icefield 02224,12491,Valid,Lunar (basalt),252.5,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
+165507,LaPaz Icefield 02225,12492,Valid,EH-imp melt,313.5,Found,2002,-86.366670,-70.000000,"(-86.36667, -70.0)"
