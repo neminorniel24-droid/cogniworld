@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151104,Allan Hills A81014,1974,Valid,"Iron, ungrouped",188.2,Found,1981,-76.711390,159.358890,"(-76.71139, 159.35889)"
 151105,Allan Hills A81015,1975,Valid,H5,"5,489",Found,1981,-76.713670,158.781260,"(-76.71367, 158.78126)"
 151106,Allan Hills A81016,1976,Valid,L6,"3,850.2",Found,1981,-76.732940,158.806980,"(-76.73294, 158.80698)"
+151107,Allan Hills A81017,1977,Valid,L5,"1,434.4",Found,1981,-76.773610,159.277500,"(-76.77361, 159.2775)"
