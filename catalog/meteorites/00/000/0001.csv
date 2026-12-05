@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148064,Awere,4910,Valid,L4,134,Fell,1968,2.716670,32.833330,"(2.71667, 32.83333)"
 148065,Aztec,4913,Valid,L6,"2,830",Fell,1938,36.800000,-108.000000,"(36.8, -108.0)"
 148066,Bachmut,4917,Valid,L6,"18,000",Fell,1814,48.600000,38.000000,"(48.6, 38.0)"
+148067,Bahjoi,4922,Valid,"Iron, IAB-sLL","10,322",Fell,1934,28.483330,78.500000,"(28.48333, 78.5)"
