@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159741,Forrest 032,10155,Valid,L6/7,1.38,Found,1992,-30.716670,127.933330,"(-30.71667, 127.93333)"
 159742,Forrest 033,10156,Valid,EL6,31.3,Found,1991,-30.750000,128.083330,"(-30.75, 128.08333)"
 159743,Forrest 034,10157,Valid,L6,99,Found,1991,-30.750000,128.083330,"(-30.75, 128.08333)"
+159744,Forrest 035,10158,Valid,L6,166,Found,1991,-30.750000,128.083330,"(-30.75, 128.08333)"
