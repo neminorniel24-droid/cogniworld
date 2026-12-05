@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148970,Sutter's Mill,55529,Valid,C,992.5,Fell,2012,38.803890,-120.908060,"(38.80389, -120.90806)"
 148971,Sylacauga,23773,Valid,H4,"5,560",Fell,1954,33.188360,-86.294500,"(33.18836, -86.2945)"
 148972,Tabor,23776,Valid,H5,"7,540",Fell,1753,49.400000,14.650000,"(49.4, 14.65)"
+148973,Tadjera,23778,Valid,L5,"9,000",Fell,1867,36.183330,5.416670,"(36.18333, 5.41667)"
