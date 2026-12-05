@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167721,Lasher Creek,12735,Valid,Iron,639.5,Found,1948,42.833330,-74.500000,"(42.83333, -74.5)"
 167722,Latham,12736,Valid,L6,,Found,1977,-29.750000,116.433330,"(-29.75, 116.43333)"
 167723,Laughlin,53492,Valid,H5,10,Found,2008,35.168670,-114.455000,"(35.16867, -114.455)"
+167724,Laundry East,12737,Valid,H3.7,43.1,Found,1967,-31.533330,127.100000,"(-31.53333, 127.1)"
