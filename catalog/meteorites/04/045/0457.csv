@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170875,MacKay Glacier 92501,15374,Valid,L5,4.4000000000000004,Found,1992,-76.966670,162.000000,"(-76.96667, 162.0)"
 170876,MacKay Glacier 92502,15375,Valid,CM2,0.7,Found,1992,-76.966670,162.000000,"(-76.96667, 162.0)"
 170877,MacKay Glacier 92503,15376,Valid,H5,7.7,Found,1992,-76.966670,162.000000,"(-76.96667, 162.0)"
+170878,Macy,15378,Valid,L6,"42,000",Found,1984,34.216670,-103.916670,"(34.21667, -103.91667)"
