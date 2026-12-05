@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148813,Prambachkirchen,18883,Valid,L6,"2,125",Fell,1932,48.302500,13.940830,"(48.3025, 13.94083)"
 148814,Pribram,18887,Valid,H5,"5,555",Fell,1959,49.666670,14.033330,"(49.66667, 14.03333)"
 148815,Pricetown,18888,Valid,L6,900,Fell,1893,39.116670,-83.850000,"(39.11667, -83.85)"
+148816,Puerto Lápice,45984,Valid,Eucrite-br,500,Fell,2007,39.350000,-3.516670,"(39.35, -3.51667)"
