@@ -169,3 +169,13 @@ cold_wave,Draft,Alert,Expected,Minor,Likely,severity_label,Minor
 cold_wave,Draft,Alert,Expected,Minor,Likely,certainty_label,Likely
 cold_wave,Draft,Alert,Expected,Minor,Likely,reference_check,optional
 cold_wave,Draft,Alert,Expected,Minor,Likely,display_lane,draft
+cold_wave,Draft,Alert,Expected,Minor,Possible,delivery,offline_only
+cold_wave,Draft,Alert,Expected,Minor,Possible,authority_verification,unverified
+cold_wave,Draft,Alert,Expected,Minor,Possible,human_review,required
+cold_wave,Draft,Alert,Expected,Minor,Possible,status_label,Draft
+cold_wave,Draft,Alert,Expected,Minor,Possible,message_label,Alert
+cold_wave,Draft,Alert,Expected,Minor,Possible,urgency_label,Expected
+cold_wave,Draft,Alert,Expected,Minor,Possible,severity_label,Minor
+cold_wave,Draft,Alert,Expected,Minor,Possible,certainty_label,Possible
+cold_wave,Draft,Alert,Expected,Minor,Possible,reference_check,optional
+cold_wave,Draft,Alert,Expected,Minor,Possible,display_lane,draft
