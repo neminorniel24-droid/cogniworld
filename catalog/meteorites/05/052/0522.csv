@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174140,Miller Range 99327,16683,Valid,H6,12.6,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
 174141,Miller Range 99328,16684,Valid,L6,6,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
 174142,Miller Range 99329,16685,Valid,H6,46.1,Found,1999,-83.250000,157.000000,"(-83.25, 157.0)"
+174143,Millrose,16686,Valid,L6,"7,464",Found,1984,-26.333330,121.000000,"(-26.33333, 121.0)"
