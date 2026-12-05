@@ -209,3 +209,13 @@ wildfire_smoke,Actual,Update,Past,Unknown,Observed,severity_label,Unknown
 wildfire_smoke,Actual,Update,Past,Unknown,Observed,certainty_label,Observed
 wildfire_smoke,Actual,Update,Past,Unknown,Observed,reference_check,required
 wildfire_smoke,Actual,Update,Past,Unknown,Observed,display_lane,simulation_inbox
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,delivery,offline_only
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,authority_verification,unverified
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,human_review,required
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,status_label,Actual
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,message_label,Update
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,urgency_label,Past
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,severity_label,Unknown
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,certainty_label,Likely
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,reference_check,required
+wildfire_smoke,Actual,Update,Past,Unknown,Likely,display_lane,simulation_inbox
