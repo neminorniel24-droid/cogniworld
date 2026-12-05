@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148921,Sikhote-Alin,23593,Valid,"Iron, IIAB","23,000,000",Fell,1947,46.160000,134.653330,"(46.16, 134.65333)"
 148922,Silao,23594,Valid,H5,"1,710",Fell,1995,20.933330,-101.383330,"(20.93333, -101.38333)"
 148923,Silistra,55584,Valid,Achondrite-ung,0.15,Fell,1917,44.116670,27.266670,"(44.11667, 27.26667)"
+148924,Simmern,23603,Valid,H5,"1,222",Fell,1920,49.983330,7.533330,"(49.98333, 7.53333)"
