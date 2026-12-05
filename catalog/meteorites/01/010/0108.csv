@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153401,Cat Mountain,5297,Valid,L5,"2,700",Found,1981,32.148330,-111.111670,"(32.14833, -111.11167)"
 153402,Catalina 002,55756,Valid,LL3,61.1,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
 153403,Catalina 003,56101,Valid,"Iron, IVB","3,180",Found,1999,-25.204670,-69.828580,"(-25.20467, -69.82858)"
+153404,Catalina 004,56279,Valid,Mesosiderite,37.5,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
