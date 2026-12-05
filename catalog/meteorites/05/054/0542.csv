@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175140,Northwest Africa 2035,32843,Valid,H3,"6,580",Found,2003,0.000000,0.000000,"(0.0, 0.0)"
 175141,Northwest Africa 2036,17611,Valid,EL6,390,Found,,31.591670,-5.766670,"(31.59167, -5.76667)"
 175142,Northwest Africa 2037,30840,Valid,Diogenite,8.4,Found,2002,,,
+175143,Northwest Africa 2038,30841,Valid,Diogenite,800,Found,2002,,,
