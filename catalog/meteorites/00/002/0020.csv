@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149002,Tomita,24023,Valid,L,600,Fell,1916,34.500000,133.750000,"(34.5, 133.75)"
 149003,Tomiya,24024,Valid,H4/5,27.5,Fell,1984,38.366670,140.865560,"(38.36667, 140.86556)"
 149004,Tonk,24026,Valid,CI1,7.7,Fell,1911,24.650000,76.866670,"(24.65, 76.86667)"
+149005,Torino,24029,Valid,H6,977,Fell,1988,45.066670,7.666670,"(45.06667, 7.66667)"
