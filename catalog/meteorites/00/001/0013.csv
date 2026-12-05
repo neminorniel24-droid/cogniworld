@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148652,Mornans,16747,Valid,H5,"1,300",Fell,1875,44.600000,5.133330,"(44.6, 5.13333)"
 148653,Moss,36592,Valid,CO3.6,"3,763",Fell,2006,59.433330,10.700000,"(59.43333, 10.7)"
 148654,Moti-ka-nagla,16759,Valid,H6,"1,500",Fell,1868,26.833330,77.333330,"(26.83333, 77.33333)"
+148655,Motta di Conti,16762,Valid,H4,"9,150",Fell,1868,45.200000,8.500000,"(45.2, 8.5)"
