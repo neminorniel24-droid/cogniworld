@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148509,Kusiali,12382,Valid,L6,5,Fell,1860,29.683330,78.383330,"(29.68333, 78.38333)"
 148510,Kutais,12383,Valid,H5,23,Fell,1977,44.516670,39.300000,"(44.51667, 39.3)"
 148511,Kuttippuram,12384,Valid,L6,"45,000",Fell,1914,10.833330,76.033330,"(10.83333, 76.03333)"
+148512,Kuznetzovo,12385,Valid,L6,"4,047",Fell,1932,55.200000,75.333330,"(55.2, 75.33333)"
