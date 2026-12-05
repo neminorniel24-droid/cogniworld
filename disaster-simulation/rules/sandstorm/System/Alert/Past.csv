@@ -109,3 +109,13 @@ sandstorm,System,Alert,Past,Moderate,Observed,severity_label,Moderate
 sandstorm,System,Alert,Past,Moderate,Observed,certainty_label,Observed
 sandstorm,System,Alert,Past,Moderate,Observed,reference_check,optional
 sandstorm,System,Alert,Past,Moderate,Observed,display_lane,system
+sandstorm,System,Alert,Past,Moderate,Likely,delivery,offline_only
+sandstorm,System,Alert,Past,Moderate,Likely,authority_verification,unverified
+sandstorm,System,Alert,Past,Moderate,Likely,human_review,required
+sandstorm,System,Alert,Past,Moderate,Likely,status_label,System
+sandstorm,System,Alert,Past,Moderate,Likely,message_label,Alert
+sandstorm,System,Alert,Past,Moderate,Likely,urgency_label,Past
+sandstorm,System,Alert,Past,Moderate,Likely,severity_label,Moderate
+sandstorm,System,Alert,Past,Moderate,Likely,certainty_label,Likely
+sandstorm,System,Alert,Past,Moderate,Likely,reference_check,optional
+sandstorm,System,Alert,Past,Moderate,Likely,display_lane,system
