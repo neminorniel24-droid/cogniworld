@@ -179,3 +179,13 @@ lava_flow,Actual,Error,Past,Minor,Possible,severity_label,Minor
 lava_flow,Actual,Error,Past,Minor,Possible,certainty_label,Possible
 lava_flow,Actual,Error,Past,Minor,Possible,reference_check,required
 lava_flow,Actual,Error,Past,Minor,Possible,display_lane,simulation_inbox
+lava_flow,Actual,Error,Past,Minor,Unlikely,delivery,offline_only
+lava_flow,Actual,Error,Past,Minor,Unlikely,authority_verification,unverified
+lava_flow,Actual,Error,Past,Minor,Unlikely,human_review,required
+lava_flow,Actual,Error,Past,Minor,Unlikely,status_label,Actual
+lava_flow,Actual,Error,Past,Minor,Unlikely,message_label,Error
+lava_flow,Actual,Error,Past,Minor,Unlikely,urgency_label,Past
+lava_flow,Actual,Error,Past,Minor,Unlikely,severity_label,Minor
+lava_flow,Actual,Error,Past,Minor,Unlikely,certainty_label,Unlikely
+lava_flow,Actual,Error,Past,Minor,Unlikely,reference_check,required
+lava_flow,Actual,Error,Past,Minor,Unlikely,display_lane,simulation_inbox
