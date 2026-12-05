@@ -149,3 +149,13 @@ earthquake,Actual,Ack,Future,Moderate,Unknown,severity_label,Moderate
 earthquake,Actual,Ack,Future,Moderate,Unknown,certainty_label,Unknown
 earthquake,Actual,Ack,Future,Moderate,Unknown,reference_check,required
 earthquake,Actual,Ack,Future,Moderate,Unknown,display_lane,simulation_inbox
+earthquake,Actual,Ack,Future,Minor,Observed,delivery,offline_only
+earthquake,Actual,Ack,Future,Minor,Observed,authority_verification,unverified
+earthquake,Actual,Ack,Future,Minor,Observed,human_review,required
+earthquake,Actual,Ack,Future,Minor,Observed,status_label,Actual
+earthquake,Actual,Ack,Future,Minor,Observed,message_label,Ack
+earthquake,Actual,Ack,Future,Minor,Observed,urgency_label,Future
+earthquake,Actual,Ack,Future,Minor,Observed,severity_label,Minor
+earthquake,Actual,Ack,Future,Minor,Observed,certainty_label,Observed
+earthquake,Actual,Ack,Future,Minor,Observed,reference_check,required
+earthquake,Actual,Ack,Future,Minor,Observed,display_lane,simulation_inbox
