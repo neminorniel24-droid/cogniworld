@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 165301,Jungo 003,50764,Valid,H6,29.1,Found,2007,40.958050,-118.353050,"(40.95805, -118.35305)"
+165302,Kaalijarv,12217,Valid,"Iron, IAB-MG","2,250",Found,1937,58.400000,22.666670,"(58.4, 22.66667)"
