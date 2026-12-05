@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167743,Leoville,12766,Valid,CV3,"8,100",Found,1961,39.633330,-100.467220,"(39.63333, -100.46722)"
 167744,Leoville (b),12767,Valid,OC,"2,500",Found,1969,39.608330,-100.475000,"(39.60833, -100.475)"
 167745,Leshan,12770,Valid,"Iron, IIE",344,Found,1964,29.600000,103.700000,"(29.6, 103.7)"
+167746,Leslie,12771,Valid,H5,895,Found,1968,34.611390,-100.855000,"(34.61139, -100.855)"
