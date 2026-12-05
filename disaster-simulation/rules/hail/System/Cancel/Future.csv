@@ -239,3 +239,13 @@ hail,System,Cancel,Future,Unknown,Unlikely,severity_label,Unknown
 hail,System,Cancel,Future,Unknown,Unlikely,certainty_label,Unlikely
 hail,System,Cancel,Future,Unknown,Unlikely,reference_check,required
 hail,System,Cancel,Future,Unknown,Unlikely,display_lane,system
+hail,System,Cancel,Future,Unknown,Unknown,delivery,offline_only
+hail,System,Cancel,Future,Unknown,Unknown,authority_verification,unverified
+hail,System,Cancel,Future,Unknown,Unknown,human_review,required
+hail,System,Cancel,Future,Unknown,Unknown,status_label,System
+hail,System,Cancel,Future,Unknown,Unknown,message_label,Cancel
+hail,System,Cancel,Future,Unknown,Unknown,urgency_label,Future
+hail,System,Cancel,Future,Unknown,Unknown,severity_label,Unknown
+hail,System,Cancel,Future,Unknown,Unknown,certainty_label,Unknown
+hail,System,Cancel,Future,Unknown,Unknown,reference_check,required
+hail,System,Cancel,Future,Unknown,Unknown,display_lane,system
