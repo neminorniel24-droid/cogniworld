@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176653,Northwest Africa 4421,45437,Valid,CO3,249.73,Found,2006,32.316670,-4.066670,"(32.31667, -4.06667)"
 176654,Northwest Africa 4422,45438,Valid,CK4,147.72,Found,2006,32.266670,-3.466670,"(32.26667, -3.46667)"
 176655,Northwest Africa 4423,45439,Valid,CK3,91.94,Found,2006,,,
+176656,Northwest Africa 4424,44942,Valid,LL5,756,Found,2006,21.600000,-16.500000,"(21.6, -16.5)"
