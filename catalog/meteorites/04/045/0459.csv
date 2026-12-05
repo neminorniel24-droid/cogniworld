@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170993,Meteorite Hills 001038,15534,Valid,"Iron, ungrouped",3.69,Found,2000,-79.683330,155.750000,"(-79.68333, 155.75)"
 170994,Meteorite Hills 001039,15535,Valid,H6,27.7,Found,2000,-79.683330,159.750000,"(-79.68333, 159.75)"
 170995,Meteorite Hills 001040,15536,Valid,L5,43.3,Found,2000,-79.683330,159.750000,"(-79.68333, 159.75)"
+170996,Meteorite Hills 001041,15537,Valid,H6,11.6,Found,2000,-79.683330,159.750000,"(-79.68333, 159.75)"
