@@ -169,3 +169,13 @@ urban_flood,Actual,Alert,Future,Minor,Likely,severity_label,Minor
 urban_flood,Actual,Alert,Future,Minor,Likely,certainty_label,Likely
 urban_flood,Actual,Alert,Future,Minor,Likely,reference_check,optional
 urban_flood,Actual,Alert,Future,Minor,Likely,display_lane,simulation_inbox
+urban_flood,Actual,Alert,Future,Minor,Possible,delivery,offline_only
+urban_flood,Actual,Alert,Future,Minor,Possible,authority_verification,unverified
+urban_flood,Actual,Alert,Future,Minor,Possible,human_review,required
+urban_flood,Actual,Alert,Future,Minor,Possible,status_label,Actual
+urban_flood,Actual,Alert,Future,Minor,Possible,message_label,Alert
+urban_flood,Actual,Alert,Future,Minor,Possible,urgency_label,Future
+urban_flood,Actual,Alert,Future,Minor,Possible,severity_label,Minor
+urban_flood,Actual,Alert,Future,Minor,Possible,certainty_label,Possible
+urban_flood,Actual,Alert,Future,Minor,Possible,reference_check,optional
+urban_flood,Actual,Alert,Future,Minor,Possible,display_lane,simulation_inbox
