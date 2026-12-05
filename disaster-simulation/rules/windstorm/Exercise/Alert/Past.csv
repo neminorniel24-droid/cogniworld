@@ -59,3 +59,13 @@ windstorm,Exercise,Alert,Past,Severe,Observed,severity_label,Severe
 windstorm,Exercise,Alert,Past,Severe,Observed,certainty_label,Observed
 windstorm,Exercise,Alert,Past,Severe,Observed,reference_check,optional
 windstorm,Exercise,Alert,Past,Severe,Observed,display_lane,exercise
+windstorm,Exercise,Alert,Past,Severe,Likely,delivery,offline_only
+windstorm,Exercise,Alert,Past,Severe,Likely,authority_verification,unverified
+windstorm,Exercise,Alert,Past,Severe,Likely,human_review,required
+windstorm,Exercise,Alert,Past,Severe,Likely,status_label,Exercise
+windstorm,Exercise,Alert,Past,Severe,Likely,message_label,Alert
+windstorm,Exercise,Alert,Past,Severe,Likely,urgency_label,Past
+windstorm,Exercise,Alert,Past,Severe,Likely,severity_label,Severe
+windstorm,Exercise,Alert,Past,Severe,Likely,certainty_label,Likely
+windstorm,Exercise,Alert,Past,Severe,Likely,reference_check,optional
+windstorm,Exercise,Alert,Past,Severe,Likely,display_lane,exercise
