@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148460,Katagum,35465,Valid,L6,"1,500",Fell,1999,11.333330,10.083330,"(11.33333, 10.08333)"
 148461,Kavarpura,47351,Valid,"Iron, IIE-an","6,800",Fell,2006,25.143330,75.813330,"(25.14333, 75.81333)"
 148462,Kayakent,12268,Valid,"Iron, IIIAB","85,000",Fell,1961,39.263330,31.780000,"(39.26333, 31.78)"
+148463,Kediri,12270,Valid,L4,"3,300",Fell,1940,-7.750000,112.016670,"(-7.75, 112.01667)"
