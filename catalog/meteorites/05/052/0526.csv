@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174314,Mundrabilla 017,16868,Valid,H5,40.590000000000003,Found,1992,-30.784500,127.697330,"(-30.7845, 127.69733)"
 174315,Mundrabilla 018,16869,Valid,Howardite,24,Found,1990,-30.500000,127.500000,"(-30.5, 127.5)"
 174316,Mundrabilla 019,16870,Valid,H4-5,50,Found,1991,-30.505830,127.434170,"(-30.50583, 127.43417)"
+174317,Mundrabilla 020,16871,Valid,Howardite,60,Found,1989,-30.833330,127.500000,"(-30.83333, 127.5)"
