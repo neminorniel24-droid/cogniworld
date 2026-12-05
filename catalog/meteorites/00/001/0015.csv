@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148785,Pesyanoe,18799,Valid,Aubrite,"3,393",Fell,1933,55.500000,66.083330,"(55.5, 66.08333)"
 148786,Pétèlkolé,18800,Valid,H5,189,Fell,1995,14.052000,0.420000,"(14.052, 0.42)"
 148787,Petersburg,18801,Valid,Eucrite-pmict,"1,800",Fell,1855,35.300000,-86.633330,"(35.3, -86.63333)"
+148788,Pettiswood,18804,Valid,Stone-uncl,,Fell,1779,53.533330,-7.333330,"(53.53333, -7.33333)"
