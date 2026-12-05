@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 159801,Frontier Mountain 01036,10219,Valid,H3-6,0.8,Found,2001,-72.988890,160.405280,"(-72.98889, 160.40528)"
 159802,Frontier Mountain 01037,10220,Valid,H3-6,18.2,Found,2001,-72.988890,160.405280,"(-72.98889, 160.40528)"
+159803,Frontier Mountain 01038,10221,Valid,H3,3.1,Found,2001,-72.988890,160.405280,"(-72.98889, 160.40528)"
