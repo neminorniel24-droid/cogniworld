@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172211,Miller Range 03443,36478,Valid,Mesosiderite,46.3,Found,2003,,,
 172212,Miller Range 05001,44407,Valid,L5,"3,055.5",Found,2005,,,
 172213,Miller Range 05002,44408,Valid,H5,"21,490",Found,2005,,,
+172214,Miller Range 05003,44409,Valid,LL5,"2,181.8000000000002",Found,2005,,,
