@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153551,Costilla Peak,5453,Valid,"Iron, IIIAB","35,500",Found,1881,36.833330,-105.233330,"(36.83333, -105.23333)"
 153552,Cotesfield,5454,Valid,L6,"1,160",Found,1928,41.366670,-98.633330,"(41.36667, -98.63333)"
 153553,Cotopaxi,30451,Valid,"Iron, IAB-ung",243,Found,2000,38.464830,-105.701500,"(38.46483, -105.7015)"
+153554,Cottonwood,5455,Valid,H5,800,Found,1955,34.833330,-112.016670,"(34.83333, -112.01667)"
