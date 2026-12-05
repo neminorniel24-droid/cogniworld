@@ -39,3 +39,13 @@ cold_wave,Draft,Cancel,Future,Extreme,Unlikely,severity_label,Extreme
 cold_wave,Draft,Cancel,Future,Extreme,Unlikely,certainty_label,Unlikely
 cold_wave,Draft,Cancel,Future,Extreme,Unlikely,reference_check,required
 cold_wave,Draft,Cancel,Future,Extreme,Unlikely,display_lane,draft
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,delivery,offline_only
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,authority_verification,unverified
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,human_review,required
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,status_label,Draft
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,message_label,Cancel
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,urgency_label,Future
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,severity_label,Extreme
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,certainty_label,Unknown
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,reference_check,required
+cold_wave,Draft,Cancel,Future,Extreme,Unknown,display_lane,draft
