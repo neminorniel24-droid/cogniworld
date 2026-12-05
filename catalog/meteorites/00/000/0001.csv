@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148092,Beddgelert,4993,Valid,H5,794,Fell,1949,53.016670,-4.100000,"(53.01667, -4.1)"
 148093,Bells,5005,Valid,C2-ung,375,Fell,1961,33.600000,-96.466670,"(33.6, -96.46667)"
 148094,Belville,5009,Valid,OC,,Fell,1937,-32.333330,-64.866670,"(-32.33333, -64.86667)"
+148095,Benares (a),5011,Valid,LL4,"3,700",Fell,1798,25.366670,82.916670,"(25.36667, 82.91667)"
