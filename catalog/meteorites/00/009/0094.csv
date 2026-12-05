@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152721,Asuka 881821,4530,Valid,Eucrite-pmict,456.69,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152722,Asuka 881828,4537,Valid,E6,32.840000000000003,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152723,Asuka 881829,4538,Valid,H5,520.52,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152724,Asuka 881830,4539,Valid,H6,97.08,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
