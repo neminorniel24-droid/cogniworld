@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153588,Coyote Dry Lake 155,30482,Valid,H4,17.02,Found,2001,35.068470,-116.769050,"(35.06847, -116.76905)"
 153589,Coyote Dry Lake 159,30483,Valid,H5,17.7,Found,2001,35.058650,-116.768720,"(35.05865, -116.76872)"
 153590,Coyote Dry Lake 160,30484,Valid,H5,76.88,Found,2002,35.061520,-116.762950,"(35.06152, -116.76295)"
+153591,Coyote Dry Lake 162,30485,Valid,H5,9.8699999999999992,Found,2002,35.078020,-116.767770,"(35.07802, -116.76777)"
