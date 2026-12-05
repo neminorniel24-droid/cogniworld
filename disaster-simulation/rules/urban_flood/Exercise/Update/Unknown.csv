@@ -149,3 +149,13 @@ urban_flood,Exercise,Update,Unknown,Moderate,Unknown,severity_label,Moderate
 urban_flood,Exercise,Update,Unknown,Moderate,Unknown,certainty_label,Unknown
 urban_flood,Exercise,Update,Unknown,Moderate,Unknown,reference_check,required
 urban_flood,Exercise,Update,Unknown,Moderate,Unknown,display_lane,exercise
+urban_flood,Exercise,Update,Unknown,Minor,Observed,delivery,offline_only
+urban_flood,Exercise,Update,Unknown,Minor,Observed,authority_verification,unverified
+urban_flood,Exercise,Update,Unknown,Minor,Observed,human_review,required
+urban_flood,Exercise,Update,Unknown,Minor,Observed,status_label,Exercise
+urban_flood,Exercise,Update,Unknown,Minor,Observed,message_label,Update
+urban_flood,Exercise,Update,Unknown,Minor,Observed,urgency_label,Unknown
+urban_flood,Exercise,Update,Unknown,Minor,Observed,severity_label,Minor
+urban_flood,Exercise,Update,Unknown,Minor,Observed,certainty_label,Observed
+urban_flood,Exercise,Update,Unknown,Minor,Observed,reference_check,required
+urban_flood,Exercise,Update,Unknown,Minor,Observed,display_lane,exercise
