@@ -119,3 +119,13 @@ ice_storm,Exercise,Update,Unknown,Moderate,Likely,severity_label,Moderate
 ice_storm,Exercise,Update,Unknown,Moderate,Likely,certainty_label,Likely
 ice_storm,Exercise,Update,Unknown,Moderate,Likely,reference_check,required
 ice_storm,Exercise,Update,Unknown,Moderate,Likely,display_lane,exercise
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,delivery,offline_only
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,authority_verification,unverified
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,human_review,required
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,status_label,Exercise
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,message_label,Update
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,urgency_label,Unknown
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,severity_label,Moderate
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,certainty_label,Possible
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,reference_check,required
+ice_storm,Exercise,Update,Unknown,Moderate,Possible,display_lane,exercise
