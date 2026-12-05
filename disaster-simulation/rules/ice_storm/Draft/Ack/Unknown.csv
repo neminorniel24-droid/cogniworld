@@ -29,3 +29,13 @@ ice_storm,Draft,Ack,Unknown,Extreme,Possible,severity_label,Extreme
 ice_storm,Draft,Ack,Unknown,Extreme,Possible,certainty_label,Possible
 ice_storm,Draft,Ack,Unknown,Extreme,Possible,reference_check,required
 ice_storm,Draft,Ack,Unknown,Extreme,Possible,display_lane,draft
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,delivery,offline_only
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,authority_verification,unverified
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,human_review,required
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,status_label,Draft
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,message_label,Ack
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,urgency_label,Unknown
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,severity_label,Extreme
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,certainty_label,Unlikely
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,reference_check,required
+ice_storm,Draft,Ack,Unknown,Extreme,Unlikely,display_lane,draft
