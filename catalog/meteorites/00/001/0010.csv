@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148534,Leedey,12755,Valid,L6,"51,500",Fell,1943,35.883330,-99.333330,"(35.88333, -99.33333)"
 148535,Leeuwfontein,12756,Valid,L6,460,Fell,1912,-25.666670,28.366670,"(-25.66667, 28.36667)"
 148536,Leighlinbridge,12759,Valid,L6,271.39999999999998,Fell,1999,52.666670,-6.966670,"(52.66667, -6.96667)"
+148537,Leighton,12760,Valid,H5,877,Fell,1907,34.583330,-87.500000,"(34.58333, -87.5)"
