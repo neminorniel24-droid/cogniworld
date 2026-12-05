@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156044,Dhofar 672,7429,Valid,H6,453,Found,2001,19.203180,54.605550,"(19.20318, 54.60555)"
 156045,Dhofar 673,7430,Valid,L6,"1,493",Found,2001,19.206300,54.608300,"(19.2063, 54.6083)"
 156046,Dhofar 674,7431,Valid,L6,852,Found,2001,19.213050,54.610980,"(19.21305, 54.61098)"
+156047,Dhofar 675,7432,Valid,Ureilite,40,Found,2001,19.213300,54.629080,"(19.2133, 54.62908)"
