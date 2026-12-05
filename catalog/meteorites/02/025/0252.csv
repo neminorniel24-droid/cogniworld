@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160619,Giroux,10918,Valid,"Pallasite, PMG","4,275",Found,1954,49.616670,-96.550000,"(49.61667, -96.55)"
 160620,Gladstone (iron),10920,Valid,"Iron, IAB-MG","736,600",Found,1915,-23.900000,151.300000,"(-23.9, 151.3)"
 160621,Gladstone (stone),10921,Valid,H4,"57,300",Found,1936,36.300000,-104.000000,"(36.3, -104.0)"
+160622,Glasgow,10927,Valid,"Iron, IIIAB","20,400",Found,1922,37.016670,-85.916670,"(37.01667, -85.91667)"
