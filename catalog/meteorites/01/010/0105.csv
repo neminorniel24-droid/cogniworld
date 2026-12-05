@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153296,Caleta el Cobre 012,54630,Valid,L4,17,Found,2010,-24.250000,-70.516670,"(-24.25, -70.51667)"
 153297,Caleta el Cobre 013,54631,Valid,L4,105,Found,2010,-24.250000,-70.516670,"(-24.25, -70.51667)"
 153298,Caleta el Cobre 014,54632,Valid,H4,20,Found,2010,-24.250000,-70.516670,"(-24.25, -70.51667)"
+153299,Caleta el Cobre 015,54633,Valid,L6,115,Found,2010,-24.250000,-70.516670,"(-24.25, -70.51667)"
