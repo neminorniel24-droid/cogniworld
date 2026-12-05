@@ -49,3 +49,13 @@ avalanche,Test,Update,Expected,Extreme,Unknown,severity_label,Extreme
 avalanche,Test,Update,Expected,Extreme,Unknown,certainty_label,Unknown
 avalanche,Test,Update,Expected,Extreme,Unknown,reference_check,required
 avalanche,Test,Update,Expected,Extreme,Unknown,display_lane,test
+avalanche,Test,Update,Expected,Severe,Observed,delivery,offline_only
+avalanche,Test,Update,Expected,Severe,Observed,authority_verification,unverified
+avalanche,Test,Update,Expected,Severe,Observed,human_review,required
+avalanche,Test,Update,Expected,Severe,Observed,status_label,Test
+avalanche,Test,Update,Expected,Severe,Observed,message_label,Update
+avalanche,Test,Update,Expected,Severe,Observed,urgency_label,Expected
+avalanche,Test,Update,Expected,Severe,Observed,severity_label,Severe
+avalanche,Test,Update,Expected,Severe,Observed,certainty_label,Observed
+avalanche,Test,Update,Expected,Severe,Observed,reference_check,required
+avalanche,Test,Update,Expected,Severe,Observed,display_lane,test
