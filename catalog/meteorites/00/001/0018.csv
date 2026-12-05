@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148926,Sindhri,23611,Valid,H5,"8,400",Fell,1901,26.216670,69.550000,"(26.21667, 69.55)"
 148927,Sinnai,23613,Valid,H6,"2,000",Fell,1956,39.300000,9.200000,"(39.3, 9.2)"
 148928,Sioux County,23614,Valid,Eucrite-mmict,"4,100",Fell,1933,42.583330,-103.666670,"(42.58333, -103.66667)"
+148929,Sitathali,23616,Valid,H5,"1,600",Fell,1875,20.916670,82.583330,"(20.91667, 82.58333)"
