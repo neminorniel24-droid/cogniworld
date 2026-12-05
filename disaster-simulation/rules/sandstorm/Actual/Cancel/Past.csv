@@ -99,3 +99,13 @@ sandstorm,Actual,Cancel,Past,Severe,Unknown,severity_label,Severe
 sandstorm,Actual,Cancel,Past,Severe,Unknown,certainty_label,Unknown
 sandstorm,Actual,Cancel,Past,Severe,Unknown,reference_check,required
 sandstorm,Actual,Cancel,Past,Severe,Unknown,display_lane,simulation_inbox
+sandstorm,Actual,Cancel,Past,Moderate,Observed,delivery,offline_only
+sandstorm,Actual,Cancel,Past,Moderate,Observed,authority_verification,unverified
+sandstorm,Actual,Cancel,Past,Moderate,Observed,human_review,required
+sandstorm,Actual,Cancel,Past,Moderate,Observed,status_label,Actual
+sandstorm,Actual,Cancel,Past,Moderate,Observed,message_label,Cancel
+sandstorm,Actual,Cancel,Past,Moderate,Observed,urgency_label,Past
+sandstorm,Actual,Cancel,Past,Moderate,Observed,severity_label,Moderate
+sandstorm,Actual,Cancel,Past,Moderate,Observed,certainty_label,Observed
+sandstorm,Actual,Cancel,Past,Moderate,Observed,reference_check,required
+sandstorm,Actual,Cancel,Past,Moderate,Observed,display_lane,simulation_inbox
