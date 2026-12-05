@@ -199,3 +199,13 @@ cyclone,System,Error,Expected,Minor,Unknown,severity_label,Minor
 cyclone,System,Error,Expected,Minor,Unknown,certainty_label,Unknown
 cyclone,System,Error,Expected,Minor,Unknown,reference_check,required
 cyclone,System,Error,Expected,Minor,Unknown,display_lane,system
+cyclone,System,Error,Expected,Unknown,Observed,delivery,offline_only
+cyclone,System,Error,Expected,Unknown,Observed,authority_verification,unverified
+cyclone,System,Error,Expected,Unknown,Observed,human_review,required
+cyclone,System,Error,Expected,Unknown,Observed,status_label,System
+cyclone,System,Error,Expected,Unknown,Observed,message_label,Error
+cyclone,System,Error,Expected,Unknown,Observed,urgency_label,Expected
+cyclone,System,Error,Expected,Unknown,Observed,severity_label,Unknown
+cyclone,System,Error,Expected,Unknown,Observed,certainty_label,Observed
+cyclone,System,Error,Expected,Unknown,Observed,reference_check,required
+cyclone,System,Error,Expected,Unknown,Observed,display_lane,system
