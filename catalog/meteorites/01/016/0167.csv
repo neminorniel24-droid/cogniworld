@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 156351,Dominion Range 03209,32561,Valid,H5,78.8,Found,2002,,,
 156352,Dominion Range 03210,32562,Valid,L5,45.8,Found,2002,,,
+156353,Dominion Range 03211,32563,Valid,L5,79.900000000000006,Found,2002,,,
