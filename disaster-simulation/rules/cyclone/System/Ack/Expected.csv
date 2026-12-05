@@ -49,3 +49,13 @@ cyclone,System,Ack,Expected,Extreme,Unknown,severity_label,Extreme
 cyclone,System,Ack,Expected,Extreme,Unknown,certainty_label,Unknown
 cyclone,System,Ack,Expected,Extreme,Unknown,reference_check,required
 cyclone,System,Ack,Expected,Extreme,Unknown,display_lane,system
+cyclone,System,Ack,Expected,Severe,Observed,delivery,offline_only
+cyclone,System,Ack,Expected,Severe,Observed,authority_verification,unverified
+cyclone,System,Ack,Expected,Severe,Observed,human_review,required
+cyclone,System,Ack,Expected,Severe,Observed,status_label,System
+cyclone,System,Ack,Expected,Severe,Observed,message_label,Ack
+cyclone,System,Ack,Expected,Severe,Observed,urgency_label,Expected
+cyclone,System,Ack,Expected,Severe,Observed,severity_label,Severe
+cyclone,System,Ack,Expected,Severe,Observed,certainty_label,Observed
+cyclone,System,Ack,Expected,Severe,Observed,reference_check,required
+cyclone,System,Ack,Expected,Severe,Observed,display_lane,system
