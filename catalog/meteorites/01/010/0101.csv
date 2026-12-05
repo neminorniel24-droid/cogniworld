@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153066,Beckett Nunatak 92601,4992,Valid,L6,104,Found,1992,-76.033330,160.183330,"(-76.03333, 160.18333)"
 153067,Beeler,4994,Valid,LL6,"11,620",Found,1924,38.533330,-100.216670,"(38.53333, -100.21667)"
 153068,Beenham,4995,Valid,L5,"44,400",Found,1937,36.216670,-103.650000,"(36.21667, -103.65)"
+153069,Beer Bottle Pass,4996,Valid,L5,8.9,Found,1999,35.661170,-115.333330,"(35.66117, -115.33333)"
