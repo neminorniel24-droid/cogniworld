@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149283,Acfer 167,176,Valid,L5,157,Found,1990,27.516670,4.000000,"(27.51667, 4.0)"
 149284,Dominion Range 03242,32594,Valid,H5,67.2,Found,2002,,,
 149285,Acfer 168,177,Valid,L6,211,Found,1990,27.600000,3.983330,"(27.6, 3.98333)"
+149286,Acfer 169,178,Valid,H3.8/4,559,Found,1990,27.733330,4.116670,"(27.73333, 4.11667)"
