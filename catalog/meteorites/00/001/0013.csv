@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148675,Nanjemoy,16904,Valid,H6,"7,500",Fell,1825,38.416670,-77.166670,"(38.41667, -77.16667)"
 148676,Nantong,16907,Valid,H6,529,Fell,1984,32.116670,121.800000,"(32.11667, 121.8)"
 148677,Naoki,16908,Valid,H6,"17,000",Fell,1928,19.250000,77.000000,"(19.25, 77.0)"
+148678,Naragh,16909,Valid,H6,"2,700",Fell,1974,33.750000,51.500000,"(33.75, 51.5)"
