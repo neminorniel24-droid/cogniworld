@@ -219,3 +219,13 @@ landslide,Actual,Update,Future,Unknown,Likely,severity_label,Unknown
 landslide,Actual,Update,Future,Unknown,Likely,certainty_label,Likely
 landslide,Actual,Update,Future,Unknown,Likely,reference_check,required
 landslide,Actual,Update,Future,Unknown,Likely,display_lane,simulation_inbox
+landslide,Actual,Update,Future,Unknown,Possible,delivery,offline_only
+landslide,Actual,Update,Future,Unknown,Possible,authority_verification,unverified
+landslide,Actual,Update,Future,Unknown,Possible,human_review,required
+landslide,Actual,Update,Future,Unknown,Possible,status_label,Actual
+landslide,Actual,Update,Future,Unknown,Possible,message_label,Update
+landslide,Actual,Update,Future,Unknown,Possible,urgency_label,Future
+landslide,Actual,Update,Future,Unknown,Possible,severity_label,Unknown
+landslide,Actual,Update,Future,Unknown,Possible,certainty_label,Possible
+landslide,Actual,Update,Future,Unknown,Possible,reference_check,required
+landslide,Actual,Update,Future,Unknown,Possible,display_lane,simulation_inbox
