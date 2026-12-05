@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148295,Favars,10078,Valid,H5,"1,500",Fell,1844,44.383330,2.816670,"(44.38333, 2.81667)"
 148296,Fayetteville,10079,Valid,H4,"2,360",Fell,1934,36.050000,-94.166670,"(36.05, -94.16667)"
 148297,Feid Chair,10080,Valid,H4,380,Fell,1875,36.883330,8.450000,"(36.88333, 8.45)"
+148298,Felix,10081,Valid,CO3.3,"3,200",Fell,1900,32.533330,-87.166670,"(32.53333, -87.16667)"
