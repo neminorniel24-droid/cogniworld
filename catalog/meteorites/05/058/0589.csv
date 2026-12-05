@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177479,Northwest Africa 890,31911,Valid,LL6,56.8,Found,2001,,,
 177480,Northwest Africa 5713,49395,Valid,L5,92.5,Found,,0.000000,0.000000,"(0.0, 0.0)"
 177481,Northwest Africa 5714,49396,Valid,L5,106.3,Found,,0.000000,0.000000,"(0.0, 0.0)"
+177482,Northwest Africa 5716,49398,Valid,H6,393,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
