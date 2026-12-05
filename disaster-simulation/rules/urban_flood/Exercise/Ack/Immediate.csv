@@ -219,3 +219,13 @@ urban_flood,Exercise,Ack,Immediate,Unknown,Likely,severity_label,Unknown
 urban_flood,Exercise,Ack,Immediate,Unknown,Likely,certainty_label,Likely
 urban_flood,Exercise,Ack,Immediate,Unknown,Likely,reference_check,required
 urban_flood,Exercise,Ack,Immediate,Unknown,Likely,display_lane,exercise
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,delivery,offline_only
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,authority_verification,unverified
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,human_review,required
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,status_label,Exercise
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,message_label,Ack
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,urgency_label,Immediate
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,severity_label,Unknown
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,certainty_label,Possible
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,reference_check,required
+urban_flood,Exercise,Ack,Immediate,Unknown,Possible,display_lane,exercise
