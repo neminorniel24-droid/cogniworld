@@ -29,3 +29,13 @@ tornado,Exercise,Alert,Past,Extreme,Possible,severity_label,Extreme
 tornado,Exercise,Alert,Past,Extreme,Possible,certainty_label,Possible
 tornado,Exercise,Alert,Past,Extreme,Possible,reference_check,optional
 tornado,Exercise,Alert,Past,Extreme,Possible,display_lane,exercise
+tornado,Exercise,Alert,Past,Extreme,Unlikely,delivery,offline_only
+tornado,Exercise,Alert,Past,Extreme,Unlikely,authority_verification,unverified
+tornado,Exercise,Alert,Past,Extreme,Unlikely,human_review,required
+tornado,Exercise,Alert,Past,Extreme,Unlikely,status_label,Exercise
+tornado,Exercise,Alert,Past,Extreme,Unlikely,message_label,Alert
+tornado,Exercise,Alert,Past,Extreme,Unlikely,urgency_label,Past
+tornado,Exercise,Alert,Past,Extreme,Unlikely,severity_label,Extreme
+tornado,Exercise,Alert,Past,Extreme,Unlikely,certainty_label,Unlikely
+tornado,Exercise,Alert,Past,Extreme,Unlikely,reference_check,optional
+tornado,Exercise,Alert,Past,Extreme,Unlikely,display_lane,exercise
