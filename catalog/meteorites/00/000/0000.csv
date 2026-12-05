@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148020,Alais,448,Valid,CI1,"6,000",Fell,1806,44.116670,4.083330,"(44.11667, 4.08333)"
 148021,Albareto,453,Valid,L/LL4,"2,000",Fell,1766,44.650000,11.016670,"(44.65, 11.01667)"
 148022,Alberta,454,Valid,L,625,Fell,1949,2.000000,22.666670,"(2.0, 22.66667)"
+148023,Alby sur Chéran,458,Valid,Eucrite-mmict,252,Fell,2002,45.821330,6.015330,"(45.82133, 6.01533)"
