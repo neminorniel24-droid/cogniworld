@@ -169,3 +169,13 @@ heatwave,Test,Alert,Future,Minor,Likely,severity_label,Minor
 heatwave,Test,Alert,Future,Minor,Likely,certainty_label,Likely
 heatwave,Test,Alert,Future,Minor,Likely,reference_check,optional
 heatwave,Test,Alert,Future,Minor,Likely,display_lane,test
+heatwave,Test,Alert,Future,Minor,Possible,delivery,offline_only
+heatwave,Test,Alert,Future,Minor,Possible,authority_verification,unverified
+heatwave,Test,Alert,Future,Minor,Possible,human_review,required
+heatwave,Test,Alert,Future,Minor,Possible,status_label,Test
+heatwave,Test,Alert,Future,Minor,Possible,message_label,Alert
+heatwave,Test,Alert,Future,Minor,Possible,urgency_label,Future
+heatwave,Test,Alert,Future,Minor,Possible,severity_label,Minor
+heatwave,Test,Alert,Future,Minor,Possible,certainty_label,Possible
+heatwave,Test,Alert,Future,Minor,Possible,reference_check,optional
+heatwave,Test,Alert,Future,Minor,Possible,display_lane,test
