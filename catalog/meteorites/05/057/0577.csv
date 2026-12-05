@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176897,Northwest Africa 471,17739,Valid,L5,868,Found,1999,31.975000,-4.166670,"(31.975, -4.16667)"
 176898,Northwest Africa 4710,45637,Valid,"Iron, IAB-sHL","2,340",Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176899,Northwest Africa 4711,45638,Valid,"Iron, IAB-sHL",394,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+176900,Northwest Africa 4713,45640,Valid,"Iron, IAB-sLM",154,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
