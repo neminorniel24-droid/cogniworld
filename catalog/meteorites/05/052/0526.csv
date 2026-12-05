@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174341,Nardoo (no. 2),16911,Valid,L6,"1,694",Found,1944,-29.500000,144.066670,"(-29.5, 144.06667)"
 174342,Naretha,16913,Valid,L4,"5,500",Found,1915,-31.000000,124.833330,"(-31.0, 124.83333)"
 174343,Narraburra,16915,Valid,"Iron, IIIAB","32,200",Found,1855,-34.250000,147.700000,"(-34.25, 147.7)"
+174344,Naruna (a),16916,Valid,H4,672.3,Found,1935,30.950000,-98.266670,"(30.95, -98.26667)"
