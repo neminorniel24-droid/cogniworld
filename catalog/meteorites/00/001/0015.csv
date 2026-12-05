@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148778,Peckelsheim,18181,Valid,Diogenite-pm,117.8,Fell,1953,51.666670,9.250000,"(51.66667, 9.25)"
 148779,Peekskill,18782,Valid,H6,"12,570",Fell,1992,41.283330,-73.916670,"(41.28333, -73.91667)"
 148780,Peña Blanca Spring,18786,Valid,Aubrite,"70,000",Fell,1946,30.125000,-103.116670,"(30.125, -103.11667)"
+148781,Peramiho,18792,Valid,Eucrite-mmict,165,Fell,1899,-10.666670,35.500000,"(-10.66667, 35.5)"
