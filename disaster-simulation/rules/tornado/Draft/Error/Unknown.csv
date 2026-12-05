@@ -169,3 +169,13 @@ tornado,Draft,Error,Unknown,Minor,Likely,severity_label,Minor
 tornado,Draft,Error,Unknown,Minor,Likely,certainty_label,Likely
 tornado,Draft,Error,Unknown,Minor,Likely,reference_check,required
 tornado,Draft,Error,Unknown,Minor,Likely,display_lane,draft
+tornado,Draft,Error,Unknown,Minor,Possible,delivery,offline_only
+tornado,Draft,Error,Unknown,Minor,Possible,authority_verification,unverified
+tornado,Draft,Error,Unknown,Minor,Possible,human_review,required
+tornado,Draft,Error,Unknown,Minor,Possible,status_label,Draft
+tornado,Draft,Error,Unknown,Minor,Possible,message_label,Error
+tornado,Draft,Error,Unknown,Minor,Possible,urgency_label,Unknown
+tornado,Draft,Error,Unknown,Minor,Possible,severity_label,Minor
+tornado,Draft,Error,Unknown,Minor,Possible,certainty_label,Possible
+tornado,Draft,Error,Unknown,Minor,Possible,reference_check,required
+tornado,Draft,Error,Unknown,Minor,Possible,display_lane,draft
