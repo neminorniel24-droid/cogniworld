@@ -79,3 +79,13 @@ tsunami,Actual,Ack,Expected,Severe,Possible,severity_label,Severe
 tsunami,Actual,Ack,Expected,Severe,Possible,certainty_label,Possible
 tsunami,Actual,Ack,Expected,Severe,Possible,reference_check,required
 tsunami,Actual,Ack,Expected,Severe,Possible,display_lane,simulation_inbox
+tsunami,Actual,Ack,Expected,Severe,Unlikely,delivery,offline_only
+tsunami,Actual,Ack,Expected,Severe,Unlikely,authority_verification,unverified
+tsunami,Actual,Ack,Expected,Severe,Unlikely,human_review,required
+tsunami,Actual,Ack,Expected,Severe,Unlikely,status_label,Actual
+tsunami,Actual,Ack,Expected,Severe,Unlikely,message_label,Ack
+tsunami,Actual,Ack,Expected,Severe,Unlikely,urgency_label,Expected
+tsunami,Actual,Ack,Expected,Severe,Unlikely,severity_label,Severe
+tsunami,Actual,Ack,Expected,Severe,Unlikely,certainty_label,Unlikely
+tsunami,Actual,Ack,Expected,Severe,Unlikely,reference_check,required
+tsunami,Actual,Ack,Expected,Severe,Unlikely,display_lane,simulation_inbox
