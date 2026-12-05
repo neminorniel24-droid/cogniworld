@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148604,Maziba,15454,Valid,L6,"4,975",Fell,1942,-1.216670,30.000000,"(-1.21667, 30.0)"
 148605,Mbale,15455,Valid,L5/6,"150,000",Fell,1992,1.066670,34.166670,"(1.06667, 34.16667)"
 148606,Medanitos,15467,Valid,Eucrite-cm,31,Fell,1953,-27.250000,-67.500000,"(-27.25, -67.5)"
+148607,Meerut,15469,Valid,H5,22,Fell,1861,29.016670,77.800000,"(29.01667, 77.8)"
