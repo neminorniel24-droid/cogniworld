@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148342,Grossliebenthal,11208,Valid,L6,"8,000",Fell,1881,46.350000,30.583330,"(46.35, 30.58333)"
 148343,Grüneberg,11426,Valid,H4,"1,000",Fell,1841,51.933330,15.500000,"(51.93333, 15.5)"
 148344,Grzempach,11429,Valid,H5,690,Fell,1910,52.866670,16.633330,"(52.86667, 16.63333)"
+148345,Gualeguaychú,11432,Valid,H6,"22,000",Fell,1932,-33.000000,-58.616670,"(-33.0, -58.61667)"
