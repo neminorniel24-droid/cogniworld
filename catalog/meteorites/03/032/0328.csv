@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164416,LaPaz Icefield 031054,34836,Valid,L5,9.5,Found,2003,,,
 164417,Hueco Tanks,11923,Valid,L6,314,Found,1985,31.916670,-106.150000,"(31.91667, -106.15)"
 164418,Hueco Tanks (b),11924,Valid,H5,150,Found,1985,31.916670,-106.150000,"(31.91667, -106.15)"
+164419,Hughes 001,11925,Valid,LL6,379,Found,1990,-30.450000,129.500000,"(-30.45, 129.5)"
