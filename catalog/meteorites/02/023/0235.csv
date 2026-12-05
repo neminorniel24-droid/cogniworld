@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159751,Fort Stockton,10168,Valid,Iron,"4,762.8",Found,1952,30.916670,-103.066670,"(30.91667, -103.06667)"
 159752,Fortuna,10169,Valid,Winonaite,312,Found,1998,-35.133330,-65.366670,"(-35.13333, -65.36667)"
 159753,Foster,10170,Valid,H4,"1,992",Found,1975,33.100000,-102.266670,"(33.1, -102.26667)"
+159754,Foum Zguid,10171,Valid,"Iron, IIAB","6,000",Found,1998,30.066670,-6.900000,"(30.06667, -6.9)"
