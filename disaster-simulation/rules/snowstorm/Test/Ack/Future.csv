@@ -199,3 +199,13 @@ snowstorm,Test,Ack,Future,Minor,Unknown,severity_label,Minor
 snowstorm,Test,Ack,Future,Minor,Unknown,certainty_label,Unknown
 snowstorm,Test,Ack,Future,Minor,Unknown,reference_check,required
 snowstorm,Test,Ack,Future,Minor,Unknown,display_lane,test
+snowstorm,Test,Ack,Future,Unknown,Observed,delivery,offline_only
+snowstorm,Test,Ack,Future,Unknown,Observed,authority_verification,unverified
+snowstorm,Test,Ack,Future,Unknown,Observed,human_review,required
+snowstorm,Test,Ack,Future,Unknown,Observed,status_label,Test
+snowstorm,Test,Ack,Future,Unknown,Observed,message_label,Ack
+snowstorm,Test,Ack,Future,Unknown,Observed,urgency_label,Future
+snowstorm,Test,Ack,Future,Unknown,Observed,severity_label,Unknown
+snowstorm,Test,Ack,Future,Unknown,Observed,certainty_label,Observed
+snowstorm,Test,Ack,Future,Unknown,Observed,reference_check,required
+snowstorm,Test,Ack,Future,Unknown,Observed,display_lane,test
