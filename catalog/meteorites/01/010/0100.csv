@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153001,Attica,4890,Valid,H4,"5,622",Found,1996,37.250000,-98.133330,"(37.25, -98.13333)"
 153002,Atwood,4891,Valid,L6,"2,100",Found,1963,40.516670,-103.266670,"(40.51667, -103.26667)"
+153003,Atwood (b),4892,Valid,OC,77,Found,1964,40.516670,-103.266670,"(40.51667, -103.26667)"
