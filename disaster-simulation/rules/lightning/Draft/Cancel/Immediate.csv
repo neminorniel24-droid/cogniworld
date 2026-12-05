@@ -219,3 +219,13 @@ lightning,Draft,Cancel,Immediate,Unknown,Likely,severity_label,Unknown
 lightning,Draft,Cancel,Immediate,Unknown,Likely,certainty_label,Likely
 lightning,Draft,Cancel,Immediate,Unknown,Likely,reference_check,required
 lightning,Draft,Cancel,Immediate,Unknown,Likely,display_lane,draft
+lightning,Draft,Cancel,Immediate,Unknown,Possible,delivery,offline_only
+lightning,Draft,Cancel,Immediate,Unknown,Possible,authority_verification,unverified
+lightning,Draft,Cancel,Immediate,Unknown,Possible,human_review,required
+lightning,Draft,Cancel,Immediate,Unknown,Possible,status_label,Draft
+lightning,Draft,Cancel,Immediate,Unknown,Possible,message_label,Cancel
+lightning,Draft,Cancel,Immediate,Unknown,Possible,urgency_label,Immediate
+lightning,Draft,Cancel,Immediate,Unknown,Possible,severity_label,Unknown
+lightning,Draft,Cancel,Immediate,Unknown,Possible,certainty_label,Possible
+lightning,Draft,Cancel,Immediate,Unknown,Possible,reference_check,required
+lightning,Draft,Cancel,Immediate,Unknown,Possible,display_lane,draft
