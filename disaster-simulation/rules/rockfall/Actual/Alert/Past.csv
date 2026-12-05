@@ -19,3 +19,13 @@ rockfall,Actual,Alert,Past,Extreme,Likely,severity_label,Extreme
 rockfall,Actual,Alert,Past,Extreme,Likely,certainty_label,Likely
 rockfall,Actual,Alert,Past,Extreme,Likely,reference_check,optional
 rockfall,Actual,Alert,Past,Extreme,Likely,display_lane,simulation_inbox
+rockfall,Actual,Alert,Past,Extreme,Possible,delivery,offline_only
+rockfall,Actual,Alert,Past,Extreme,Possible,authority_verification,unverified
+rockfall,Actual,Alert,Past,Extreme,Possible,human_review,required
+rockfall,Actual,Alert,Past,Extreme,Possible,status_label,Actual
+rockfall,Actual,Alert,Past,Extreme,Possible,message_label,Alert
+rockfall,Actual,Alert,Past,Extreme,Possible,urgency_label,Past
+rockfall,Actual,Alert,Past,Extreme,Possible,severity_label,Extreme
+rockfall,Actual,Alert,Past,Extreme,Possible,certainty_label,Possible
+rockfall,Actual,Alert,Past,Extreme,Possible,reference_check,optional
+rockfall,Actual,Alert,Past,Extreme,Possible,display_lane,simulation_inbox
