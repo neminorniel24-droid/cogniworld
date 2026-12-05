@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159619,Elephant Moraine A79003,10004,Valid,L6,435.6,Found,1979,-76.290000,157.238330,"(-76.29, 157.23833)"
 159620,Elephant Moraine A79004,10005,Valid,Eucrite-pmict,390.3,Found,1979,-76.291670,157.239450,"(-76.29167, 157.23945)"
 159621,Elephant Moraine A79005,10006,Valid,Eucrite-pmict,450.9,Found,1979,-76.291110,157.239440,"(-76.29111, 157.23944)"
+159622,Elephant Moraine A79006,10007,Valid,Eucrite-pmict,716.4,Found,1979,-76.291110,157.222780,"(-76.29111, 157.22278)"
