@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148681,Nassirah,16922,Valid,H4,347,Fell,1936,-21.733330,165.900000,"(-21.73333, 165.9)"
 148682,Natal,16923,Valid,Stone-uncl,1.4,Fell,1973,,,
 148683,Nawapali,16927,Valid,CM2,105,Fell,1890,21.250000,83.666670,"(21.25, 83.66667)"
+148684,Neagari,16934,Valid,L6,420,Fell,1995,36.449170,136.465280,"(36.44917, 136.46528)"
