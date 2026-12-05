@@ -169,3 +169,13 @@ rockfall,System,Ack,Unknown,Minor,Likely,severity_label,Minor
 rockfall,System,Ack,Unknown,Minor,Likely,certainty_label,Likely
 rockfall,System,Ack,Unknown,Minor,Likely,reference_check,required
 rockfall,System,Ack,Unknown,Minor,Likely,display_lane,system
+rockfall,System,Ack,Unknown,Minor,Possible,delivery,offline_only
+rockfall,System,Ack,Unknown,Minor,Possible,authority_verification,unverified
+rockfall,System,Ack,Unknown,Minor,Possible,human_review,required
+rockfall,System,Ack,Unknown,Minor,Possible,status_label,System
+rockfall,System,Ack,Unknown,Minor,Possible,message_label,Ack
+rockfall,System,Ack,Unknown,Minor,Possible,urgency_label,Unknown
+rockfall,System,Ack,Unknown,Minor,Possible,severity_label,Minor
+rockfall,System,Ack,Unknown,Minor,Possible,certainty_label,Possible
+rockfall,System,Ack,Unknown,Minor,Possible,reference_check,required
+rockfall,System,Ack,Unknown,Minor,Possible,display_lane,system
