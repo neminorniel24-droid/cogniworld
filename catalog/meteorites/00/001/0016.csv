@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148810,Portales Valley,18874,Valid,H6,"71,400",Fell,1998,34.175000,-103.295000,"(34.175, -103.295)"
 148811,Portugal,18876,Valid,Stone-uncl,"4,500",Fell,1796,38.500000,-8.000000,"(38.5, -8.0)"
 148812,Po-wang Chen,18879,Valid,LL,665,Fell,1933,31.416670,118.500000,"(31.41667, 118.5)"
+148813,Prambachkirchen,18883,Valid,L6,"2,125",Fell,1932,48.302500,13.940830,"(48.3025, 13.94083)"
