@@ -129,3 +129,13 @@ tsunami,Actual,Cancel,Past,Moderate,Possible,severity_label,Moderate
 tsunami,Actual,Cancel,Past,Moderate,Possible,certainty_label,Possible
 tsunami,Actual,Cancel,Past,Moderate,Possible,reference_check,required
 tsunami,Actual,Cancel,Past,Moderate,Possible,display_lane,simulation_inbox
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,delivery,offline_only
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,authority_verification,unverified
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,human_review,required
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,status_label,Actual
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,message_label,Cancel
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,urgency_label,Past
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,severity_label,Moderate
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,certainty_label,Unlikely
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,reference_check,required
+tsunami,Actual,Cancel,Past,Moderate,Unlikely,display_lane,simulation_inbox
