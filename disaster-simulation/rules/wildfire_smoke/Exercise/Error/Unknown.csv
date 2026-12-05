@@ -149,3 +149,13 @@ wildfire_smoke,Exercise,Error,Unknown,Moderate,Unknown,severity_label,Moderate
 wildfire_smoke,Exercise,Error,Unknown,Moderate,Unknown,certainty_label,Unknown
 wildfire_smoke,Exercise,Error,Unknown,Moderate,Unknown,reference_check,required
 wildfire_smoke,Exercise,Error,Unknown,Moderate,Unknown,display_lane,exercise
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,delivery,offline_only
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,authority_verification,unverified
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,human_review,required
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,status_label,Exercise
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,message_label,Error
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,urgency_label,Unknown
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,severity_label,Minor
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,certainty_label,Observed
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,reference_check,required
+wildfire_smoke,Exercise,Error,Unknown,Minor,Observed,display_lane,exercise
