@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153146,Bluewing 005,5083,Valid,L5,"7,200",Found,1999,40.285630,-118.946570,"(40.28563, -118.94657)"
 153147,Bluewing 006,5084,Valid,L6,355,Found,1999,40.283380,-118.948080,"(40.28338, -118.94808)"
 153148,Bluewing 007,5085,Valid,L4,324,Found,1999,40.282470,-118.948720,"(40.28247, -118.94872)"
+153149,Bluewing 008,5086,Valid,H5,451.7,Found,2001,40.279570,-118.946420,"(40.27957, -118.94642)"
