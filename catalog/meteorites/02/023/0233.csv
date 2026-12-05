@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159663,Estación Imilac,54717,Valid,H5,"1,908",Found,2004,-24.229830,-68.892530,"(-24.22983, -68.89253)"
 159664,Ethiudna,10060,Valid,L4,"74,318",Found,1977,-32.033330,139.783330,"(-32.03333, 139.78333)"
 159665,Etosha,10061,Valid,"Iron, IC","110,700",Found,1970,-18.500000,16.000000,"(-18.5, 16.0)"
+159666,Etter,10062,Valid,L5,"450,000",Found,1965,35.983330,-101.900000,"(35.98333, -101.9)"
