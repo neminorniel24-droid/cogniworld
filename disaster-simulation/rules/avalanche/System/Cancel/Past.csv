@@ -39,3 +39,13 @@ avalanche,System,Cancel,Past,Extreme,Unlikely,severity_label,Extreme
 avalanche,System,Cancel,Past,Extreme,Unlikely,certainty_label,Unlikely
 avalanche,System,Cancel,Past,Extreme,Unlikely,reference_check,required
 avalanche,System,Cancel,Past,Extreme,Unlikely,display_lane,system
+avalanche,System,Cancel,Past,Extreme,Unknown,delivery,offline_only
+avalanche,System,Cancel,Past,Extreme,Unknown,authority_verification,unverified
+avalanche,System,Cancel,Past,Extreme,Unknown,human_review,required
+avalanche,System,Cancel,Past,Extreme,Unknown,status_label,System
+avalanche,System,Cancel,Past,Extreme,Unknown,message_label,Cancel
+avalanche,System,Cancel,Past,Extreme,Unknown,urgency_label,Past
+avalanche,System,Cancel,Past,Extreme,Unknown,severity_label,Extreme
+avalanche,System,Cancel,Past,Extreme,Unknown,certainty_label,Unknown
+avalanche,System,Cancel,Past,Extreme,Unknown,reference_check,required
+avalanche,System,Cancel,Past,Extreme,Unknown,display_lane,system
