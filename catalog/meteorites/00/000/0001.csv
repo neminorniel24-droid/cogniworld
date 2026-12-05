@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148089,Baxter,4977,Valid,L6,611,Fell,1916,36.750000,-93.500000,"(36.75, -93.5)"
 148090,Beardsley,4984,Valid,H5,"16,000",Fell,1929,39.800000,-101.200000,"(39.8, -101.2)"
 148091,Beaver Creek,4986,Valid,H5,"14,000",Fell,1893,51.166670,-117.333330,"(51.16667, -117.33333)"
+148092,Beddgelert,4993,Valid,H5,794,Fell,1949,53.016670,-4.100000,"(53.01667, -4.1)"
