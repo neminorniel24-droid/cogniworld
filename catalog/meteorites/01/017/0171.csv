@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156569,Dominion Range 08123,53942,Valid,LL6,20.3,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
 156570,Dominion Range 08124,53943,Valid,LL6,18.2,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
 156571,Dominion Range 08125,53944,Valid,L6,20.9,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
+156572,Dominion Range 08126,53945,Valid,L5,13.5,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
