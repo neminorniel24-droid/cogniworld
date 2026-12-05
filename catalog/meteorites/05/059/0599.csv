@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177964,Northwest Africa 6576,52960,Valid,Pallasite,245,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177965,Northwest Africa 6578,52973,Valid,Lunar (feldsp. breccia),"1,638",Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177966,Northwest Africa 6579,53498,Valid,L-melt rock,95,Found,2005,0.000000,0.000000,"(0.0, 0.0)"
+177967,Northwest Africa 6580,53499,Valid,L-melt breccia,105,Found,2005,0.000000,0.000000,"(0.0, 0.0)"
