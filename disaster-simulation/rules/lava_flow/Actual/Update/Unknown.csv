@@ -139,3 +139,13 @@ lava_flow,Actual,Update,Unknown,Moderate,Unlikely,severity_label,Moderate
 lava_flow,Actual,Update,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 lava_flow,Actual,Update,Unknown,Moderate,Unlikely,reference_check,required
 lava_flow,Actual,Update,Unknown,Moderate,Unlikely,display_lane,simulation_inbox
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,delivery,offline_only
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,authority_verification,unverified
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,human_review,required
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,status_label,Actual
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,message_label,Update
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,urgency_label,Unknown
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,severity_label,Moderate
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,certainty_label,Unknown
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,reference_check,required
+lava_flow,Actual,Update,Unknown,Moderate,Unknown,display_lane,simulation_inbox
