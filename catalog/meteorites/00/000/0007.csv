@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148380,Hökmark,11893,Valid,L4,305.5,Fell,1954,64.433330,21.200000,"(64.43333, 21.2)"
 148381,Holbrook,11894,Valid,L/LL6,"220,000",Fell,1912,34.900000,-110.183330,"(34.9, -110.18333)"
 148382,Holetta,11895,Valid,Stone-uncl,"1,415",Fell,1923,9.066670,38.416670,"(9.06667, 38.41667)"
+148383,Homestead,11901,Valid,L5,"230,000",Fell,1875,41.800000,-91.866670,"(41.8, -91.86667)"
