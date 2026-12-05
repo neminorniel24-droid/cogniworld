@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148142,Braunau,5133,Valid,"Iron, IIAB","39,000",Fell,1847,50.600000,16.300000,"(50.6, 16.3)"
 148143,Breitscheid,5134,Valid,H5,"1,500",Fell,1956,50.666940,8.183610,"(50.66694, 8.18361)"
 148144,Bremervörde,5135,Valid,H/L3.9,"7,250",Fell,1855,53.400000,9.100000,"(53.4, 9.1)"
+148145,Brient,5140,Valid,Eucrite-pmict,219,Fell,1933,52.133330,59.316670,"(52.13333, 59.31667)"
