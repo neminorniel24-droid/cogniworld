@@ -119,3 +119,13 @@ storm_surge,Actual,Update,Past,Moderate,Likely,severity_label,Moderate
 storm_surge,Actual,Update,Past,Moderate,Likely,certainty_label,Likely
 storm_surge,Actual,Update,Past,Moderate,Likely,reference_check,required
 storm_surge,Actual,Update,Past,Moderate,Likely,display_lane,simulation_inbox
+storm_surge,Actual,Update,Past,Moderate,Possible,delivery,offline_only
+storm_surge,Actual,Update,Past,Moderate,Possible,authority_verification,unverified
+storm_surge,Actual,Update,Past,Moderate,Possible,human_review,required
+storm_surge,Actual,Update,Past,Moderate,Possible,status_label,Actual
+storm_surge,Actual,Update,Past,Moderate,Possible,message_label,Update
+storm_surge,Actual,Update,Past,Moderate,Possible,urgency_label,Past
+storm_surge,Actual,Update,Past,Moderate,Possible,severity_label,Moderate
+storm_surge,Actual,Update,Past,Moderate,Possible,certainty_label,Possible
+storm_surge,Actual,Update,Past,Moderate,Possible,reference_check,required
+storm_surge,Actual,Update,Past,Moderate,Possible,display_lane,simulation_inbox
