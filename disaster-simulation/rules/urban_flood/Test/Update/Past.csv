@@ -89,3 +89,13 @@ urban_flood,Test,Update,Past,Severe,Unlikely,severity_label,Severe
 urban_flood,Test,Update,Past,Severe,Unlikely,certainty_label,Unlikely
 urban_flood,Test,Update,Past,Severe,Unlikely,reference_check,required
 urban_flood,Test,Update,Past,Severe,Unlikely,display_lane,test
+urban_flood,Test,Update,Past,Severe,Unknown,delivery,offline_only
+urban_flood,Test,Update,Past,Severe,Unknown,authority_verification,unverified
+urban_flood,Test,Update,Past,Severe,Unknown,human_review,required
+urban_flood,Test,Update,Past,Severe,Unknown,status_label,Test
+urban_flood,Test,Update,Past,Severe,Unknown,message_label,Update
+urban_flood,Test,Update,Past,Severe,Unknown,urgency_label,Past
+urban_flood,Test,Update,Past,Severe,Unknown,severity_label,Severe
+urban_flood,Test,Update,Past,Severe,Unknown,certainty_label,Unknown
+urban_flood,Test,Update,Past,Severe,Unknown,reference_check,required
+urban_flood,Test,Update,Past,Severe,Unknown,display_lane,test
