@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 151351,Allan Hills A81261,2220,Valid,Acapulcoite,11.8,Found,1981,-76.691110,159.386950,"(-76.69111, 159.38695)"
 151352,Allan Hills A81262,2221,Valid,L6,55.5,Found,1981,-76.773330,159.278610,"(-76.77333, 159.27861)"
+151353,Allan Hills A81263,2222,Valid,H5,6,Found,1981,-76.698050,159.337780,"(-76.69805, 159.33778)"
