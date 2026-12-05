@@ -209,3 +209,13 @@ earthquake,Exercise,Cancel,Past,Unknown,Observed,severity_label,Unknown
 earthquake,Exercise,Cancel,Past,Unknown,Observed,certainty_label,Observed
 earthquake,Exercise,Cancel,Past,Unknown,Observed,reference_check,required
 earthquake,Exercise,Cancel,Past,Unknown,Observed,display_lane,exercise
+earthquake,Exercise,Cancel,Past,Unknown,Likely,delivery,offline_only
+earthquake,Exercise,Cancel,Past,Unknown,Likely,authority_verification,unverified
+earthquake,Exercise,Cancel,Past,Unknown,Likely,human_review,required
+earthquake,Exercise,Cancel,Past,Unknown,Likely,status_label,Exercise
+earthquake,Exercise,Cancel,Past,Unknown,Likely,message_label,Cancel
+earthquake,Exercise,Cancel,Past,Unknown,Likely,urgency_label,Past
+earthquake,Exercise,Cancel,Past,Unknown,Likely,severity_label,Unknown
+earthquake,Exercise,Cancel,Past,Unknown,Likely,certainty_label,Likely
+earthquake,Exercise,Cancel,Past,Unknown,Likely,reference_check,required
+earthquake,Exercise,Cancel,Past,Unknown,Likely,display_lane,exercise
