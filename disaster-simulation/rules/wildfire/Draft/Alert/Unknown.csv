@@ -49,3 +49,13 @@ wildfire,Draft,Alert,Unknown,Extreme,Unknown,severity_label,Extreme
 wildfire,Draft,Alert,Unknown,Extreme,Unknown,certainty_label,Unknown
 wildfire,Draft,Alert,Unknown,Extreme,Unknown,reference_check,optional
 wildfire,Draft,Alert,Unknown,Extreme,Unknown,display_lane,draft
+wildfire,Draft,Alert,Unknown,Severe,Observed,delivery,offline_only
+wildfire,Draft,Alert,Unknown,Severe,Observed,authority_verification,unverified
+wildfire,Draft,Alert,Unknown,Severe,Observed,human_review,required
+wildfire,Draft,Alert,Unknown,Severe,Observed,status_label,Draft
+wildfire,Draft,Alert,Unknown,Severe,Observed,message_label,Alert
+wildfire,Draft,Alert,Unknown,Severe,Observed,urgency_label,Unknown
+wildfire,Draft,Alert,Unknown,Severe,Observed,severity_label,Severe
+wildfire,Draft,Alert,Unknown,Severe,Observed,certainty_label,Observed
+wildfire,Draft,Alert,Unknown,Severe,Observed,reference_check,optional
+wildfire,Draft,Alert,Unknown,Severe,Observed,display_lane,draft
