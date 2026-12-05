@@ -29,3 +29,13 @@ lightning,Exercise,Ack,Expected,Extreme,Possible,severity_label,Extreme
 lightning,Exercise,Ack,Expected,Extreme,Possible,certainty_label,Possible
 lightning,Exercise,Ack,Expected,Extreme,Possible,reference_check,required
 lightning,Exercise,Ack,Expected,Extreme,Possible,display_lane,exercise
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,delivery,offline_only
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,authority_verification,unverified
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,human_review,required
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,status_label,Exercise
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,message_label,Ack
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,urgency_label,Expected
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,severity_label,Extreme
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,certainty_label,Unlikely
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,reference_check,required
+lightning,Exercise,Ack,Expected,Extreme,Unlikely,display_lane,exercise
