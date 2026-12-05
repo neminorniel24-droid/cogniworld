@@ -219,3 +219,13 @@ landslide,Draft,Ack,Future,Unknown,Likely,severity_label,Unknown
 landslide,Draft,Ack,Future,Unknown,Likely,certainty_label,Likely
 landslide,Draft,Ack,Future,Unknown,Likely,reference_check,required
 landslide,Draft,Ack,Future,Unknown,Likely,display_lane,draft
+landslide,Draft,Ack,Future,Unknown,Possible,delivery,offline_only
+landslide,Draft,Ack,Future,Unknown,Possible,authority_verification,unverified
+landslide,Draft,Ack,Future,Unknown,Possible,human_review,required
+landslide,Draft,Ack,Future,Unknown,Possible,status_label,Draft
+landslide,Draft,Ack,Future,Unknown,Possible,message_label,Ack
+landslide,Draft,Ack,Future,Unknown,Possible,urgency_label,Future
+landslide,Draft,Ack,Future,Unknown,Possible,severity_label,Unknown
+landslide,Draft,Ack,Future,Unknown,Possible,certainty_label,Possible
+landslide,Draft,Ack,Future,Unknown,Possible,reference_check,required
+landslide,Draft,Ack,Future,Unknown,Possible,display_lane,draft
