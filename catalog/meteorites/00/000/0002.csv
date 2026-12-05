@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148101,Benton,5026,Valid,LL6,"2,840",Fell,1949,45.950000,-67.550000,"(45.95, -67.55)"
 148102,Berduc,48975,Valid,L6,270,Fell,2008,-31.910000,-58.328330,"(-31.91, -58.32833)"
+148103,Béréba,5028,Valid,Eucrite-mmict,"18,000",Fell,1924,11.650000,-3.650000,"(11.65, -3.65)"
