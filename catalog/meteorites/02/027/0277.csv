@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161858,Grove Mountains 021549,46548,Valid,H4,16.260000000000002,Found,2003,-72.934720,75.321670,"(-72.93472, 75.32167)"
 161859,Grove Mountains 021550,46549,Valid,H4,18.63,Found,2003,-72.934720,75.320280,"(-72.93472, 75.32028)"
 161860,Grove Mountains 021552,49830,Valid,H6,0.83,Found,2003,-72.935000,75.313890,"(-72.935, 75.31389)"
+161861,Grove Mountains 021553,49831,Valid,Mesosiderite,0.6,Found,2003,-72.934720,75.321940,"(-72.93472, 75.32194)"
