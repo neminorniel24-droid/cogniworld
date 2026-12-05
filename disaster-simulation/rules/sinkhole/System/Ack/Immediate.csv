@@ -9,3 +9,13 @@ sinkhole,System,Ack,Immediate,Extreme,Observed,severity_label,Extreme
 sinkhole,System,Ack,Immediate,Extreme,Observed,certainty_label,Observed
 sinkhole,System,Ack,Immediate,Extreme,Observed,reference_check,required
 sinkhole,System,Ack,Immediate,Extreme,Observed,display_lane,system
+sinkhole,System,Ack,Immediate,Extreme,Likely,delivery,offline_only
+sinkhole,System,Ack,Immediate,Extreme,Likely,authority_verification,unverified
+sinkhole,System,Ack,Immediate,Extreme,Likely,human_review,required
+sinkhole,System,Ack,Immediate,Extreme,Likely,status_label,System
+sinkhole,System,Ack,Immediate,Extreme,Likely,message_label,Ack
+sinkhole,System,Ack,Immediate,Extreme,Likely,urgency_label,Immediate
+sinkhole,System,Ack,Immediate,Extreme,Likely,severity_label,Extreme
+sinkhole,System,Ack,Immediate,Extreme,Likely,certainty_label,Likely
+sinkhole,System,Ack,Immediate,Extreme,Likely,reference_check,required
+sinkhole,System,Ack,Immediate,Extreme,Likely,display_lane,system
