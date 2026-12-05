@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160336,Frontier Mountain 90226,10615,Valid,H5/6,24.79,Found,1990,-72.955830,160.438330,"(-72.95583, 160.43833)"
 160337,Frontier Mountain 90227,10616,Valid,H6,2.4500000000000002,Found,1990,-72.955780,160.438570,"(-72.95578, 160.43857)"
 160338,Frontier Mountain 90228,10617,Valid,Ureilite,13.26,Found,1990,-72.950000,160.433330,"(-72.95, 160.43333)"
+160339,Frontier Mountain 90229,10618,Valid,H4/5,4.38,Found,1990,-72.955280,160.440560,"(-72.95528, 160.44056)"
