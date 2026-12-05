@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153701,Czestochowa Rakow I,5501,Valid,Iron,,Found,,50.800000,19.116670,"(50.8, 19.11667)"
 153702,Czestochowa Rakow II,5502,Valid,Iron,,Found,,50.800000,19.116670,"(50.8, 19.11667)"
 153703,Dadin,5503,Valid,Iron,"27,300",Found,1949,-38.916670,-69.200000,"(-38.91667, -69.2)"
+153704,Dale Dry Lake,5505,Valid,L3.7,300,Found,1957,34.083330,-115.783330,"(34.08333, -115.78333)"
