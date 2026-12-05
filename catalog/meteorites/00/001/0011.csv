@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148590,Maridi,15421,Valid,H6,"3,200",Fell,1941,4.666670,29.250000,"(4.66667, 29.25)"
 148591,Marilia,15422,Valid,H4,"2,500",Fell,1971,-22.250000,-49.933330,"(-22.25, -49.93333)"
 148592,Marion (Iowa),15424,Valid,L6,"28,400",Fell,1847,41.900000,-91.600000,"(41.9, -91.6)"
+148593,Marjalahti,15426,Valid,"Pallasite, PMG","45,000",Fell,1902,61.500000,30.500000,"(61.5, 30.5)"
