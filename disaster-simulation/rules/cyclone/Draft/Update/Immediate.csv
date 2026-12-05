@@ -89,3 +89,13 @@ cyclone,Draft,Update,Immediate,Severe,Unlikely,severity_label,Severe
 cyclone,Draft,Update,Immediate,Severe,Unlikely,certainty_label,Unlikely
 cyclone,Draft,Update,Immediate,Severe,Unlikely,reference_check,required
 cyclone,Draft,Update,Immediate,Severe,Unlikely,display_lane,draft
+cyclone,Draft,Update,Immediate,Severe,Unknown,delivery,offline_only
+cyclone,Draft,Update,Immediate,Severe,Unknown,authority_verification,unverified
+cyclone,Draft,Update,Immediate,Severe,Unknown,human_review,required
+cyclone,Draft,Update,Immediate,Severe,Unknown,status_label,Draft
+cyclone,Draft,Update,Immediate,Severe,Unknown,message_label,Update
+cyclone,Draft,Update,Immediate,Severe,Unknown,urgency_label,Immediate
+cyclone,Draft,Update,Immediate,Severe,Unknown,severity_label,Severe
+cyclone,Draft,Update,Immediate,Severe,Unknown,certainty_label,Unknown
+cyclone,Draft,Update,Immediate,Severe,Unknown,reference_check,required
+cyclone,Draft,Update,Immediate,Severe,Unknown,display_lane,draft
