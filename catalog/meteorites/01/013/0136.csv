@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154844,Delaware,6640,Valid,L4,"8,346",Found,1972,35.283330,-93.500000,"(35.28333, -93.5)"
 154845,Delegate,6641,Valid,"Iron, IIIAB-an","27,700",Found,1904,-37.000000,149.033330,"(-37.0, 149.03333)"
 154846,Dellys,6643,Valid,Iron,76,Found,1865,36.916670,3.916670,"(36.91667, 3.91667)"
+154847,Delphos (a),6645,Valid,L4,"1,244.7",Found,1968,34.083330,-103.525000,"(34.08333, -103.525)"
