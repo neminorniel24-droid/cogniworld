@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165373,Kokstad,12341,Valid,"Iron, IIIE","341,000",Found,1884,-30.550000,29.416670,"(-30.55, 29.41667)"
 165374,Koltsovo,30742,Valid,H4,"20,020",Found,2004,54.750500,36.978000,"(54.7505, 36.978)"
 165375,Königsbrück,34493,Valid,H/L4,51.8,Found,2004,51.266670,13.900000,"(51.26667, 13.9)"
+165376,Kopjes Vlei,12345,Valid,"Iron, IIAB","13,600",Found,1914,-29.300000,21.150000,"(-29.3, 21.15)"
