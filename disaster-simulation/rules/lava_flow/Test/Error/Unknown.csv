@@ -169,3 +169,13 @@ lava_flow,Test,Error,Unknown,Minor,Likely,severity_label,Minor
 lava_flow,Test,Error,Unknown,Minor,Likely,certainty_label,Likely
 lava_flow,Test,Error,Unknown,Minor,Likely,reference_check,required
 lava_flow,Test,Error,Unknown,Minor,Likely,display_lane,test
+lava_flow,Test,Error,Unknown,Minor,Possible,delivery,offline_only
+lava_flow,Test,Error,Unknown,Minor,Possible,authority_verification,unverified
+lava_flow,Test,Error,Unknown,Minor,Possible,human_review,required
+lava_flow,Test,Error,Unknown,Minor,Possible,status_label,Test
+lava_flow,Test,Error,Unknown,Minor,Possible,message_label,Error
+lava_flow,Test,Error,Unknown,Minor,Possible,urgency_label,Unknown
+lava_flow,Test,Error,Unknown,Minor,Possible,severity_label,Minor
+lava_flow,Test,Error,Unknown,Minor,Possible,certainty_label,Possible
+lava_flow,Test,Error,Unknown,Minor,Possible,reference_check,required
+lava_flow,Test,Error,Unknown,Minor,Possible,display_lane,test
