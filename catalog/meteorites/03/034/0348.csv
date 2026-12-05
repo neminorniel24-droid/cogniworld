@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165436,Lago Valscura,32764,Valid,H5,200,Found,1995,44.191670,7.200280,"(44.19167, 7.20028)"
 165437,Laguna Manantiales,12413,Valid,Iron,"92,000",Found,1945,-48.583330,-67.416670,"(-48.58333, -67.41667)"
 165438,Lahmada,12414,Valid,H6,"7,360",Found,1998,27.166670,-9.500000,"(27.16667, -9.5)"
+165439,Lahmada 002,12415,Valid,L6,360.1,Found,1999,27.166670,-9.500000,"(27.16667, -9.5)"
