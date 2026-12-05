@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169753,Lucerne Valley 028,35466,Valid,CK4,3,Found,2003,34.487500,-116.955670,"(34.4875, -116.95567)"
 169754,Lucerne Valley 029,35467,Valid,CK4,10.1,Found,2003,34.487000,-116.956000,"(34.487, -116.956)"
 169755,Lucerne Valley 030,35468,Valid,CK4,4.12,Found,2004,34.487080,-116.957970,"(34.48708, -116.95797)"
+169756,Lucerne Valley 031,35469,Valid,CK4,3.22,Found,2004,34.487100,-116.957800,"(34.4871, -116.9578)"
