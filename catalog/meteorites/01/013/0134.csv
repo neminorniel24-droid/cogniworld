@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154740,Dar al Gani 975,6515,Valid,Martian (shergottite),27.55,Found,1999,27.327170,16.216670,"(27.32717, 16.21667)"
 154741,Dar al Gani 976,6516,Valid,Ureilite-pmict,32.03,Found,1999,27.054170,16.387500,"(27.05417, 16.3875)"
 154742,Dar al Gani 977,6517,Valid,Ureilite,17,Found,2000,27.083330,16.366670,"(27.08333, 16.36667)"
+154743,Dar al Gani 978,6518,Valid,C3-ung,44.4,Found,1999,27.280670,16.405670,"(27.28067, 16.40567)"
