@@ -9,3 +9,13 @@ volcanic_ash,Actual,Ack,Unknown,Extreme,Observed,severity_label,Extreme
 volcanic_ash,Actual,Ack,Unknown,Extreme,Observed,certainty_label,Observed
 volcanic_ash,Actual,Ack,Unknown,Extreme,Observed,reference_check,required
 volcanic_ash,Actual,Ack,Unknown,Extreme,Observed,display_lane,simulation_inbox
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,delivery,offline_only
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,authority_verification,unverified
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,human_review,required
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,status_label,Actual
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,message_label,Ack
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,urgency_label,Unknown
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,severity_label,Extreme
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,certainty_label,Likely
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,reference_check,required
+volcanic_ash,Actual,Ack,Unknown,Extreme,Likely,display_lane,simulation_inbox
