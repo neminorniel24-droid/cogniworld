@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148039,Angers,2301,Valid,L6,,Fell,1822,47.466670,-0.550000,"(47.46667, -0.55)"
 148040,Angra dos Reis (stone),2302,Valid,Angrite,"1,500",Fell,1869,-22.966670,-44.316670,"(-22.96667, -44.31667)"
 148041,Ankober,2304,Valid,H4,"6,500",Fell,1942,9.533330,39.716670,"(9.53333, 39.71667)"
+148042,Anlong,2305,Valid,H5,"2,500",Fell,1971,25.150000,105.183330,"(25.15, 105.18333)"
