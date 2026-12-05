@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172089,Midland,16633,Valid,Iron,34,Found,1960,44.750000,-79.883330,"(44.75, -79.88333)"
 172090,Miles,16641,Valid,"Iron, IIE","265,000",Found,1992,-27.833330,150.333330,"(-27.83333, 150.33333)"
 172091,Millarville,16642,Valid,"Iron, IVA","15,636",Found,1977,50.797220,-114.309440,"(50.79722, -114.30944)"
+172092,Millen,16644,Valid,H4,"40,800",Found,1975,32.835280,-81.873890,"(32.83528, -81.87389)"
