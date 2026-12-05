@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153715,Daoura,5516,Valid,L4,35,Found,1952,29.583330,-3.750000,"(29.58333, -3.75)"
 153716,Dar al Gani 001,5517,Valid,LL6,213,Found,1995,27.117670,16.074500,"(27.11767, 16.0745)"
 153717,Dar al Gani 002,5518,Valid,H6,"5,105",Found,1995,27.125500,16.058170,"(27.1255, 16.05817)"
+153718,Dar al Gani 003,5519,Valid,H6,"2,020",Found,1995,27.126330,16.030670,"(27.12633, 16.03067)"
