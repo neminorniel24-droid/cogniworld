@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 158251,Elephant Moraine 90238,8647,Valid,H6,150.1,Found,1990,-76.266670,156.538130,"(-76.26667, 156.53813)"
+158252,Elephant Moraine 90239,8648,Valid,L6,78.8,Found,1990,-76.273180,156.366330,"(-76.27318, 156.36633)"
