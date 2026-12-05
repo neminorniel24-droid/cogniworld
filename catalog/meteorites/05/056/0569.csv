@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176471,Northwest Africa 4229,35352,Valid,H7,439,Found,2005,,,
 176472,Northwest Africa 4230,35353,Valid,Mesosiderite,134,Found,2005,,,
 176473,Northwest Africa 4231,35354,Valid,Ureilite,269,Found,2005,,,
+176474,Northwest Africa 4232,35355,Valid,E,124,Found,2005,27.850000,-7.800000,"(27.85, -7.8)"
