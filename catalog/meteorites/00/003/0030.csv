@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149525,Adelaide,377,Valid,C2-ung,"2,031",Found,1972,,,
 149526,Adelie Land,378,Valid,L5,"1,000",Found,1912,-67.183330,142.383330,"(-67.18333, 142.38333)"
 149527,Admire,380,Valid,"Pallasite, PMG","180,000",Found,1881,38.700000,-96.100000,"(38.7, -96.1)"
+149528,Adrar 001,381,Valid,H4/5,"1,917",Found,1990,28.050000,0.166670,"(28.05, 0.16667)"
