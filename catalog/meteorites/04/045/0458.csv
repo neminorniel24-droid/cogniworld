@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170940,Menindee Lakes 003,15481,Valid,L6,172,Found,1969,-32.916670,141.883330,"(-32.91667, 141.88333)"
 170941,Menindee Lakes 004,15482,Valid,L6,158.5,Found,1969,-33.133330,141.716670,"(-33.13333, 141.71667)"
 170942,Menindee Lakes 005,15483,Valid,H5,72.900000000000006,Found,1969,-32.916670,141.883330,"(-32.91667, 141.88333)"
+170943,Menindee Lakes 006,15484,Valid,H6,68.2,Found,1969,-32.916670,141.883330,"(-32.91667, 141.88333)"
