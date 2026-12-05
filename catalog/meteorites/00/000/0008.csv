@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148445,Kamsagar,12241,Valid,L6,"1,293",Fell,1902,14.183330,75.800000,"(14.18333, 75.8)"
 148446,Kandahar (Afghanistan),12243,Valid,L6,299,Fell,1959,31.600000,65.783330,"(31.6, 65.78333)"
 148447,Kangean,12245,Valid,H5,"1,630",Fell,1908,-7.000000,115.500000,"(-7.0, 115.5)"
+148448,Kangra Valley,12246,Valid,H5,400,Fell,1897,32.083330,76.300000,"(32.08333, 76.3)"
