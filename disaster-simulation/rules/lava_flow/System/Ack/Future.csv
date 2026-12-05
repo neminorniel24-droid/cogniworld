@@ -209,3 +209,13 @@ lava_flow,System,Ack,Future,Unknown,Observed,severity_label,Unknown
 lava_flow,System,Ack,Future,Unknown,Observed,certainty_label,Observed
 lava_flow,System,Ack,Future,Unknown,Observed,reference_check,required
 lava_flow,System,Ack,Future,Unknown,Observed,display_lane,system
+lava_flow,System,Ack,Future,Unknown,Likely,delivery,offline_only
+lava_flow,System,Ack,Future,Unknown,Likely,authority_verification,unverified
+lava_flow,System,Ack,Future,Unknown,Likely,human_review,required
+lava_flow,System,Ack,Future,Unknown,Likely,status_label,System
+lava_flow,System,Ack,Future,Unknown,Likely,message_label,Ack
+lava_flow,System,Ack,Future,Unknown,Likely,urgency_label,Future
+lava_flow,System,Ack,Future,Unknown,Likely,severity_label,Unknown
+lava_flow,System,Ack,Future,Unknown,Likely,certainty_label,Likely
+lava_flow,System,Ack,Future,Unknown,Likely,reference_check,required
+lava_flow,System,Ack,Future,Unknown,Likely,display_lane,system
