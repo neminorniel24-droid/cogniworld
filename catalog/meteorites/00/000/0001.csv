@@ -33,3 +33,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148082,Barwell,4954,Valid,L5,"44,000",Fell,1965,52.565280,-1.339720,"(52.56528, -1.33972)"
 148083,Bassikounou,44876,Valid,H5,"29,560",Fell,2006,15.783330,-5.900000,"(15.78333, -5.9)"
 148084,Baszkówka,4957,Valid,L5,"15,500",Fell,1994,52.033330,20.935830,"(52.03333, 20.93583)"
+148085,Bath,4974,Valid,H4,"21,000",Fell,1892,45.416670,-98.316670,"(45.41667, -98.31667)"
