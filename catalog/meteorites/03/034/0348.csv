@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165425,La Porte,12401,Valid,"Iron, IIIAB","14,540",Found,1900,41.600000,-86.716670,"(41.6, -86.71667)"
 165426,La Primitiva,12402,Valid,"Iron, IIG","27,400",Found,1888,-19.916670,-69.816670,"(-19.91667, -69.81667)"
 165427,La Serena,12404,Valid,"Iron, IAB-MG",663,Found,1990,,,
+165428,La Villa,12405,Valid,H4,"19,800",Found,1956,26.271670,-97.901670,"(26.27167, -97.90167)"
