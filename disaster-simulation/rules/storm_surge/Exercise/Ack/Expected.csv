@@ -59,3 +59,13 @@ storm_surge,Exercise,Ack,Expected,Severe,Observed,severity_label,Severe
 storm_surge,Exercise,Ack,Expected,Severe,Observed,certainty_label,Observed
 storm_surge,Exercise,Ack,Expected,Severe,Observed,reference_check,required
 storm_surge,Exercise,Ack,Expected,Severe,Observed,display_lane,exercise
+storm_surge,Exercise,Ack,Expected,Severe,Likely,delivery,offline_only
+storm_surge,Exercise,Ack,Expected,Severe,Likely,authority_verification,unverified
+storm_surge,Exercise,Ack,Expected,Severe,Likely,human_review,required
+storm_surge,Exercise,Ack,Expected,Severe,Likely,status_label,Exercise
+storm_surge,Exercise,Ack,Expected,Severe,Likely,message_label,Ack
+storm_surge,Exercise,Ack,Expected,Severe,Likely,urgency_label,Expected
+storm_surge,Exercise,Ack,Expected,Severe,Likely,severity_label,Severe
+storm_surge,Exercise,Ack,Expected,Severe,Likely,certainty_label,Likely
+storm_surge,Exercise,Ack,Expected,Severe,Likely,reference_check,required
+storm_surge,Exercise,Ack,Expected,Severe,Likely,display_lane,exercise
