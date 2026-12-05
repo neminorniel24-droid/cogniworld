@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153509,Colville Lake 001,5412,Valid,H5,56.2,Found,1986,-29.600000,126.506670,"(-29.6, 126.50667)"
 153510,Colville Lake 002,5413,Valid,H5,100,Found,1986,-29.785000,126.588330,"(-29.785, 126.58833)"
 153511,Comanche (iron),5414,Valid,"Iron, IAB-sLL","19,700",Found,1940,32.016670,-98.700000,"(32.01667, -98.7)"
+153512,Comanche (stone),5415,Valid,L5,"2,400",Found,1956,31.991670,-98.651670,"(31.99167, -98.65167)"
