@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173183,Miller Range 090103,52366,Valid,CK5/6,52.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173184,Miller Range 090104,53341,Valid,H6,51.9,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173185,Miller Range 090105,52367,Valid,Diogenite,119.4,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173186,Miller Range 090106,52368,Valid,Diogenite,115.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
