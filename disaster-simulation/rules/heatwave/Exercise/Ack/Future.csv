@@ -189,3 +189,13 @@ heatwave,Exercise,Ack,Future,Minor,Unlikely,severity_label,Minor
 heatwave,Exercise,Ack,Future,Minor,Unlikely,certainty_label,Unlikely
 heatwave,Exercise,Ack,Future,Minor,Unlikely,reference_check,required
 heatwave,Exercise,Ack,Future,Minor,Unlikely,display_lane,exercise
+heatwave,Exercise,Ack,Future,Minor,Unknown,delivery,offline_only
+heatwave,Exercise,Ack,Future,Minor,Unknown,authority_verification,unverified
+heatwave,Exercise,Ack,Future,Minor,Unknown,human_review,required
+heatwave,Exercise,Ack,Future,Minor,Unknown,status_label,Exercise
+heatwave,Exercise,Ack,Future,Minor,Unknown,message_label,Ack
+heatwave,Exercise,Ack,Future,Minor,Unknown,urgency_label,Future
+heatwave,Exercise,Ack,Future,Minor,Unknown,severity_label,Minor
+heatwave,Exercise,Ack,Future,Minor,Unknown,certainty_label,Unknown
+heatwave,Exercise,Ack,Future,Minor,Unknown,reference_check,required
+heatwave,Exercise,Ack,Future,Minor,Unknown,display_lane,exercise
