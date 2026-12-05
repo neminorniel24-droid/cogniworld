@@ -189,3 +189,13 @@ cyclone,Test,Alert,Immediate,Minor,Unlikely,severity_label,Minor
 cyclone,Test,Alert,Immediate,Minor,Unlikely,certainty_label,Unlikely
 cyclone,Test,Alert,Immediate,Minor,Unlikely,reference_check,optional
 cyclone,Test,Alert,Immediate,Minor,Unlikely,display_lane,test
+cyclone,Test,Alert,Immediate,Minor,Unknown,delivery,offline_only
+cyclone,Test,Alert,Immediate,Minor,Unknown,authority_verification,unverified
+cyclone,Test,Alert,Immediate,Minor,Unknown,human_review,required
+cyclone,Test,Alert,Immediate,Minor,Unknown,status_label,Test
+cyclone,Test,Alert,Immediate,Minor,Unknown,message_label,Alert
+cyclone,Test,Alert,Immediate,Minor,Unknown,urgency_label,Immediate
+cyclone,Test,Alert,Immediate,Minor,Unknown,severity_label,Minor
+cyclone,Test,Alert,Immediate,Minor,Unknown,certainty_label,Unknown
+cyclone,Test,Alert,Immediate,Minor,Unknown,reference_check,optional
+cyclone,Test,Alert,Immediate,Minor,Unknown,display_lane,test
