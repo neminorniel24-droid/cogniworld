@@ -119,3 +119,13 @@ sandstorm,Test,Update,Past,Moderate,Likely,severity_label,Moderate
 sandstorm,Test,Update,Past,Moderate,Likely,certainty_label,Likely
 sandstorm,Test,Update,Past,Moderate,Likely,reference_check,required
 sandstorm,Test,Update,Past,Moderate,Likely,display_lane,test
+sandstorm,Test,Update,Past,Moderate,Possible,delivery,offline_only
+sandstorm,Test,Update,Past,Moderate,Possible,authority_verification,unverified
+sandstorm,Test,Update,Past,Moderate,Possible,human_review,required
+sandstorm,Test,Update,Past,Moderate,Possible,status_label,Test
+sandstorm,Test,Update,Past,Moderate,Possible,message_label,Update
+sandstorm,Test,Update,Past,Moderate,Possible,urgency_label,Past
+sandstorm,Test,Update,Past,Moderate,Possible,severity_label,Moderate
+sandstorm,Test,Update,Past,Moderate,Possible,certainty_label,Possible
+sandstorm,Test,Update,Past,Moderate,Possible,reference_check,required
+sandstorm,Test,Update,Past,Moderate,Possible,display_lane,test
