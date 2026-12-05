@@ -179,3 +179,13 @@ windstorm,Test,Error,Immediate,Minor,Possible,severity_label,Minor
 windstorm,Test,Error,Immediate,Minor,Possible,certainty_label,Possible
 windstorm,Test,Error,Immediate,Minor,Possible,reference_check,required
 windstorm,Test,Error,Immediate,Minor,Possible,display_lane,test
+windstorm,Test,Error,Immediate,Minor,Unlikely,delivery,offline_only
+windstorm,Test,Error,Immediate,Minor,Unlikely,authority_verification,unverified
+windstorm,Test,Error,Immediate,Minor,Unlikely,human_review,required
+windstorm,Test,Error,Immediate,Minor,Unlikely,status_label,Test
+windstorm,Test,Error,Immediate,Minor,Unlikely,message_label,Error
+windstorm,Test,Error,Immediate,Minor,Unlikely,urgency_label,Immediate
+windstorm,Test,Error,Immediate,Minor,Unlikely,severity_label,Minor
+windstorm,Test,Error,Immediate,Minor,Unlikely,certainty_label,Unlikely
+windstorm,Test,Error,Immediate,Minor,Unlikely,reference_check,required
+windstorm,Test,Error,Immediate,Minor,Unlikely,display_lane,test
