@@ -149,3 +149,13 @@ snowstorm,Draft,Update,Future,Moderate,Unknown,severity_label,Moderate
 snowstorm,Draft,Update,Future,Moderate,Unknown,certainty_label,Unknown
 snowstorm,Draft,Update,Future,Moderate,Unknown,reference_check,required
 snowstorm,Draft,Update,Future,Moderate,Unknown,display_lane,draft
+snowstorm,Draft,Update,Future,Minor,Observed,delivery,offline_only
+snowstorm,Draft,Update,Future,Minor,Observed,authority_verification,unverified
+snowstorm,Draft,Update,Future,Minor,Observed,human_review,required
+snowstorm,Draft,Update,Future,Minor,Observed,status_label,Draft
+snowstorm,Draft,Update,Future,Minor,Observed,message_label,Update
+snowstorm,Draft,Update,Future,Minor,Observed,urgency_label,Future
+snowstorm,Draft,Update,Future,Minor,Observed,severity_label,Minor
+snowstorm,Draft,Update,Future,Minor,Observed,certainty_label,Observed
+snowstorm,Draft,Update,Future,Minor,Observed,reference_check,required
+snowstorm,Draft,Update,Future,Minor,Observed,display_lane,draft
