@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148154,Buschhof,5178,Valid,L6,"5,000",Fell,1863,46.450000,25.783330,"(46.45, 25.78333)"
 148155,Bustee,5181,Valid,Aubrite,"1,500",Fell,1852,26.783330,82.833330,"(26.78333, 82.83333)"
 148156,Butsura,5183,Valid,H6,"29,000",Fell,1861,27.083330,84.083330,"(27.08333, 84.08333)"
+148157,Buzzard Coulee,48654,Valid,H4,"41,000",Fell,2008,52.996000,-109.848170,"(52.996, -109.84817)"
