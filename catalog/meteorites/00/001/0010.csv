@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148539,Les Ormes,12769,Valid,L6,125,Fell,1857,48.350000,3.250000,"(48.35, 3.25)"
 148540,Lesves,12772,Valid,L6,"2,000",Fell,1896,50.366670,4.733330,"(50.36667, 4.73333)"
 148541,Lichtenberg,14646,Valid,H6,"4,000",Fell,1973,-26.150000,26.183330,"(-26.15, 26.18333)"
+148542,Lillaverke,14650,Valid,H5,"6,862",Fell,1930,56.650000,15.866670,"(56.65, 15.86667)"
