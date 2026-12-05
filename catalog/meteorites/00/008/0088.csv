@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 152413,Asuka 881412,4121,Valid,L3.7,43.65,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152414,Asuka 881413,4122,Valid,Eucrite-br,16.46,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
 152415,Asuka 881414,4123,Valid,H4,50.17,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
+152416,Asuka 881415,4124,Valid,H4,63.19,Found,1988,-72.000000,26.000000,"(-72.0, 26.0)"
