@@ -179,3 +179,13 @@ lightning,Actual,Alert,Immediate,Minor,Possible,severity_label,Minor
 lightning,Actual,Alert,Immediate,Minor,Possible,certainty_label,Possible
 lightning,Actual,Alert,Immediate,Minor,Possible,reference_check,optional
 lightning,Actual,Alert,Immediate,Minor,Possible,display_lane,simulation_inbox
+lightning,Actual,Alert,Immediate,Minor,Unlikely,delivery,offline_only
+lightning,Actual,Alert,Immediate,Minor,Unlikely,authority_verification,unverified
+lightning,Actual,Alert,Immediate,Minor,Unlikely,human_review,required
+lightning,Actual,Alert,Immediate,Minor,Unlikely,status_label,Actual
+lightning,Actual,Alert,Immediate,Minor,Unlikely,message_label,Alert
+lightning,Actual,Alert,Immediate,Minor,Unlikely,urgency_label,Immediate
+lightning,Actual,Alert,Immediate,Minor,Unlikely,severity_label,Minor
+lightning,Actual,Alert,Immediate,Minor,Unlikely,certainty_label,Unlikely
+lightning,Actual,Alert,Immediate,Minor,Unlikely,reference_check,optional
+lightning,Actual,Alert,Immediate,Minor,Unlikely,display_lane,simulation_inbox
