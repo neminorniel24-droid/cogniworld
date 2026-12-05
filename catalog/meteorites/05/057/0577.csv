@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176884,Northwest Africa 4693,45001,Valid,R3-6,866.2,Found,2006,,,
 176885,Northwest Africa 4695,45002,Valid,H6,20.2,Found,2006,,,
 176886,Northwest Africa 470,17738,Valid,CH3,62.9,Found,1999,31.983330,-4.186670,"(31.98333, -4.18667)"
+176887,Northwest Africa 4700,45627,Valid,"Iron, IAB-sLL","3,080",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
