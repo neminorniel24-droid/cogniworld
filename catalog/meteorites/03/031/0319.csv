@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163966,Hainholz,11473,Valid,Mesosiderite-A4,"16,500",Found,1856,52.283330,8.916670,"(52.28333, 8.91667)"
 163967,Hajmah (a),11474,Valid,Ureilite,596,Found,1958,19.916670,56.250000,"(19.91667, 56.25)"
 163968,LaPaz Icefield 031050,34832,Valid,H6,30.5,Found,2003,,,
+163969,Hajmah (b),11475,Valid,L6,890.6,Found,1958,19.916670,56.250000,"(19.91667, 56.25)"
