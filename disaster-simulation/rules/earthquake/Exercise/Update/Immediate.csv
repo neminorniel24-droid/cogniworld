@@ -49,3 +49,13 @@ earthquake,Exercise,Update,Immediate,Extreme,Unknown,severity_label,Extreme
 earthquake,Exercise,Update,Immediate,Extreme,Unknown,certainty_label,Unknown
 earthquake,Exercise,Update,Immediate,Extreme,Unknown,reference_check,required
 earthquake,Exercise,Update,Immediate,Extreme,Unknown,display_lane,exercise
+earthquake,Exercise,Update,Immediate,Severe,Observed,delivery,offline_only
+earthquake,Exercise,Update,Immediate,Severe,Observed,authority_verification,unverified
+earthquake,Exercise,Update,Immediate,Severe,Observed,human_review,required
+earthquake,Exercise,Update,Immediate,Severe,Observed,status_label,Exercise
+earthquake,Exercise,Update,Immediate,Severe,Observed,message_label,Update
+earthquake,Exercise,Update,Immediate,Severe,Observed,urgency_label,Immediate
+earthquake,Exercise,Update,Immediate,Severe,Observed,severity_label,Severe
+earthquake,Exercise,Update,Immediate,Severe,Observed,certainty_label,Observed
+earthquake,Exercise,Update,Immediate,Severe,Observed,reference_check,required
+earthquake,Exercise,Update,Immediate,Severe,Observed,display_lane,exercise
