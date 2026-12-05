@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164284,Hammadah al Hamra 306,11789,Valid,H4/5,378,Found,2000,28.698500,13.041170,"(28.6985, 13.04117)"
 164285,Hammadah al Hamra 307,11790,Valid,H5,533,Found,2000,28.995330,12.983170,"(28.99533, 12.98317)"
 164286,Hammadah al Hamra 308,11791,Valid,L6,73,Found,2000,29.043830,13.029500,"(29.04383, 13.0295)"
+164287,Hammadah al Hamra 309,11792,Valid,H6,716,Found,2000,29.144000,13.086500,"(29.144, 13.0865)"
