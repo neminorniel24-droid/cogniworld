@@ -119,3 +119,13 @@ lahar,Exercise,Error,Unknown,Moderate,Likely,severity_label,Moderate
 lahar,Exercise,Error,Unknown,Moderate,Likely,certainty_label,Likely
 lahar,Exercise,Error,Unknown,Moderate,Likely,reference_check,required
 lahar,Exercise,Error,Unknown,Moderate,Likely,display_lane,exercise
+lahar,Exercise,Error,Unknown,Moderate,Possible,delivery,offline_only
+lahar,Exercise,Error,Unknown,Moderate,Possible,authority_verification,unverified
+lahar,Exercise,Error,Unknown,Moderate,Possible,human_review,required
+lahar,Exercise,Error,Unknown,Moderate,Possible,status_label,Exercise
+lahar,Exercise,Error,Unknown,Moderate,Possible,message_label,Error
+lahar,Exercise,Error,Unknown,Moderate,Possible,urgency_label,Unknown
+lahar,Exercise,Error,Unknown,Moderate,Possible,severity_label,Moderate
+lahar,Exercise,Error,Unknown,Moderate,Possible,certainty_label,Possible
+lahar,Exercise,Error,Unknown,Moderate,Possible,reference_check,required
+lahar,Exercise,Error,Unknown,Moderate,Possible,display_lane,exercise
