@@ -19,3 +19,13 @@ lava_flow,Draft,Alert,Unknown,Extreme,Likely,severity_label,Extreme
 lava_flow,Draft,Alert,Unknown,Extreme,Likely,certainty_label,Likely
 lava_flow,Draft,Alert,Unknown,Extreme,Likely,reference_check,optional
 lava_flow,Draft,Alert,Unknown,Extreme,Likely,display_lane,draft
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,delivery,offline_only
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,authority_verification,unverified
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,human_review,required
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,status_label,Draft
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,message_label,Alert
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,urgency_label,Unknown
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,severity_label,Extreme
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,certainty_label,Possible
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,reference_check,optional
+lava_flow,Draft,Alert,Unknown,Extreme,Possible,display_lane,draft
