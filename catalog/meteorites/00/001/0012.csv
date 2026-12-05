@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148613,Merua,15492,Valid,H5,"71,400",Fell,1920,25.483330,81.983330,"(25.48333, 81.98333)"
 148614,Messina,15495,Valid,L5,"2,405",Fell,1955,38.183330,15.566670,"(38.18333, 15.56667)"
 148615,Meuselbach,16626,Valid,L6,870,Fell,1897,50.583330,11.100000,"(50.58333, 11.1)"
+148616,Mezel,16627,Valid,L6,"1,300",Fell,1949,45.766670,3.250000,"(45.76667, 3.25)"
