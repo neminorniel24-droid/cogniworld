@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176129,Northwest Africa 3238,33562,Valid,L/LL6,400,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176130,Northwest Africa 3239,33563,Valid,H5,685,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176131,Northwest Africa 3240,33564,Valid,Mesosiderite,3.8,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
+176132,Northwest Africa 3241,33565,Valid,H3,473,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
