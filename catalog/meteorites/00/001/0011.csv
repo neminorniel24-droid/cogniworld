@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148569,Madiun,15380,Valid,L6,400,Fell,1935,-7.750000,111.533330,"(-7.75, 111.53333)"
 148570,Madrid,15382,Valid,L6,400,Fell,1896,40.416670,-3.716670,"(40.41667, -3.71667)"
 148571,Mafra,15383,Valid,L3-4,600,Fell,1941,-26.166670,-49.933330,"(-26.16667, -49.93333)"
+148572,Magnesia,15386,Valid,"Iron, IAB-sHL","5,000",Fell,1899,37.866670,27.516670,"(37.86667, 27.51667)"
