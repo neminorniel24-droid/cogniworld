@@ -69,3 +69,13 @@ blizzard,System,Update,Expected,Severe,Likely,severity_label,Severe
 blizzard,System,Update,Expected,Severe,Likely,certainty_label,Likely
 blizzard,System,Update,Expected,Severe,Likely,reference_check,required
 blizzard,System,Update,Expected,Severe,Likely,display_lane,system
+blizzard,System,Update,Expected,Severe,Possible,delivery,offline_only
+blizzard,System,Update,Expected,Severe,Possible,authority_verification,unverified
+blizzard,System,Update,Expected,Severe,Possible,human_review,required
+blizzard,System,Update,Expected,Severe,Possible,status_label,System
+blizzard,System,Update,Expected,Severe,Possible,message_label,Update
+blizzard,System,Update,Expected,Severe,Possible,urgency_label,Expected
+blizzard,System,Update,Expected,Severe,Possible,severity_label,Severe
+blizzard,System,Update,Expected,Severe,Possible,certainty_label,Possible
+blizzard,System,Update,Expected,Severe,Possible,reference_check,required
+blizzard,System,Update,Expected,Severe,Possible,display_lane,system
