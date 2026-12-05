@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176764,Northwest Africa 4567,44979,Valid,H4,307,Found,2005,,,
 176765,Northwest Africa 4568,45518,Valid,Ureilite,123,Found,2005,,,
 176766,Northwest Africa 4569,45519,Valid,Angrite,484,Found,2005,,,
+176767,Northwest Africa 457,17725,Valid,H6,175,Found,2001,31.368170,-4.016830,"(31.36817, -4.01683)"
