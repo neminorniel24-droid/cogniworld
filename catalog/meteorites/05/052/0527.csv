@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174359,Needmore,16937,Valid,OC,"1,793",Found,1976,34.044720,-102.799170,"(34.04472, -102.79917)"
 174360,Neenach,16938,Valid,L6,"13,800",Found,1948,34.800000,-118.500000,"(34.8, -118.5)"
 174361,Negrillos,16939,Valid,"Iron, IIAB","28,500",Found,1936,-19.883330,-69.833330,"(-19.88333, -69.83333)"
+174362,Nelson County,16942,Valid,"Iron, IIIF","73,030",Found,1856,37.750000,-85.500000,"(37.75, -85.5)"
