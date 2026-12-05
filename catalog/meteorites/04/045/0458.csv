@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170915,Massenya,15442,Valid,H5,612.4,Found,1958,11.350000,16.150000,"(11.35, 16.15)"
 170916,Masua,15444,Valid,"Iron, IAB-sLL","1,460",Found,1967,,,
 170917,Matsitama,30756,Valid,H4/5,187,Found,1999,-21.090900,26.485900,"(-21.0909, 26.4859)"
+170918,Mayday,15448,Valid,H4,"6,900",Found,1955,39.474440,-96.925000,"(39.47444, -96.925)"
