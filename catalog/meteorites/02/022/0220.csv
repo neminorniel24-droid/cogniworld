@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159011,Elephant Moraine 90992,9401,Valid,EL3,5.7,Found,1990,-76.277390,156.422050,"(-76.27739, 156.42205)"
 159012,Elephant Moraine 90993,9402,Valid,L6,49.7,Found,1990,-76.271630,156.442310,"(-76.27163, 156.44231)"
 159013,Elephant Moraine 92001,9403,Valid,Mesosiderite,"4,015.6",Found,1992,-76.037850,156.139640,"(-76.03785, 156.13964)"
+159014,Elephant Moraine 92002,9404,Valid,CK5,"1,041",Found,1992,-76.023530,155.797520,"(-76.02353, 155.79752)"
