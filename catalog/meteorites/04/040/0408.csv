@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168405,Lewis Cliff 86497,13427,Valid,H5,6.2,Found,1986,-84.276740,161.644020,"(-84.27674, 161.64402)"
 168406,Lewis Cliff 86498,13428,Valid,"Iron, ungrouped",134.19999999999999,Found,1986,-84.298220,161.299440,"(-84.29822, 161.29944)"
 168407,Lewis Cliff 86499,13429,Valid,H5,24.7,Found,1986,-84.275940,161.657860,"(-84.27594, 161.65786)"
+168408,Lewis Cliff 86500,13430,Valid,H5,45.2,Found,1986,-84.275930,161.657890,"(-84.27593, 161.65789)"
