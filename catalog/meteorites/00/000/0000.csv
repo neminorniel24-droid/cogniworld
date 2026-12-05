@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148019,Al Zarnkh,447,Valid,LL5,700,Fell,2001,13.660330,28.960000,"(13.66033, 28.96)"
 148020,Alais,448,Valid,CI1,"6,000",Fell,1806,44.116670,4.083330,"(44.11667, 4.08333)"
 148021,Albareto,453,Valid,L/LL4,"2,000",Fell,1766,44.650000,11.016670,"(44.65, 11.01667)"
+148022,Alberta,454,Valid,L,625,Fell,1949,2.000000,22.666670,"(2.0, 22.66667)"
