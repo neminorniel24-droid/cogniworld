@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 155351,Dhofar 1538,53881,Valid,L3.7,231,Found,2006,18.877170,54.367500,"(18.87717, 54.3675)"
+155352,Dhofar 1539,52406,Valid,H4,"1,614",Found,2006,18.266670,54.425000,"(18.26667, 54.425)"
