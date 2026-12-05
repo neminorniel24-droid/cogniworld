@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164408,Hot Springs,11912,Valid,"Iron, IIIAB","4,700",Found,1995,39.666670,-118.966670,"(39.66667, -118.96667)"
 164409,Howe,11914,Valid,H5,"8,630",Found,1938,33.500000,-96.600000,"(33.5, -96.6)"
 164410,Hualapai Wash,11917,Valid,L6,240,Found,2000,35.863330,-114.193330,"(35.86333, -114.19333)"
+164411,Hualapai Wash 020,11918,Valid,H5,60.9,Found,2003,35.838330,-114.166170,"(35.83833, -114.16617)"
