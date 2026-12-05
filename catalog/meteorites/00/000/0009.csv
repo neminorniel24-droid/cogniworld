@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148456,Karloowala,12263,Valid,L6,"2,950",Fell,1955,31.583330,71.600000,"(31.58333, 71.6)"
 148457,Karoonda,12264,Valid,CK4,"41,730",Fell,1930,-35.083330,139.916670,"(-35.08333, 139.91667)"
 148458,Kasamatsu,12266,Valid,H,710,Fell,1938,35.366670,136.766670,"(35.36667, 136.76667)"
+148459,Kasauli,30740,Valid,H4,"16,820",Fell,2003,29.583330,77.583330,"(29.58333, 77.58333)"
