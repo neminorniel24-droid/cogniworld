@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177059,Northwest Africa 4968,47141,Valid,Eucrite,366,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 177060,Northwest Africa 4969,45981,Valid,Brachinite,180,Found,2007,,,
 177061,Northwest Africa 4982,47017,Valid,L6,"1,200",Found,2004,,,
+177062,Northwest Africa 4983,47018,Valid,LL6,45,Found,2004,,,
