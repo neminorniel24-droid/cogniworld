@@ -139,3 +139,13 @@ volcanic_ash,Test,Error,Unknown,Moderate,Unlikely,severity_label,Moderate
 volcanic_ash,Test,Error,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 volcanic_ash,Test,Error,Unknown,Moderate,Unlikely,reference_check,required
 volcanic_ash,Test,Error,Unknown,Moderate,Unlikely,display_lane,test
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,delivery,offline_only
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,authority_verification,unverified
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,human_review,required
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,status_label,Test
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,message_label,Error
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,urgency_label,Unknown
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,severity_label,Moderate
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,certainty_label,Unknown
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,reference_check,required
+volcanic_ash,Test,Error,Unknown,Moderate,Unknown,display_lane,test
