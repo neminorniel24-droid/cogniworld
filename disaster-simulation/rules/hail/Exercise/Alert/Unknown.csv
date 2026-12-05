@@ -199,3 +199,13 @@ hail,Exercise,Alert,Unknown,Minor,Unknown,severity_label,Minor
 hail,Exercise,Alert,Unknown,Minor,Unknown,certainty_label,Unknown
 hail,Exercise,Alert,Unknown,Minor,Unknown,reference_check,optional
 hail,Exercise,Alert,Unknown,Minor,Unknown,display_lane,exercise
+hail,Exercise,Alert,Unknown,Unknown,Observed,delivery,offline_only
+hail,Exercise,Alert,Unknown,Unknown,Observed,authority_verification,unverified
+hail,Exercise,Alert,Unknown,Unknown,Observed,human_review,required
+hail,Exercise,Alert,Unknown,Unknown,Observed,status_label,Exercise
+hail,Exercise,Alert,Unknown,Unknown,Observed,message_label,Alert
+hail,Exercise,Alert,Unknown,Unknown,Observed,urgency_label,Unknown
+hail,Exercise,Alert,Unknown,Unknown,Observed,severity_label,Unknown
+hail,Exercise,Alert,Unknown,Unknown,Observed,certainty_label,Observed
+hail,Exercise,Alert,Unknown,Unknown,Observed,reference_check,optional
+hail,Exercise,Alert,Unknown,Unknown,Observed,display_lane,exercise
