@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169677,Loomis,14698,Valid,L6,"3,020",Found,1933,40.466670,-99.500000,"(40.46667, -99.5)"
 169678,Loongana 001,14699,Valid,C4-ung,179,Found,1990,-30.600000,127.166670,"(-30.6, 127.16667)"
 169679,Loongana 002,14700,Valid,H6,53.89,Found,1992,-30.130000,127.382670,"(-30.13, 127.38267)"
+169680,Loongana 003,14701,Valid,L5,58,Found,1990,-30.535830,127.339670,"(-30.53583, 127.33967)"
