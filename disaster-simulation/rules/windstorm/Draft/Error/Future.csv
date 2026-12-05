@@ -189,3 +189,13 @@ windstorm,Draft,Error,Future,Minor,Unlikely,severity_label,Minor
 windstorm,Draft,Error,Future,Minor,Unlikely,certainty_label,Unlikely
 windstorm,Draft,Error,Future,Minor,Unlikely,reference_check,required
 windstorm,Draft,Error,Future,Minor,Unlikely,display_lane,draft
+windstorm,Draft,Error,Future,Minor,Unknown,delivery,offline_only
+windstorm,Draft,Error,Future,Minor,Unknown,authority_verification,unverified
+windstorm,Draft,Error,Future,Minor,Unknown,human_review,required
+windstorm,Draft,Error,Future,Minor,Unknown,status_label,Draft
+windstorm,Draft,Error,Future,Minor,Unknown,message_label,Error
+windstorm,Draft,Error,Future,Minor,Unknown,urgency_label,Future
+windstorm,Draft,Error,Future,Minor,Unknown,severity_label,Minor
+windstorm,Draft,Error,Future,Minor,Unknown,certainty_label,Unknown
+windstorm,Draft,Error,Future,Minor,Unknown,reference_check,required
+windstorm,Draft,Error,Future,Minor,Unknown,display_lane,draft
