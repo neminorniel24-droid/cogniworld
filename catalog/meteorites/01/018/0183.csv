@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 157151,Dominion Range 85508,7703,Valid,H6,14,Found,1985,-85.333330,166.500000,"(-85.33333, 166.5)"
 157152,Dominion Range 85509,7704,Valid,L6,76.099999999999994,Found,1985,-85.333330,166.500000,"(-85.33333, 166.5)"
+157153,Dominion Range 85510,7705,Valid,L6,31.7,Found,1985,-85.333330,166.500000,"(-85.33333, 166.5)"
