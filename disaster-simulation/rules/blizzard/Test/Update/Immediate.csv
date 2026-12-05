@@ -9,3 +9,13 @@ blizzard,Test,Update,Immediate,Extreme,Observed,severity_label,Extreme
 blizzard,Test,Update,Immediate,Extreme,Observed,certainty_label,Observed
 blizzard,Test,Update,Immediate,Extreme,Observed,reference_check,required
 blizzard,Test,Update,Immediate,Extreme,Observed,display_lane,test
+blizzard,Test,Update,Immediate,Extreme,Likely,delivery,offline_only
+blizzard,Test,Update,Immediate,Extreme,Likely,authority_verification,unverified
+blizzard,Test,Update,Immediate,Extreme,Likely,human_review,required
+blizzard,Test,Update,Immediate,Extreme,Likely,status_label,Test
+blizzard,Test,Update,Immediate,Extreme,Likely,message_label,Update
+blizzard,Test,Update,Immediate,Extreme,Likely,urgency_label,Immediate
+blizzard,Test,Update,Immediate,Extreme,Likely,severity_label,Extreme
+blizzard,Test,Update,Immediate,Extreme,Likely,certainty_label,Likely
+blizzard,Test,Update,Immediate,Extreme,Likely,reference_check,required
+blizzard,Test,Update,Immediate,Extreme,Likely,display_lane,test
