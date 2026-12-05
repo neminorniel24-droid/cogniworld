@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148178,Centerville,5307,Valid,H5,45.6,Fell,1956,43.200000,-96.916670,"(43.2, -96.91667)"
 148179,Cereseto,5308,Valid,H5,"6,460",Fell,1840,45.083330,8.300000,"(45.08333, 8.3)"
 148180,Chadong,5313,Valid,L6,"3,700",Fell,1998,28.533330,109.316670,"(28.53333, 109.31667)"
+148181,Chail,5314,Valid,H6,0.5,Fell,1814,25.366670,81.666670,"(25.36667, 81.66667)"
