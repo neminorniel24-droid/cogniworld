@@ -59,3 +59,13 @@ ice_storm,Test,Alert,Expected,Severe,Observed,severity_label,Severe
 ice_storm,Test,Alert,Expected,Severe,Observed,certainty_label,Observed
 ice_storm,Test,Alert,Expected,Severe,Observed,reference_check,optional
 ice_storm,Test,Alert,Expected,Severe,Observed,display_lane,test
+ice_storm,Test,Alert,Expected,Severe,Likely,delivery,offline_only
+ice_storm,Test,Alert,Expected,Severe,Likely,authority_verification,unverified
+ice_storm,Test,Alert,Expected,Severe,Likely,human_review,required
+ice_storm,Test,Alert,Expected,Severe,Likely,status_label,Test
+ice_storm,Test,Alert,Expected,Severe,Likely,message_label,Alert
+ice_storm,Test,Alert,Expected,Severe,Likely,urgency_label,Expected
+ice_storm,Test,Alert,Expected,Severe,Likely,severity_label,Severe
+ice_storm,Test,Alert,Expected,Severe,Likely,certainty_label,Likely
+ice_storm,Test,Alert,Expected,Severe,Likely,reference_check,optional
+ice_storm,Test,Alert,Expected,Severe,Likely,display_lane,test
