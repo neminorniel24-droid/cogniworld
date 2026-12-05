@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151057,Allan Hills A79055,1928,Valid,H6,15.3,Found,1979,-76.701950,159.368610,"(-76.70195, 159.36861)"
 151058,Allan Hills A80101,1929,Valid,L6,"8,725",Found,1980,-76.773890,159.275000,"(-76.77389, 159.275)"
 151059,Allan Hills A80102,1930,Valid,Eucrite-pmict,471.2,Found,1980,-76.690280,159.252500,"(-76.69028, 159.2525)"
+151060,Allan Hills A80103,1931,Valid,L6,535.9,Found,1980,-76.773890,159.276110,"(-76.77389, 159.27611)"
