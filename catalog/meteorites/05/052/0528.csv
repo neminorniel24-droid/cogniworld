@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174443,Northwest Africa 032,17042,Valid,Lunar (basalt),300,Found,1999,30.366670,-5.050000,"(30.36667, -5.05)"
 174444,Northwest Africa 033,17043,Valid,C3-ung,192,Found,1999,30.900000,-3.966670,"(30.9, -3.96667)"
 174445,Northwest Africa 034,17044,Valid,L4,"3,500",Found,1999,32.050000,-3.033330,"(32.05, -3.03333)"
+174446,Northwest Africa 035,17045,Valid,L6,950,Found,1999,27.166670,-9.500000,"(27.16667, -9.5)"
