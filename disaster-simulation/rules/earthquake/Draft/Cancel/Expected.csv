@@ -29,3 +29,13 @@ earthquake,Draft,Cancel,Expected,Extreme,Possible,severity_label,Extreme
 earthquake,Draft,Cancel,Expected,Extreme,Possible,certainty_label,Possible
 earthquake,Draft,Cancel,Expected,Extreme,Possible,reference_check,required
 earthquake,Draft,Cancel,Expected,Extreme,Possible,display_lane,draft
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,delivery,offline_only
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,authority_verification,unverified
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,human_review,required
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,status_label,Draft
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,message_label,Cancel
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,urgency_label,Expected
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,severity_label,Extreme
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,certainty_label,Unlikely
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,reference_check,required
+earthquake,Draft,Cancel,Expected,Extreme,Unlikely,display_lane,draft
