@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 177901,Northwest Africa 6477,52837,Valid,Eucrite-mmict,385,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 177902,Northwest Africa 6478,52838,Valid,LL6,437,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177903,Northwest Africa 6480,52840,Valid,LL6,60.1,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
