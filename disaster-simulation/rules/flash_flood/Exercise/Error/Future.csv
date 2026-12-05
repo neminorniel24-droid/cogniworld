@@ -179,3 +179,13 @@ flash_flood,Exercise,Error,Future,Minor,Possible,severity_label,Minor
 flash_flood,Exercise,Error,Future,Minor,Possible,certainty_label,Possible
 flash_flood,Exercise,Error,Future,Minor,Possible,reference_check,required
 flash_flood,Exercise,Error,Future,Minor,Possible,display_lane,exercise
+flash_flood,Exercise,Error,Future,Minor,Unlikely,delivery,offline_only
+flash_flood,Exercise,Error,Future,Minor,Unlikely,authority_verification,unverified
+flash_flood,Exercise,Error,Future,Minor,Unlikely,human_review,required
+flash_flood,Exercise,Error,Future,Minor,Unlikely,status_label,Exercise
+flash_flood,Exercise,Error,Future,Minor,Unlikely,message_label,Error
+flash_flood,Exercise,Error,Future,Minor,Unlikely,urgency_label,Future
+flash_flood,Exercise,Error,Future,Minor,Unlikely,severity_label,Minor
+flash_flood,Exercise,Error,Future,Minor,Unlikely,certainty_label,Unlikely
+flash_flood,Exercise,Error,Future,Minor,Unlikely,reference_check,required
+flash_flood,Exercise,Error,Future,Minor,Unlikely,display_lane,exercise
