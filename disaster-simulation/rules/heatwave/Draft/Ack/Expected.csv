@@ -69,3 +69,13 @@ heatwave,Draft,Ack,Expected,Severe,Likely,severity_label,Severe
 heatwave,Draft,Ack,Expected,Severe,Likely,certainty_label,Likely
 heatwave,Draft,Ack,Expected,Severe,Likely,reference_check,required
 heatwave,Draft,Ack,Expected,Severe,Likely,display_lane,draft
+heatwave,Draft,Ack,Expected,Severe,Possible,delivery,offline_only
+heatwave,Draft,Ack,Expected,Severe,Possible,authority_verification,unverified
+heatwave,Draft,Ack,Expected,Severe,Possible,human_review,required
+heatwave,Draft,Ack,Expected,Severe,Possible,status_label,Draft
+heatwave,Draft,Ack,Expected,Severe,Possible,message_label,Ack
+heatwave,Draft,Ack,Expected,Severe,Possible,urgency_label,Expected
+heatwave,Draft,Ack,Expected,Severe,Possible,severity_label,Severe
+heatwave,Draft,Ack,Expected,Severe,Possible,certainty_label,Possible
+heatwave,Draft,Ack,Expected,Severe,Possible,reference_check,required
+heatwave,Draft,Ack,Expected,Severe,Possible,display_lane,draft
