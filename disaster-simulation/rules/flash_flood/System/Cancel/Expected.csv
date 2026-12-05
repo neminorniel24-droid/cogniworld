@@ -219,3 +219,13 @@ flash_flood,System,Cancel,Expected,Unknown,Likely,severity_label,Unknown
 flash_flood,System,Cancel,Expected,Unknown,Likely,certainty_label,Likely
 flash_flood,System,Cancel,Expected,Unknown,Likely,reference_check,required
 flash_flood,System,Cancel,Expected,Unknown,Likely,display_lane,system
+flash_flood,System,Cancel,Expected,Unknown,Possible,delivery,offline_only
+flash_flood,System,Cancel,Expected,Unknown,Possible,authority_verification,unverified
+flash_flood,System,Cancel,Expected,Unknown,Possible,human_review,required
+flash_flood,System,Cancel,Expected,Unknown,Possible,status_label,System
+flash_flood,System,Cancel,Expected,Unknown,Possible,message_label,Cancel
+flash_flood,System,Cancel,Expected,Unknown,Possible,urgency_label,Expected
+flash_flood,System,Cancel,Expected,Unknown,Possible,severity_label,Unknown
+flash_flood,System,Cancel,Expected,Unknown,Possible,certainty_label,Possible
+flash_flood,System,Cancel,Expected,Unknown,Possible,reference_check,required
+flash_flood,System,Cancel,Expected,Unknown,Possible,display_lane,system
