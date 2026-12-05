@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157170,Duan,7735,Valid,Iron,,Found,,23.900000,108.100000,"(23.9, 108.1)"
 157171,Duchesne,7737,Valid,"Iron, IVA","22,700",Found,1906,40.383330,-110.866670,"(40.38333, -110.86667)"
 157172,Duel Hill (1854),7738,Valid,"Iron, IVA","21,800",Found,1854,35.850000,-82.700000,"(35.85, -82.7)"
+157173,Duel Hill (1873),7739,Valid,"Iron, IAB-MG","11,300",Found,1873,35.850000,-82.700000,"(35.85, -82.7)"
