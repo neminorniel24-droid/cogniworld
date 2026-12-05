@@ -19,3 +19,13 @@ sinkhole,Test,Alert,Immediate,Extreme,Likely,severity_label,Extreme
 sinkhole,Test,Alert,Immediate,Extreme,Likely,certainty_label,Likely
 sinkhole,Test,Alert,Immediate,Extreme,Likely,reference_check,optional
 sinkhole,Test,Alert,Immediate,Extreme,Likely,display_lane,test
+sinkhole,Test,Alert,Immediate,Extreme,Possible,delivery,offline_only
+sinkhole,Test,Alert,Immediate,Extreme,Possible,authority_verification,unverified
+sinkhole,Test,Alert,Immediate,Extreme,Possible,human_review,required
+sinkhole,Test,Alert,Immediate,Extreme,Possible,status_label,Test
+sinkhole,Test,Alert,Immediate,Extreme,Possible,message_label,Alert
+sinkhole,Test,Alert,Immediate,Extreme,Possible,urgency_label,Immediate
+sinkhole,Test,Alert,Immediate,Extreme,Possible,severity_label,Extreme
+sinkhole,Test,Alert,Immediate,Extreme,Possible,certainty_label,Possible
+sinkhole,Test,Alert,Immediate,Extreme,Possible,reference_check,optional
+sinkhole,Test,Alert,Immediate,Extreme,Possible,display_lane,test
