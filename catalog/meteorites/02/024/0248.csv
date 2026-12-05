@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160427,Frontier Mountain 95025,10710,Valid,H4(?),0.4,Found,1995,-72.996670,160.417220,"(-72.99667, 160.41722)"
 160428,Frontier Mountain 95027,10712,Valid,H5,0.9,Found,1995,-72.954170,160.436390,"(-72.95417, 160.43639)"
 160429,Frontier Mountain 95028,10713,Valid,Ureilite,13.9,Found,1995,-72.951110,160.513890,"(-72.95111, 160.51389)"
+160430,Frontier Mountain 95029,10714,Valid,Acapulcoite,8.3000000000000007,Found,1995,-72.991330,160.417000,"(-72.99133, 160.417)"
