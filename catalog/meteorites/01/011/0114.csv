@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153706,Dalgety Downs,5507,Valid,L4,"257,000",Found,1941,-25.333330,116.183330,"(-25.33333, 116.18333)"
 153707,Dalhart,5508,Valid,H5,"4,400",Found,1968,36.043330,-102.408330,"(36.04333, -102.40833)"
 153708,Dalton,5509,Valid,"Iron, IIIAB","53,000",Found,1879,34.800000,-84.983330,"(34.8, -84.98333)"
+153709,Danby Dry Lake,5510,Valid,H6,"8,991",Found,2000,34.216667,-115.050000,"(34.216667, -115.05)"
