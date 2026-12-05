@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174364,Neptune Mountains,16944,Valid,"Iron, IAB complex","1,070",Found,1964,-83.250000,-55.000000,"(-83.25, -55.0)"
 174365,Ness County (1894),16946,Valid,L6,"82,000",Found,1894,38.500000,-99.600000,"(38.5, -99.6)"
 174366,Ness County (1938),16947,Valid,H4,652,Found,1938,38.483330,-99.916670,"(38.48333, -99.91667)"
+174367,Ness County (c),16948,Valid,OC,399,Found,,,,
