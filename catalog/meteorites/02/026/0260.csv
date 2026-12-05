@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161027,Greenwell Springs,11195,Valid,LL4,664,Found,1987,30.515280,-91.012220,"(30.51528, -91.01222)"
 161028,Grein 001,11197,Valid,H3,710.3,Found,1997,21.229000,10.756330,"(21.229, 10.75633)"
 161029,Grein 002,11198,Valid,EL4/5,608.9,Found,1997,20.714500,11.115670,"(20.7145, 11.11567)"
+161030,Grein 003,11199,Valid,H6,490.6,Found,1997,20.567830,11.345830,"(20.56783, 11.34583)"
