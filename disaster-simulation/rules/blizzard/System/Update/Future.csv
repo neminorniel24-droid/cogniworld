@@ -189,3 +189,13 @@ blizzard,System,Update,Future,Minor,Unlikely,severity_label,Minor
 blizzard,System,Update,Future,Minor,Unlikely,certainty_label,Unlikely
 blizzard,System,Update,Future,Minor,Unlikely,reference_check,required
 blizzard,System,Update,Future,Minor,Unlikely,display_lane,system
+blizzard,System,Update,Future,Minor,Unknown,delivery,offline_only
+blizzard,System,Update,Future,Minor,Unknown,authority_verification,unverified
+blizzard,System,Update,Future,Minor,Unknown,human_review,required
+blizzard,System,Update,Future,Minor,Unknown,status_label,System
+blizzard,System,Update,Future,Minor,Unknown,message_label,Update
+blizzard,System,Update,Future,Minor,Unknown,urgency_label,Future
+blizzard,System,Update,Future,Minor,Unknown,severity_label,Minor
+blizzard,System,Update,Future,Minor,Unknown,certainty_label,Unknown
+blizzard,System,Update,Future,Minor,Unknown,reference_check,required
+blizzard,System,Update,Future,Minor,Unknown,display_lane,system
