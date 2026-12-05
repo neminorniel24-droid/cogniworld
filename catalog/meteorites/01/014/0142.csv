@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155139,Dhofar 1232,33924,Valid,H4,"1,088",Found,2005,18.895667,54.343556,"(18.895667, 54.343556)"
 155140,Dhofar 124,6909,Valid,H6,63,Found,2000,19.059330,54.546000,"(19.05933, 54.546)"
 155141,Dhofar 1243,33935,Valid,LL4,"2,510",Found,2005,18.875861,54.472611,"(18.875861, 54.472611)"
+155142,Dhofar 125,6910,Valid,Acapulcoite,"2,697",Found,2000,18.986670,54.600500,"(18.98667, 54.6005)"
