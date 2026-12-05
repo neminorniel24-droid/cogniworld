@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148029,Allegan,2276,Valid,H5,"32,000",Fell,1899,42.533330,-85.883330,"(42.53333, -85.88333)"
 148030,Allende,2278,Valid,CV3,"2,000,000",Fell,1969,26.966670,-105.316670,"(26.96667, -105.31667)"
 148031,Almahata Sitta,48915,Valid,Ureilite-an,"3,950",Fell,2008,20.745750,32.412750,"(20.74575, 32.41275)"
+148032,Alta'ameem,2284,Valid,LL5,"6,000",Fell,1977,35.273330,44.215560,"(35.27333, 44.21556)"
