@@ -139,3 +139,13 @@ rockfall,Actual,Alert,Unknown,Moderate,Unlikely,severity_label,Moderate
 rockfall,Actual,Alert,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 rockfall,Actual,Alert,Unknown,Moderate,Unlikely,reference_check,optional
 rockfall,Actual,Alert,Unknown,Moderate,Unlikely,display_lane,simulation_inbox
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,delivery,offline_only
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,authority_verification,unverified
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,human_review,required
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,status_label,Actual
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,message_label,Alert
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,urgency_label,Unknown
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,severity_label,Moderate
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,certainty_label,Unknown
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,reference_check,optional
+rockfall,Actual,Alert,Unknown,Moderate,Unknown,display_lane,simulation_inbox
