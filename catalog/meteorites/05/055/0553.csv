@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175686,Northwest Africa 2675,31142,Valid,L6,"3,354",Found,2004,,,
 175687,Northwest Africa 2676,33170,Valid,Mesosiderite,510,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175688,Northwest Africa 2677,31143,Valid,"Iron, IAB complex",100,Found,2004,,,
+175689,Northwest Africa 2678,33171,Valid,"Iron, IIAB",381,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
