@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151444,Ararki,45408,Valid,L5,"4,460",Found,2001,29.060000,74.440000,"(29.06, 74.44)"
 151445,Araslanovo,2324,Valid,L/LL5,"132,000",Found,1973,55.141670,48.200000,"(55.14167, 48.2)"
 151446,Arcadia,2326,Valid,LL6,"19,400",Found,1937,41.416670,-99.100000,"(41.41667, -99.1)"
+151447,Arch,2327,Valid,CV3,985.8,Found,1972,34.150000,-103.220000,"(34.15, -103.22)"
