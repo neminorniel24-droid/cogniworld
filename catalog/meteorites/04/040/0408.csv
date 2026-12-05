@@ -47,3 +47,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168446,Lewis Cliff 86540,13468,Valid,"Iron, IAB-sLH",21.1,Found,1986,-84.271210,161.351330,"(-84.27121, 161.35133)"
 168447,Lewis Cliff 86541,13469,Valid,L6,12.6,Found,1986,-84.235460,161.440990,"(-84.23546, 161.44099)"
 168448,Lewis Cliff 86542,13470,Valid,L5,25,Found,1986,-84.243330,161.438060,"(-84.24333, 161.43806)"
+168449,Lewis Cliff 86543,13471,Valid,H6,26.4,Found,1986,-84.234330,161.542260,"(-84.23433, 161.54226)"
