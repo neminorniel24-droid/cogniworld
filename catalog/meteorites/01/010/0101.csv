@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153071,Belgica 7902,4999,Valid,L6,13.66,Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
 153072,Belgica 7903,5000,Valid,L4,185.3,Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
 153073,Belgica 7904,5001,Valid,C2-ung,"1,234",Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
+153074,Belgica 7905,5002,Valid,L6,5.01,Found,1979,-72.583330,31.250000,"(-72.58333, 31.25)"
