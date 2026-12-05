@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148636,Modoc (1905),16711,Valid,L6,"35,000",Fell,1905,38.500000,-101.100000,"(38.5, -101.1)"
 148637,Mokoia,16713,Valid,CV3,"4,500",Fell,1908,-39.633330,174.400000,"(-39.63333, 174.4)"
 148638,Molina,16715,Valid,H5,"144,000",Fell,1858,38.116670,-1.166670,"(38.11667, -1.16667)"
+148639,Molteno,16717,Valid,Howardite,150,Fell,1953,-31.250000,26.466670,"(-31.25, 26.46667)"
