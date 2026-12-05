@@ -179,3 +179,13 @@ rockfall,Test,Update,Past,Minor,Possible,severity_label,Minor
 rockfall,Test,Update,Past,Minor,Possible,certainty_label,Possible
 rockfall,Test,Update,Past,Minor,Possible,reference_check,required
 rockfall,Test,Update,Past,Minor,Possible,display_lane,test
+rockfall,Test,Update,Past,Minor,Unlikely,delivery,offline_only
+rockfall,Test,Update,Past,Minor,Unlikely,authority_verification,unverified
+rockfall,Test,Update,Past,Minor,Unlikely,human_review,required
+rockfall,Test,Update,Past,Minor,Unlikely,status_label,Test
+rockfall,Test,Update,Past,Minor,Unlikely,message_label,Update
+rockfall,Test,Update,Past,Minor,Unlikely,urgency_label,Past
+rockfall,Test,Update,Past,Minor,Unlikely,severity_label,Minor
+rockfall,Test,Update,Past,Minor,Unlikely,certainty_label,Unlikely
+rockfall,Test,Update,Past,Minor,Unlikely,reference_check,required
+rockfall,Test,Update,Past,Minor,Unlikely,display_lane,test
