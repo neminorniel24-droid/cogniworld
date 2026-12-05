@@ -99,3 +99,13 @@ cold_wave,System,Ack,Unknown,Severe,Unknown,severity_label,Severe
 cold_wave,System,Ack,Unknown,Severe,Unknown,certainty_label,Unknown
 cold_wave,System,Ack,Unknown,Severe,Unknown,reference_check,required
 cold_wave,System,Ack,Unknown,Severe,Unknown,display_lane,system
+cold_wave,System,Ack,Unknown,Moderate,Observed,delivery,offline_only
+cold_wave,System,Ack,Unknown,Moderate,Observed,authority_verification,unverified
+cold_wave,System,Ack,Unknown,Moderate,Observed,human_review,required
+cold_wave,System,Ack,Unknown,Moderate,Observed,status_label,System
+cold_wave,System,Ack,Unknown,Moderate,Observed,message_label,Ack
+cold_wave,System,Ack,Unknown,Moderate,Observed,urgency_label,Unknown
+cold_wave,System,Ack,Unknown,Moderate,Observed,severity_label,Moderate
+cold_wave,System,Ack,Unknown,Moderate,Observed,certainty_label,Observed
+cold_wave,System,Ack,Unknown,Moderate,Observed,reference_check,required
+cold_wave,System,Ack,Unknown,Moderate,Observed,display_lane,system
