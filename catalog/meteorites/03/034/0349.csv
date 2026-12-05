@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165480,Lanton,12463,Valid,"Iron, IIIAB","13,780",Found,1932,36.533330,-91.800000,"(36.53333, -91.8)"
 165481,LaPaz Icefield 02200,12467,Valid,LL5,"4,013.1",Found,2002,,,
 165482,LaPaz Icefield 02201,12468,Valid,LL5,"4,820.8999999999996",Found,2002,,,
+165483,LaPaz Icefield 02202,12469,Valid,LL5,"7,277.3",Found,2002,,,
