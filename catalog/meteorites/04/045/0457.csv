@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170889,Maldyak,15396,Valid,"Iron, IIIAB",992,Found,1939,63.333330,148.166670,"(63.33333, 148.16667)"
 170890,Maltahöhe,15399,Valid,"Iron, IAB-sLM","22,270",Found,1991,-24.916670,16.983330,"(-24.91667, 16.98333)"
 170891,Mandalay Spring,57454,Valid,L6,"2,854",Found,2012,40.892010,-118.553190,"(40.89201, -118.55319)"
+170892,Mangalo,15404,Valid,L6,"1,050",Found,1975,-33.566670,136.650000,"(-33.56667, 136.65)"
