@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 158254,Elephant Moraine 90241,8650,Valid,L6,9.1,Found,1990,-76.286820,156.450750,"(-76.28682, 156.45075)"
 158255,Elephant Moraine 90242,8651,Valid,L6,15.3,Found,1990,-76.274820,156.490480,"(-76.27482, 156.49048)"
 158256,Graves Nunataks 06204,46061,Valid,L5,84.5,Found,2006,,,
+158257,Elephant Moraine 90243,8652,Valid,L6,21.7,Found,1990,-76.266410,156.403770,"(-76.26641, 156.40377)"
