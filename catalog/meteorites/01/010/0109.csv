@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153467,Chuckwalla,5361,Valid,"Iron, IAB-MG","1,802",Found,1992,35.250000,-118.090670,"(35.25, -118.09067)"
 153468,Chulafinnee,5362,Valid,"Iron, IIIAB","16,220",Found,1873,33.500000,-85.666670,"(33.5, -85.66667)"
 153469,Chupaderos,5363,Valid,"Iron, IIIAB","24,300,000",Found,1852,27.000000,-105.100000,"(27.0, -105.1)"
+153470,Cimarron,5365,Valid,CM2,,Found,1948,37.850000,-100.350000,"(37.85, -100.35)"
