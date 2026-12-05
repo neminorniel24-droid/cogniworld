@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149010,Trebbin,24042,Valid,LL6,"1,250",Fell,1988,52.216670,13.166670,"(52.21667, 13.16667)"
 149011,Trenzano,24046,Valid,H3/4,"11,800",Fell,1856,45.466670,10.000000,"(45.46667, 10.0)"
 149012,Treysa,24050,Valid,"Iron, IIIAB-an","63,000",Fell,1916,50.916670,9.183330,"(50.91667, 9.18333)"
+149013,Tromøy,24053,Valid,H,357.4,Fell,1950,58.473330,8.866670,"(58.47333, 8.86667)"
