@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 157651,Elephant Moraine 86802,8050,Valid,H4,29.6,Found,1986,-76.328620,157.227180,"(-76.32862, 157.22718)"
 157652,Elephant Moraine 87500,8051,Valid,Mesosiderite-B,"8,132",Found,1987,-76.050290,156.070130,"(-76.05029, 156.07013)"
+157653,Elephant Moraine 87501,8052,Valid,Mesosiderite,"4,403",Found,1987,-76.043250,156.086940,"(-76.04325, 156.08694)"
