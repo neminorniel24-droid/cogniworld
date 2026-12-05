@@ -29,3 +29,13 @@ lahar,Exercise,Alert,Expected,Extreme,Possible,severity_label,Extreme
 lahar,Exercise,Alert,Expected,Extreme,Possible,certainty_label,Possible
 lahar,Exercise,Alert,Expected,Extreme,Possible,reference_check,optional
 lahar,Exercise,Alert,Expected,Extreme,Possible,display_lane,exercise
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,delivery,offline_only
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,authority_verification,unverified
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,human_review,required
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,status_label,Exercise
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,message_label,Alert
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,urgency_label,Expected
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,severity_label,Extreme
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,certainty_label,Unlikely
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,reference_check,optional
+lahar,Exercise,Alert,Expected,Extreme,Unlikely,display_lane,exercise
