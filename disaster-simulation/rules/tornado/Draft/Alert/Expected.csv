@@ -19,3 +19,13 @@ tornado,Draft,Alert,Expected,Extreme,Likely,severity_label,Extreme
 tornado,Draft,Alert,Expected,Extreme,Likely,certainty_label,Likely
 tornado,Draft,Alert,Expected,Extreme,Likely,reference_check,optional
 tornado,Draft,Alert,Expected,Extreme,Likely,display_lane,draft
+tornado,Draft,Alert,Expected,Extreme,Possible,delivery,offline_only
+tornado,Draft,Alert,Expected,Extreme,Possible,authority_verification,unverified
+tornado,Draft,Alert,Expected,Extreme,Possible,human_review,required
+tornado,Draft,Alert,Expected,Extreme,Possible,status_label,Draft
+tornado,Draft,Alert,Expected,Extreme,Possible,message_label,Alert
+tornado,Draft,Alert,Expected,Extreme,Possible,urgency_label,Expected
+tornado,Draft,Alert,Expected,Extreme,Possible,severity_label,Extreme
+tornado,Draft,Alert,Expected,Extreme,Possible,certainty_label,Possible
+tornado,Draft,Alert,Expected,Extreme,Possible,reference_check,optional
+tornado,Draft,Alert,Expected,Extreme,Possible,display_lane,draft
