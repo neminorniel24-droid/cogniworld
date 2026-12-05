@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153470,Cimarron,5365,Valid,CM2,,Found,1948,37.850000,-100.350000,"(37.85, -100.35)"
 153471,Cincinnati,5366,Valid,"Iron, IIAB","1,500",Found,1870,39.116670,-84.500000,"(39.11667, -84.5)"
 153472,Circle Back,5367,Valid,L6,"2,268",Found,1977,34.028060,-102.680000,"(34.02806, -102.68)"
+153473,Clarendon (a),5369,Valid,H5,"1,964",Found,1979,34.905000,-100.913330,"(34.905, -100.91333)"
