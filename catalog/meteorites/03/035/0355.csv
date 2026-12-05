@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165757,LaPaz Icefield 031037,35780,Relict,Fusion crust,0.1,Found,2003,,,
 165758,LaPaz Icefield 031038,34823,Valid,LL5,0.49,Found,2003,,,
 165759,LaPaz Icefield 031039,34824,Valid,L5,2.7,Found,2003,,,
+165760,LaPaz Icefield 031040,34825,Valid,H5,21.3,Found,2003,,,
