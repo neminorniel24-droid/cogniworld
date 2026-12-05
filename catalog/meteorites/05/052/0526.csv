@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174326,Murphy,16881,Valid,"Iron, IIAB","7,700",Found,1899,35.100000,-84.033330,"(35.1, -84.03333)"
 174327,Murzuq Idhån,16883,Valid,H4,35,Found,1997,23.800000,12.316670,"(23.8, 12.31667)"
 174328,Muslyumovo,16884,Valid,H4,"10,580",Found,1964,55.300000,53.200000,"(55.3, 53.2)"
+174329,Mut,30757,Valid,H5,"1,800",Found,2003,25.599830,28.452170,"(25.59983, 28.45217)"
