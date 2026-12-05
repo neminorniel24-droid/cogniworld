@@ -49,3 +49,13 @@ snowstorm,Draft,Cancel,Unknown,Extreme,Unknown,severity_label,Extreme
 snowstorm,Draft,Cancel,Unknown,Extreme,Unknown,certainty_label,Unknown
 snowstorm,Draft,Cancel,Unknown,Extreme,Unknown,reference_check,required
 snowstorm,Draft,Cancel,Unknown,Extreme,Unknown,display_lane,draft
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,delivery,offline_only
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,authority_verification,unverified
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,human_review,required
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,status_label,Draft
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,message_label,Cancel
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,urgency_label,Unknown
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,severity_label,Severe
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,certainty_label,Observed
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,reference_check,required
+snowstorm,Draft,Cancel,Unknown,Severe,Observed,display_lane,draft
