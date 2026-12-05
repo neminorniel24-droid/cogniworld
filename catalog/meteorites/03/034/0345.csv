@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165258,Jiddat al Harasis 796,56528,Valid,L5,22.8,Found,,19.808610,55.748610,"(19.80861, 55.74861)"
 165259,Jiddat al Harasis 797,56530,Valid,L5,249,Found,,19.733060,55.571110,"(19.73306, 55.57111)"
 165260,Jiddat al Harasis 798,56649,Valid,Mesosiderite,16.600000000000001,Found,2001,19.975000,56.424450,"(19.975, 56.42445)"
+165261,Jiddat al Harasis 799,57428,Valid,LL6,212,Found,2012,19.772780,56.389820,"(19.77278, 56.38982)"
