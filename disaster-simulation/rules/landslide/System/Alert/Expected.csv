@@ -39,3 +39,13 @@ landslide,System,Alert,Expected,Extreme,Unlikely,severity_label,Extreme
 landslide,System,Alert,Expected,Extreme,Unlikely,certainty_label,Unlikely
 landslide,System,Alert,Expected,Extreme,Unlikely,reference_check,optional
 landslide,System,Alert,Expected,Extreme,Unlikely,display_lane,system
+landslide,System,Alert,Expected,Extreme,Unknown,delivery,offline_only
+landslide,System,Alert,Expected,Extreme,Unknown,authority_verification,unverified
+landslide,System,Alert,Expected,Extreme,Unknown,human_review,required
+landslide,System,Alert,Expected,Extreme,Unknown,status_label,System
+landslide,System,Alert,Expected,Extreme,Unknown,message_label,Alert
+landslide,System,Alert,Expected,Extreme,Unknown,urgency_label,Expected
+landslide,System,Alert,Expected,Extreme,Unknown,severity_label,Extreme
+landslide,System,Alert,Expected,Extreme,Unknown,certainty_label,Unknown
+landslide,System,Alert,Expected,Extreme,Unknown,reference_check,optional
+landslide,System,Alert,Expected,Extreme,Unknown,display_lane,system
