@@ -45,3 +45,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160994,Great Bend,11180,Valid,H6,"28,770",Found,1983,38.395000,-98.915830,"(38.395, -98.91583)"
 160995,Great Sand Sea 001,11181,Valid,L6,130,Found,1991,26.200000,25.666670,"(26.2, 25.66667)"
 160996,Great Sand Sea 002,11182,Valid,L6,135,Found,1991,25.500000,25.416670,"(25.5, 25.41667)"
+160997,Great Sand Sea 003,11183,Valid,Iron,110,Found,1991,26.050000,25.666670,"(26.05, 25.66667)"
