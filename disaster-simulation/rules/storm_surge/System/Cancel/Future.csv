@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+storm_surge,System,Cancel,Future,Extreme,Observed,delivery,offline_only
+storm_surge,System,Cancel,Future,Extreme,Observed,authority_verification,unverified
+storm_surge,System,Cancel,Future,Extreme,Observed,human_review,required
+storm_surge,System,Cancel,Future,Extreme,Observed,status_label,System
+storm_surge,System,Cancel,Future,Extreme,Observed,message_label,Cancel
+storm_surge,System,Cancel,Future,Extreme,Observed,urgency_label,Future
+storm_surge,System,Cancel,Future,Extreme,Observed,severity_label,Extreme
+storm_surge,System,Cancel,Future,Extreme,Observed,certainty_label,Observed
+storm_surge,System,Cancel,Future,Extreme,Observed,reference_check,required
+storm_surge,System,Cancel,Future,Extreme,Observed,display_lane,system
