@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148797,Piquetberg,18832,Valid,H,37,Fell,1881,-32.866670,18.716670,"(-32.86667, 18.71667)"
 148798,Pirgunje,18834,Valid,L6,842,Fell,1882,25.800000,88.450000,"(25.8, 88.45)"
 148799,Pirthalla,18835,Valid,H6,"1,161",Fell,1884,29.583330,76.000000,"(29.58333, 76.0)"
+148800,Pitts,18837,Valid,"Iron, IAB-ung","3,760",Fell,1921,31.950000,-83.516670,"(31.95, -83.51667)"
