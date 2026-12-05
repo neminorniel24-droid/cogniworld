@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 163969,Hajmah (b),11475,Valid,L6,890.6,Found,1958,19.916670,56.250000,"(19.91667, 56.25)"
 163970,Hajmah (c),11476,Valid,L5/6,"1,132",Found,1958,19.916670,56.250000,"(19.91667, 56.25)"
 163971,Hale Center (no. 1),11477,Valid,L5,610,Found,1936,34.050000,-101.750000,"(34.05, -101.75)"
+163972,Hale Center (no. 2),11478,Valid,H4,695,Found,1936,34.050000,-101.750000,"(34.05, -101.75)"
