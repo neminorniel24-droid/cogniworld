@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157163,Dougherty,7724,Valid,L6,"1,113",Found,2002,33.979170,-101.200000,"(33.97917, -101.2)"
 157164,Doyleville,7727,Valid,H5,112,Found,1887,38.416670,-106.583330,"(38.41667, -106.58333)"
 157165,Drayton,7729,Valid,H4/5,"2,350",Found,1982,48.666670,-97.116670,"(48.66667, -97.11667)"
+157166,Dresden (Kansas),7730,Valid,H5,"6,760",Found,1953,39.616670,-100.463060,"(39.61667, -100.46306)"
