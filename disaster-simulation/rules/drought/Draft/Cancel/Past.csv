@@ -39,3 +39,13 @@ drought,Draft,Cancel,Past,Extreme,Unlikely,severity_label,Extreme
 drought,Draft,Cancel,Past,Extreme,Unlikely,certainty_label,Unlikely
 drought,Draft,Cancel,Past,Extreme,Unlikely,reference_check,required
 drought,Draft,Cancel,Past,Extreme,Unlikely,display_lane,draft
+drought,Draft,Cancel,Past,Extreme,Unknown,delivery,offline_only
+drought,Draft,Cancel,Past,Extreme,Unknown,authority_verification,unverified
+drought,Draft,Cancel,Past,Extreme,Unknown,human_review,required
+drought,Draft,Cancel,Past,Extreme,Unknown,status_label,Draft
+drought,Draft,Cancel,Past,Extreme,Unknown,message_label,Cancel
+drought,Draft,Cancel,Past,Extreme,Unknown,urgency_label,Past
+drought,Draft,Cancel,Past,Extreme,Unknown,severity_label,Extreme
+drought,Draft,Cancel,Past,Extreme,Unknown,certainty_label,Unknown
+drought,Draft,Cancel,Past,Extreme,Unknown,reference_check,required
+drought,Draft,Cancel,Past,Extreme,Unknown,display_lane,draft
