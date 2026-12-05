@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148861,Rodach,22642,Valid,Stone-uncl,"2,900",Fell,1775,50.350000,10.800000,"(50.35, 10.8)"
 148862,Rose City,22766,Valid,H5,"10,600",Fell,1921,44.516670,-83.950000,"(44.51667, -83.95)"
 148863,Rowton,22773,Valid,"Iron, IIIAB","3,500",Fell,1876,52.766670,-2.516670,"(52.76667, -2.51667)"
+148864,Ruhobobo,22780,Valid,L6,465.5,Fell,1976,-1.450000,29.833330,"(-1.45, 29.83333)"
