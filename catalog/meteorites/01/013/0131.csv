@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154581,Dar al Gani 809,6356,Valid,L6,97.8,Found,2000,26.998170,16.439670,"(26.99817, 16.43967)"
 154582,Dar al Gani 810,6357,Valid,L6,64,Found,2000,26.974830,16.390170,"(26.97483, 16.39017)"
 154583,Dar al Gani 811,6358,Valid,H5,60,Found,2000,26.994170,16.451830,"(26.99417, 16.45183)"
+154584,Dar al Gani 812,6359,Valid,H5,"2,022",Found,2000,26.958670,16.455500,"(26.95867, 16.4555)"
