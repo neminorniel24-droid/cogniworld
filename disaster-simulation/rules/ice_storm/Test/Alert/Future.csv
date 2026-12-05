@@ -169,3 +169,13 @@ ice_storm,Test,Alert,Future,Minor,Likely,severity_label,Minor
 ice_storm,Test,Alert,Future,Minor,Likely,certainty_label,Likely
 ice_storm,Test,Alert,Future,Minor,Likely,reference_check,optional
 ice_storm,Test,Alert,Future,Minor,Likely,display_lane,test
+ice_storm,Test,Alert,Future,Minor,Possible,delivery,offline_only
+ice_storm,Test,Alert,Future,Minor,Possible,authority_verification,unverified
+ice_storm,Test,Alert,Future,Minor,Possible,human_review,required
+ice_storm,Test,Alert,Future,Minor,Possible,status_label,Test
+ice_storm,Test,Alert,Future,Minor,Possible,message_label,Alert
+ice_storm,Test,Alert,Future,Minor,Possible,urgency_label,Future
+ice_storm,Test,Alert,Future,Minor,Possible,severity_label,Minor
+ice_storm,Test,Alert,Future,Minor,Possible,certainty_label,Possible
+ice_storm,Test,Alert,Future,Minor,Possible,reference_check,optional
+ice_storm,Test,Alert,Future,Minor,Possible,display_lane,test
