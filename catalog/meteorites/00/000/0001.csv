@@ -22,3 +22,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148071,Ban Rong Du,4934,Valid,"Iron, ungrouped","16,700",Fell,1993,16.666670,101.183330,"(16.66667, 101.18333)"
 148072,Bandong,4935,Valid,LL6,"11,500",Fell,1871,-6.916670,107.600000,"(-6.91667, 107.6)"
 148073,Bansur,4936,Valid,L6,"15,000",Fell,1892,27.700000,76.333330,"(27.7, 76.33333)"
+148074,Banswal,4937,Valid,L5,14,Fell,1913,30.400000,78.200000,"(30.4, 78.2)"
