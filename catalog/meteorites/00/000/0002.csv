@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148108,Beyrout,5035,Valid,LL3.8,"1,100",Fell,1921,33.883330,35.500000,"(33.88333, 35.5)"
 148109,Bhagur,5037,Valid,L6,18,Fell,1877,20.883330,74.833330,"(20.88333, 74.83333)"
 148110,Bhawad,36591,Valid,LL6,678,Fell,2002,26.508330,73.115280,"(26.50833, 73.11528)"
+148111,Bherai,5039,Valid,L6,100,Fell,1893,20.833330,71.466670,"(20.83333, 71.46667)"
