@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148958,Stolzenau,23726,Valid,Stone-uncl,,Fell,1647,52.533330,9.050000,"(52.53333, 9.05)"
 148959,Stratford,23728,Valid,L6,50,Fell,1974,41.200000,-73.133330,"(41.2, -73.13333)"
 148960,Strathmore,23729,Valid,L6,"13,400",Fell,1917,56.583330,-3.250000,"(56.58333, -3.25)"
+148961,Stretchleigh,23732,Valid,Stone-uncl,"10,400",Fell,1623,50.383330,-3.950000,"(50.38333, -3.95)"
