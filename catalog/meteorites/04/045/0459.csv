@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 170951,Metameur 001,44719,Valid,LL6,748,Found,2005,33.350000,10.400000,"(33.35, 10.4)"
 170952,Metameur 002,44720,Valid,H4,17,Found,2005,33.350000,10.433330,"(33.35, 10.43333)"
+170953,Metameur 003,44721,Valid,L4,126,Found,2005,33.403330,10.458330,"(33.40333, 10.45833)"
