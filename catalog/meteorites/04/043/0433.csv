@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 169651,Livingston (Montana),14668,Valid,"Iron, IIIAB","1,600",Found,1936,45.600000,-110.583330,"(45.6, -110.58333)"
 169652,Livingston (Tennessee),14669,Valid,"Iron, IAB-ung",235,Found,1937,36.416670,-85.250000,"(36.41667, -85.25)"
+169653,Lixian,56075,Valid,"Iron, IIAB","43,000",Found,2005,29.851670,111.598330,"(29.85167, 111.59833)"
