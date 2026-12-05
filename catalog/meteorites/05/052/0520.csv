@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174038,Miller Range 090960,55223,Valid,LL6,1.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174039,Miller Range 090961,55224,Valid,L6,1,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174040,Miller Range 090962,55225,Valid,L5,1.8,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+174041,Miller Range 090963,55226,Valid,Achondrite-ung,2.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
