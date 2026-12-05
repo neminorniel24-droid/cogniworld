@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176966,Northwest Africa 4814,45738,Valid,R4,"1,120",Found,2006,,,
 176967,Northwest Africa 4815,45739,Valid,LL4,59,Found,2006,,,
 176968,Northwest Africa 4816,45740,Valid,Acapulcoite,63,Found,2006,,,
+176969,Northwest Africa 4817,45741,Valid,CV3,683,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
