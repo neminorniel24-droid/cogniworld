@@ -219,3 +219,13 @@ ice_storm,Actual,Error,Expected,Unknown,Likely,severity_label,Unknown
 ice_storm,Actual,Error,Expected,Unknown,Likely,certainty_label,Likely
 ice_storm,Actual,Error,Expected,Unknown,Likely,reference_check,required
 ice_storm,Actual,Error,Expected,Unknown,Likely,display_lane,simulation_inbox
+ice_storm,Actual,Error,Expected,Unknown,Possible,delivery,offline_only
+ice_storm,Actual,Error,Expected,Unknown,Possible,authority_verification,unverified
+ice_storm,Actual,Error,Expected,Unknown,Possible,human_review,required
+ice_storm,Actual,Error,Expected,Unknown,Possible,status_label,Actual
+ice_storm,Actual,Error,Expected,Unknown,Possible,message_label,Error
+ice_storm,Actual,Error,Expected,Unknown,Possible,urgency_label,Expected
+ice_storm,Actual,Error,Expected,Unknown,Possible,severity_label,Unknown
+ice_storm,Actual,Error,Expected,Unknown,Possible,certainty_label,Possible
+ice_storm,Actual,Error,Expected,Unknown,Possible,reference_check,required
+ice_storm,Actual,Error,Expected,Unknown,Possible,display_lane,simulation_inbox
