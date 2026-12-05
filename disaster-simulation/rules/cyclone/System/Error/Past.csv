@@ -19,3 +19,13 @@ cyclone,System,Error,Past,Extreme,Likely,severity_label,Extreme
 cyclone,System,Error,Past,Extreme,Likely,certainty_label,Likely
 cyclone,System,Error,Past,Extreme,Likely,reference_check,required
 cyclone,System,Error,Past,Extreme,Likely,display_lane,system
+cyclone,System,Error,Past,Extreme,Possible,delivery,offline_only
+cyclone,System,Error,Past,Extreme,Possible,authority_verification,unverified
+cyclone,System,Error,Past,Extreme,Possible,human_review,required
+cyclone,System,Error,Past,Extreme,Possible,status_label,System
+cyclone,System,Error,Past,Extreme,Possible,message_label,Error
+cyclone,System,Error,Past,Extreme,Possible,urgency_label,Past
+cyclone,System,Error,Past,Extreme,Possible,severity_label,Extreme
+cyclone,System,Error,Past,Extreme,Possible,certainty_label,Possible
+cyclone,System,Error,Past,Extreme,Possible,reference_check,required
+cyclone,System,Error,Past,Extreme,Possible,display_lane,system
