@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148495,Konovo,12344,Valid,LL5,90,Fell,1931,42.516670,26.166670,"(42.51667, 26.16667)"
 148496,Košice,53810,Valid,H5,"4,300",Fell,2010,48.763670,21.176330,"(48.76367, 21.17633)"
 148497,Krähenberg,12353,Valid,LL5,"16,500",Fell,1869,49.326940,7.464720,"(49.32694, 7.46472)"
+148498,Krasnoi-Ugol,12355,Valid,L6,"2,440",Fell,1829,54.033330,40.900000,"(54.03333, 40.9)"
