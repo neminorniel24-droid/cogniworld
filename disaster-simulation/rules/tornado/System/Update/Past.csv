@@ -149,3 +149,13 @@ tornado,System,Update,Past,Moderate,Unknown,severity_label,Moderate
 tornado,System,Update,Past,Moderate,Unknown,certainty_label,Unknown
 tornado,System,Update,Past,Moderate,Unknown,reference_check,required
 tornado,System,Update,Past,Moderate,Unknown,display_lane,system
+tornado,System,Update,Past,Minor,Observed,delivery,offline_only
+tornado,System,Update,Past,Minor,Observed,authority_verification,unverified
+tornado,System,Update,Past,Minor,Observed,human_review,required
+tornado,System,Update,Past,Minor,Observed,status_label,System
+tornado,System,Update,Past,Minor,Observed,message_label,Update
+tornado,System,Update,Past,Minor,Observed,urgency_label,Past
+tornado,System,Update,Past,Minor,Observed,severity_label,Minor
+tornado,System,Update,Past,Minor,Observed,certainty_label,Observed
+tornado,System,Update,Past,Minor,Observed,reference_check,required
+tornado,System,Update,Past,Minor,Observed,display_lane,system
