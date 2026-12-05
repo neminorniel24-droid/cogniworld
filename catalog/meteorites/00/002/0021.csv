@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149087,Yardymly,30352,Valid,"Iron, IAB complex","150,200",Fell,1959,38.933330,48.250000,"(38.93333, 48.25)"
 149088,Yatoor,30358,Valid,H5,"13,600",Fell,1852,14.300000,79.766670,"(14.3, 79.76667)"
 149089,Yonozu,30366,Valid,H4/5,"31,650",Fell,1837,37.750000,139.000000,"(37.75, 139.0)"
+149090,Yorktown (New York),30370,Valid,L5,250,Fell,1869,41.283330,-73.816670,"(41.28333, -73.81667)"
