@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148262,Dundrum,7745,Valid,H5,"2,270",Fell,1865,52.550000,-8.033330,"(52.55, -8.03333)"
 148263,Dunhua,7749,Valid,Stone-uncl,,Fell,1976,43.333330,128.250000,"(43.33333, 128.25)"
 148264,Durala,7750,Valid,L6,"13,200",Fell,1815,30.300000,76.633330,"(30.3, 76.63333)"
+148265,Duruma,7752,Valid,L6,577,Fell,1853,-4.000000,39.500000,"(-4.0, 39.5)"
