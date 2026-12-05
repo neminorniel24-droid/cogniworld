@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160353,Frontier Mountain 93001,10632,Valid,Acapulcoite/Lodranite,4.8600000000000003,Found,1993,-72.955560,160.491390,"(-72.95556, 160.49139)"
 160354,Frontier Mountain 93002,10633,Valid,H6,665.2,Found,1993,-72.968060,160.423060,"(-72.96806, 160.42306)"
 160355,Frontier Mountain 93003,10634,Valid,L6,65.25,Found,1993,-72.955830,160.466940,"(-72.95583, 160.46694)"
+160356,Frontier Mountain 93004,10635,Valid,H5,2.38,Found,1993,-72.952780,160.526940,"(-72.95278, 160.52694)"
