@@ -179,3 +179,13 @@ snowstorm,Actual,Ack,Expected,Minor,Possible,severity_label,Minor
 snowstorm,Actual,Ack,Expected,Minor,Possible,certainty_label,Possible
 snowstorm,Actual,Ack,Expected,Minor,Possible,reference_check,required
 snowstorm,Actual,Ack,Expected,Minor,Possible,display_lane,simulation_inbox
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,delivery,offline_only
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,authority_verification,unverified
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,human_review,required
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,status_label,Actual
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,message_label,Ack
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,urgency_label,Expected
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,severity_label,Minor
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,certainty_label,Unlikely
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,reference_check,required
+snowstorm,Actual,Ack,Expected,Minor,Unlikely,display_lane,simulation_inbox
