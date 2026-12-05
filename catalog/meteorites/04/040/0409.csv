@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168461,Lewis Cliff 87008,13483,Valid,CM2,1.4,Found,1987,-84.342550,161.356960,"(-84.34255, 161.35696)"
 168462,Lewis Cliff 87009,13484,Valid,CK6,50.5,Found,1987,-84.356880,161.291480,"(-84.35688, 161.29148)"
 168463,Lewis Cliff 87010,13485,Valid,Eucrite-unbr,2.6,Found,1987,-84.340370,161.400750,"(-84.34037, 161.40075)"
+168464,Lewis Cliff 87011,13486,Valid,Aubrite,1,Found,1987,-84.344150,161.466750,"(-84.34415, 161.46675)"
