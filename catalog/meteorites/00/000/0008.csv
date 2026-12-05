@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148425,Jonzac,12202,Valid,Eucrite-mmict,"5,000",Fell,1819,45.433330,-0.450000,"(45.43333, -0.45)"
 148426,Juancheng,12203,Valid,H5,"100,000",Fell,1997,35.500000,115.416670,"(35.5, 115.41667)"
 148427,Judesegeri,12207,Valid,H6,680,Fell,1876,12.850000,76.800000,"(12.85, 76.8)"
+148428,Jumapalo,12209,Valid,L6,"32,490",Fell,1984,-7.716670,111.200000,"(-7.71667, 111.2)"
