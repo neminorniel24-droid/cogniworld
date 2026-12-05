@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170893,Mangum,55331,Valid,H4,750,Found,2008,34.849000,-99.704000,"(34.849, -99.704)"
 170894,Manitouwabing,15406,Valid,"Iron, IIIAB","39,000",Found,1962,45.440000,-79.875560,"(45.44, -79.87556)"
 170895,Manlai,15407,Valid,"Iron, ungrouped","166,800",Found,1954,44.333330,106.500000,"(44.33333, 106.5)"
+170896,Mantos Blancos,15408,Valid,"Iron, IVA","10,300",Found,1876,-23.450000,-70.116670,"(-23.45, -70.11667)"
