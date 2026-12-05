@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148856,Rio Negro,22611,Valid,L4,"1,310",Fell,1934,-26.100000,-49.800000,"(-26.1, -49.8)"
 148857,Rivolta de Bassi,22614,Valid,Stone-uncl,103.3,Fell,1490,45.483330,9.516670,"(45.48333, 9.51667)"
 148858,Rochester,22637,Valid,H6,340,Fell,1876,41.083330,-86.283330,"(41.08333, -86.28333)"
+148859,Rockhampton,22640,Valid,Stone-uncl,"1,641",Fell,1895,-23.383330,150.516670,"(-23.38333, 150.51667)"
