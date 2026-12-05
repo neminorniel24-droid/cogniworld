@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 168123,Lewis Cliff 86209,13147,Valid,H5,12.4,Found,1986,-84.273770,161.686910,"(-84.27377, 161.68691)"
 168124,Lewis Cliff 86210,13148,Valid,Mesosiderite,9.1999999999999993,Found,1986,-84.255920,161.372100,"(-84.25592, 161.3721)"
 168125,Lewis Cliff 86211,13149,Valid,"Iron, ungrouped",163.1,Found,1986,-84.311770,161.251710,"(-84.31177, 161.25171)"
+168126,Lewis Cliff 86212,13150,Valid,H6,5.5,Found,1986,-84.254490,161.364130,"(-84.25449, 161.36413)"
