@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174205,Mount Howe 10920,56960,Valid,LL5,711.3,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
 174206,Mount Howe 88400,16775,Valid,H6,"2,104.1999999999998",Found,1988,-87.366670,-149.500000,"(-87.36667, -149.5)"
 174207,Mount Howe 88401,16776,Valid,Eucrite-br,"1,622.7",Found,1988,-87.366670,-149.500000,"(-87.36667, -149.5)"
+174208,Mount Howe 88402,16777,Valid,H5,21.9,Found,1988,-87.366670,-149.500000,"(-87.36667, -149.5)"
