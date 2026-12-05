@@ -119,3 +119,13 @@ flash_flood,System,Error,Expected,Moderate,Likely,severity_label,Moderate
 flash_flood,System,Error,Expected,Moderate,Likely,certainty_label,Likely
 flash_flood,System,Error,Expected,Moderate,Likely,reference_check,required
 flash_flood,System,Error,Expected,Moderate,Likely,display_lane,system
+flash_flood,System,Error,Expected,Moderate,Possible,delivery,offline_only
+flash_flood,System,Error,Expected,Moderate,Possible,authority_verification,unverified
+flash_flood,System,Error,Expected,Moderate,Possible,human_review,required
+flash_flood,System,Error,Expected,Moderate,Possible,status_label,System
+flash_flood,System,Error,Expected,Moderate,Possible,message_label,Error
+flash_flood,System,Error,Expected,Moderate,Possible,urgency_label,Expected
+flash_flood,System,Error,Expected,Moderate,Possible,severity_label,Moderate
+flash_flood,System,Error,Expected,Moderate,Possible,certainty_label,Possible
+flash_flood,System,Error,Expected,Moderate,Possible,reference_check,required
+flash_flood,System,Error,Expected,Moderate,Possible,display_lane,system
