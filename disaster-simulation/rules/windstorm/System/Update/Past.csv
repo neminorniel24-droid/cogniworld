@@ -199,3 +199,13 @@ windstorm,System,Update,Past,Minor,Unknown,severity_label,Minor
 windstorm,System,Update,Past,Minor,Unknown,certainty_label,Unknown
 windstorm,System,Update,Past,Minor,Unknown,reference_check,required
 windstorm,System,Update,Past,Minor,Unknown,display_lane,system
+windstorm,System,Update,Past,Unknown,Observed,delivery,offline_only
+windstorm,System,Update,Past,Unknown,Observed,authority_verification,unverified
+windstorm,System,Update,Past,Unknown,Observed,human_review,required
+windstorm,System,Update,Past,Unknown,Observed,status_label,System
+windstorm,System,Update,Past,Unknown,Observed,message_label,Update
+windstorm,System,Update,Past,Unknown,Observed,urgency_label,Past
+windstorm,System,Update,Past,Unknown,Observed,severity_label,Unknown
+windstorm,System,Update,Past,Unknown,Observed,certainty_label,Observed
+windstorm,System,Update,Past,Unknown,Observed,reference_check,required
+windstorm,System,Update,Past,Unknown,Observed,display_lane,system
