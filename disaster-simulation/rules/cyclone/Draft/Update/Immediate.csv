@@ -99,3 +99,13 @@ cyclone,Draft,Update,Immediate,Severe,Unknown,severity_label,Severe
 cyclone,Draft,Update,Immediate,Severe,Unknown,certainty_label,Unknown
 cyclone,Draft,Update,Immediate,Severe,Unknown,reference_check,required
 cyclone,Draft,Update,Immediate,Severe,Unknown,display_lane,draft
+cyclone,Draft,Update,Immediate,Moderate,Observed,delivery,offline_only
+cyclone,Draft,Update,Immediate,Moderate,Observed,authority_verification,unverified
+cyclone,Draft,Update,Immediate,Moderate,Observed,human_review,required
+cyclone,Draft,Update,Immediate,Moderate,Observed,status_label,Draft
+cyclone,Draft,Update,Immediate,Moderate,Observed,message_label,Update
+cyclone,Draft,Update,Immediate,Moderate,Observed,urgency_label,Immediate
+cyclone,Draft,Update,Immediate,Moderate,Observed,severity_label,Moderate
+cyclone,Draft,Update,Immediate,Moderate,Observed,certainty_label,Observed
+cyclone,Draft,Update,Immediate,Moderate,Observed,reference_check,required
+cyclone,Draft,Update,Immediate,Moderate,Observed,display_lane,draft
