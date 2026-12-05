@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148907,Sete Lagoas,23504,Valid,H4,350,Fell,1908,-19.466670,-44.216670,"(-19.46667, -44.21667)"
 148908,Sevilla,23508,Valid,LL4,180,Fell,1862,37.416670,-6.000000,"(37.41667, -6.0)"
 148909,Sevrukovo,23509,Valid,L5,"101,000",Fell,1874,50.616670,36.600000,"(50.61667, 36.6)"
+148910,Sfax,23512,Valid,L6,"7,000",Fell,1989,34.750000,10.716670,"(34.75, 10.71667)"
