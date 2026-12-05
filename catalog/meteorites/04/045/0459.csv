@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170952,Metameur 002,44720,Valid,H4,17,Found,2005,33.350000,10.433330,"(33.35, 10.43333)"
 170953,Metameur 003,44721,Valid,L4,126,Found,2005,33.403330,10.458330,"(33.40333, 10.45833)"
 170954,Metameur 004,54852,Valid,H6,10,Found,2010,33.250270,10.389170,"(33.25027, 10.38917)"
+170955,Meteorite Hills 001000,15496,Valid,L5,16.3,Found,2000,-79.683330,159.750000,"(-79.68333, 159.75)"
