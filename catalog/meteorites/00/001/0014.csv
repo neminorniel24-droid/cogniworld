@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148701,Nio,16982,Valid,H3-4,467,Fell,1897,34.200000,131.566670,"(34.2, 131.56667)"
 148702,N'Kandhla,16983,Valid,"Iron, IID","17,200",Fell,1912,-28.566670,30.700000,"(-28.56667, 30.7)"
+148703,Nobleborough,16984,Valid,Eucrite-pmict,"2,300",Fell,1823,44.083330,-69.483330,"(44.08333, -69.48333)"
