@@ -99,3 +99,13 @@ lightning,Actual,Error,Future,Severe,Unknown,severity_label,Severe
 lightning,Actual,Error,Future,Severe,Unknown,certainty_label,Unknown
 lightning,Actual,Error,Future,Severe,Unknown,reference_check,required
 lightning,Actual,Error,Future,Severe,Unknown,display_lane,simulation_inbox
+lightning,Actual,Error,Future,Moderate,Observed,delivery,offline_only
+lightning,Actual,Error,Future,Moderate,Observed,authority_verification,unverified
+lightning,Actual,Error,Future,Moderate,Observed,human_review,required
+lightning,Actual,Error,Future,Moderate,Observed,status_label,Actual
+lightning,Actual,Error,Future,Moderate,Observed,message_label,Error
+lightning,Actual,Error,Future,Moderate,Observed,urgency_label,Future
+lightning,Actual,Error,Future,Moderate,Observed,severity_label,Moderate
+lightning,Actual,Error,Future,Moderate,Observed,certainty_label,Observed
+lightning,Actual,Error,Future,Moderate,Observed,reference_check,required
+lightning,Actual,Error,Future,Moderate,Observed,display_lane,simulation_inbox
