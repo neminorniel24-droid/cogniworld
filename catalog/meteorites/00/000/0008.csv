@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 148401,Innisfree,12039,Valid,L5,"4,576",Fell,1977,53.415000,-111.337500,"(53.415, -111.3375)"
 148402,Ipiranga,12043,Valid,H6,"7,000",Fell,1972,-25.500000,-54.500000,"(-25.5, -54.5)"
+148403,Ishinga,12049,Valid,H,"1,300",Fell,1954,-8.933330,33.800000,"(-8.93333, 33.8)"
