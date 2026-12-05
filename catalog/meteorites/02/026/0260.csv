@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161008,Great Sand Sea 023,44884,Valid,H5,1.5,Found,1996,25.166670,25.666670,"(25.16667, 25.66667)"
 161009,Great Sand Sea 024,44885,Valid,H5,7.8,Found,1996,25.283170,25.608330,"(25.28317, 25.60833)"
 161010,Great Sand Sea 025,44886,Valid,L5,10.9,Found,2005,25.373500,25.706170,"(25.3735, 25.70617)"
+161011,Great Sand Sea 026,49490,Valid,H6,100,Found,2007,28.189170,25.621670,"(28.18917, 25.62167)"
