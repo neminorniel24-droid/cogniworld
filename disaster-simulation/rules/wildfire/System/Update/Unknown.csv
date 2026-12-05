@@ -189,3 +189,13 @@ wildfire,System,Update,Unknown,Minor,Unlikely,severity_label,Minor
 wildfire,System,Update,Unknown,Minor,Unlikely,certainty_label,Unlikely
 wildfire,System,Update,Unknown,Minor,Unlikely,reference_check,required
 wildfire,System,Update,Unknown,Minor,Unlikely,display_lane,system
+wildfire,System,Update,Unknown,Minor,Unknown,delivery,offline_only
+wildfire,System,Update,Unknown,Minor,Unknown,authority_verification,unverified
+wildfire,System,Update,Unknown,Minor,Unknown,human_review,required
+wildfire,System,Update,Unknown,Minor,Unknown,status_label,System
+wildfire,System,Update,Unknown,Minor,Unknown,message_label,Update
+wildfire,System,Update,Unknown,Minor,Unknown,urgency_label,Unknown
+wildfire,System,Update,Unknown,Minor,Unknown,severity_label,Minor
+wildfire,System,Update,Unknown,Minor,Unknown,certainty_label,Unknown
+wildfire,System,Update,Unknown,Minor,Unknown,reference_check,required
+wildfire,System,Update,Unknown,Minor,Unknown,display_lane,system
