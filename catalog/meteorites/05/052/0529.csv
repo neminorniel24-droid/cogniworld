@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174461,Northwest Africa 051,17061,Valid,L4,330,Found,,29.916670,-5.583330,"(29.91667, -5.58333)"
 174462,Northwest Africa 052,17062,Valid,L5,"1,088",Found,1998,31.116670,-5.183330,"(31.11667, -5.18333)"
 174463,Northwest Africa 053,17063,Valid,R4,390,Found,,32.050000,-3.033330,"(32.05, -3.03333)"
+174464,Northwest Africa 054,17064,Valid,LL5,305,Found,,32.050000,-3.033330,"(32.05, -3.03333)"
