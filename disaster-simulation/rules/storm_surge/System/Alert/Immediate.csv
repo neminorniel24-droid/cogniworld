@@ -79,3 +79,13 @@ storm_surge,System,Alert,Immediate,Severe,Possible,severity_label,Severe
 storm_surge,System,Alert,Immediate,Severe,Possible,certainty_label,Possible
 storm_surge,System,Alert,Immediate,Severe,Possible,reference_check,optional
 storm_surge,System,Alert,Immediate,Severe,Possible,display_lane,system
+storm_surge,System,Alert,Immediate,Severe,Unlikely,delivery,offline_only
+storm_surge,System,Alert,Immediate,Severe,Unlikely,authority_verification,unverified
+storm_surge,System,Alert,Immediate,Severe,Unlikely,human_review,required
+storm_surge,System,Alert,Immediate,Severe,Unlikely,status_label,System
+storm_surge,System,Alert,Immediate,Severe,Unlikely,message_label,Alert
+storm_surge,System,Alert,Immediate,Severe,Unlikely,urgency_label,Immediate
+storm_surge,System,Alert,Immediate,Severe,Unlikely,severity_label,Severe
+storm_surge,System,Alert,Immediate,Severe,Unlikely,certainty_label,Unlikely
+storm_surge,System,Alert,Immediate,Severe,Unlikely,reference_check,optional
+storm_surge,System,Alert,Immediate,Severe,Unlikely,display_lane,system
