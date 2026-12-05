@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165361,Kinley,12319,Valid,L6,"2,000",Found,1965,52.046670,-107.233330,"(52.04667, -107.23333)"
 165362,Kinsella,12320,Valid,"Iron, IIIAB","3,720",Found,1946,53.200000,-111.433330,"(53.2, -111.43333)"
 165363,Kirishi,51592,Valid,L4,"1,350",Found,2006,59.548330,32.113330,"(59.54833, 32.11333)"
+165364,Kissij,12324,Valid,H5,"5,500",Found,1899,54.866670,50.883330,"(54.86667, 50.88333)"
