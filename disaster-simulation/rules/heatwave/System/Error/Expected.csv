@@ -69,3 +69,13 @@ heatwave,System,Error,Expected,Severe,Likely,severity_label,Severe
 heatwave,System,Error,Expected,Severe,Likely,certainty_label,Likely
 heatwave,System,Error,Expected,Severe,Likely,reference_check,required
 heatwave,System,Error,Expected,Severe,Likely,display_lane,system
+heatwave,System,Error,Expected,Severe,Possible,delivery,offline_only
+heatwave,System,Error,Expected,Severe,Possible,authority_verification,unverified
+heatwave,System,Error,Expected,Severe,Possible,human_review,required
+heatwave,System,Error,Expected,Severe,Possible,status_label,System
+heatwave,System,Error,Expected,Severe,Possible,message_label,Error
+heatwave,System,Error,Expected,Severe,Possible,urgency_label,Expected
+heatwave,System,Error,Expected,Severe,Possible,severity_label,Severe
+heatwave,System,Error,Expected,Severe,Possible,certainty_label,Possible
+heatwave,System,Error,Expected,Severe,Possible,reference_check,required
+heatwave,System,Error,Expected,Severe,Possible,display_lane,system
