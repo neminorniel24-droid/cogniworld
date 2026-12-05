@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154860,Denton County,6659,Valid,"Iron, IIIAB","5,400",Found,1856,33.000000,-97.000000,"(33.0, -97.0)"
 154861,Denver City,6661,Valid,"Iron, ungrouped","26,100",Found,1975,33.071390,-102.800280,"(33.07139, -102.80028)"
 154862,Deport,6662,Valid,"Iron, IAB-sLL","15,000",Found,1926,33.516670,-95.300000,"(33.51667, -95.3)"
+154863,Deport (a),6663,Valid,H4,604,Found,1944,33.516670,-95.300000,"(33.51667, -95.3)"
