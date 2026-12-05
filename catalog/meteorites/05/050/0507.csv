@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173366,Miller Range 090288,55918,Valid,CM1/2,17.399999999999999,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173367,Miller Range 090289,55919,Valid,L5,83.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173368,Miller Range 090290,54962,Valid,L5,85.9,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173369,Miller Range 090291,55920,Valid,Diogenite,94.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
