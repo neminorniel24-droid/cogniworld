@@ -79,3 +79,13 @@ avalanche,System,Ack,Unknown,Severe,Possible,severity_label,Severe
 avalanche,System,Ack,Unknown,Severe,Possible,certainty_label,Possible
 avalanche,System,Ack,Unknown,Severe,Possible,reference_check,required
 avalanche,System,Ack,Unknown,Severe,Possible,display_lane,system
+avalanche,System,Ack,Unknown,Severe,Unlikely,delivery,offline_only
+avalanche,System,Ack,Unknown,Severe,Unlikely,authority_verification,unverified
+avalanche,System,Ack,Unknown,Severe,Unlikely,human_review,required
+avalanche,System,Ack,Unknown,Severe,Unlikely,status_label,System
+avalanche,System,Ack,Unknown,Severe,Unlikely,message_label,Ack
+avalanche,System,Ack,Unknown,Severe,Unlikely,urgency_label,Unknown
+avalanche,System,Ack,Unknown,Severe,Unlikely,severity_label,Severe
+avalanche,System,Ack,Unknown,Severe,Unlikely,certainty_label,Unlikely
+avalanche,System,Ack,Unknown,Severe,Unlikely,reference_check,required
+avalanche,System,Ack,Unknown,Severe,Unlikely,display_lane,system
