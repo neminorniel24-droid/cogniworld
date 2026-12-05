@@ -4,3 +4,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148403,Ishinga,12049,Valid,H,"1,300",Fell,1954,-8.933330,33.800000,"(-8.93333, 33.8)"
 148404,Isthilart,12053,Valid,H5,"3,050",Fell,1928,-31.183330,-57.950000,"(-31.18333, -57.95)"
 148405,Itapicuru-Mirim,12056,Valid,H5,"2,024",Fell,1879,-3.400000,-44.333330,"(-3.4, -44.33333)"
+148406,Itqiy,12058,Valid,EH7-an,"4,720",Fell,1990,26.590830,-12.952170,"(26.59083, -12.95217)"
