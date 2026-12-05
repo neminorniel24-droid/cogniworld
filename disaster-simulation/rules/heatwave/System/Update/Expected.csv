@@ -199,3 +199,13 @@ heatwave,System,Update,Expected,Minor,Unknown,severity_label,Minor
 heatwave,System,Update,Expected,Minor,Unknown,certainty_label,Unknown
 heatwave,System,Update,Expected,Minor,Unknown,reference_check,required
 heatwave,System,Update,Expected,Minor,Unknown,display_lane,system
+heatwave,System,Update,Expected,Unknown,Observed,delivery,offline_only
+heatwave,System,Update,Expected,Unknown,Observed,authority_verification,unverified
+heatwave,System,Update,Expected,Unknown,Observed,human_review,required
+heatwave,System,Update,Expected,Unknown,Observed,status_label,System
+heatwave,System,Update,Expected,Unknown,Observed,message_label,Update
+heatwave,System,Update,Expected,Unknown,Observed,urgency_label,Expected
+heatwave,System,Update,Expected,Unknown,Observed,severity_label,Unknown
+heatwave,System,Update,Expected,Unknown,Observed,certainty_label,Observed
+heatwave,System,Update,Expected,Unknown,Observed,reference_check,required
+heatwave,System,Update,Expected,Unknown,Observed,display_lane,system
