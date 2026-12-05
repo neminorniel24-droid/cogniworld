@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153269,Burnabbie,5173,Valid,H5,"2,515",Found,1965,-32.050000,126.166670,"(-32.05, 126.16667)"
 153270,Burns,57342,Valid,"Iron, IIIAB","18,400",Found,2003,39.866670,-106.883330,"(39.86667, -106.88333)"
 153271,Burns Flat,5174,Valid,L6,"1,987",Found,1971,35.333330,-99.150000,"(35.33333, -99.15)"
+153272,Burrika,5176,Valid,L6,20.399999999999999,Found,1966,-31.966670,125.833330,"(-31.96667, 125.83333)"
