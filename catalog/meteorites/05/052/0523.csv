@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174184,Morton,16753,Valid,H6,"6,400",Found,1980,33.716670,-102.766670,"(33.71667, -102.76667)"
 174185,Northwest Africa 1203,17155,Valid,H5,716,Found,1999,,,
 174186,Morven,16754,Valid,H4/5,"7,100",Found,1925,-44.816670,171.133330,"(-44.81667, 171.13333)"
+174187,Mosca,16755,Valid,L6,"6,220",Found,1942,37.633330,-105.833330,"(37.63333, -105.83333)"
