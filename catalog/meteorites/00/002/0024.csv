@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149229,Acfer 114,123,Valid,CR2,43,Found,1990,27.600000,3.966670,"(27.6, 3.96667)"
 149230,Acfer 115,124,Valid,H6,287,Found,1990,27.733330,4.166670,"(27.73333, 4.16667)"
 149231,Acfer 116,125,Valid,L6,345,Found,1990,27.733330,4.166670,"(27.73333, 4.16667)"
+149232,Acfer 117,126,Valid,H4,178,Found,1990,27.733330,4.200000,"(27.73333, 4.2)"
