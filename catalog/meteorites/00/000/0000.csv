@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148022,Alberta,454,Valid,L,625,Fell,1949,2.000000,22.666670,"(2.0, 22.66667)"
 148023,Alby sur Chéran,458,Valid,Eucrite-mmict,252,Fell,2002,45.821330,6.015330,"(45.82133, 6.01533)"
 148024,Aldsworth,461,Valid,LL5,700,Fell,1835,51.783330,-1.783330,"(51.78333, -1.78333)"
+148025,Aleppo,462,Valid,L6,"3,200",Fell,1873,36.233330,37.133330,"(36.23333, 37.13333)"
