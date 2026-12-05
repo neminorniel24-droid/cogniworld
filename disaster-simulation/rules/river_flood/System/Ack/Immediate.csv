@@ -169,3 +169,13 @@ river_flood,System,Ack,Immediate,Minor,Likely,severity_label,Minor
 river_flood,System,Ack,Immediate,Minor,Likely,certainty_label,Likely
 river_flood,System,Ack,Immediate,Minor,Likely,reference_check,required
 river_flood,System,Ack,Immediate,Minor,Likely,display_lane,system
+river_flood,System,Ack,Immediate,Minor,Possible,delivery,offline_only
+river_flood,System,Ack,Immediate,Minor,Possible,authority_verification,unverified
+river_flood,System,Ack,Immediate,Minor,Possible,human_review,required
+river_flood,System,Ack,Immediate,Minor,Possible,status_label,System
+river_flood,System,Ack,Immediate,Minor,Possible,message_label,Ack
+river_flood,System,Ack,Immediate,Minor,Possible,urgency_label,Immediate
+river_flood,System,Ack,Immediate,Minor,Possible,severity_label,Minor
+river_flood,System,Ack,Immediate,Minor,Possible,certainty_label,Possible
+river_flood,System,Ack,Immediate,Minor,Possible,reference_check,required
+river_flood,System,Ack,Immediate,Minor,Possible,display_lane,system
