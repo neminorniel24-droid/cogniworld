@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148985,Tauti,23888,Valid,L6,"21,000",Fell,1937,46.716670,23.500000,"(46.71667, 23.5)"
 148986,Tenham,23897,Valid,L6,"160,000",Fell,1879,-25.733330,142.950000,"(-25.73333, 142.95)"
 148987,Tennasilm,23898,Valid,L4,"28,500",Fell,1872,58.033330,26.950000,"(58.03333, 26.95)"
+148988,Thal,23908,Valid,H6,342,Fell,1950,33.400000,70.600000,"(33.4, 70.6)"
