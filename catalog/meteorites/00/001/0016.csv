@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148824,Quenggouk,22358,Valid,H4,"6,045",Fell,1857,17.766670,95.183330,"(17.76667, 95.18333)"
 148825,Quesa,22360,Valid,"Iron, IAB-ung","10,750",Fell,1898,39.000000,-0.666670,"(39.0, -0.66667)"
 148826,Quija,22361,Valid,H,"17,450",Fell,1990,44.616670,126.133330,"(44.61667, 126.13333)"
+148827,Quincay,22363,Valid,L6,65,Fell,1851,46.600000,0.250000,"(46.6, 0.25)"
