@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167712,Larkman Nunatak 06877,45338,Valid,"Iron, IIIAB",588.20000000000005,Found,2006,,,
 167713,Larkman Nunatak 06878,49702,Valid,H6,16.600000000000001,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 167714,Larkman Nunatak 06879,49703,Valid,L5,13.2,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+167715,Larkman Nunatak 06880,49704,Valid,LL6,254.4,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
