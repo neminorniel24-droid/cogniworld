@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 165351,Kielpa,12302,Valid,H5,"13,600",Found,1948,-33.600000,136.100000,"(-33.6, 136.1)"
 165352,Kifkakhsyagan,12304,Valid,"Iron, IIIAB","18,800",Found,1972,64.400000,172.700000,"(64.4, 172.7)"
+165353,Kimba,12310,Valid,H4,"1,492",Found,1997,-33.216670,136.416670,"(-33.21667, 136.41667)"
