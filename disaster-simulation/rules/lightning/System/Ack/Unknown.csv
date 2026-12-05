@@ -189,3 +189,13 @@ lightning,System,Ack,Unknown,Minor,Unlikely,severity_label,Minor
 lightning,System,Ack,Unknown,Minor,Unlikely,certainty_label,Unlikely
 lightning,System,Ack,Unknown,Minor,Unlikely,reference_check,required
 lightning,System,Ack,Unknown,Minor,Unlikely,display_lane,system
+lightning,System,Ack,Unknown,Minor,Unknown,delivery,offline_only
+lightning,System,Ack,Unknown,Minor,Unknown,authority_verification,unverified
+lightning,System,Ack,Unknown,Minor,Unknown,human_review,required
+lightning,System,Ack,Unknown,Minor,Unknown,status_label,System
+lightning,System,Ack,Unknown,Minor,Unknown,message_label,Ack
+lightning,System,Ack,Unknown,Minor,Unknown,urgency_label,Unknown
+lightning,System,Ack,Unknown,Minor,Unknown,severity_label,Minor
+lightning,System,Ack,Unknown,Minor,Unknown,certainty_label,Unknown
+lightning,System,Ack,Unknown,Minor,Unknown,reference_check,required
+lightning,System,Ack,Unknown,Minor,Unknown,display_lane,system
