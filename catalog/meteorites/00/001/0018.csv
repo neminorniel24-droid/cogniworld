@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148935,Soheria,23660,Valid,OC,72.900000000000006,Fell,1960,27.133330,84.066670,"(27.13333, 84.06667)"
 148936,Soko-Banja,23661,Valid,LL4,"80,000",Fell,1877,43.666670,21.866670,"(43.66667, 21.86667)"
 148937,Sologne,23663,Valid,H5,54,Fell,1860,47.366670,1.733330,"(47.36667, 1.73333)"
+148938,Sołtmany,53829,Valid,L6,"1,066",Fell,2011,54.008830,22.005000,"(54.00883, 22.005)"
