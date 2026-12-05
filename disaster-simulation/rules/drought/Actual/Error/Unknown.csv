@@ -139,3 +139,13 @@ drought,Actual,Error,Unknown,Moderate,Unlikely,severity_label,Moderate
 drought,Actual,Error,Unknown,Moderate,Unlikely,certainty_label,Unlikely
 drought,Actual,Error,Unknown,Moderate,Unlikely,reference_check,required
 drought,Actual,Error,Unknown,Moderate,Unlikely,display_lane,simulation_inbox
+drought,Actual,Error,Unknown,Moderate,Unknown,delivery,offline_only
+drought,Actual,Error,Unknown,Moderate,Unknown,authority_verification,unverified
+drought,Actual,Error,Unknown,Moderate,Unknown,human_review,required
+drought,Actual,Error,Unknown,Moderate,Unknown,status_label,Actual
+drought,Actual,Error,Unknown,Moderate,Unknown,message_label,Error
+drought,Actual,Error,Unknown,Moderate,Unknown,urgency_label,Unknown
+drought,Actual,Error,Unknown,Moderate,Unknown,severity_label,Moderate
+drought,Actual,Error,Unknown,Moderate,Unknown,certainty_label,Unknown
+drought,Actual,Error,Unknown,Moderate,Unknown,reference_check,required
+drought,Actual,Error,Unknown,Moderate,Unknown,display_lane,simulation_inbox
