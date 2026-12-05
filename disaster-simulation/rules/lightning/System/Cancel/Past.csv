@@ -119,3 +119,13 @@ lightning,System,Cancel,Past,Moderate,Likely,severity_label,Moderate
 lightning,System,Cancel,Past,Moderate,Likely,certainty_label,Likely
 lightning,System,Cancel,Past,Moderate,Likely,reference_check,required
 lightning,System,Cancel,Past,Moderate,Likely,display_lane,system
+lightning,System,Cancel,Past,Moderate,Possible,delivery,offline_only
+lightning,System,Cancel,Past,Moderate,Possible,authority_verification,unverified
+lightning,System,Cancel,Past,Moderate,Possible,human_review,required
+lightning,System,Cancel,Past,Moderate,Possible,status_label,System
+lightning,System,Cancel,Past,Moderate,Possible,message_label,Cancel
+lightning,System,Cancel,Past,Moderate,Possible,urgency_label,Past
+lightning,System,Cancel,Past,Moderate,Possible,severity_label,Moderate
+lightning,System,Cancel,Past,Moderate,Possible,certainty_label,Possible
+lightning,System,Cancel,Past,Moderate,Possible,reference_check,required
+lightning,System,Cancel,Past,Moderate,Possible,display_lane,system
