@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149530,Adrar 003,383,Valid,L/LL3.10,287,Found,1990,27.133330,0.200000,"(27.13333, 0.2)"
 149531,Adrar Bous,384,Valid,EL5,360,Found,2001,20.500000,9.000000,"(20.5, 9.0)"
 149532,Adrar Chiriet,44703,Valid,L6,926,Found,2003,19.640080,9.355450,"(19.64008, 9.35545)"
+149533,Adrar Madet,385,Valid,H5/6,"1,113",Found,1997,18.500000,10.400000,"(18.5, 10.4)"
