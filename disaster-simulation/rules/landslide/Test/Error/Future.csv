@@ -139,3 +139,13 @@ landslide,Test,Error,Future,Moderate,Unlikely,severity_label,Moderate
 landslide,Test,Error,Future,Moderate,Unlikely,certainty_label,Unlikely
 landslide,Test,Error,Future,Moderate,Unlikely,reference_check,required
 landslide,Test,Error,Future,Moderate,Unlikely,display_lane,test
+landslide,Test,Error,Future,Moderate,Unknown,delivery,offline_only
+landslide,Test,Error,Future,Moderate,Unknown,authority_verification,unverified
+landslide,Test,Error,Future,Moderate,Unknown,human_review,required
+landslide,Test,Error,Future,Moderate,Unknown,status_label,Test
+landslide,Test,Error,Future,Moderate,Unknown,message_label,Error
+landslide,Test,Error,Future,Moderate,Unknown,urgency_label,Future
+landslide,Test,Error,Future,Moderate,Unknown,severity_label,Moderate
+landslide,Test,Error,Future,Moderate,Unknown,certainty_label,Unknown
+landslide,Test,Error,Future,Moderate,Unknown,reference_check,required
+landslide,Test,Error,Future,Moderate,Unknown,display_lane,test
