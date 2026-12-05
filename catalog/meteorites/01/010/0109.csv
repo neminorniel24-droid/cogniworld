@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153487,Clovis (no. 1),5385,Valid,H3.6,"283,000",Found,1961,34.300000,-103.134720,"(34.3, -103.13472)"
 153488,Clovis (no. 2),5386,Valid,L6,"41,300",Found,1963,34.300000,-103.133330,"(34.3, -103.13333)"
 153489,Coahuila,5387,Valid,"Iron, IIAB","2,100,000",Found,1837,28.700000,-102.733330,"(28.7, -102.73333)"
+153490,Cobija,5388,Valid,H6,"6,530",Found,1892,-22.566670,-70.250000,"(-22.56667, -70.25)"
