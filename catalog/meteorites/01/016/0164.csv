@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 156243,Dhofar 924,7626,Valid,L6,185,Found,2002,19.163330,54.668330,"(19.16333, 54.66833)"
 156244,Dhofar 925,7627,Valid,Lunar (basalt),49,Found,2003,19.396670,54.563330,"(19.39667, 54.56333)"
 156245,Dhofar 926,7628,Valid,L5,411,Found,2002,19.073330,54.748330,"(19.07333, 54.74833)"
+156246,Dhofar 927,7629,Valid,H5,795,Found,2002,19.136670,54.563330,"(19.13667, 54.56333)"
