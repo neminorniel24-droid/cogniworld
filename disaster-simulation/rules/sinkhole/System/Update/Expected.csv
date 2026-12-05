@@ -179,3 +179,13 @@ sinkhole,System,Update,Expected,Minor,Possible,severity_label,Minor
 sinkhole,System,Update,Expected,Minor,Possible,certainty_label,Possible
 sinkhole,System,Update,Expected,Minor,Possible,reference_check,required
 sinkhole,System,Update,Expected,Minor,Possible,display_lane,system
+sinkhole,System,Update,Expected,Minor,Unlikely,delivery,offline_only
+sinkhole,System,Update,Expected,Minor,Unlikely,authority_verification,unverified
+sinkhole,System,Update,Expected,Minor,Unlikely,human_review,required
+sinkhole,System,Update,Expected,Minor,Unlikely,status_label,System
+sinkhole,System,Update,Expected,Minor,Unlikely,message_label,Update
+sinkhole,System,Update,Expected,Minor,Unlikely,urgency_label,Expected
+sinkhole,System,Update,Expected,Minor,Unlikely,severity_label,Minor
+sinkhole,System,Update,Expected,Minor,Unlikely,certainty_label,Unlikely
+sinkhole,System,Update,Expected,Minor,Unlikely,reference_check,required
+sinkhole,System,Update,Expected,Minor,Unlikely,display_lane,system
