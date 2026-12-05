@@ -159,3 +159,13 @@ lava_flow,System,Update,Expected,Minor,Observed,severity_label,Minor
 lava_flow,System,Update,Expected,Minor,Observed,certainty_label,Observed
 lava_flow,System,Update,Expected,Minor,Observed,reference_check,required
 lava_flow,System,Update,Expected,Minor,Observed,display_lane,system
+lava_flow,System,Update,Expected,Minor,Likely,delivery,offline_only
+lava_flow,System,Update,Expected,Minor,Likely,authority_verification,unverified
+lava_flow,System,Update,Expected,Minor,Likely,human_review,required
+lava_flow,System,Update,Expected,Minor,Likely,status_label,System
+lava_flow,System,Update,Expected,Minor,Likely,message_label,Update
+lava_flow,System,Update,Expected,Minor,Likely,urgency_label,Expected
+lava_flow,System,Update,Expected,Minor,Likely,severity_label,Minor
+lava_flow,System,Update,Expected,Minor,Likely,certainty_label,Likely
+lava_flow,System,Update,Expected,Minor,Likely,reference_check,required
+lava_flow,System,Update,Expected,Minor,Likely,display_lane,system
