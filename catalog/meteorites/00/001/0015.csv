@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148760,Pantar,18098,Valid,H5,"2,130",Fell,1938,8.066670,124.283330,"(8.06667, 124.28333)"
 148761,Paragould,18101,Valid,LL5,"408,000",Fell,1930,36.066670,-90.500000,"(36.06667, -90.5)"
 148762,Parambu,18102,Valid,LL5,"2,000",Fell,1967,-6.233330,-40.700000,"(-6.23333, -40.7)"
+148763,Paranaiba,18103,Valid,L6,"100,000",Fell,1956,-19.133330,-51.666670,"(-19.13333, -51.66667)"
