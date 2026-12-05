@@ -89,3 +89,13 @@ hail,Test,Alert,Immediate,Severe,Unlikely,severity_label,Severe
 hail,Test,Alert,Immediate,Severe,Unlikely,certainty_label,Unlikely
 hail,Test,Alert,Immediate,Severe,Unlikely,reference_check,optional
 hail,Test,Alert,Immediate,Severe,Unlikely,display_lane,test
+hail,Test,Alert,Immediate,Severe,Unknown,delivery,offline_only
+hail,Test,Alert,Immediate,Severe,Unknown,authority_verification,unverified
+hail,Test,Alert,Immediate,Severe,Unknown,human_review,required
+hail,Test,Alert,Immediate,Severe,Unknown,status_label,Test
+hail,Test,Alert,Immediate,Severe,Unknown,message_label,Alert
+hail,Test,Alert,Immediate,Severe,Unknown,urgency_label,Immediate
+hail,Test,Alert,Immediate,Severe,Unknown,severity_label,Severe
+hail,Test,Alert,Immediate,Severe,Unknown,certainty_label,Unknown
+hail,Test,Alert,Immediate,Severe,Unknown,reference_check,optional
+hail,Test,Alert,Immediate,Severe,Unknown,display_lane,test
