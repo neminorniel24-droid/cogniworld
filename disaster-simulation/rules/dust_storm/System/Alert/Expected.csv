@@ -219,3 +219,13 @@ dust_storm,System,Alert,Expected,Unknown,Likely,severity_label,Unknown
 dust_storm,System,Alert,Expected,Unknown,Likely,certainty_label,Likely
 dust_storm,System,Alert,Expected,Unknown,Likely,reference_check,optional
 dust_storm,System,Alert,Expected,Unknown,Likely,display_lane,system
+dust_storm,System,Alert,Expected,Unknown,Possible,delivery,offline_only
+dust_storm,System,Alert,Expected,Unknown,Possible,authority_verification,unverified
+dust_storm,System,Alert,Expected,Unknown,Possible,human_review,required
+dust_storm,System,Alert,Expected,Unknown,Possible,status_label,System
+dust_storm,System,Alert,Expected,Unknown,Possible,message_label,Alert
+dust_storm,System,Alert,Expected,Unknown,Possible,urgency_label,Expected
+dust_storm,System,Alert,Expected,Unknown,Possible,severity_label,Unknown
+dust_storm,System,Alert,Expected,Unknown,Possible,certainty_label,Possible
+dust_storm,System,Alert,Expected,Unknown,Possible,reference_check,optional
+dust_storm,System,Alert,Expected,Unknown,Possible,display_lane,system
