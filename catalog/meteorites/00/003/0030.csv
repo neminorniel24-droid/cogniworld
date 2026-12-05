@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149519,Acomita,372,Valid,"Pallasite, PMG","3,956",Found,1962,35.050000,-107.566670,"(35.05, -107.56667)"
 149520,Acuña,373,Valid,"Iron, IIIAB","217,700",Found,1981,29.316670,-100.966670,"(29.31667, -100.96667)"
 149521,Adalia,374,Valid,Eucrite-mmict,1,Found,1883,36.900000,30.683330,"(36.9, 30.68333)"
+149522,Adam Talha,44856,Valid,LL3.2,259.3,Found,2005,22.993500,-10.153670,"(22.9935, -10.15367)"
