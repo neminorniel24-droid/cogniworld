@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153410,Catalina 010,57176,Valid,L~5,329,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
 153411,Catalina 011,57177,Valid,H~5,573,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
 153412,Catalina 012,57178,Valid,H6,225,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
+153413,Catalina 013,57179,Valid,H4,428,Found,2010,-25.233330,-69.716670,"(-25.23333, -69.71667)"
