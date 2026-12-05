@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173729,Miller Range 090648,56000,Valid,H-melt rock,32.700000000000003,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173730,Miller Range 090649,56001,Valid,LL6,0.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173731,Miller Range 090650,56002,Valid,L3.8,92.9,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173732,Miller Range 090651,55090,Valid,LL6,116.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
