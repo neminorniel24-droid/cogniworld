@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148443,Kamalpur,12238,Valid,L6,"2,770",Fell,1942,26.033330,81.466670,"(26.03333, 81.46667)"
 148444,Kamiomi,12240,Valid,H5,448,Fell,1913,36.041670,139.956670,"(36.04167, 139.95667)"
 148445,Kamsagar,12241,Valid,L6,"1,293",Fell,1902,14.183330,75.800000,"(14.18333, 75.8)"
+148446,Kandahar (Afghanistan),12243,Valid,L6,299,Fell,1959,31.600000,65.783330,"(31.6, 65.78333)"
