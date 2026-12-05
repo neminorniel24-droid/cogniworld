@@ -79,3 +79,13 @@ snowstorm,Test,Alert,Immediate,Severe,Possible,severity_label,Severe
 snowstorm,Test,Alert,Immediate,Severe,Possible,certainty_label,Possible
 snowstorm,Test,Alert,Immediate,Severe,Possible,reference_check,optional
 snowstorm,Test,Alert,Immediate,Severe,Possible,display_lane,test
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,delivery,offline_only
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,authority_verification,unverified
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,human_review,required
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,status_label,Test
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,message_label,Alert
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,urgency_label,Immediate
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,severity_label,Severe
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,certainty_label,Unlikely
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,reference_check,optional
+snowstorm,Test,Alert,Immediate,Severe,Unlikely,display_lane,test
