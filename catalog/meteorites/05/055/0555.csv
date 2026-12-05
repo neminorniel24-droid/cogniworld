@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175777,Northwest Africa 2798,33286,Valid,L3.2,"1,805",Found,2005,,,
 175778,Northwest Africa 2799,33287,Valid,LL6/7,"1,311",Found,2005,,,
 175779,Northwest Africa 280,17674,Valid,L6,"1,490",Found,2000,,,
+175780,Northwest Africa 2800,33288,Valid,Martian (shergottite),686,Found,2007,,,
