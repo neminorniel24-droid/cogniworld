@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167510,Larkman Nunatak 06671,48833,Valid,H6,30.7,Found,2006,,,
 167511,Larkman Nunatak 06672,48834,Valid,H6,56,Found,2006,,,
 167512,Larkman Nunatak 06673,49668,Valid,LL5,35.5,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+167513,Larkman Nunatak 06674,49669,Valid,LL3.8,31.2,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
