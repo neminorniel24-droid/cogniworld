@@ -18,3 +18,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148717,Nyaung,17969,Valid,"Iron, IIIAB",737.6,Fell,1939,21.208330,94.916670,"(21.20833, 94.91667)"
 148718,Nyirábrany,17970,Valid,LL5,"1,100",Fell,1914,47.550000,22.025000,"(47.55, 22.025)"
 148719,Ochansk,17979,Valid,H4,"500,000",Fell,1887,57.783330,55.266670,"(57.78333, 55.26667)"
+148720,Oesede,17988,Valid,H5,"1,400",Fell,1927,52.283330,8.050000,"(52.28333, 8.05)"
