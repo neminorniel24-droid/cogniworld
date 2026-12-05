@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174385,Niger (C2),16973,Valid,CM2,20,Found,1969,,,
 174386,Nilpena,16978,Valid,Ureilite-pmict,173,Found,1975,-31.083330,138.300000,"(-31.08333, 138.3)"
 174387,Nimberrin,16979,Valid,L6,786,Found,1970,-31.516670,117.966670,"(-31.51667, 117.96667)"
+174388,Nochtuisk,16986,Valid,Iron,8,Found,1876,59.983330,117.583330,"(59.98333, 117.58333)"
