@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172093,Miller (Kansas),16646,Valid,H4,970,Found,1950,38.625000,-96.022780,"(38.625, -96.02278)"
 172094,Miller Butte 01001,16647,Valid,L5,"6,260",Found,2001,-72.684170,161.315830,"(-72.68417, 161.31583)"
 172095,Miller Butte 03001,16648,Valid,H6,41.3,Found,2003,-72.702250,160.337470,"(-72.70225, 160.33747)"
+172096,Miller Butte 03002,16649,Valid,"Iron, IID",82.7,Found,2003,-72.693580,160.268310,"(-72.69358, 160.26831)"
