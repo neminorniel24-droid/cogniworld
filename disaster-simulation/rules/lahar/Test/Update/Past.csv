@@ -209,3 +209,13 @@ lahar,Test,Update,Past,Unknown,Observed,severity_label,Unknown
 lahar,Test,Update,Past,Unknown,Observed,certainty_label,Observed
 lahar,Test,Update,Past,Unknown,Observed,reference_check,required
 lahar,Test,Update,Past,Unknown,Observed,display_lane,test
+lahar,Test,Update,Past,Unknown,Likely,delivery,offline_only
+lahar,Test,Update,Past,Unknown,Likely,authority_verification,unverified
+lahar,Test,Update,Past,Unknown,Likely,human_review,required
+lahar,Test,Update,Past,Unknown,Likely,status_label,Test
+lahar,Test,Update,Past,Unknown,Likely,message_label,Update
+lahar,Test,Update,Past,Unknown,Likely,urgency_label,Past
+lahar,Test,Update,Past,Unknown,Likely,severity_label,Unknown
+lahar,Test,Update,Past,Unknown,Likely,certainty_label,Likely
+lahar,Test,Update,Past,Unknown,Likely,reference_check,required
+lahar,Test,Update,Past,Unknown,Likely,display_lane,test
