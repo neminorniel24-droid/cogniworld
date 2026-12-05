@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157158,Dora (stone),7713,Valid,OC,"1,570",Found,1970,33.923330,-103.350000,"(33.92333, -103.35)"
 157159,D'Orbigny,7714,Valid,Angrite,"16,550",Found,1979,-37.666670,-61.650000,"(-37.66667, -61.65)"
 157160,Dorofeevka,7717,Valid,"Iron, IIF","12,600",Found,1910,53.333330,70.066670,"(53.33333, 70.06667)"
+157161,Dorrigo,7720,Valid,"Iron, ungrouped","8,500",Found,1948,-30.283330,152.666670,"(-30.28333, 152.66667)"
