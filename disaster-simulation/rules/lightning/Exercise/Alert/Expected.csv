@@ -49,3 +49,13 @@ lightning,Exercise,Alert,Expected,Extreme,Unknown,severity_label,Extreme
 lightning,Exercise,Alert,Expected,Extreme,Unknown,certainty_label,Unknown
 lightning,Exercise,Alert,Expected,Extreme,Unknown,reference_check,optional
 lightning,Exercise,Alert,Expected,Extreme,Unknown,display_lane,exercise
+lightning,Exercise,Alert,Expected,Severe,Observed,delivery,offline_only
+lightning,Exercise,Alert,Expected,Severe,Observed,authority_verification,unverified
+lightning,Exercise,Alert,Expected,Severe,Observed,human_review,required
+lightning,Exercise,Alert,Expected,Severe,Observed,status_label,Exercise
+lightning,Exercise,Alert,Expected,Severe,Observed,message_label,Alert
+lightning,Exercise,Alert,Expected,Severe,Observed,urgency_label,Expected
+lightning,Exercise,Alert,Expected,Severe,Observed,severity_label,Severe
+lightning,Exercise,Alert,Expected,Severe,Observed,certainty_label,Observed
+lightning,Exercise,Alert,Expected,Severe,Observed,reference_check,optional
+lightning,Exercise,Alert,Expected,Severe,Observed,display_lane,exercise
