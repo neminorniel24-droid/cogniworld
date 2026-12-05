@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148738,Ortenau,18033,Valid,Stone-uncl,"4,500",Fell,1671,48.500000,8.000000,"(48.5, 8.0)"
 148739,Orvinio,18034,Valid,H6,"3,400",Fell,1872,42.133330,12.933330,"(42.13333, 12.93333)"
 148740,Oterøy,18042,Valid,L6,246,Fell,1928,58.883330,9.400000,"(58.88333, 9.4)"
+148741,Otomi,18045,Valid,H,"6,510",Fell,1867,38.400000,140.350000,"(38.4, 140.35)"
