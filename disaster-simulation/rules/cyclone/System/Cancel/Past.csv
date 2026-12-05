@@ -69,3 +69,13 @@ cyclone,System,Cancel,Past,Severe,Likely,severity_label,Severe
 cyclone,System,Cancel,Past,Severe,Likely,certainty_label,Likely
 cyclone,System,Cancel,Past,Severe,Likely,reference_check,required
 cyclone,System,Cancel,Past,Severe,Likely,display_lane,system
+cyclone,System,Cancel,Past,Severe,Possible,delivery,offline_only
+cyclone,System,Cancel,Past,Severe,Possible,authority_verification,unverified
+cyclone,System,Cancel,Past,Severe,Possible,human_review,required
+cyclone,System,Cancel,Past,Severe,Possible,status_label,System
+cyclone,System,Cancel,Past,Severe,Possible,message_label,Cancel
+cyclone,System,Cancel,Past,Severe,Possible,urgency_label,Past
+cyclone,System,Cancel,Past,Severe,Possible,severity_label,Severe
+cyclone,System,Cancel,Past,Severe,Possible,certainty_label,Possible
+cyclone,System,Cancel,Past,Severe,Possible,reference_check,required
+cyclone,System,Cancel,Past,Severe,Possible,display_lane,system
