@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174013,Miller Range 090935,55208,Valid,LL5,17.899999999999999,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174014,Miller Range 090936,56047,Valid,LL5,23.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174015,Miller Range 090937,55209,Valid,Mesosiderite,29.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+174016,Miller Range 090938,55210,Valid,LL6,12.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
