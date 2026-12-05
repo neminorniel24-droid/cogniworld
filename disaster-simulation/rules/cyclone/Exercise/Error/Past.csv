@@ -39,3 +39,13 @@ cyclone,Exercise,Error,Past,Extreme,Unlikely,severity_label,Extreme
 cyclone,Exercise,Error,Past,Extreme,Unlikely,certainty_label,Unlikely
 cyclone,Exercise,Error,Past,Extreme,Unlikely,reference_check,required
 cyclone,Exercise,Error,Past,Extreme,Unlikely,display_lane,exercise
+cyclone,Exercise,Error,Past,Extreme,Unknown,delivery,offline_only
+cyclone,Exercise,Error,Past,Extreme,Unknown,authority_verification,unverified
+cyclone,Exercise,Error,Past,Extreme,Unknown,human_review,required
+cyclone,Exercise,Error,Past,Extreme,Unknown,status_label,Exercise
+cyclone,Exercise,Error,Past,Extreme,Unknown,message_label,Error
+cyclone,Exercise,Error,Past,Extreme,Unknown,urgency_label,Past
+cyclone,Exercise,Error,Past,Extreme,Unknown,severity_label,Extreme
+cyclone,Exercise,Error,Past,Extreme,Unknown,certainty_label,Unknown
+cyclone,Exercise,Error,Past,Extreme,Unknown,reference_check,required
+cyclone,Exercise,Error,Past,Extreme,Unknown,display_lane,exercise
