@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169747,Lucerne Valley 022,14746,Valid,LL4,16.489999999999998,Found,2002,34.490580,-116.950320,"(34.49058, -116.95032)"
 169748,Lucerne Valley 023,14747,Valid,L6,7.56,Found,2002,34.490950,-116.950380,"(34.49095, -116.95038)"
 169749,Lucerne Valley 024,14748,Valid,L6,2.71,Found,2003,34.495530,-116.947100,"(34.49553, -116.9471)"
+169750,Lucerne Valley 025,31364,Valid,H4,21,Found,2003,34.510870,-116.935450,"(34.51087, -116.93545)"
