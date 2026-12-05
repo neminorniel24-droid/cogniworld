@@ -229,3 +229,13 @@ cyclone,System,Alert,Unknown,Unknown,Possible,severity_label,Unknown
 cyclone,System,Alert,Unknown,Unknown,Possible,certainty_label,Possible
 cyclone,System,Alert,Unknown,Unknown,Possible,reference_check,optional
 cyclone,System,Alert,Unknown,Unknown,Possible,display_lane,system
+cyclone,System,Alert,Unknown,Unknown,Unlikely,delivery,offline_only
+cyclone,System,Alert,Unknown,Unknown,Unlikely,authority_verification,unverified
+cyclone,System,Alert,Unknown,Unknown,Unlikely,human_review,required
+cyclone,System,Alert,Unknown,Unknown,Unlikely,status_label,System
+cyclone,System,Alert,Unknown,Unknown,Unlikely,message_label,Alert
+cyclone,System,Alert,Unknown,Unknown,Unlikely,urgency_label,Unknown
+cyclone,System,Alert,Unknown,Unknown,Unlikely,severity_label,Unknown
+cyclone,System,Alert,Unknown,Unknown,Unlikely,certainty_label,Unlikely
+cyclone,System,Alert,Unknown,Unknown,Unlikely,reference_check,optional
+cyclone,System,Alert,Unknown,Unknown,Unlikely,display_lane,system
