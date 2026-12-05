@@ -69,3 +69,13 @@ tornado,Exercise,Update,Immediate,Severe,Likely,severity_label,Severe
 tornado,Exercise,Update,Immediate,Severe,Likely,certainty_label,Likely
 tornado,Exercise,Update,Immediate,Severe,Likely,reference_check,required
 tornado,Exercise,Update,Immediate,Severe,Likely,display_lane,exercise
+tornado,Exercise,Update,Immediate,Severe,Possible,delivery,offline_only
+tornado,Exercise,Update,Immediate,Severe,Possible,authority_verification,unverified
+tornado,Exercise,Update,Immediate,Severe,Possible,human_review,required
+tornado,Exercise,Update,Immediate,Severe,Possible,status_label,Exercise
+tornado,Exercise,Update,Immediate,Severe,Possible,message_label,Update
+tornado,Exercise,Update,Immediate,Severe,Possible,urgency_label,Immediate
+tornado,Exercise,Update,Immediate,Severe,Possible,severity_label,Severe
+tornado,Exercise,Update,Immediate,Severe,Possible,certainty_label,Possible
+tornado,Exercise,Update,Immediate,Severe,Possible,reference_check,required
+tornado,Exercise,Update,Immediate,Severe,Possible,display_lane,exercise
