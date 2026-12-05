@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157409,El Mirage,7809,Valid,"Iron, IIAB",598,Found,1972,33.683330,-112.266670,"(33.68333, -112.26667)"
 157410,El Mirage Dry Lake 001,7810,Valid,H5,1.5,Found,2000,34.654330,-117.596380,"(34.65433, -117.59638)"
 157411,El Mirage Dry Lake 002,7811,Valid,H4,13,Found,2001,34.646670,-117.581080,"(34.64667, -117.58108)"
+157412,El Mirage Dry Lake 003,53845,Valid,H6,6.9,Found,2010,34.634320,-117.562170,"(34.63432, -117.56217)"
