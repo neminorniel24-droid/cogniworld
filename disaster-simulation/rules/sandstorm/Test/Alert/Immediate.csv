@@ -9,3 +9,13 @@ sandstorm,Test,Alert,Immediate,Extreme,Observed,severity_label,Extreme
 sandstorm,Test,Alert,Immediate,Extreme,Observed,certainty_label,Observed
 sandstorm,Test,Alert,Immediate,Extreme,Observed,reference_check,optional
 sandstorm,Test,Alert,Immediate,Extreme,Observed,display_lane,test
+sandstorm,Test,Alert,Immediate,Extreme,Likely,delivery,offline_only
+sandstorm,Test,Alert,Immediate,Extreme,Likely,authority_verification,unverified
+sandstorm,Test,Alert,Immediate,Extreme,Likely,human_review,required
+sandstorm,Test,Alert,Immediate,Extreme,Likely,status_label,Test
+sandstorm,Test,Alert,Immediate,Extreme,Likely,message_label,Alert
+sandstorm,Test,Alert,Immediate,Extreme,Likely,urgency_label,Immediate
+sandstorm,Test,Alert,Immediate,Extreme,Likely,severity_label,Extreme
+sandstorm,Test,Alert,Immediate,Extreme,Likely,certainty_label,Likely
+sandstorm,Test,Alert,Immediate,Extreme,Likely,reference_check,optional
+sandstorm,Test,Alert,Immediate,Extreme,Likely,display_lane,test
