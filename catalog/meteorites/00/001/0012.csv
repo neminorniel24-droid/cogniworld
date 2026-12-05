@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148647,Moore County,16736,Valid,Eucrite-cm,"1,880",Fell,1913,35.416670,-79.383330,"(35.41667, -79.38333)"
 148648,Mooresfort,16737,Valid,H5,"3,520",Fell,1810,52.450000,-8.333330,"(52.45, -8.33333)"
 148649,Moorleah,16738,Valid,L6,"8,887.5",Fell,1930,-40.975000,145.600000,"(-40.975, 145.6)"
+148650,Moradabad,16740,Valid,L6,70,Fell,1808,28.783330,78.833330,"(28.78333, 78.83333)"
