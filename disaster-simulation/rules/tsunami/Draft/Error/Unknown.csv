@@ -159,3 +159,13 @@ tsunami,Draft,Error,Unknown,Minor,Observed,severity_label,Minor
 tsunami,Draft,Error,Unknown,Minor,Observed,certainty_label,Observed
 tsunami,Draft,Error,Unknown,Minor,Observed,reference_check,required
 tsunami,Draft,Error,Unknown,Minor,Observed,display_lane,draft
+tsunami,Draft,Error,Unknown,Minor,Likely,delivery,offline_only
+tsunami,Draft,Error,Unknown,Minor,Likely,authority_verification,unverified
+tsunami,Draft,Error,Unknown,Minor,Likely,human_review,required
+tsunami,Draft,Error,Unknown,Minor,Likely,status_label,Draft
+tsunami,Draft,Error,Unknown,Minor,Likely,message_label,Error
+tsunami,Draft,Error,Unknown,Minor,Likely,urgency_label,Unknown
+tsunami,Draft,Error,Unknown,Minor,Likely,severity_label,Minor
+tsunami,Draft,Error,Unknown,Minor,Likely,certainty_label,Likely
+tsunami,Draft,Error,Unknown,Minor,Likely,reference_check,required
+tsunami,Draft,Error,Unknown,Minor,Likely,display_lane,draft
