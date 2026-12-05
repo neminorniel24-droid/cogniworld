@@ -79,3 +79,13 @@ tsunami,System,Error,Past,Severe,Possible,severity_label,Severe
 tsunami,System,Error,Past,Severe,Possible,certainty_label,Possible
 tsunami,System,Error,Past,Severe,Possible,reference_check,required
 tsunami,System,Error,Past,Severe,Possible,display_lane,system
+tsunami,System,Error,Past,Severe,Unlikely,delivery,offline_only
+tsunami,System,Error,Past,Severe,Unlikely,authority_verification,unverified
+tsunami,System,Error,Past,Severe,Unlikely,human_review,required
+tsunami,System,Error,Past,Severe,Unlikely,status_label,System
+tsunami,System,Error,Past,Severe,Unlikely,message_label,Error
+tsunami,System,Error,Past,Severe,Unlikely,urgency_label,Past
+tsunami,System,Error,Past,Severe,Unlikely,severity_label,Severe
+tsunami,System,Error,Past,Severe,Unlikely,certainty_label,Unlikely
+tsunami,System,Error,Past,Severe,Unlikely,reference_check,required
+tsunami,System,Error,Past,Severe,Unlikely,display_lane,system
