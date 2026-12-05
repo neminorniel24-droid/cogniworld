@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 161385,Grosvenor Mountains 95611,11339,Valid,L4,26.7,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
 161386,LaPaz Icefield 031048,34830,Valid,LL5,5.3,Found,2003,,,
 161387,Grosvenor Mountains 95612,11340,Valid,L6,43.6,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
+161388,Grosvenor Mountains 95613,11341,Valid,LL4,58.8,Found,1995,-85.666670,175.000000,"(-85.66667, 175.0)"
