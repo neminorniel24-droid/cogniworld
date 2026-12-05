@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+landslide,System,Ack,Immediate,Extreme,Observed,delivery,offline_only
+landslide,System,Ack,Immediate,Extreme,Observed,authority_verification,unverified
+landslide,System,Ack,Immediate,Extreme,Observed,human_review,required
+landslide,System,Ack,Immediate,Extreme,Observed,status_label,System
+landslide,System,Ack,Immediate,Extreme,Observed,message_label,Ack
+landslide,System,Ack,Immediate,Extreme,Observed,urgency_label,Immediate
+landslide,System,Ack,Immediate,Extreme,Observed,severity_label,Extreme
+landslide,System,Ack,Immediate,Extreme,Observed,certainty_label,Observed
+landslide,System,Ack,Immediate,Extreme,Observed,reference_check,required
+landslide,System,Ack,Immediate,Extreme,Observed,display_lane,system
