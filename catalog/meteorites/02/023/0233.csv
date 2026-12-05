@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159686,Fife,30563,Valid,H5,"8,600",Found,2003,31.389720,-99.405830,"(31.38972, -99.40583)"
 159687,Fillmore,10093,Valid,Iron,113,Found,1916,49.883333,-103.600000,"(49.883333, -103.6)"
 159688,Finger Ridge 00100,10094,Valid,H5,39.61,Found,2000,,,
+159689,Finger Ridge 00101,10095,Valid,H4,121.79,Found,2000,,,
