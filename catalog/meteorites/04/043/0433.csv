@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169659,Lonaconing,14680,Valid,"Iron, IAB-sHL","1,400",Found,1888,39.416670,-79.150000,"(39.41667, -79.15)"
 169660,Lone Island Lake,55762,Valid,"Iron, IAB-sLL","4,800",Found,2005,50.009570,-95.385370,"(50.00957, -95.38537)"
 169661,Lone Star,14682,Valid,H4,"4,300",Found,1965,34.259720,-101.408330,"(34.25972, -101.40833)"
+169662,Lone Tree,14683,Valid,H4,"20,676",Found,1971,41.500000,-91.479170,"(41.5, -91.47917)"
