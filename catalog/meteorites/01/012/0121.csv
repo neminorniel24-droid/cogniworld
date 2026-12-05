@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154074,Dar al Gani 300,5848,Valid,H3-5,118,Found,1997,26.944670,16.179330,"(26.94467, 16.17933)"
 154075,Dar al Gani 301,5849,Valid,L6,217,Found,1997,26.971500,16.451330,"(26.9715, 16.45133)"
 154076,Dar al Gani 302,5850,Valid,H5,191,Found,1997,26.970000,16.462500,"(26.97, 16.4625)"
+154077,Dar al Gani 303,5851,Valid,CO3,365,Found,1997,27.135000,16.233500,"(27.135, 16.2335)"
