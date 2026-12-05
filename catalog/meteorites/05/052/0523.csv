@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174157,Moapa Valley,48952,Valid,CM1,698.8,Found,2004,36.557220,-114.426940,"(36.55722, -114.42694)"
 174158,Moctezuma,16710,Valid,"Iron, IAB-sLL","1,700",Found,1889,29.800000,-109.666670,"(29.8, -109.66667)"
 174159,Modoc (1948),16712,Valid,H6,"1,800",Found,1948,38.500000,-101.100000,"(38.5, -101.1)"
+174160,Mohawk,34059,Valid,"Iron, IAB complex",586,Found,2000,32.730000,-113.710000,"(32.73, -113.71)"
