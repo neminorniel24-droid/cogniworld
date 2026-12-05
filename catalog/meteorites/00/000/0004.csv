@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148225,Daniel's Kuil,5513,Valid,EL6,"1,064",Fell,1868,-28.200000,24.566670,"(-28.2, 24.56667)"
 148226,Danville,5514,Valid,L6,"2,000",Fell,1868,34.400000,-87.066670,"(34.4, -87.06667)"
 148227,Darmstadt,6603,Valid,H5,100,Fell,1804,49.866670,8.650000,"(49.86667, 8.65)"
+148228,Dashoguz,6604,Valid,H5,"7,000",Fell,1998,41.984440,59.685000,"(41.98444, 59.685)"
