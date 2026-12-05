@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174355,Nazareth (d),16931,Valid,H6,"1,500",Found,1968,34.583330,-102.083330,"(34.58333, -102.08333)"
 174356,Nazareth (e),16932,Valid,H6,"13,100",Found,1977,34.583330,-102.050000,"(34.58333, -102.05)"
 174357,Nazareth (iron),16933,Valid,"Iron, IIIAB","11,310",Found,1968,34.526670,-102.105000,"(34.52667, -102.105)"
+174358,Needles,16936,Valid,"Iron, IID","45,300",Found,1962,34.444170,-114.832500,"(34.44417, -114.8325)"
