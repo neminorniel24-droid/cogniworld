@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153174,Bonnie Claire 002,5106,Valid,H5,80.8,Found,1998,37.216670,-117.083330,"(37.21667, -117.08333)"
 153175,Boogaldi,5107,Valid,"Iron, IVA","2,000",Found,1900,-31.150000,149.116670,"(-31.15, 149.11667)"
 153176,Boolka,5108,Valid,H5,"12,000",Found,1968,-30.066670,141.066670,"(-30.06667, 141.06667)"
+153177,Boorabie 001,5109,Valid,H5,381,Found,1977,-29.466670,128.350000,"(-29.46667, 128.35)"
