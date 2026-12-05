@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173895,Miller Range 090816,54386,Valid,L6,3.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173896,Miller Range 090817,54387,Valid,Pallasite,2.7,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173897,Miller Range 090818,54388,Valid,LL6,1.4,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173898,Miller Range 090819,54389,Valid,LL6,1,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
