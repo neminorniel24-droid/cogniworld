@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174222,Mount Pratt 04404,44556,Valid,LL6,358.9,Found,2004,,,
 174223,Mount Pratt 04405,44557,Valid,LL6,"1,373.5",Found,2004,,,
 174224,Mount Pratt 04406,44558,Valid,H6,"1,188.5999999999999",Found,2004,,,
+174225,Mount Pratt 04407,44559,Valid,L5,508,Found,2004,,,
