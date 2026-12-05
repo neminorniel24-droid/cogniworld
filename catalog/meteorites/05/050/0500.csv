@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173035,Miller Range 07666,47655,Valid,"Iron, IIAB",96.3,Found,2007,,,
 173036,Miller Range 07667,47656,Valid,"Iron, ungrouped",60.8,Found,2007,,,
 173037,Miller Range 07668,49710,Valid,CM2,3,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+173038,Miller Range 07669,51378,Valid,CV3,15.8,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
