@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 153051,Cumulus Hills 04070,32526,Valid,Pallasite,"3,515.8",Found,2003,,,
+153052,Bates Nunataks A78004,4971,Valid,LL6,"1,079",Found,1978,-80.250000,153.500000,"(-80.25, 153.5)"
