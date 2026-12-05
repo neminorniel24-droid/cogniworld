@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 156151,Dhofar 789,7535,Valid,L6,430.54,Found,2001,19.037920,54.537030,"(19.03792, 54.53703)"
+156152,Dhofar 790,7536,Valid,H6,20.45,Found,2001,19.066320,54.521970,"(19.06632, 54.52197)"
