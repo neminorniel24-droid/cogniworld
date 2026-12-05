@@ -119,3 +119,13 @@ coastal_flood,System,Error,Past,Moderate,Likely,severity_label,Moderate
 coastal_flood,System,Error,Past,Moderate,Likely,certainty_label,Likely
 coastal_flood,System,Error,Past,Moderate,Likely,reference_check,required
 coastal_flood,System,Error,Past,Moderate,Likely,display_lane,system
+coastal_flood,System,Error,Past,Moderate,Possible,delivery,offline_only
+coastal_flood,System,Error,Past,Moderate,Possible,authority_verification,unverified
+coastal_flood,System,Error,Past,Moderate,Possible,human_review,required
+coastal_flood,System,Error,Past,Moderate,Possible,status_label,System
+coastal_flood,System,Error,Past,Moderate,Possible,message_label,Error
+coastal_flood,System,Error,Past,Moderate,Possible,urgency_label,Past
+coastal_flood,System,Error,Past,Moderate,Possible,severity_label,Moderate
+coastal_flood,System,Error,Past,Moderate,Possible,certainty_label,Possible
+coastal_flood,System,Error,Past,Moderate,Possible,reference_check,required
+coastal_flood,System,Error,Past,Moderate,Possible,display_lane,system
