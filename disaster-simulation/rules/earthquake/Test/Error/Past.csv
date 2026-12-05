@@ -9,3 +9,13 @@ earthquake,Test,Error,Past,Extreme,Observed,severity_label,Extreme
 earthquake,Test,Error,Past,Extreme,Observed,certainty_label,Observed
 earthquake,Test,Error,Past,Extreme,Observed,reference_check,required
 earthquake,Test,Error,Past,Extreme,Observed,display_lane,test
+earthquake,Test,Error,Past,Extreme,Likely,delivery,offline_only
+earthquake,Test,Error,Past,Extreme,Likely,authority_verification,unverified
+earthquake,Test,Error,Past,Extreme,Likely,human_review,required
+earthquake,Test,Error,Past,Extreme,Likely,status_label,Test
+earthquake,Test,Error,Past,Extreme,Likely,message_label,Error
+earthquake,Test,Error,Past,Extreme,Likely,urgency_label,Past
+earthquake,Test,Error,Past,Extreme,Likely,severity_label,Extreme
+earthquake,Test,Error,Past,Extreme,Likely,certainty_label,Likely
+earthquake,Test,Error,Past,Extreme,Likely,reference_check,required
+earthquake,Test,Error,Past,Extreme,Likely,display_lane,test
