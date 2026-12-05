@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148172,Castalia,5291,Valid,H5,"7,300",Fell,1874,36.083330,-78.066670,"(36.08333, -78.06667)"
 148173,Castel Berardenga,5292,Valid,Stone-uncl,,Fell,1791,43.350000,11.500000,"(43.35, 11.5)"
 148174,Castine,5293,Valid,L6,94,Fell,1848,44.383330,-68.750000,"(44.38333, -68.75)"
+148175,Castrovillari,5295,Valid,Stone-uncl,"15,000",Fell,1583,39.800000,16.200000,"(39.8, 16.2)"
