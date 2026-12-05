@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 166374,LaPaz Icefield 03820,34714,Valid,H5,1.6,Found,2003,,,
 166375,LaPaz Icefield 03821,34715,Valid,L5,6.4,Found,2003,,,
 166376,LaPaz Icefield 03822,36200,Valid,L-metal,1.7,Found,2003,,,
+166377,LaPaz Icefield 03823,34716,Valid,LL5,0.45,Found,2003,,,
