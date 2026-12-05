@@ -24,3 +24,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149073,Witsand Farm,24322,Valid,LL4,66,Fell,1932,-28.666670,18.916670,"(-28.66667, 18.91667)"
 149074,Wittekrantz,24323,Valid,L5,"2,200",Fell,1880,-32.500000,23.000000,"(-32.5, 23.0)"
 149075,Wolamo,24324,Valid,OC,166.4,Fell,1964,9.000000,39.000000,"(9.0, 39.0)"
+149076,Wold Cottage,24325,Valid,L6,"25,000",Fell,1795,54.136670,-0.413330,"(54.13667, -0.41333)"
