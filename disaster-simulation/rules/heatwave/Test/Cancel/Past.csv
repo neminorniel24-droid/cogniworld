@@ -79,3 +79,13 @@ heatwave,Test,Cancel,Past,Severe,Possible,severity_label,Severe
 heatwave,Test,Cancel,Past,Severe,Possible,certainty_label,Possible
 heatwave,Test,Cancel,Past,Severe,Possible,reference_check,required
 heatwave,Test,Cancel,Past,Severe,Possible,display_lane,test
+heatwave,Test,Cancel,Past,Severe,Unlikely,delivery,offline_only
+heatwave,Test,Cancel,Past,Severe,Unlikely,authority_verification,unverified
+heatwave,Test,Cancel,Past,Severe,Unlikely,human_review,required
+heatwave,Test,Cancel,Past,Severe,Unlikely,status_label,Test
+heatwave,Test,Cancel,Past,Severe,Unlikely,message_label,Cancel
+heatwave,Test,Cancel,Past,Severe,Unlikely,urgency_label,Past
+heatwave,Test,Cancel,Past,Severe,Unlikely,severity_label,Severe
+heatwave,Test,Cancel,Past,Severe,Unlikely,certainty_label,Unlikely
+heatwave,Test,Cancel,Past,Severe,Unlikely,reference_check,required
+heatwave,Test,Cancel,Past,Severe,Unlikely,display_lane,test
