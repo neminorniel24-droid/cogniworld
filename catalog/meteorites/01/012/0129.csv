@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 154451,Dar al Gani 679,6226,Valid,H5-6,21,Found,1999,26.950000,16.466670,"(26.95, 16.46667)"
 154452,Dar al Gani 680,6227,Valid,Ureilite,78,Found,1999,27.050000,16.400000,"(27.05, 16.4)"
+154453,Dar al Gani 681,6228,Valid,Ureilite,110,Found,1999,27.050000,16.383330,"(27.05, 16.38333)"
