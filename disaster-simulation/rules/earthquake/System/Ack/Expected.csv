@@ -39,3 +39,13 @@ earthquake,System,Ack,Expected,Extreme,Unlikely,severity_label,Extreme
 earthquake,System,Ack,Expected,Extreme,Unlikely,certainty_label,Unlikely
 earthquake,System,Ack,Expected,Extreme,Unlikely,reference_check,required
 earthquake,System,Ack,Expected,Extreme,Unlikely,display_lane,system
+earthquake,System,Ack,Expected,Extreme,Unknown,delivery,offline_only
+earthquake,System,Ack,Expected,Extreme,Unknown,authority_verification,unverified
+earthquake,System,Ack,Expected,Extreme,Unknown,human_review,required
+earthquake,System,Ack,Expected,Extreme,Unknown,status_label,System
+earthquake,System,Ack,Expected,Extreme,Unknown,message_label,Ack
+earthquake,System,Ack,Expected,Extreme,Unknown,urgency_label,Expected
+earthquake,System,Ack,Expected,Extreme,Unknown,severity_label,Extreme
+earthquake,System,Ack,Expected,Extreme,Unknown,certainty_label,Unknown
+earthquake,System,Ack,Expected,Extreme,Unknown,reference_check,required
+earthquake,System,Ack,Expected,Extreme,Unknown,display_lane,system
