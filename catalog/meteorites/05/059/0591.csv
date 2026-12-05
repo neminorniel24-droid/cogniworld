@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177565,Northwest Africa 5833,50711,Valid,H5,84,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177566,Northwest Africa 5834,50712,Valid,H5,158,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
 177567,Northwest Africa 5835,50713,Valid,H6,214.96,Found,2008,0.000000,0.000000,"(0.0, 0.0)"
+177568,Northwest Africa 5836,50714,Valid,H6,"1,459",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
