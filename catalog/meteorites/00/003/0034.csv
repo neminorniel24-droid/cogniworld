@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 149701,Allan Hills 82132,508,Valid,EH4,5.9,Found,1982,-76.975830,156.948560,"(-76.97583, 156.94856)"
+149702,Allan Hills 82133,509,Valid,H4,19.7,Found,1982,-76.902560,157.027930,"(-76.90256, 157.02793)"
