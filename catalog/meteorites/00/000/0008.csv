@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148420,Jilin,12171,Valid,H5,"4,000,000",Fell,1976,44.050000,126.166670,"(44.05, 126.16667)"
 148421,Jodiya,47362,Valid,L5,100,Fell,2006,22.680000,70.313330,"(22.68, 70.31333)"
 148422,Jodzie,12173,Valid,Howardite,30,Fell,1877,55.700000,24.400000,"(55.7, 24.4)"
+148423,Johnstown,12198,Valid,Diogenite,"40,300",Fell,1924,40.350000,-104.900000,"(40.35, -104.9)"
