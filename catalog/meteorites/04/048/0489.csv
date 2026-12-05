@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172495,Miller Range 07119,47653,Valid,"Iron, IVA",232.9,Found,2007,,,
 172496,Miller Range 07120,51176,Valid,L4,179.1,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172497,Miller Range 07121,51177,Valid,H5,358.3,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
+172498,Miller Range 07122,51178,Valid,H6,221.1,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
