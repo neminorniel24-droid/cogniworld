@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153491,Cochabamba,5389,Valid,CM2,85,Found,,,,
 153492,Cockarrow Creek,5390,Valid,L6,429,Found,1970,-26.666670,120.166670,"(-26.66667, 120.16667)"
 153493,Cockburn,5391,Valid,L6,"2,460",Found,1946,-32.133330,141.033330,"(-32.13333, 141.03333)"
+153494,Cocklebiddy,5392,Valid,H5,"19,500",Found,1949,-31.933330,126.216670,"(-31.93333, 126.21667)"
