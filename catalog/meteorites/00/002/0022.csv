@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149102,Zavid,30396,Valid,L6,"95,000",Fell,1897,44.400000,19.116670,"(44.4, 19.11667)"
 149103,Zebrak,30397,Valid,H5,"2,000",Fell,1824,49.883330,13.916670,"(49.88333, 13.91667)"
 149104,Zemaitkiemis,30399,Valid,L6,"44,100",Fell,1933,55.300000,25.000000,"(55.3, 25.0)"
+149105,Zhaodong,30404,Valid,L4,"42,000",Fell,1984,45.816670,125.916670,"(45.81667, 125.91667)"
