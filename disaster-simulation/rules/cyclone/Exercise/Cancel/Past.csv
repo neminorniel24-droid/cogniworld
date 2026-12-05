@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+cyclone,Exercise,Cancel,Past,Extreme,Observed,delivery,offline_only
+cyclone,Exercise,Cancel,Past,Extreme,Observed,authority_verification,unverified
+cyclone,Exercise,Cancel,Past,Extreme,Observed,human_review,required
+cyclone,Exercise,Cancel,Past,Extreme,Observed,status_label,Exercise
+cyclone,Exercise,Cancel,Past,Extreme,Observed,message_label,Cancel
+cyclone,Exercise,Cancel,Past,Extreme,Observed,urgency_label,Past
+cyclone,Exercise,Cancel,Past,Extreme,Observed,severity_label,Extreme
+cyclone,Exercise,Cancel,Past,Extreme,Observed,certainty_label,Observed
+cyclone,Exercise,Cancel,Past,Extreme,Observed,reference_check,required
+cyclone,Exercise,Cancel,Past,Extreme,Observed,display_lane,exercise
