@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154839,Deán Funes,6635,Valid,H5,"9,260",Found,1977,-30.433330,-64.200000,"(-30.43333, -64.2)"
 154840,Deelfontein,6636,Valid,"Iron, IAB-MG","28,000",Found,1932,-30.183330,23.266670,"(-30.18333, 23.26667)"
 154841,Deep Springs,6637,Valid,"Iron, ungrouped","11,500",Found,1846,36.500000,-79.750000,"(36.5, -79.75)"
+154842,Dehesa,6638,Valid,"Iron, ungrouped",280,Found,1866,-33.500000,-70.500000,"(-33.5, -70.5)"
