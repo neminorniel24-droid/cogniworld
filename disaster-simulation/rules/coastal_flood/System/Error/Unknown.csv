@@ -19,3 +19,13 @@ coastal_flood,System,Error,Unknown,Extreme,Likely,severity_label,Extreme
 coastal_flood,System,Error,Unknown,Extreme,Likely,certainty_label,Likely
 coastal_flood,System,Error,Unknown,Extreme,Likely,reference_check,required
 coastal_flood,System,Error,Unknown,Extreme,Likely,display_lane,system
+coastal_flood,System,Error,Unknown,Extreme,Possible,delivery,offline_only
+coastal_flood,System,Error,Unknown,Extreme,Possible,authority_verification,unverified
+coastal_flood,System,Error,Unknown,Extreme,Possible,human_review,required
+coastal_flood,System,Error,Unknown,Extreme,Possible,status_label,System
+coastal_flood,System,Error,Unknown,Extreme,Possible,message_label,Error
+coastal_flood,System,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+coastal_flood,System,Error,Unknown,Extreme,Possible,severity_label,Extreme
+coastal_flood,System,Error,Unknown,Extreme,Possible,certainty_label,Possible
+coastal_flood,System,Error,Unknown,Extreme,Possible,reference_check,required
+coastal_flood,System,Error,Unknown,Extreme,Possible,display_lane,system
