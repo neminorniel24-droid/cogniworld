@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153489,Coahuila,5387,Valid,"Iron, IIAB","2,100,000",Found,1837,28.700000,-102.733330,"(28.7, -102.73333)"
 153490,Cobija,5388,Valid,H6,"6,530",Found,1892,-22.566670,-70.250000,"(-22.56667, -70.25)"
 153491,Cochabamba,5389,Valid,CM2,85,Found,,,,
+153492,Cockarrow Creek,5390,Valid,L6,429,Found,1970,-26.666670,120.166670,"(-26.66667, 120.16667)"
