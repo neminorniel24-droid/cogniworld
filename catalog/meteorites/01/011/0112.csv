@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153622,Crow Peak,44709,Valid,"Iron, IIAB","6,320",Found,1958,44.477330,-103.972000,"(44.47733, -103.972)"
 153623,Cruz del Aire,5478,Valid,"Iron, ungrouped","23,000",Found,1911,26.500000,-100.000000,"(26.5, -100.0)"
 153624,Cruz del Eje,51739,Valid,"Iron, IAB complex","14,000",Found,1971,-30.750000,-64.783330,"(-30.75, -64.78333)"
+153625,Cuba,5479,Valid,"Iron, IAB?","1,500",Found,1871,22.000000,-80.000000,"(22.0, -80.0)"
