@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153190,Bouse,35487,Valid,L4-6,147.4,Found,2004,33.966670,-114.066670,"(33.96667, -114.06667)"
 153191,Bouvante,5120,Valid,Eucrite-mmict,"8,300",Found,1978,44.922220,5.267780,"(44.92222, 5.26778)"
 153192,Bowden,5122,Valid,H5,603,Found,1907,-33.000000,26.400000,"(-33.0, 26.4)"
+153193,Bowden Névé 85800,5123,Valid,H6,140.6,Found,1985,-83.500000,165.000000,"(-83.5, 165.0)"
