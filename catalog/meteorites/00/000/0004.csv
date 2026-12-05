@@ -43,3 +43,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148242,Didim,47350,Valid,H3-5,"3,396",Fell,2007,37.351720,27.329970,"(37.35172, 27.32997)"
 148243,Diep River,7642,Valid,L6,"1,000",Fell,1906,-33.750000,18.566670,"(-33.75, 18.56667)"
 148244,Distrito Quebracho,7649,Valid,H4,400,Fell,1957,-31.883330,-60.466670,"(-31.88333, -60.46667)"
+148245,Djati-Pengilon,7652,Valid,H6,"166,000",Fell,1884,-7.500000,111.500000,"(-7.5, 111.5)"
