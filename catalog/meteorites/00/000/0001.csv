@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148058,Aumale,4899,Valid,L6,"50,000",Fell,1865,36.166670,3.666670,"(36.16667, 3.66667)"
 148059,Aumieres,4900,Valid,L6,"2,000",Fell,1842,44.333330,3.233330,"(44.33333, 3.23333)"
 148060,Ausson,4903,Valid,L5,"50,000",Fell,1858,43.083330,0.583330,"(43.08333, 0.58333)"
+148061,Avanhandava,4905,Valid,H4,"9,330",Fell,1952,-21.460280,-49.950830,"(-21.46028, -49.95083)"
