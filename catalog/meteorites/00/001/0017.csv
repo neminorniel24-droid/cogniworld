@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148859,Rockhampton,22640,Valid,Stone-uncl,"1,641",Fell,1895,-23.383330,150.516670,"(-23.38333, 150.51667)"
 148860,Roda,22641,Valid,Diogenite,400,Fell,1871,42.300000,0.550000,"(42.3, 0.55)"
 148861,Rodach,22642,Valid,Stone-uncl,"2,900",Fell,1775,50.350000,10.800000,"(50.35, 10.8)"
+148862,Rose City,22766,Valid,H5,"10,600",Fell,1921,44.516670,-83.950000,"(44.51667, -83.95)"
