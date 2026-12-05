@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154890,Derrick Peak A78014,6690,Valid,"Iron, IIAB","2,250",Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
 154891,Derrick Peak A78015,6691,Valid,"Iron, IIAB","1,260",Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
 154892,Derrick Peak A78016,6692,Valid,"Iron, IIAB",750,Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
+154893,Desert Willow,48655,Valid,H4/5,11.3,Found,2007,32.319000,-111.077000,"(32.319, -111.077)"
