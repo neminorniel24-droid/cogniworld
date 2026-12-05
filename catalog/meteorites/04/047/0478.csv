@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 171925,Meteorite Hills 01231,16463,Valid,LL5,7.7,Found,2001,-79.683330,159.750000,"(-79.68333, 159.75)"
 171926,Meteorite Hills 01232,16464,Valid,Acapulcoite,7.6,Found,2001,-79.683330,159.750000,"(-79.68333, 159.75)"
 171927,Meteorite Hills 01233,16465,Valid,L5,10.6,Found,2001,-79.683330,159.750000,"(-79.68333, 159.75)"
+171928,Meteorite Hills 01234,16466,Valid,L5,7,Found,2001,-79.683330,159.750000,"(-79.68333, 159.75)"
