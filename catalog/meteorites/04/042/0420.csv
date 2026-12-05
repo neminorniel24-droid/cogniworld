@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169010,Lewis Cliff 88278,14029,Valid,L6,3.1,Found,1988,-84.284150,161.345790,"(-84.28415, 161.34579)"
 169011,Lewis Cliff 88279,14030,Valid,L6,11.6,Found,1988,-84.232490,161.437580,"(-84.23249, 161.43758)"
 169012,Lewis Cliff 88280,14031,Valid,Lodranite,6,Found,1988,-84.282380,161.359000,"(-84.28238, 161.359)"
+169013,Lewis Cliff 88281,14032,Valid,Ureilite,9.6999999999999993,Found,1988,-84.236640,161.470990,"(-84.23664, 161.47099)"
