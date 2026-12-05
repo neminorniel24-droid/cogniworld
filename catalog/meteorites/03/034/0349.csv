@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165475,Lancaster County,12454,Valid,Iron,"13,000",Found,1903,40.666670,-96.750000,"(40.66667, -96.75)"
 165476,Landes,12457,Valid,"Iron, IAB-MG","69,800",Found,1930,38.900000,-79.183330,"(38.9, -79.18333)"
 165477,Landor,12458,Valid,Iron,"9,000",Found,1931,-25.666670,117.000000,"(-25.66667, 117.0)"
+165478,Landreth Draw,12459,Valid,H5,,Found,1955,37.250000,-98.133330,"(37.25, -98.13333)"
