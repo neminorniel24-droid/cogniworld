@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165160,Jiddat al Harasis 698,56250,Valid,H4-5,"1,900",Found,2011,19.127820,55.556430,"(19.12782, 55.55643)"
 165161,Jiddat al Harasis 699,56251,Valid,L6,13.7,Found,2011,19.204000,55.403470,"(19.204, 55.40347)"
 165162,Jiddat al Harasis 700,56252,Valid,L6,93.2,Found,2011,19.207430,55.401600,"(19.20743, 55.4016)"
+165163,LaPaz Icefield 031124,35793,Valid,L5,10.4,Found,2003,,,
