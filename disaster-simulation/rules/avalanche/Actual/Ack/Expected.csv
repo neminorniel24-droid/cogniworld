@@ -179,3 +179,13 @@ avalanche,Actual,Ack,Expected,Minor,Possible,severity_label,Minor
 avalanche,Actual,Ack,Expected,Minor,Possible,certainty_label,Possible
 avalanche,Actual,Ack,Expected,Minor,Possible,reference_check,required
 avalanche,Actual,Ack,Expected,Minor,Possible,display_lane,simulation_inbox
+avalanche,Actual,Ack,Expected,Minor,Unlikely,delivery,offline_only
+avalanche,Actual,Ack,Expected,Minor,Unlikely,authority_verification,unverified
+avalanche,Actual,Ack,Expected,Minor,Unlikely,human_review,required
+avalanche,Actual,Ack,Expected,Minor,Unlikely,status_label,Actual
+avalanche,Actual,Ack,Expected,Minor,Unlikely,message_label,Ack
+avalanche,Actual,Ack,Expected,Minor,Unlikely,urgency_label,Expected
+avalanche,Actual,Ack,Expected,Minor,Unlikely,severity_label,Minor
+avalanche,Actual,Ack,Expected,Minor,Unlikely,certainty_label,Unlikely
+avalanche,Actual,Ack,Expected,Minor,Unlikely,reference_check,required
+avalanche,Actual,Ack,Expected,Minor,Unlikely,display_lane,simulation_inbox
