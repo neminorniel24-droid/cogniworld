@@ -109,3 +109,13 @@ avalanche,Exercise,Alert,Past,Moderate,Observed,severity_label,Moderate
 avalanche,Exercise,Alert,Past,Moderate,Observed,certainty_label,Observed
 avalanche,Exercise,Alert,Past,Moderate,Observed,reference_check,optional
 avalanche,Exercise,Alert,Past,Moderate,Observed,display_lane,exercise
+avalanche,Exercise,Alert,Past,Moderate,Likely,delivery,offline_only
+avalanche,Exercise,Alert,Past,Moderate,Likely,authority_verification,unverified
+avalanche,Exercise,Alert,Past,Moderate,Likely,human_review,required
+avalanche,Exercise,Alert,Past,Moderate,Likely,status_label,Exercise
+avalanche,Exercise,Alert,Past,Moderate,Likely,message_label,Alert
+avalanche,Exercise,Alert,Past,Moderate,Likely,urgency_label,Past
+avalanche,Exercise,Alert,Past,Moderate,Likely,severity_label,Moderate
+avalanche,Exercise,Alert,Past,Moderate,Likely,certainty_label,Likely
+avalanche,Exercise,Alert,Past,Moderate,Likely,reference_check,optional
+avalanche,Exercise,Alert,Past,Moderate,Likely,display_lane,exercise
