@@ -19,3 +19,13 @@ cold_wave,Test,Error,Unknown,Extreme,Likely,severity_label,Extreme
 cold_wave,Test,Error,Unknown,Extreme,Likely,certainty_label,Likely
 cold_wave,Test,Error,Unknown,Extreme,Likely,reference_check,required
 cold_wave,Test,Error,Unknown,Extreme,Likely,display_lane,test
+cold_wave,Test,Error,Unknown,Extreme,Possible,delivery,offline_only
+cold_wave,Test,Error,Unknown,Extreme,Possible,authority_verification,unverified
+cold_wave,Test,Error,Unknown,Extreme,Possible,human_review,required
+cold_wave,Test,Error,Unknown,Extreme,Possible,status_label,Test
+cold_wave,Test,Error,Unknown,Extreme,Possible,message_label,Error
+cold_wave,Test,Error,Unknown,Extreme,Possible,urgency_label,Unknown
+cold_wave,Test,Error,Unknown,Extreme,Possible,severity_label,Extreme
+cold_wave,Test,Error,Unknown,Extreme,Possible,certainty_label,Possible
+cold_wave,Test,Error,Unknown,Extreme,Possible,reference_check,required
+cold_wave,Test,Error,Unknown,Extreme,Possible,display_lane,test
