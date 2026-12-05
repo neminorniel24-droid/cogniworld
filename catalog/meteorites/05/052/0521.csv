@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174055,Miller Range 090977,55240,Valid,H6,3.4,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174056,Miller Range 090978,55241,Valid,EL-melt rock,7.5,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 174057,Miller Range 090979,55242,Valid,LL6,1.6,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+174058,Miller Range 090980,55243,Valid,Ureilite,98.1,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
