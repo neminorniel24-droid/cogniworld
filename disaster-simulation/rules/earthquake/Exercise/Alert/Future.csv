@@ -189,3 +189,13 @@ earthquake,Exercise,Alert,Future,Minor,Unlikely,severity_label,Minor
 earthquake,Exercise,Alert,Future,Minor,Unlikely,certainty_label,Unlikely
 earthquake,Exercise,Alert,Future,Minor,Unlikely,reference_check,optional
 earthquake,Exercise,Alert,Future,Minor,Unlikely,display_lane,exercise
+earthquake,Exercise,Alert,Future,Minor,Unknown,delivery,offline_only
+earthquake,Exercise,Alert,Future,Minor,Unknown,authority_verification,unverified
+earthquake,Exercise,Alert,Future,Minor,Unknown,human_review,required
+earthquake,Exercise,Alert,Future,Minor,Unknown,status_label,Exercise
+earthquake,Exercise,Alert,Future,Minor,Unknown,message_label,Alert
+earthquake,Exercise,Alert,Future,Minor,Unknown,urgency_label,Future
+earthquake,Exercise,Alert,Future,Minor,Unknown,severity_label,Minor
+earthquake,Exercise,Alert,Future,Minor,Unknown,certainty_label,Unknown
+earthquake,Exercise,Alert,Future,Minor,Unknown,reference_check,optional
+earthquake,Exercise,Alert,Future,Minor,Unknown,display_lane,exercise
