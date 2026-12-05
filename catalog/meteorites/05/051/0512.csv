@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 173631,Miller Range 090551,55029,Valid,H5,4.9000000000000004,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173632,Miller Range 090552,55030,Valid,LL6,5.2,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 173633,Miller Range 090553,55031,Valid,LL6,7.8,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+173634,Northwest Africa 1206,17158,Valid,H5,999,Found,1999,,,
