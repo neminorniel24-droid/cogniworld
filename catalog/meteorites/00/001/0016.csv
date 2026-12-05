@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148829,Raghunathpura,22371,Valid,"Iron, IIAB","10,200",Fell,1986,27.725280,76.465000,"(27.72528, 76.465)"
 148830,Rahimyar Khan,31302,Valid,L5,"67,225",Fell,1983,28.225000,70.200000,"(28.225, 70.2)"
 148831,Rakovka,22376,Valid,L6,"9,000",Fell,1878,52.983330,37.033330,"(52.98333, 37.03333)"
+148832,Ramnagar,22384,Valid,L6,"3,766",Fell,1940,26.450000,82.900000,"(26.45, 82.9)"
