@@ -139,3 +139,13 @@ wildfire,Test,Update,Expected,Moderate,Unlikely,severity_label,Moderate
 wildfire,Test,Update,Expected,Moderate,Unlikely,certainty_label,Unlikely
 wildfire,Test,Update,Expected,Moderate,Unlikely,reference_check,required
 wildfire,Test,Update,Expected,Moderate,Unlikely,display_lane,test
+wildfire,Test,Update,Expected,Moderate,Unknown,delivery,offline_only
+wildfire,Test,Update,Expected,Moderate,Unknown,authority_verification,unverified
+wildfire,Test,Update,Expected,Moderate,Unknown,human_review,required
+wildfire,Test,Update,Expected,Moderate,Unknown,status_label,Test
+wildfire,Test,Update,Expected,Moderate,Unknown,message_label,Update
+wildfire,Test,Update,Expected,Moderate,Unknown,urgency_label,Expected
+wildfire,Test,Update,Expected,Moderate,Unknown,severity_label,Moderate
+wildfire,Test,Update,Expected,Moderate,Unknown,certainty_label,Unknown
+wildfire,Test,Update,Expected,Moderate,Unknown,reference_check,required
+wildfire,Test,Update,Expected,Moderate,Unknown,display_lane,test
