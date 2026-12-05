@@ -19,3 +19,13 @@ landslide,Draft,Update,Expected,Extreme,Likely,severity_label,Extreme
 landslide,Draft,Update,Expected,Extreme,Likely,certainty_label,Likely
 landslide,Draft,Update,Expected,Extreme,Likely,reference_check,required
 landslide,Draft,Update,Expected,Extreme,Likely,display_lane,draft
+landslide,Draft,Update,Expected,Extreme,Possible,delivery,offline_only
+landslide,Draft,Update,Expected,Extreme,Possible,authority_verification,unverified
+landslide,Draft,Update,Expected,Extreme,Possible,human_review,required
+landslide,Draft,Update,Expected,Extreme,Possible,status_label,Draft
+landslide,Draft,Update,Expected,Extreme,Possible,message_label,Update
+landslide,Draft,Update,Expected,Extreme,Possible,urgency_label,Expected
+landslide,Draft,Update,Expected,Extreme,Possible,severity_label,Extreme
+landslide,Draft,Update,Expected,Extreme,Possible,certainty_label,Possible
+landslide,Draft,Update,Expected,Extreme,Possible,reference_check,required
+landslide,Draft,Update,Expected,Extreme,Possible,display_lane,draft
