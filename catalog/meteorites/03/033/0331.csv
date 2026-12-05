@@ -10,3 +10,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164559,Jiapigou,12088,Valid,Stone-uncl,,Found,1880,42.833330,127.500000,"(42.83333, 127.5)"
 164560,Jiddat al Harasis,12089,Valid,H4,"1,400",Found,1957,19.250000,56.066670,"(19.25, 56.06667)"
 164561,Jiddat al Harasis 002,12090,Valid,L5,265,Found,1999,19.313330,56.063330,"(19.31333, 56.06333)"
+164562,Jiddat al Harasis 003,12091,Valid,L5,"10,830",Found,1999,19.530000,55.758330,"(19.53, 55.75833)"
