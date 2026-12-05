@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148086,Bath Furnace,4975,Valid,L6,"86,000",Fell,1902,38.250000,-83.750000,"(38.25, -83.75)"
 148087,Battle Mountain,56133,Valid,L6,"2,900",Fell,2012,40.668130,-117.189130,"(40.66813, -117.18913)"
 148088,Bawku,4976,Valid,LL5,"1,557",Fell,1989,11.083330,-0.183330,"(11.08333, -0.18333)"
+148089,Baxter,4977,Valid,L6,611,Fell,1916,36.750000,-93.500000,"(36.75, -93.5)"
