@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148047,Archie,2329,Valid,H6,"5,070",Fell,1932,38.500000,-94.300000,"(38.5, -94.3)"
 148048,Arroyo Aguiar,2340,Valid,H5,"7,450",Fell,1950,-31.416670,-60.666670,"(-31.41667, -60.66667)"
 148049,Asco,2345,Valid,H6,41,Fell,1805,42.450000,9.033330,"(42.45, 9.03333)"
+148050,Ash Creek,48954,Valid,L6,"9,500",Fell,2009,31.805000,-97.010000,"(31.805, -97.01)"
