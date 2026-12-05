@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 170536,MacAlpine Hills 04850,46323,Valid,L5,"1,999.1",Found,2004,,,
 170537,MacAlpine Hills 04851,46324,Valid,H5,"2,007.3",Found,2004,,,
 170538,MacAlpine Hills 04852,46325,Valid,H5,906.1,Found,2004,,,
+170539,MacAlpine Hills 04853,46326,Valid,LL5,375.8,Found,2004,,,
