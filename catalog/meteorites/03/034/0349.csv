@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165460,Lake Frome 001,12438,Valid,H5,32.5,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
 165461,Lake Frome 002,12439,Valid,H5,201,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
 165462,Lake Frome 003,12440,Valid,H6,5,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
+165463,Lake Frome 004,12441,Valid,H6,107,Found,1992,-30.710610,140.151420,"(-30.71061, 140.15142)"
