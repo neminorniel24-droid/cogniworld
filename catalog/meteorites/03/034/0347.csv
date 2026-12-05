@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 165368,Klein Glacier 98300,12331,Valid,EH3,33.6,Found,1998,-86.933330,-144.300000,"(-86.93333, -144.3)"
 165369,Knowles,12334,Valid,"Iron, IIIAB","161,000",Found,1903,36.900000,-100.216670,"(36.9, -100.21667)"
 165370,Kodaikanal,12338,Valid,"Iron, IIE","15,900",Found,1898,10.266670,77.400000,"(10.26667, 77.4)"
+165371,Kofa,12339,Valid,"Iron, IAB-sHH",490,Found,1893,33.500000,-114.000000,"(33.5, -114.0)"
