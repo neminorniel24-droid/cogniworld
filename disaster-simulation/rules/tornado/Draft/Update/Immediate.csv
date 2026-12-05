@@ -199,3 +199,13 @@ tornado,Draft,Update,Immediate,Minor,Unknown,severity_label,Minor
 tornado,Draft,Update,Immediate,Minor,Unknown,certainty_label,Unknown
 tornado,Draft,Update,Immediate,Minor,Unknown,reference_check,required
 tornado,Draft,Update,Immediate,Minor,Unknown,display_lane,draft
+tornado,Draft,Update,Immediate,Unknown,Observed,delivery,offline_only
+tornado,Draft,Update,Immediate,Unknown,Observed,authority_verification,unverified
+tornado,Draft,Update,Immediate,Unknown,Observed,human_review,required
+tornado,Draft,Update,Immediate,Unknown,Observed,status_label,Draft
+tornado,Draft,Update,Immediate,Unknown,Observed,message_label,Update
+tornado,Draft,Update,Immediate,Unknown,Observed,urgency_label,Immediate
+tornado,Draft,Update,Immediate,Unknown,Observed,severity_label,Unknown
+tornado,Draft,Update,Immediate,Unknown,Observed,certainty_label,Observed
+tornado,Draft,Update,Immediate,Unknown,Observed,reference_check,required
+tornado,Draft,Update,Immediate,Unknown,Observed,display_lane,draft
