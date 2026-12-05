@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149036,Unkoku,24123,Valid,OC,"1,000",Fell,1924,34.800000,127.000000,"(34.8, 127.0)"
 149037,Urasaki,24129,Valid,Stone-uncl,"1,500",Fell,1926,34.483330,133.283330,"(34.48333, 133.28333)"
 149038,Usti Nad Orlici,24132,Valid,L6,"1,269",Fell,1963,49.975000,16.375000,"(49.975, 16.375)"
+149039,Utrecht,24135,Valid,L6,"9,700",Fell,1843,52.116670,5.183330,"(52.11667, 5.18333)"
