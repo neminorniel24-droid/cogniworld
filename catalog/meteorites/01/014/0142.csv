@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155145,Dhofar 126,6911,Valid,LL6,132,Found,2000,19.143670,54.837830,"(19.14367, 54.83783)"
 155146,Dhofar 1261,33953,Valid,LL6,445.6,Found,2005,18.733472,54.515083,"(18.733472, 54.515083)"
 155147,Dhofar 1269,33961,Valid,Diogenite-pm,42,Found,2005,18.731389,54.509167,"(18.731389, 54.509167)"
+155148,Dhofar 127,6912,Valid,H4,"1,349",Found,2000,19.291330,54.834500,"(19.29133, 54.8345)"
