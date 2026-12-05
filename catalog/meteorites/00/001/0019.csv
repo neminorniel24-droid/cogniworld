@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148991,Tianzhang,23984,Valid,H5,"2,232",Fell,1986,32.946670,118.990000,"(32.94667, 118.99)"
 148992,Tieschitz,23989,Valid,H/L3.6,"28,000",Fell,1878,49.600000,17.116670,"(49.6, 17.11667)"
 148993,Tilden,23998,Valid,L6,"74,800",Fell,1927,38.200000,-89.683330,"(38.2, -89.68333)"
+148994,Tillaberi,23999,Valid,L6,"3,000",Fell,1970,14.250000,1.533330,"(14.25, 1.53333)"
