@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155475,Dominion Range 03252,32604,Valid,H6,404.4,Found,2002,,,
 155476,Dhofar 1671,56105,Valid,CV3,40.799999999999997,Found,2011,18.869580,54.229560,"(18.86958, 54.22956)"
 155477,Dhofar 1672,56097,Valid,L4,7.49,Found,2011,18.732440,54.379360,"(18.73244, 54.37936)"
+155478,Dhofar 1673,56106,Valid,Lunar (feldsp. breccia),15.1,Found,2011,18.711220,54.160306,"(18.71122, 54.160306)"
