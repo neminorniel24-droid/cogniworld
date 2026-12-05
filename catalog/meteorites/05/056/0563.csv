@@ -37,3 +37,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176186,Northwest Africa 3297,33621,Valid,LL6,9,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176187,Northwest Africa 3298,33622,Valid,L6,34,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176188,Northwest Africa 3299,33623,Valid,H5,489,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+176189,Northwest Africa 3300,33624,Valid,LL-melt rock,74.3,Found,2007,0.000000,0.000000,"(0.0, 0.0)"
