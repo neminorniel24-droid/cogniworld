@@ -119,3 +119,13 @@ debris_flow,Actual,Ack,Past,Moderate,Likely,severity_label,Moderate
 debris_flow,Actual,Ack,Past,Moderate,Likely,certainty_label,Likely
 debris_flow,Actual,Ack,Past,Moderate,Likely,reference_check,required
 debris_flow,Actual,Ack,Past,Moderate,Likely,display_lane,simulation_inbox
+debris_flow,Actual,Ack,Past,Moderate,Possible,delivery,offline_only
+debris_flow,Actual,Ack,Past,Moderate,Possible,authority_verification,unverified
+debris_flow,Actual,Ack,Past,Moderate,Possible,human_review,required
+debris_flow,Actual,Ack,Past,Moderate,Possible,status_label,Actual
+debris_flow,Actual,Ack,Past,Moderate,Possible,message_label,Ack
+debris_flow,Actual,Ack,Past,Moderate,Possible,urgency_label,Past
+debris_flow,Actual,Ack,Past,Moderate,Possible,severity_label,Moderate
+debris_flow,Actual,Ack,Past,Moderate,Possible,certainty_label,Possible
+debris_flow,Actual,Ack,Past,Moderate,Possible,reference_check,required
+debris_flow,Actual,Ack,Past,Moderate,Possible,display_lane,simulation_inbox
