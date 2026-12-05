@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148356,Gurram Konda,11464,Valid,L6,28,Fell,1814,13.783330,78.566670,"(13.78333, 78.56667)"
 148357,Gursum,11465,Valid,H4/5,"34,650",Fell,1981,9.366670,42.416670,"(9.36667, 42.41667)"
 148358,Gütersloh,11466,Valid,H3/4,"1,000",Fell,1851,51.916670,8.383330,"(51.91667, 8.38333)"
+148359,Gyokukei,11467,Valid,OC,"1,320",Fell,1930,35.000000,127.500000,"(35.0, 127.5)"
