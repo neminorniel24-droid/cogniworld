@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 175689,Northwest Africa 2678,33171,Valid,"Iron, IIAB",381,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175690,Northwest Africa 2679,33172,Valid,"Iron, IAB-sHL",512,Found,2004,0.000000,0.000000,"(0.0, 0.0)"
 175691,Northwest Africa 2680,33173,Valid,"Iron, IAB-sLH","12,050",Found,2005,0.000000,0.000000,"(0.0, 0.0)"
+175692,Northwest Africa 2681,33174,Valid,CO3.5,37,Found,2004,,,
