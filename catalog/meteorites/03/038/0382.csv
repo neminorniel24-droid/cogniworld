@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 167140,Larkman Nunatak 06295,51068,Valid,H5-6,225.7,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 167141,Larkman Nunatak 06296,49569,Valid,H6,381.8,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 167142,Larkman Nunatak 06297,49570,Valid,H5,331.2,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+167143,Larkman Nunatak 06298,47407,Valid,LL-melt rock,"2,208.5",Found,2006,,,
