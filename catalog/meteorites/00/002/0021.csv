@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149063,Warrenton,24215,Valid,CO3.7,"1,600",Fell,1877,38.683330,-91.150000,"(38.68333, -91.15)"
 149064,Washougal,24218,Valid,Howardite,225,Fell,1939,45.583330,-122.350000,"(45.58333, -122.35)"
 149065,Werdama,47344,Valid,H5,"4,000",Fell,2006,32.797320,21.787130,"(32.79732, 21.78713)"
+149066,Wessely,24244,Valid,H5,"3,750",Fell,1831,48.950000,17.383330,"(48.95, 17.38333)"
