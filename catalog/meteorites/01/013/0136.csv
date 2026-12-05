@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154825,Dayton,6620,Valid,"Iron, IAB-sLH","26,300",Found,1892,39.750000,-84.166670,"(39.75, -84.16667)"
 154826,De Hoek,6622,Valid,"Iron, ungrouped","20,930",Found,1960,-29.383330,23.100000,"(-29.38333, 23.1)"
 154827,De Kalb,6623,Valid,H,566,Found,1969,39.591670,-94.921940,"(39.59167, -94.92194)"
+154828,De Nova,6624,Valid,L6,"12,700",Found,1940,39.850000,-102.950000,"(39.85, -102.95)"
