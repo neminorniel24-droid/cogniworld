@@ -99,3 +99,13 @@ avalanche,System,Error,Unknown,Severe,Unknown,severity_label,Severe
 avalanche,System,Error,Unknown,Severe,Unknown,certainty_label,Unknown
 avalanche,System,Error,Unknown,Severe,Unknown,reference_check,required
 avalanche,System,Error,Unknown,Severe,Unknown,display_lane,system
+avalanche,System,Error,Unknown,Moderate,Observed,delivery,offline_only
+avalanche,System,Error,Unknown,Moderate,Observed,authority_verification,unverified
+avalanche,System,Error,Unknown,Moderate,Observed,human_review,required
+avalanche,System,Error,Unknown,Moderate,Observed,status_label,System
+avalanche,System,Error,Unknown,Moderate,Observed,message_label,Error
+avalanche,System,Error,Unknown,Moderate,Observed,urgency_label,Unknown
+avalanche,System,Error,Unknown,Moderate,Observed,severity_label,Moderate
+avalanche,System,Error,Unknown,Moderate,Observed,certainty_label,Observed
+avalanche,System,Error,Unknown,Moderate,Observed,reference_check,required
+avalanche,System,Error,Unknown,Moderate,Observed,display_lane,system
