@@ -2,3 +2,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164501,Ilafegh 013,12018,Valid,H3.5,745,Found,1989,21.666670,1.383330,"(21.66667, 1.38333)"
 164502,Ilafegh 014,12019,Valid,H5,"3,150",Found,1989,21.666670,1.850000,"(21.66667, 1.85)"
 164503,Ilafegh 015,12020,Valid,L6,72,Found,1989,21.716670,1.500000,"(21.71667, 1.5)"
+164504,Ilafegh 016,12021,Valid,H4,96,Found,1989,21.716670,1.600000,"(21.71667, 1.6)"
