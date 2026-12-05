@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176824,Northwest Africa 4621,45565,Valid,L6,251,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176825,Northwest Africa 4622,45566,Valid,L6,16,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176826,Northwest Africa 4623,45567,Valid,L6,48.5,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+176827,Northwest Africa 4624,44986,Valid,Eucrite,175,Found,2006,,,
