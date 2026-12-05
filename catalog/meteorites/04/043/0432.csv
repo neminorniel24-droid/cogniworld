@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169645,Little Harquahala Mountains,53484,Valid,H-melt rock,262.2,Found,2006,33.691770,-113.636120,"(33.69177, -113.63612)"
 169646,Little Minnie Creek,14663,Valid,L4,357,Found,1997,-24.138330,115.871670,"(-24.13833, 115.87167)"
 169647,Little River (a),14665,Valid,H6,"4,400",Found,1967,38.383330,-98.016670,"(38.38333, -98.01667)"
+169648,Little River (b),14666,Valid,H4/5,"11,700",Found,1965,38.440000,-98.066670,"(38.44, -98.06667)"
