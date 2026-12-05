@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 157889,Elephant Moraine 87734,8284,Valid,H5,7.2,Found,1987,-76.183330,157.166670,"(-76.18333, 157.16667)"
 157890,Elephant Moraine 87735,8285,Valid,L3.4,4.2,Found,1987,-76.273660,156.476000,"(-76.27366, 156.476)"
 157891,Elephant Moraine 87736,8286,Valid,L6,3.3,Found,1987,-76.272590,156.483540,"(-76.27259, 156.48354)"
+157892,Elephant Moraine 87737,8287,Valid,L6,24.9,Found,1987,-76.283570,156.450250,"(-76.28357, 156.45025)"
