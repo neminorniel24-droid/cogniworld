@@ -49,3 +49,13 @@ tornado,Actual,Cancel,Future,Extreme,Unknown,severity_label,Extreme
 tornado,Actual,Cancel,Future,Extreme,Unknown,certainty_label,Unknown
 tornado,Actual,Cancel,Future,Extreme,Unknown,reference_check,required
 tornado,Actual,Cancel,Future,Extreme,Unknown,display_lane,simulation_inbox
+tornado,Actual,Cancel,Future,Severe,Observed,delivery,offline_only
+tornado,Actual,Cancel,Future,Severe,Observed,authority_verification,unverified
+tornado,Actual,Cancel,Future,Severe,Observed,human_review,required
+tornado,Actual,Cancel,Future,Severe,Observed,status_label,Actual
+tornado,Actual,Cancel,Future,Severe,Observed,message_label,Cancel
+tornado,Actual,Cancel,Future,Severe,Observed,urgency_label,Future
+tornado,Actual,Cancel,Future,Severe,Observed,severity_label,Severe
+tornado,Actual,Cancel,Future,Severe,Observed,certainty_label,Observed
+tornado,Actual,Cancel,Future,Severe,Observed,reference_check,required
+tornado,Actual,Cancel,Future,Severe,Observed,display_lane,simulation_inbox
