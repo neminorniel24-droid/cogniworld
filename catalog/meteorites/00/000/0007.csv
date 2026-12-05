@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148395,Idutywa,12000,Valid,H5,"3,457",Fell,1956,-32.100000,28.333330,"(-32.1, 28.33333)"
 148396,Iguaracu,12003,Valid,H5,"1,200",Fell,1977,-23.200000,-51.833330,"(-23.2, -51.83333)"
 148397,Ijopega,12004,Valid,H6,"7,330",Fell,1975,-6.033330,145.366670,"(-6.03333, 145.36667)"
+148398,Indarch,12027,Valid,EH4,"27,000",Fell,1891,39.750000,46.666670,"(39.75, 46.66667)"
