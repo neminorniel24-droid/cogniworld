@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148377,High Possil,11884,Valid,L6,"4,500",Fell,1804,55.900000,-4.233330,"(55.9, -4.23333)"
 148378,Hiroshima,11889,Valid,H5,414,Fell,2003,34.450000,132.383330,"(34.45, 132.38333)"
 148379,Hoima,44714,Valid,H6,167.7,Fell,2003,1.345000,31.472780,"(1.345, 31.47278)"
+148380,Hökmark,11893,Valid,L4,305.5,Fell,1954,64.433330,21.200000,"(64.43333, 21.2)"
