@@ -89,3 +89,13 @@ lahar,Draft,Update,Future,Severe,Unlikely,severity_label,Severe
 lahar,Draft,Update,Future,Severe,Unlikely,certainty_label,Unlikely
 lahar,Draft,Update,Future,Severe,Unlikely,reference_check,required
 lahar,Draft,Update,Future,Severe,Unlikely,display_lane,draft
+lahar,Draft,Update,Future,Severe,Unknown,delivery,offline_only
+lahar,Draft,Update,Future,Severe,Unknown,authority_verification,unverified
+lahar,Draft,Update,Future,Severe,Unknown,human_review,required
+lahar,Draft,Update,Future,Severe,Unknown,status_label,Draft
+lahar,Draft,Update,Future,Severe,Unknown,message_label,Update
+lahar,Draft,Update,Future,Severe,Unknown,urgency_label,Future
+lahar,Draft,Update,Future,Severe,Unknown,severity_label,Severe
+lahar,Draft,Update,Future,Severe,Unknown,certainty_label,Unknown
+lahar,Draft,Update,Future,Severe,Unknown,reference_check,required
+lahar,Draft,Update,Future,Severe,Unknown,display_lane,draft
