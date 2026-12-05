@@ -219,3 +219,13 @@ lahar,Draft,Error,Future,Unknown,Likely,severity_label,Unknown
 lahar,Draft,Error,Future,Unknown,Likely,certainty_label,Likely
 lahar,Draft,Error,Future,Unknown,Likely,reference_check,required
 lahar,Draft,Error,Future,Unknown,Likely,display_lane,draft
+lahar,Draft,Error,Future,Unknown,Possible,delivery,offline_only
+lahar,Draft,Error,Future,Unknown,Possible,authority_verification,unverified
+lahar,Draft,Error,Future,Unknown,Possible,human_review,required
+lahar,Draft,Error,Future,Unknown,Possible,status_label,Draft
+lahar,Draft,Error,Future,Unknown,Possible,message_label,Error
+lahar,Draft,Error,Future,Unknown,Possible,urgency_label,Future
+lahar,Draft,Error,Future,Unknown,Possible,severity_label,Unknown
+lahar,Draft,Error,Future,Unknown,Possible,certainty_label,Possible
+lahar,Draft,Error,Future,Unknown,Possible,reference_check,required
+lahar,Draft,Error,Future,Unknown,Possible,display_lane,draft
