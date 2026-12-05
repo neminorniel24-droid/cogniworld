@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153505,Colony,5407,Valid,CO3.0,"3,912",Found,1975,35.350000,-98.683330,"(35.35, -98.68333)"
 153506,Colorado Springs,5408,Valid,Iron,,Found,1950,38.833330,-104.833330,"(38.83333, -104.83333)"
 153507,Colton,5410,Valid,"Iron, IIIAB","19,670",Found,1993,46.570560,-117.098610,"(46.57056, -117.09861)"
+153508,Columbus,5411,Valid,H5,165,Found,1997,31.829670,-107.394500,"(31.82967, -107.3945)"
