@@ -38,3 +38,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164487,Igdi,12002,Valid,Eucrite-mmict,"1,470",Found,2000,29.233330,-8.366670,"(29.23333, -8.36667)"
 164488,Ikhrarene,12005,Valid,L4,"5,465",Found,1969,28.604170,1.041670,"(28.60417, 1.04167)"
 164489,Ilafegh 001,12006,Valid,H4,713,Found,1989,21.516670,1.583330,"(21.51667, 1.58333)"
+164490,Ilafegh 002,12007,Valid,Mesosiderite,"4,121",Found,1989,21.516670,1.300000,"(21.51667, 1.3)"
