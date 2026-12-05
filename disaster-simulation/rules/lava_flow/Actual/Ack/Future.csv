@@ -69,3 +69,13 @@ lava_flow,Actual,Ack,Future,Severe,Likely,severity_label,Severe
 lava_flow,Actual,Ack,Future,Severe,Likely,certainty_label,Likely
 lava_flow,Actual,Ack,Future,Severe,Likely,reference_check,required
 lava_flow,Actual,Ack,Future,Severe,Likely,display_lane,simulation_inbox
+lava_flow,Actual,Ack,Future,Severe,Possible,delivery,offline_only
+lava_flow,Actual,Ack,Future,Severe,Possible,authority_verification,unverified
+lava_flow,Actual,Ack,Future,Severe,Possible,human_review,required
+lava_flow,Actual,Ack,Future,Severe,Possible,status_label,Actual
+lava_flow,Actual,Ack,Future,Severe,Possible,message_label,Ack
+lava_flow,Actual,Ack,Future,Severe,Possible,urgency_label,Future
+lava_flow,Actual,Ack,Future,Severe,Possible,severity_label,Severe
+lava_flow,Actual,Ack,Future,Severe,Possible,certainty_label,Possible
+lava_flow,Actual,Ack,Future,Severe,Possible,reference_check,required
+lava_flow,Actual,Ack,Future,Severe,Possible,display_lane,simulation_inbox
