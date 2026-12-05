@@ -79,3 +79,13 @@ lava_flow,Test,Update,Expected,Severe,Possible,severity_label,Severe
 lava_flow,Test,Update,Expected,Severe,Possible,certainty_label,Possible
 lava_flow,Test,Update,Expected,Severe,Possible,reference_check,required
 lava_flow,Test,Update,Expected,Severe,Possible,display_lane,test
+lava_flow,Test,Update,Expected,Severe,Unlikely,delivery,offline_only
+lava_flow,Test,Update,Expected,Severe,Unlikely,authority_verification,unverified
+lava_flow,Test,Update,Expected,Severe,Unlikely,human_review,required
+lava_flow,Test,Update,Expected,Severe,Unlikely,status_label,Test
+lava_flow,Test,Update,Expected,Severe,Unlikely,message_label,Update
+lava_flow,Test,Update,Expected,Severe,Unlikely,urgency_label,Expected
+lava_flow,Test,Update,Expected,Severe,Unlikely,severity_label,Severe
+lava_flow,Test,Update,Expected,Severe,Unlikely,certainty_label,Unlikely
+lava_flow,Test,Update,Expected,Severe,Unlikely,reference_check,required
+lava_flow,Test,Update,Expected,Severe,Unlikely,display_lane,test
