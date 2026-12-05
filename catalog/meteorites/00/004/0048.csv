@@ -32,3 +32,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150431,Allan Hills 99505,1306,Valid,H6,453.6,Found,1999,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150432,Allan Hills 99506,1307,Valid,H5,"1,009.2",Found,1999,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150433,Allan Hills A76001,1308,Valid,L6,"20,151",Found,1976,-76.750000,159.333330,"(-76.75, 159.33333)"
+150434,Allan Hills A76002,1309,Valid,"Iron, IAB-MG","1,510",Found,1976,-76.716670,159.666670,"(-76.71667, 159.66667)"
