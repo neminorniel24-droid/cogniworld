@@ -169,3 +169,13 @@ tornado,Actual,Alert,Past,Minor,Likely,severity_label,Minor
 tornado,Actual,Alert,Past,Minor,Likely,certainty_label,Likely
 tornado,Actual,Alert,Past,Minor,Likely,reference_check,optional
 tornado,Actual,Alert,Past,Minor,Likely,display_lane,simulation_inbox
+tornado,Actual,Alert,Past,Minor,Possible,delivery,offline_only
+tornado,Actual,Alert,Past,Minor,Possible,authority_verification,unverified
+tornado,Actual,Alert,Past,Minor,Possible,human_review,required
+tornado,Actual,Alert,Past,Minor,Possible,status_label,Actual
+tornado,Actual,Alert,Past,Minor,Possible,message_label,Alert
+tornado,Actual,Alert,Past,Minor,Possible,urgency_label,Past
+tornado,Actual,Alert,Past,Minor,Possible,severity_label,Minor
+tornado,Actual,Alert,Past,Minor,Possible,certainty_label,Possible
+tornado,Actual,Alert,Past,Minor,Possible,reference_check,optional
+tornado,Actual,Alert,Past,Minor,Possible,display_lane,simulation_inbox
