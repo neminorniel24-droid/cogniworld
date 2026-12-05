@@ -69,3 +69,13 @@ hail,Draft,Update,Future,Severe,Likely,severity_label,Severe
 hail,Draft,Update,Future,Severe,Likely,certainty_label,Likely
 hail,Draft,Update,Future,Severe,Likely,reference_check,required
 hail,Draft,Update,Future,Severe,Likely,display_lane,draft
+hail,Draft,Update,Future,Severe,Possible,delivery,offline_only
+hail,Draft,Update,Future,Severe,Possible,authority_verification,unverified
+hail,Draft,Update,Future,Severe,Possible,human_review,required
+hail,Draft,Update,Future,Severe,Possible,status_label,Draft
+hail,Draft,Update,Future,Severe,Possible,message_label,Update
+hail,Draft,Update,Future,Severe,Possible,urgency_label,Future
+hail,Draft,Update,Future,Severe,Possible,severity_label,Severe
+hail,Draft,Update,Future,Severe,Possible,certainty_label,Possible
+hail,Draft,Update,Future,Severe,Possible,reference_check,required
+hail,Draft,Update,Future,Severe,Possible,display_lane,draft
