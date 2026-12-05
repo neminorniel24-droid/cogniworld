@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 164369,Hawk Springs,11862,Valid,H5,367,Found,1935,41.783330,-104.283330,"(41.78333, -104.28333)"
 164370,LaPaz Icefield 031053,34835,Valid,L5,5.9,Found,2003,,,
 164371,Haxtun,11863,Valid,H/L4,"15,500",Found,1975,40.456670,-102.578340,"(40.45667, -102.57834)"
+164372,Hayden Creek,11864,Valid,"Iron, IIIAB",270,Found,1895,45.000000,-114.000000,"(45.0, -114.0)"
