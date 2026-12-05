@@ -31,3 +31,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149430,Acfer 314,322,Valid,H6,169,Found,1992,27.663890,4.098060,"(27.66389, 4.09806)"
 149431,Acfer 315,323,Valid,L/LL6,506,Found,1992,27.699720,4.186110,"(27.69972, 4.18611)"
 149432,Acfer 316,324,Valid,H6,126,Found,1992,27.687500,4.245000,"(27.6875, 4.245)"
+149433,Dominion Range 03244,32596,Valid,LL5,91.3,Found,2002,,,
