@@ -219,3 +219,13 @@ debris_flow,Exercise,Ack,Immediate,Unknown,Likely,severity_label,Unknown
 debris_flow,Exercise,Ack,Immediate,Unknown,Likely,certainty_label,Likely
 debris_flow,Exercise,Ack,Immediate,Unknown,Likely,reference_check,required
 debris_flow,Exercise,Ack,Immediate,Unknown,Likely,display_lane,exercise
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,delivery,offline_only
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,authority_verification,unverified
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,human_review,required
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,status_label,Exercise
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,message_label,Ack
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,urgency_label,Immediate
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,severity_label,Unknown
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,certainty_label,Possible
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,reference_check,required
+debris_flow,Exercise,Ack,Immediate,Unknown,Possible,display_lane,exercise
