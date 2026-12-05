@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 149640,Allan Hills 03542,35732,Valid,L6,20.399999999999999,Found,2003,,,
 149641,Allan Hills 06001,44858,Valid,H5,128.1,Found,2006,-76.716950,158.768620,"(-76.71695, 158.76862)"
 149642,Allan Hills 06002,44859,Valid,H~5,119.2,Found,2006,-76.742530,158.843050,"(-76.74253, 158.84305)"
+149643,Allan Hills 06003,44860,Valid,H~5,25,Found,2006,-76.711280,158.792830,"(-76.71128, 158.79283)"
