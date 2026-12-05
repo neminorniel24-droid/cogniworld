@@ -9,3 +9,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174208,Mount Howe 88402,16777,Valid,H5,21.9,Found,1988,-87.366670,-149.500000,"(-87.36667, -149.5)"
 174209,Mount Howe 88403,16778,Valid,"Iron, ungrouped","2,480.6999999999998",Found,1988,-87.366670,-149.500000,"(-87.36667, -149.5)"
 174210,Mount Joy,16779,Valid,"Iron, IIAB","384,000",Found,1887,39.783330,-77.216670,"(39.78333, -77.21667)"
+174211,Mount Leake,45812,Valid,L5,"3,667",Found,1998,-25.876670,119.073330,"(-25.87667, 119.07333)"
