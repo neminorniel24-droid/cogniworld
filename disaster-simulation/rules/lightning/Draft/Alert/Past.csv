@@ -39,3 +39,13 @@ lightning,Draft,Alert,Past,Extreme,Unlikely,severity_label,Extreme
 lightning,Draft,Alert,Past,Extreme,Unlikely,certainty_label,Unlikely
 lightning,Draft,Alert,Past,Extreme,Unlikely,reference_check,optional
 lightning,Draft,Alert,Past,Extreme,Unlikely,display_lane,draft
+lightning,Draft,Alert,Past,Extreme,Unknown,delivery,offline_only
+lightning,Draft,Alert,Past,Extreme,Unknown,authority_verification,unverified
+lightning,Draft,Alert,Past,Extreme,Unknown,human_review,required
+lightning,Draft,Alert,Past,Extreme,Unknown,status_label,Draft
+lightning,Draft,Alert,Past,Extreme,Unknown,message_label,Alert
+lightning,Draft,Alert,Past,Extreme,Unknown,urgency_label,Past
+lightning,Draft,Alert,Past,Extreme,Unknown,severity_label,Extreme
+lightning,Draft,Alert,Past,Extreme,Unknown,certainty_label,Unknown
+lightning,Draft,Alert,Past,Extreme,Unknown,reference_check,optional
+lightning,Draft,Alert,Past,Extreme,Unknown,display_lane,draft
