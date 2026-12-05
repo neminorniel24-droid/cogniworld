@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148243,Diep River,7642,Valid,L6,"1,000",Fell,1906,-33.750000,18.566670,"(-33.75, 18.56667)"
 148244,Distrito Quebracho,7649,Valid,H4,400,Fell,1957,-31.883330,-60.466670,"(-31.88333, -60.46667)"
 148245,Djati-Pengilon,7652,Valid,H6,"166,000",Fell,1884,-7.500000,111.500000,"(-7.5, 111.5)"
+148246,Djermaia,7656,Valid,H,"3,950",Fell,1961,12.733330,15.050000,"(12.73333, 15.05)"
