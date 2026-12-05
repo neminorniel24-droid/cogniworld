@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148790,Phu Hong,18809,Valid,H4,500,Fell,1887,11.250000,108.583330,"(11.25, 108.58333)"
 148791,Phum Sambo,18811,Valid,H4,"7,800",Fell,1933,12.000000,105.483330,"(12.0, 105.48333)"
 148792,Phuoc-Binh,18812,Valid,L5,"11,000",Fell,1941,15.716670,108.100000,"(15.71667, 108.1)"
+148793,Piancaldoli,18813,Valid,LL3.4,13.1,Fell,1968,44.244170,11.502220,"(44.24417, 11.50222)"
