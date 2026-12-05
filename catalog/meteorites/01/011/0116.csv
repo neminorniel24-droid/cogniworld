@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153825,Dar al Gani 101,5627,Valid,H6,842,Found,1996,27.129500,16.068670,"(27.1295, 16.06867)"
 153826,Dar al Gani 1010,5628,Valid,Ureilite,119,Found,2000,27.041330,16.387670,"(27.04133, 16.38767)"
 153827,Dar al Gani 1011,5629,Valid,L5,38.049999999999997,Found,1999,27.043060,16.411670,"(27.04306, 16.41167)"
+153828,Dar al Gani 1012,5630,Valid,H5,14.8,Found,1999,27.152220,16.483060,"(27.15222, 16.48306)"
