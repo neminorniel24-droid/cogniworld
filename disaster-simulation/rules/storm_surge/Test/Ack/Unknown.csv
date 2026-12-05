@@ -169,3 +169,13 @@ storm_surge,Test,Ack,Unknown,Minor,Likely,severity_label,Minor
 storm_surge,Test,Ack,Unknown,Minor,Likely,certainty_label,Likely
 storm_surge,Test,Ack,Unknown,Minor,Likely,reference_check,required
 storm_surge,Test,Ack,Unknown,Minor,Likely,display_lane,test
+storm_surge,Test,Ack,Unknown,Minor,Possible,delivery,offline_only
+storm_surge,Test,Ack,Unknown,Minor,Possible,authority_verification,unverified
+storm_surge,Test,Ack,Unknown,Minor,Possible,human_review,required
+storm_surge,Test,Ack,Unknown,Minor,Possible,status_label,Test
+storm_surge,Test,Ack,Unknown,Minor,Possible,message_label,Ack
+storm_surge,Test,Ack,Unknown,Minor,Possible,urgency_label,Unknown
+storm_surge,Test,Ack,Unknown,Minor,Possible,severity_label,Minor
+storm_surge,Test,Ack,Unknown,Minor,Possible,certainty_label,Possible
+storm_surge,Test,Ack,Unknown,Minor,Possible,reference_check,required
+storm_surge,Test,Ack,Unknown,Minor,Possible,display_lane,test
