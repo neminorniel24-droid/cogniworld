@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177739,Northwest Africa 6166,51756,Valid,"Iron, ungrouped",144,Found,2005,0.000000,0.000000,"(0.0, 0.0)"
 177740,Northwest Africa 6167,51757,Valid,"Iron, ungrouped",500,Found,2003,0.000000,0.000000,"(0.0, 0.0)"
 177741,Northwest Africa 6171,51761,Valid,Lodranite,44,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+177742,Northwest Africa 6172,51762,Valid,Achondrite-ung,153,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
