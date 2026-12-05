@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 160628,Gnowangerup,10937,Valid,"Iron, IIIAB","33,600",Found,1976,-34.000000,118.100000,"(-34.0, 118.1)"
 160629,Goalpara,10938,Valid,Ureilite,"2,700",Found,1868,26.166670,90.600000,"(26.16667, 90.6)"
 160630,Gobabeb,10939,Valid,H4,"27,000",Found,1969,-23.550000,15.033330,"(-23.55, 15.03333)"
+160631,Gold Basin,10940,Valid,L4,"61,000",Found,1995,35.875000,-114.233330,"(35.875, -114.23333)"
