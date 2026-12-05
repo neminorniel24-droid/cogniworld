@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148815,Pricetown,18888,Valid,L6,900,Fell,1893,39.116670,-83.850000,"(39.11667, -83.85)"
 148816,Puerto Lápice,45984,Valid,Eucrite-br,500,Fell,2007,39.350000,-3.516670,"(39.35, -3.51667)"
 148817,Pulsora,18899,Valid,H5,560,Fell,1863,23.366670,75.183330,"(23.36667, 75.18333)"
+148818,Pultusk,18901,Valid,H5,"250,000",Fell,1868,52.766670,21.266670,"(52.76667, 21.26667)"
