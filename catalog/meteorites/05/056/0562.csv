@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176138,Northwest Africa 3247,33571,Valid,H6,100,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176139,Northwest Africa 3248,33572,Valid,L6,338,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176140,Northwest Africa 3249,33573,Valid,H5,114,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
+176141,Northwest Africa 3250,33574,Valid,Achondrite-prim,916,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
