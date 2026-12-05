@@ -149,3 +149,13 @@ flash_flood,System,Update,Expected,Moderate,Unknown,severity_label,Moderate
 flash_flood,System,Update,Expected,Moderate,Unknown,certainty_label,Unknown
 flash_flood,System,Update,Expected,Moderate,Unknown,reference_check,required
 flash_flood,System,Update,Expected,Moderate,Unknown,display_lane,system
+flash_flood,System,Update,Expected,Minor,Observed,delivery,offline_only
+flash_flood,System,Update,Expected,Minor,Observed,authority_verification,unverified
+flash_flood,System,Update,Expected,Minor,Observed,human_review,required
+flash_flood,System,Update,Expected,Minor,Observed,status_label,System
+flash_flood,System,Update,Expected,Minor,Observed,message_label,Update
+flash_flood,System,Update,Expected,Minor,Observed,urgency_label,Expected
+flash_flood,System,Update,Expected,Minor,Observed,severity_label,Minor
+flash_flood,System,Update,Expected,Minor,Observed,certainty_label,Observed
+flash_flood,System,Update,Expected,Minor,Observed,reference_check,required
+flash_flood,System,Update,Expected,Minor,Observed,display_lane,system
