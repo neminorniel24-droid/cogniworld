@@ -48,3 +48,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155247,Dhofar 144,6929,Valid,H5,630,Found,2000,18.415330,54.182330,"(18.41533, 54.18233)"
 155248,Dhofar 1440,48542,Valid,Eucrite-pmict,30,Found,2003,18.338330,54.205000,"(18.33833, 54.205)"
 155249,Dhofar 1441,48543,Valid,Achondrite-ung,267.8,Found,2003,18.436000,54.483830,"(18.436, 54.48383)"
+155250,Dhofar 1442,48544,Valid,Lunar,106.5,Found,2005,19.291670,54.573330,"(19.29167, 54.57333)"
