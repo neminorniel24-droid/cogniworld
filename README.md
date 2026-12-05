@@ -157,3 +157,10 @@ whole map sat near the food cap and no agent ever ran out of energy. The
 population *count* is constant either way (`reproduce()` refills a dead slot
 the same tick), so check the smoke test's cumulative death counter, not the
 alive count, to see whether selection pressure is doing anything.
+
+## Earth and Sky catalog
+
+Explore 30,000 meteorite records and 70,000 stellar records in the
+[Earth and Sky catalog](https://github.com/neminorniel24-droid/cogniworld/tree/data/earth-and-sky/catalog).
+Each import commit adds one record, so you can trace individual entries
+through the branch history.
