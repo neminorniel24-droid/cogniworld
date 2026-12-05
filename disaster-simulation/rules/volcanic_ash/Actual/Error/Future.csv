@@ -219,3 +219,13 @@ volcanic_ash,Actual,Error,Future,Unknown,Likely,severity_label,Unknown
 volcanic_ash,Actual,Error,Future,Unknown,Likely,certainty_label,Likely
 volcanic_ash,Actual,Error,Future,Unknown,Likely,reference_check,required
 volcanic_ash,Actual,Error,Future,Unknown,Likely,display_lane,simulation_inbox
+volcanic_ash,Actual,Error,Future,Unknown,Possible,delivery,offline_only
+volcanic_ash,Actual,Error,Future,Unknown,Possible,authority_verification,unverified
+volcanic_ash,Actual,Error,Future,Unknown,Possible,human_review,required
+volcanic_ash,Actual,Error,Future,Unknown,Possible,status_label,Actual
+volcanic_ash,Actual,Error,Future,Unknown,Possible,message_label,Error
+volcanic_ash,Actual,Error,Future,Unknown,Possible,urgency_label,Future
+volcanic_ash,Actual,Error,Future,Unknown,Possible,severity_label,Unknown
+volcanic_ash,Actual,Error,Future,Unknown,Possible,certainty_label,Possible
+volcanic_ash,Actual,Error,Future,Unknown,Possible,reference_check,required
+volcanic_ash,Actual,Error,Future,Unknown,Possible,display_lane,simulation_inbox
