@@ -17,3 +17,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148766,Parsa,18109,Valid,EH3,800,Fell,1942,26.200000,85.400000,"(26.2, 85.4)"
 148767,Pasamonte,18110,Valid,Eucrite-pmict,"5,100",Fell,1933,36.216670,-103.400000,"(36.21667, -103.4)"
 148768,Patora,18112,Valid,H6,"4,375",Fell,1969,20.936940,82.050000,"(20.93694, 82.05)"
+148769,Patrimonio,18116,Valid,L6,"2,121",Fell,1950,-19.533330,-48.566670,"(-19.53333, -48.56667)"
