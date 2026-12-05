@@ -13,3 +13,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172112,Miller Range 03345,36410,Valid,L6,603.1,Found,2003,,,
 172113,Miller Range 03346,16651,Valid,Martian (nakhlite),715.2,Found,2003,-83.250000,157.000000,"(-83.25, 157.0)"
 172114,Miller Range 03347,36411,Valid,LL6,548.20000000000005,Found,2003,,,
+172115,Miller Range 03348,36412,Valid,LL6,395,Found,2003,,,
