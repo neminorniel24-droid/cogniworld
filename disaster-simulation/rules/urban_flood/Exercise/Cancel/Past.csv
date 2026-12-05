@@ -29,3 +29,13 @@ urban_flood,Exercise,Cancel,Past,Extreme,Possible,severity_label,Extreme
 urban_flood,Exercise,Cancel,Past,Extreme,Possible,certainty_label,Possible
 urban_flood,Exercise,Cancel,Past,Extreme,Possible,reference_check,required
 urban_flood,Exercise,Cancel,Past,Extreme,Possible,display_lane,exercise
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,delivery,offline_only
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,authority_verification,unverified
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,human_review,required
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,status_label,Exercise
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,message_label,Cancel
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,urgency_label,Past
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,severity_label,Extreme
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,certainty_label,Unlikely
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,reference_check,required
+urban_flood,Exercise,Cancel,Past,Extreme,Unlikely,display_lane,exercise
