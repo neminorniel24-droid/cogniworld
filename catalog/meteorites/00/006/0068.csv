@@ -23,3 +23,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151422,Anoka,2307,Valid,"Iron, IAB-sLM","1,108",Found,1961,45.200000,-93.433330,"(45.2, -93.43333)"
 151423,Anoual,45975,Valid,Lunar,5.92,Found,2006,32.734580,-2.957970,"(32.73458, -2.95797)"
 151424,Anson,2308,Valid,L6,"3,900",Found,1972,39.333330,-97.561670,"(39.33333, -97.56167)"
+151425,Answer,2309,Valid,Iron,"11,090",Found,1970,-21.659720,140.906940,"(-21.65972, 140.90694)"
