@@ -209,3 +209,13 @@ lava_flow,Exercise,Ack,Immediate,Unknown,Observed,severity_label,Unknown
 lava_flow,Exercise,Ack,Immediate,Unknown,Observed,certainty_label,Observed
 lava_flow,Exercise,Ack,Immediate,Unknown,Observed,reference_check,required
 lava_flow,Exercise,Ack,Immediate,Unknown,Observed,display_lane,exercise
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,delivery,offline_only
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,authority_verification,unverified
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,human_review,required
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,status_label,Exercise
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,message_label,Ack
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,urgency_label,Immediate
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,severity_label,Unknown
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,certainty_label,Likely
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,reference_check,required
+lava_flow,Exercise,Ack,Immediate,Unknown,Likely,display_lane,exercise
