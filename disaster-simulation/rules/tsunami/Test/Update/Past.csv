@@ -159,3 +159,13 @@ tsunami,Test,Update,Past,Minor,Observed,severity_label,Minor
 tsunami,Test,Update,Past,Minor,Observed,certainty_label,Observed
 tsunami,Test,Update,Past,Minor,Observed,reference_check,required
 tsunami,Test,Update,Past,Minor,Observed,display_lane,test
+tsunami,Test,Update,Past,Minor,Likely,delivery,offline_only
+tsunami,Test,Update,Past,Minor,Likely,authority_verification,unverified
+tsunami,Test,Update,Past,Minor,Likely,human_review,required
+tsunami,Test,Update,Past,Minor,Likely,status_label,Test
+tsunami,Test,Update,Past,Minor,Likely,message_label,Update
+tsunami,Test,Update,Past,Minor,Likely,urgency_label,Past
+tsunami,Test,Update,Past,Minor,Likely,severity_label,Minor
+tsunami,Test,Update,Past,Minor,Likely,certainty_label,Likely
+tsunami,Test,Update,Past,Minor,Likely,reference_check,required
+tsunami,Test,Update,Past,Minor,Likely,display_lane,test
