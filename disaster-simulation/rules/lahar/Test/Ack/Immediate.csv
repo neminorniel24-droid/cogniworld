@@ -49,3 +49,13 @@ lahar,Test,Ack,Immediate,Extreme,Unknown,severity_label,Extreme
 lahar,Test,Ack,Immediate,Extreme,Unknown,certainty_label,Unknown
 lahar,Test,Ack,Immediate,Extreme,Unknown,reference_check,required
 lahar,Test,Ack,Immediate,Extreme,Unknown,display_lane,test
+lahar,Test,Ack,Immediate,Severe,Observed,delivery,offline_only
+lahar,Test,Ack,Immediate,Severe,Observed,authority_verification,unverified
+lahar,Test,Ack,Immediate,Severe,Observed,human_review,required
+lahar,Test,Ack,Immediate,Severe,Observed,status_label,Test
+lahar,Test,Ack,Immediate,Severe,Observed,message_label,Ack
+lahar,Test,Ack,Immediate,Severe,Observed,urgency_label,Immediate
+lahar,Test,Ack,Immediate,Severe,Observed,severity_label,Severe
+lahar,Test,Ack,Immediate,Severe,Observed,certainty_label,Observed
+lahar,Test,Ack,Immediate,Severe,Observed,reference_check,required
+lahar,Test,Ack,Immediate,Severe,Observed,display_lane,test
