@@ -169,3 +169,13 @@ tsunami,Actual,Alert,Unknown,Minor,Likely,severity_label,Minor
 tsunami,Actual,Alert,Unknown,Minor,Likely,certainty_label,Likely
 tsunami,Actual,Alert,Unknown,Minor,Likely,reference_check,optional
 tsunami,Actual,Alert,Unknown,Minor,Likely,display_lane,simulation_inbox
+tsunami,Actual,Alert,Unknown,Minor,Possible,delivery,offline_only
+tsunami,Actual,Alert,Unknown,Minor,Possible,authority_verification,unverified
+tsunami,Actual,Alert,Unknown,Minor,Possible,human_review,required
+tsunami,Actual,Alert,Unknown,Minor,Possible,status_label,Actual
+tsunami,Actual,Alert,Unknown,Minor,Possible,message_label,Alert
+tsunami,Actual,Alert,Unknown,Minor,Possible,urgency_label,Unknown
+tsunami,Actual,Alert,Unknown,Minor,Possible,severity_label,Minor
+tsunami,Actual,Alert,Unknown,Minor,Possible,certainty_label,Possible
+tsunami,Actual,Alert,Unknown,Minor,Possible,reference_check,optional
+tsunami,Actual,Alert,Unknown,Minor,Possible,display_lane,simulation_inbox
