@@ -119,3 +119,13 @@ flash_flood,System,Alert,Future,Moderate,Likely,severity_label,Moderate
 flash_flood,System,Alert,Future,Moderate,Likely,certainty_label,Likely
 flash_flood,System,Alert,Future,Moderate,Likely,reference_check,optional
 flash_flood,System,Alert,Future,Moderate,Likely,display_lane,system
+flash_flood,System,Alert,Future,Moderate,Possible,delivery,offline_only
+flash_flood,System,Alert,Future,Moderate,Possible,authority_verification,unverified
+flash_flood,System,Alert,Future,Moderate,Possible,human_review,required
+flash_flood,System,Alert,Future,Moderate,Possible,status_label,System
+flash_flood,System,Alert,Future,Moderate,Possible,message_label,Alert
+flash_flood,System,Alert,Future,Moderate,Possible,urgency_label,Future
+flash_flood,System,Alert,Future,Moderate,Possible,severity_label,Moderate
+flash_flood,System,Alert,Future,Moderate,Possible,certainty_label,Possible
+flash_flood,System,Alert,Future,Moderate,Possible,reference_check,optional
+flash_flood,System,Alert,Future,Moderate,Possible,display_lane,system
