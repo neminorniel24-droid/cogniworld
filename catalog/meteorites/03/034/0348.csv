@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 165401,Ksar Ghilane 009,54560,Valid,H6,173,Found,2011,32.762770,9.865420,"(32.76277, 9.86542)"
 165402,Ksar Ghilane 010,55605,Valid,L5,50.1,Found,2012,32.806000,9.833000,"(32.806, 9.833)"
+165403,Ksar Ghilane 011,55606,Valid,L4,25.6,Found,2012,32.891000,9.913000,"(32.891, 9.913)"
