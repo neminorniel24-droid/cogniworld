@@ -19,3 +19,13 @@ blizzard,Exercise,Error,Immediate,Extreme,Likely,severity_label,Extreme
 blizzard,Exercise,Error,Immediate,Extreme,Likely,certainty_label,Likely
 blizzard,Exercise,Error,Immediate,Extreme,Likely,reference_check,required
 blizzard,Exercise,Error,Immediate,Extreme,Likely,display_lane,exercise
+blizzard,Exercise,Error,Immediate,Extreme,Possible,delivery,offline_only
+blizzard,Exercise,Error,Immediate,Extreme,Possible,authority_verification,unverified
+blizzard,Exercise,Error,Immediate,Extreme,Possible,human_review,required
+blizzard,Exercise,Error,Immediate,Extreme,Possible,status_label,Exercise
+blizzard,Exercise,Error,Immediate,Extreme,Possible,message_label,Error
+blizzard,Exercise,Error,Immediate,Extreme,Possible,urgency_label,Immediate
+blizzard,Exercise,Error,Immediate,Extreme,Possible,severity_label,Extreme
+blizzard,Exercise,Error,Immediate,Extreme,Possible,certainty_label,Possible
+blizzard,Exercise,Error,Immediate,Extreme,Possible,reference_check,required
+blizzard,Exercise,Error,Immediate,Extreme,Possible,display_lane,exercise
