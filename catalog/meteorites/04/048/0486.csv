@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 172320,Miller Range 07027,51090,Valid,L5,"1,041.0999999999999",Found,2007,0.000000,0.000000,"(0.0, 0.0)"
 172321,Miller Range 05108,44503,Valid,L6,19.5,Found,2005,,,
 172322,Miller Range 05109,44504,Valid,LL5,5,Found,2005,,,
+172323,Miller Range 05110,45810,Relict,Fusion crust,0.1,Found,2005,,,
