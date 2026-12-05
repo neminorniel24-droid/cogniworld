@@ -36,3 +36,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148435,Kaee,12222,Valid,H5,230,Fell,1838,27.250000,79.966670,"(27.25, 79.96667)"
 148436,Kagarlyk,12227,Valid,L6,"1,900",Fell,1908,49.866670,30.833330,"(49.86667, 30.83333)"
 148437,Kaidun,12228,Valid,CR2,"2,000",Fell,1980,15.000000,48.300000,"(15.0, 48.3)"
+148438,Kainsaz,12229,Valid,CO3.2,"200,000",Fell,1937,55.433330,53.250000,"(55.43333, 53.25)"
