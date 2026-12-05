@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150140,Allan Hills 85076,942,Valid,L6,78.3,Found,1985,-76.686990,159.346670,"(-76.68699, 159.34667)"
 150141,Allan Hills 85077,943,Valid,H5,12,Found,1985,-76.843010,156.481810,"(-76.84301, 156.48181)"
 150142,Allan Hills 85078,944,Valid,L6,1.2,Found,1985,-76.910790,156.538460,"(-76.91079, 156.53846)"
+150143,Allan Hills 85079,945,Valid,LL6,83.1,Found,1985,-76.916220,156.557170,"(-76.91622, 156.55717)"
