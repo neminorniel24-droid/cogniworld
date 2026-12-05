@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177760,Northwest Africa 6200,51790,Valid,CK5,149,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177761,Northwest Africa 6201,51791,Valid,Ureilite,42,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
 177762,Northwest Africa 6202,51792,Valid,Eucrite,269,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
+177763,Northwest Africa 6203,51736,Valid,"Iron, IAB-MG","35,400",Found,2008,30.516670,-4.300000,"(30.51667, -4.3)"
