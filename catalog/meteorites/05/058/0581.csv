@@ -25,3 +25,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177074,Northwest Africa 4996,47029,Valid,L5,"3,960",Found,2006,,,
 177075,Northwest Africa 4998,47030,Valid,LL6,220,Found,2006,,,
 177076,Northwest Africa 4999,47031,Valid,LL6,240,Found,2006,,,
+177077,Northwest Africa 5000,45986,Valid,Lunar,"11,528",Found,2007,,,
