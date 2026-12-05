@@ -159,3 +159,13 @@ volcanic_ash,Actual,Alert,Immediate,Minor,Observed,severity_label,Minor
 volcanic_ash,Actual,Alert,Immediate,Minor,Observed,certainty_label,Observed
 volcanic_ash,Actual,Alert,Immediate,Minor,Observed,reference_check,optional
 volcanic_ash,Actual,Alert,Immediate,Minor,Observed,display_lane,simulation_inbox
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,delivery,offline_only
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,authority_verification,unverified
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,human_review,required
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,status_label,Actual
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,message_label,Alert
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,urgency_label,Immediate
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,severity_label,Minor
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,certainty_label,Likely
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,reference_check,optional
+volcanic_ash,Actual,Alert,Immediate,Minor,Likely,display_lane,simulation_inbox
