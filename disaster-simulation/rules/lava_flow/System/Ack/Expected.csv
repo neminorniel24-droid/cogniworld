@@ -89,3 +89,13 @@ lava_flow,System,Ack,Expected,Severe,Unlikely,severity_label,Severe
 lava_flow,System,Ack,Expected,Severe,Unlikely,certainty_label,Unlikely
 lava_flow,System,Ack,Expected,Severe,Unlikely,reference_check,required
 lava_flow,System,Ack,Expected,Severe,Unlikely,display_lane,system
+lava_flow,System,Ack,Expected,Severe,Unknown,delivery,offline_only
+lava_flow,System,Ack,Expected,Severe,Unknown,authority_verification,unverified
+lava_flow,System,Ack,Expected,Severe,Unknown,human_review,required
+lava_flow,System,Ack,Expected,Severe,Unknown,status_label,System
+lava_flow,System,Ack,Expected,Severe,Unknown,message_label,Ack
+lava_flow,System,Ack,Expected,Severe,Unknown,urgency_label,Expected
+lava_flow,System,Ack,Expected,Severe,Unknown,severity_label,Severe
+lava_flow,System,Ack,Expected,Severe,Unknown,certainty_label,Unknown
+lava_flow,System,Ack,Expected,Severe,Unknown,reference_check,required
+lava_flow,System,Ack,Expected,Severe,Unknown,display_lane,system
