@@ -119,3 +119,13 @@ hail,Actual,Cancel,Past,Moderate,Likely,severity_label,Moderate
 hail,Actual,Cancel,Past,Moderate,Likely,certainty_label,Likely
 hail,Actual,Cancel,Past,Moderate,Likely,reference_check,required
 hail,Actual,Cancel,Past,Moderate,Likely,display_lane,simulation_inbox
+hail,Actual,Cancel,Past,Moderate,Possible,delivery,offline_only
+hail,Actual,Cancel,Past,Moderate,Possible,authority_verification,unverified
+hail,Actual,Cancel,Past,Moderate,Possible,human_review,required
+hail,Actual,Cancel,Past,Moderate,Possible,status_label,Actual
+hail,Actual,Cancel,Past,Moderate,Possible,message_label,Cancel
+hail,Actual,Cancel,Past,Moderate,Possible,urgency_label,Past
+hail,Actual,Cancel,Past,Moderate,Possible,severity_label,Moderate
+hail,Actual,Cancel,Past,Moderate,Possible,certainty_label,Possible
+hail,Actual,Cancel,Past,Moderate,Possible,reference_check,required
+hail,Actual,Cancel,Past,Moderate,Possible,display_lane,simulation_inbox
