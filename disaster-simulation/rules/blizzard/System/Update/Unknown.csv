@@ -89,3 +89,13 @@ blizzard,System,Update,Unknown,Severe,Unlikely,severity_label,Severe
 blizzard,System,Update,Unknown,Severe,Unlikely,certainty_label,Unlikely
 blizzard,System,Update,Unknown,Severe,Unlikely,reference_check,required
 blizzard,System,Update,Unknown,Severe,Unlikely,display_lane,system
+blizzard,System,Update,Unknown,Severe,Unknown,delivery,offline_only
+blizzard,System,Update,Unknown,Severe,Unknown,authority_verification,unverified
+blizzard,System,Update,Unknown,Severe,Unknown,human_review,required
+blizzard,System,Update,Unknown,Severe,Unknown,status_label,System
+blizzard,System,Update,Unknown,Severe,Unknown,message_label,Update
+blizzard,System,Update,Unknown,Severe,Unknown,urgency_label,Unknown
+blizzard,System,Update,Unknown,Severe,Unknown,severity_label,Severe
+blizzard,System,Update,Unknown,Severe,Unknown,certainty_label,Unknown
+blizzard,System,Update,Unknown,Severe,Unknown,reference_check,required
+blizzard,System,Update,Unknown,Severe,Unknown,display_lane,system
