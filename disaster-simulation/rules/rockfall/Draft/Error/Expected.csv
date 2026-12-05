@@ -189,3 +189,13 @@ rockfall,Draft,Error,Expected,Minor,Unlikely,severity_label,Minor
 rockfall,Draft,Error,Expected,Minor,Unlikely,certainty_label,Unlikely
 rockfall,Draft,Error,Expected,Minor,Unlikely,reference_check,required
 rockfall,Draft,Error,Expected,Minor,Unlikely,display_lane,draft
+rockfall,Draft,Error,Expected,Minor,Unknown,delivery,offline_only
+rockfall,Draft,Error,Expected,Minor,Unknown,authority_verification,unverified
+rockfall,Draft,Error,Expected,Minor,Unknown,human_review,required
+rockfall,Draft,Error,Expected,Minor,Unknown,status_label,Draft
+rockfall,Draft,Error,Expected,Minor,Unknown,message_label,Error
+rockfall,Draft,Error,Expected,Minor,Unknown,urgency_label,Expected
+rockfall,Draft,Error,Expected,Minor,Unknown,severity_label,Minor
+rockfall,Draft,Error,Expected,Minor,Unknown,certainty_label,Unknown
+rockfall,Draft,Error,Expected,Minor,Unknown,reference_check,required
+rockfall,Draft,Error,Expected,Minor,Unknown,display_lane,draft
