@@ -27,3 +27,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148726,Ojuelos Altos,17997,Valid,L6,"5,850",Fell,1926,38.183330,-5.400000,"(38.18333, -5.4)"
 148727,Okabe,17998,Valid,H5,194,Fell,1958,36.183330,139.216670,"(36.18333, 139.21667)"
 148728,Okano,18000,Valid,"Iron, IIAB","4,742",Fell,1904,35.083330,135.200000,"(35.08333, 135.2)"
+148729,Okniny,18002,Valid,LL6,"12,000",Fell,1834,50.833330,25.500000,"(50.83333, 25.5)"
