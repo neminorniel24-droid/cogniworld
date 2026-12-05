@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148414,Jelica,12078,Valid,LL6,"34,000",Fell,1889,43.833330,20.441670,"(43.83333, 20.44167)"
 148415,Jemlapur,12079,Valid,L6,450,Fell,1901,,,
 148416,Jesenice,51589,Valid,L6,"3,667",Fell,2009,46.421370,14.052170,"(46.42137, 14.05217)"
+148417,Jhung,12085,Valid,L5,"5,900",Fell,1873,31.300000,72.383330,"(31.3, 72.38333)"
