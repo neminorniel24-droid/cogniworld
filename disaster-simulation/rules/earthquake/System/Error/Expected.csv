@@ -179,3 +179,13 @@ earthquake,System,Error,Expected,Minor,Possible,severity_label,Minor
 earthquake,System,Error,Expected,Minor,Possible,certainty_label,Possible
 earthquake,System,Error,Expected,Minor,Possible,reference_check,required
 earthquake,System,Error,Expected,Minor,Possible,display_lane,system
+earthquake,System,Error,Expected,Minor,Unlikely,delivery,offline_only
+earthquake,System,Error,Expected,Minor,Unlikely,authority_verification,unverified
+earthquake,System,Error,Expected,Minor,Unlikely,human_review,required
+earthquake,System,Error,Expected,Minor,Unlikely,status_label,System
+earthquake,System,Error,Expected,Minor,Unlikely,message_label,Error
+earthquake,System,Error,Expected,Minor,Unlikely,urgency_label,Expected
+earthquake,System,Error,Expected,Minor,Unlikely,severity_label,Minor
+earthquake,System,Error,Expected,Minor,Unlikely,certainty_label,Unlikely
+earthquake,System,Error,Expected,Minor,Unlikely,reference_check,required
+earthquake,System,Error,Expected,Minor,Unlikely,display_lane,system
