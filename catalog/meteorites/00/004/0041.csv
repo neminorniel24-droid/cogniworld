@@ -28,3 +28,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150077,Allan Hills 85014,880,Valid,L6,75,Found,1985,-76.917910,156.709470,"(-76.91791, 156.70947)"
 150078,Allan Hills 85015,881,Valid,Diogenite,3.2,Found,1985,-76.908920,156.522940,"(-76.90892, 156.52294)"
 150079,Allan Hills 85016,882,Valid,L6,"1,412",Found,1985,-76.999840,156.959220,"(-76.99984, 156.95922)"
+150080,Allan Hills 85017,883,Valid,L6,"2,361.4",Found,1985,-76.903300,156.756630,"(-76.9033, 156.75663)"
