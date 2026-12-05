@@ -29,3 +29,13 @@ storm_surge,Test,Ack,Expected,Extreme,Possible,severity_label,Extreme
 storm_surge,Test,Ack,Expected,Extreme,Possible,certainty_label,Possible
 storm_surge,Test,Ack,Expected,Extreme,Possible,reference_check,required
 storm_surge,Test,Ack,Expected,Extreme,Possible,display_lane,test
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,delivery,offline_only
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,authority_verification,unverified
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,human_review,required
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,status_label,Test
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,message_label,Ack
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,urgency_label,Expected
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,severity_label,Extreme
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,certainty_label,Unlikely
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,reference_check,required
+storm_surge,Test,Ack,Expected,Extreme,Unlikely,display_lane,test
