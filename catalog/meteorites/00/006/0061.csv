@@ -41,3 +41,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 151090,Allan Hills A80133,1960,Valid,L3.5,3.6,Found,1980,-76.690830,159.372500,"(-76.69083, 159.3725)"
 151091,Allan Hills A81001,1961,Valid,Eucrite-unbr,52.9,Found,1981,-76.701110,159.403050,"(-76.70111, 159.40305)"
 151092,Allan Hills A81002,1962,Valid,CM2,14,Found,1981,-76.660110,159.327830,"(-76.66011, 159.32783)"
+151093,Allan Hills A81003,1963,Valid,CV3-an,10.1,Found,1981,-76.705830,159.250830,"(-76.70583, 159.25083)"
