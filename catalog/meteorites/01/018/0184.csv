@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 157201,El Atchane 006,7783,Valid,H5/6,43,Found,1991,29.739720,4.221390,"(29.73972, 4.22139)"
 157202,El Atchane 007,7784,Valid,L6,538,Found,1991,29.710000,4.190280,"(29.71, 4.19028)"
+157203,El Atchane 008,7785,Valid,H4,"1,397",Found,1991,30.062220,4.557220,"(30.06222, 4.55722)"
