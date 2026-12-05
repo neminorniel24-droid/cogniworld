@@ -44,3 +44,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 169793,Lunar Dry Lake,30749,Valid,L5,32.5,Found,2003,38.399180,-115.996700,"(38.39918, -115.9967)"
 169794,Luray,14758,Valid,OC,861,Found,1976,39.116670,-98.683330,"(39.11667, -98.68333)"
 169795,Lushton,14760,Valid,L6,"6,700",Found,1914,40.749720,-97.749720,"(40.74972, -97.74972)"
+169796,Lusk,14761,Valid,Iron,46,Found,1940,42.766670,-104.350000,"(42.76667, -104.35)"
