@@ -159,3 +159,13 @@ wildfire,Draft,Ack,Expected,Minor,Observed,severity_label,Minor
 wildfire,Draft,Ack,Expected,Minor,Observed,certainty_label,Observed
 wildfire,Draft,Ack,Expected,Minor,Observed,reference_check,required
 wildfire,Draft,Ack,Expected,Minor,Observed,display_lane,draft
+wildfire,Draft,Ack,Expected,Minor,Likely,delivery,offline_only
+wildfire,Draft,Ack,Expected,Minor,Likely,authority_verification,unverified
+wildfire,Draft,Ack,Expected,Minor,Likely,human_review,required
+wildfire,Draft,Ack,Expected,Minor,Likely,status_label,Draft
+wildfire,Draft,Ack,Expected,Minor,Likely,message_label,Ack
+wildfire,Draft,Ack,Expected,Minor,Likely,urgency_label,Expected
+wildfire,Draft,Ack,Expected,Minor,Likely,severity_label,Minor
+wildfire,Draft,Ack,Expected,Minor,Likely,certainty_label,Likely
+wildfire,Draft,Ack,Expected,Minor,Likely,reference_check,required
+wildfire,Draft,Ack,Expected,Minor,Likely,display_lane,draft
