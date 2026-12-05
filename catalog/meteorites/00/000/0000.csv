@@ -3,3 +3,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148002,Aarhus,2,Valid,H6,720,Fell,1951,56.183330,10.233330,"(56.18333, 10.23333)"
 148003,Abee,6,Valid,EH4,"107,000",Fell,1952,54.216670,-113.000000,"(54.21667, -113.0)"
 148004,Acapulco,10,Valid,Acapulcoite,"1,914",Fell,1976,16.883330,-99.900000,"(16.88333, -99.9)"
+148005,Achiras,370,Valid,L6,780,Fell,1902,-33.166670,-64.950000,"(-33.16667, -64.95)"
