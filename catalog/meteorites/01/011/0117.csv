@@ -6,3 +6,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153855,Dar al Gani 1037,5652,Valid,Martian (shergottite),"4,012.4",Found,1999,27.333330,16.216670,"(27.33333, 16.21667)"
 153856,Dar al Gani 1038,5653,Valid,L4,80,Found,1999,27.333330,16.250000,"(27.33333, 16.25)"
 153857,Dar al Gani 1039,30500,Valid,L6,889,Found,1999,27.330170,16.231170,"(27.33017, 16.23117)"
+153858,Dar al Gani 104,5654,Valid,H6,269,Found,1996,27.135330,16.052000,"(27.13533, 16.052)"
