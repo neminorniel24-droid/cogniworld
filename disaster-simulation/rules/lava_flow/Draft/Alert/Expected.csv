@@ -159,3 +159,13 @@ lava_flow,Draft,Alert,Expected,Minor,Observed,severity_label,Minor
 lava_flow,Draft,Alert,Expected,Minor,Observed,certainty_label,Observed
 lava_flow,Draft,Alert,Expected,Minor,Observed,reference_check,optional
 lava_flow,Draft,Alert,Expected,Minor,Observed,display_lane,draft
+lava_flow,Draft,Alert,Expected,Minor,Likely,delivery,offline_only
+lava_flow,Draft,Alert,Expected,Minor,Likely,authority_verification,unverified
+lava_flow,Draft,Alert,Expected,Minor,Likely,human_review,required
+lava_flow,Draft,Alert,Expected,Minor,Likely,status_label,Draft
+lava_flow,Draft,Alert,Expected,Minor,Likely,message_label,Alert
+lava_flow,Draft,Alert,Expected,Minor,Likely,urgency_label,Expected
+lava_flow,Draft,Alert,Expected,Minor,Likely,severity_label,Minor
+lava_flow,Draft,Alert,Expected,Minor,Likely,certainty_label,Likely
+lava_flow,Draft,Alert,Expected,Minor,Likely,reference_check,optional
+lava_flow,Draft,Alert,Expected,Minor,Likely,display_lane,draft
