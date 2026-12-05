@@ -16,3 +16,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159615,Elephant Moraine 99458,10000,Valid,L6,7.4,Found,1999,-76.183330,157.166670,"(-76.18333, 157.16667)"
 159616,Elephant Moraine 99459,10001,Valid,L4,41.3,Found,1999,-76.183330,157.166670,"(-76.18333, 157.16667)"
 159617,Elephant Moraine A79001,10002,Valid,Martian (shergottite),"7,942",Found,1979,-76.290830,157.266670,"(-76.29083, 157.26667)"
+159618,Elephant Moraine A79002,10003,Valid,Diogenite,"2,843",Found,1979,-76.330000,157.242780,"(-76.33, 157.24278)"
