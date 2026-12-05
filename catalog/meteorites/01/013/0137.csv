@@ -34,3 +34,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 154883,Derrick Peak A78007,6683,Valid,"Iron, IIAB","11,800",Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
 154884,Derrick Peak A78008,6684,Valid,"Iron, IIAB","59,400",Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
 154885,Derrick Peak A78009,6685,Valid,"Iron, IIAB","138,100",Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
+154886,Derrick Peak A78010,6686,Valid,"Iron, IIAB",,Found,1978,-80.066670,156.383330,"(-80.06667, 156.38333)"
