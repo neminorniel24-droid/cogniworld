@@ -189,3 +189,13 @@ hail,Draft,Update,Future,Minor,Unlikely,severity_label,Minor
 hail,Draft,Update,Future,Minor,Unlikely,certainty_label,Unlikely
 hail,Draft,Update,Future,Minor,Unlikely,reference_check,required
 hail,Draft,Update,Future,Minor,Unlikely,display_lane,draft
+hail,Draft,Update,Future,Minor,Unknown,delivery,offline_only
+hail,Draft,Update,Future,Minor,Unknown,authority_verification,unverified
+hail,Draft,Update,Future,Minor,Unknown,human_review,required
+hail,Draft,Update,Future,Minor,Unknown,status_label,Draft
+hail,Draft,Update,Future,Minor,Unknown,message_label,Update
+hail,Draft,Update,Future,Minor,Unknown,urgency_label,Future
+hail,Draft,Update,Future,Minor,Unknown,severity_label,Minor
+hail,Draft,Update,Future,Minor,Unknown,certainty_label,Unknown
+hail,Draft,Update,Future,Minor,Unknown,reference_check,required
+hail,Draft,Update,Future,Minor,Unknown,display_lane,draft
