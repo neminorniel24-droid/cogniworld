@@ -89,3 +89,13 @@ landslide,Exercise,Cancel,Past,Severe,Unlikely,severity_label,Severe
 landslide,Exercise,Cancel,Past,Severe,Unlikely,certainty_label,Unlikely
 landslide,Exercise,Cancel,Past,Severe,Unlikely,reference_check,required
 landslide,Exercise,Cancel,Past,Severe,Unlikely,display_lane,exercise
+landslide,Exercise,Cancel,Past,Severe,Unknown,delivery,offline_only
+landslide,Exercise,Cancel,Past,Severe,Unknown,authority_verification,unverified
+landslide,Exercise,Cancel,Past,Severe,Unknown,human_review,required
+landslide,Exercise,Cancel,Past,Severe,Unknown,status_label,Exercise
+landslide,Exercise,Cancel,Past,Severe,Unknown,message_label,Cancel
+landslide,Exercise,Cancel,Past,Severe,Unknown,urgency_label,Past
+landslide,Exercise,Cancel,Past,Severe,Unknown,severity_label,Severe
+landslide,Exercise,Cancel,Past,Severe,Unknown,certainty_label,Unknown
+landslide,Exercise,Cancel,Past,Severe,Unknown,reference_check,required
+landslide,Exercise,Cancel,Past,Severe,Unknown,display_lane,exercise
