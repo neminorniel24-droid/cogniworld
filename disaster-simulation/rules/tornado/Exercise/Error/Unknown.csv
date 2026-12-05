@@ -1,0 +1,11 @@
+hazard,status,msgType,urgency,severity,certainty,output_field,expected_value
+tornado,Exercise,Error,Unknown,Extreme,Observed,delivery,offline_only
+tornado,Exercise,Error,Unknown,Extreme,Observed,authority_verification,unverified
+tornado,Exercise,Error,Unknown,Extreme,Observed,human_review,required
+tornado,Exercise,Error,Unknown,Extreme,Observed,status_label,Exercise
+tornado,Exercise,Error,Unknown,Extreme,Observed,message_label,Error
+tornado,Exercise,Error,Unknown,Extreme,Observed,urgency_label,Unknown
+tornado,Exercise,Error,Unknown,Extreme,Observed,severity_label,Extreme
+tornado,Exercise,Error,Unknown,Extreme,Observed,certainty_label,Observed
+tornado,Exercise,Error,Unknown,Extreme,Observed,reference_check,required
+tornado,Exercise,Error,Unknown,Extreme,Observed,display_lane,exercise
