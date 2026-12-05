@@ -1,2 +1,3 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 160651,Grassland,10959,Valid,L4,"4,400",Found,1964,33.116670,-101.583330,"(33.11667, -101.58333)"
+160652,Graves Nunataks 06100,45013,Valid,CR2,421.8,Found,2006,,,
