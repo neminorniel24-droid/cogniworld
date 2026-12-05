@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148228,Dashoguz,6604,Valid,H5,"7,000",Fell,1998,41.984440,59.685000,"(41.98444, 59.685)"
 148229,Daule,51559,Valid,L5,"6,580",Fell,2008,-1.870890,-79.957560,"(-1.87089, -79.95756)"
 148230,De Cewsville,6621,Valid,H6,340,Fell,1887,43.000000,-80.000000,"(43.0, -80.0)"
+148231,Deal,6634,Valid,L6,28,Fell,1829,40.250000,-74.000000,"(40.25, -74.0)"
