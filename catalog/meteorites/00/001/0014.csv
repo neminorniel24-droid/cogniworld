@@ -8,3 +8,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148707,Norfork,16994,Valid,"Iron, IIIAB","1,050",Fell,1918,36.216670,-92.266670,"(36.21667, -92.26667)"
 148708,Norton County,17922,Valid,Aubrite,"1,100,000",Fell,1948,39.683330,-99.866670,"(39.68333, -99.86667)"
 148709,Noventa Vicentina,17930,Valid,H4,177,Fell,1971,45.291670,11.527220,"(45.29167, 11.52722)"
+148710,Novo-Urei,17933,Valid,Ureilite,"1,900",Fell,1886,54.816670,46.000000,"(54.81667, 46.0)"
