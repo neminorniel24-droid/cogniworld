@@ -35,3 +35,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148484,Kilbourn,12308,Valid,H5,772,Fell,1911,43.583330,-89.600000,"(43.58333, -89.6)"
 148485,Killeter,12309,Valid,H6,140,Fell,1844,54.666670,-7.666670,"(54.66667, -7.66667)"
 148486,Kingai,12316,Valid,H6,67.400000000000006,Fell,1967,11.633330,24.683330,"(11.63333, 24.68333)"
+148487,Kirbyville,12321,Valid,Eucrite-mmict,97.7,Fell,1906,30.750000,-95.950000,"(30.75, -95.95)"
