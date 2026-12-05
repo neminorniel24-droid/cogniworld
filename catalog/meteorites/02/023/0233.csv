@@ -1,3 +1,4 @@
 catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLocation
 159651,Enigma,10036,Valid,H4,94,Found,1967,31.333330,-82.316670,"(31.33333, -82.31667)"
 159652,Enon,10037,Valid,"Iron, ungrouped",763,Found,1883,39.866670,-83.950000,"(39.86667, -83.95)"
+159653,Erg Tiferine,30562,Valid,H5/6,325,Found,2001,27.266670,6.766670,"(27.26667, 6.76667)"
