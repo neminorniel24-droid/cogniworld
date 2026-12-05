@@ -26,3 +26,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 153625,Cuba,5479,Valid,"Iron, IAB?","1,500",Found,1871,22.000000,-80.000000,"(22.0, -80.0)"
 153626,Cuddeback Dry Lake 001,5480,Valid,L6,32.5,Found,1999,35.295750,-117.466800,"(35.29575, -117.4668)"
 153627,Cuddeback Dry Lake 002,5481,Valid,L6,95,Found,2000,35.275500,-117.478330,"(35.2755, -117.47833)"
+153628,Cuddeback Dry Lake 003,5482,Valid,L6,7.5,Found,2000,35.291830,-117.470670,"(35.29183, -117.47067)"
