@@ -139,3 +139,13 @@ glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unlikely,severity_label
 glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unlikely,certainty_label,Unlikely
 glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unlikely,reference_check,required
 glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unlikely,display_lane,exercise
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,delivery,offline_only
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,authority_verification,unverified
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,human_review,required
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,status_label,Exercise
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,message_label,Cancel
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,urgency_label,Immediate
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,severity_label,Moderate
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,certainty_label,Unknown
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,reference_check,required
+glacial_lake_outburst,Exercise,Cancel,Immediate,Moderate,Unknown,display_lane,exercise
