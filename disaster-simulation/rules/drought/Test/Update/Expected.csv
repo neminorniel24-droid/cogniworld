@@ -199,3 +199,13 @@ drought,Test,Update,Expected,Minor,Unknown,severity_label,Minor
 drought,Test,Update,Expected,Minor,Unknown,certainty_label,Unknown
 drought,Test,Update,Expected,Minor,Unknown,reference_check,required
 drought,Test,Update,Expected,Minor,Unknown,display_lane,test
+drought,Test,Update,Expected,Unknown,Observed,delivery,offline_only
+drought,Test,Update,Expected,Unknown,Observed,authority_verification,unverified
+drought,Test,Update,Expected,Unknown,Observed,human_review,required
+drought,Test,Update,Expected,Unknown,Observed,status_label,Test
+drought,Test,Update,Expected,Unknown,Observed,message_label,Update
+drought,Test,Update,Expected,Unknown,Observed,urgency_label,Expected
+drought,Test,Update,Expected,Unknown,Observed,severity_label,Unknown
+drought,Test,Update,Expected,Unknown,Observed,certainty_label,Observed
+drought,Test,Update,Expected,Unknown,Observed,reference_check,required
+drought,Test,Update,Expected,Unknown,Observed,display_lane,test
