@@ -29,3 +29,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 177778,Northwest Africa 6235,51717,Valid,Ureilite,216,Found,2005,30.928000,-4.858330,"(30.928, -4.85833)"
 177779,Northwest Africa 6236,51718,Valid,R4,145,Found,2005,30.971500,-4.949830,"(30.9715, -4.94983)"
 177780,Northwest Africa 6252,51734,Valid,Lunar (feldsp. breccia),113,Found,2010,0.000000,0.000000,"(0.0, 0.0)"
+177781,Northwest Africa 6261,51833,Valid,Eucrite-pmict,141,Found,2009,0.000000,0.000000,"(0.0, 0.0)"
