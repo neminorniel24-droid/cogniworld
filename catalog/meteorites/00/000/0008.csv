@@ -30,3 +30,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148429,Junan,12210,Valid,L6,950,Fell,1976,35.200000,118.800000,"(35.2, 118.8)"
 148430,Juromenha,12213,Valid,"Iron, IIIAB","25,250",Fell,1968,38.740280,-7.270000,"(38.74028, -7.27)"
 148431,Juvinas,12214,Valid,Eucrite-mmict,"91,000",Fell,1821,44.716670,4.300000,"(44.71667, 4.3)"
+148432,Kaba,12218,Valid,CV3,"3,000",Fell,1857,47.350000,21.300000,"(47.35, 21.3)"
