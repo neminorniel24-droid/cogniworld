@@ -15,3 +15,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148764,Park Forest,18106,Valid,L5,"18,000",Fell,2003,41.484720,-87.679170,"(41.48472, -87.67917)"
 148765,Parnallee,18108,Valid,LL3.6,"77,600",Fell,1857,9.233330,78.350000,"(9.23333, 78.35)"
 148766,Parsa,18109,Valid,EH3,800,Fell,1942,26.200000,85.400000,"(26.2, 85.4)"
+148767,Pasamonte,18110,Valid,Eucrite-pmict,"5,100",Fell,1933,36.216670,-103.400000,"(36.21667, -103.4)"
