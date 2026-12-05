@@ -49,3 +49,13 @@ windstorm,Draft,Ack,Expected,Extreme,Unknown,severity_label,Extreme
 windstorm,Draft,Ack,Expected,Extreme,Unknown,certainty_label,Unknown
 windstorm,Draft,Ack,Expected,Extreme,Unknown,reference_check,required
 windstorm,Draft,Ack,Expected,Extreme,Unknown,display_lane,draft
+windstorm,Draft,Ack,Expected,Severe,Observed,delivery,offline_only
+windstorm,Draft,Ack,Expected,Severe,Observed,authority_verification,unverified
+windstorm,Draft,Ack,Expected,Severe,Observed,human_review,required
+windstorm,Draft,Ack,Expected,Severe,Observed,status_label,Draft
+windstorm,Draft,Ack,Expected,Severe,Observed,message_label,Ack
+windstorm,Draft,Ack,Expected,Severe,Observed,urgency_label,Expected
+windstorm,Draft,Ack,Expected,Severe,Observed,severity_label,Severe
+windstorm,Draft,Ack,Expected,Severe,Observed,certainty_label,Observed
+windstorm,Draft,Ack,Expected,Severe,Observed,reference_check,required
+windstorm,Draft,Ack,Expected,Severe,Observed,display_lane,draft
