@@ -189,3 +189,13 @@ heatwave,Test,Alert,Expected,Minor,Unlikely,severity_label,Minor
 heatwave,Test,Alert,Expected,Minor,Unlikely,certainty_label,Unlikely
 heatwave,Test,Alert,Expected,Minor,Unlikely,reference_check,optional
 heatwave,Test,Alert,Expected,Minor,Unlikely,display_lane,test
+heatwave,Test,Alert,Expected,Minor,Unknown,delivery,offline_only
+heatwave,Test,Alert,Expected,Minor,Unknown,authority_verification,unverified
+heatwave,Test,Alert,Expected,Minor,Unknown,human_review,required
+heatwave,Test,Alert,Expected,Minor,Unknown,status_label,Test
+heatwave,Test,Alert,Expected,Minor,Unknown,message_label,Alert
+heatwave,Test,Alert,Expected,Minor,Unknown,urgency_label,Expected
+heatwave,Test,Alert,Expected,Minor,Unknown,severity_label,Minor
+heatwave,Test,Alert,Expected,Minor,Unknown,certainty_label,Unknown
+heatwave,Test,Alert,Expected,Minor,Unknown,reference_check,optional
+heatwave,Test,Alert,Expected,Minor,Unknown,display_lane,test
