@@ -129,3 +129,13 @@ hail,Exercise,Alert,Immediate,Moderate,Possible,severity_label,Moderate
 hail,Exercise,Alert,Immediate,Moderate,Possible,certainty_label,Possible
 hail,Exercise,Alert,Immediate,Moderate,Possible,reference_check,optional
 hail,Exercise,Alert,Immediate,Moderate,Possible,display_lane,exercise
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,delivery,offline_only
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,authority_verification,unverified
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,human_review,required
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,status_label,Exercise
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,message_label,Alert
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,urgency_label,Immediate
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,severity_label,Moderate
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,certainty_label,Unlikely
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,reference_check,optional
+hail,Exercise,Alert,Immediate,Moderate,Unlikely,display_lane,exercise
