@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174254,Mount Vernon,16806,Valid,"Pallasite, PMG","159,000",Found,1868,36.933330,-87.400000,"(36.93333, -87.4)"
 174255,Mount Walton 01001,16807,Valid,H4/5,271.60000000000002,Found,2001,-72.450000,160.335000,"(-72.45, 160.335)"
 174256,Mount Walton 03001,16808,Valid,L6,140.30000000000001,Found,2003,-72.448670,160.339690,"(-72.44867, 160.33969)"
+174257,Mount Wegener,16809,Valid,"Iron, IIIAB","3,480",Found,1988,-80.700000,-23.583330,"(-80.7, -23.58333)"
