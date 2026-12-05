@@ -14,3 +14,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174263,Mount Wisting 95305,16815,Valid,L6,39.200000000000003,Found,1995,-86.450000,-165.433330,"(-86.45, -165.43333)"
 174264,Mount Wisting 95306,16816,Valid,L6,11.2,Found,1995,-86.450000,-165.433330,"(-86.45, -165.43333)"
 174265,Mount Wisting 95307,16817,Valid,L3.8,34.1,Found,1995,-86.450000,-165.433330,"(-86.45, -165.43333)"
+174266,Mount Wisting 95308,16818,Valid,LL6,123.2,Found,1995,-86.450000,-165.433330,"(-86.45, -165.43333)"
