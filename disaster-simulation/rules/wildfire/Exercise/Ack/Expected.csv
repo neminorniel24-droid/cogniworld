@@ -219,3 +219,13 @@ wildfire,Exercise,Ack,Expected,Unknown,Likely,severity_label,Unknown
 wildfire,Exercise,Ack,Expected,Unknown,Likely,certainty_label,Likely
 wildfire,Exercise,Ack,Expected,Unknown,Likely,reference_check,required
 wildfire,Exercise,Ack,Expected,Unknown,Likely,display_lane,exercise
+wildfire,Exercise,Ack,Expected,Unknown,Possible,delivery,offline_only
+wildfire,Exercise,Ack,Expected,Unknown,Possible,authority_verification,unverified
+wildfire,Exercise,Ack,Expected,Unknown,Possible,human_review,required
+wildfire,Exercise,Ack,Expected,Unknown,Possible,status_label,Exercise
+wildfire,Exercise,Ack,Expected,Unknown,Possible,message_label,Ack
+wildfire,Exercise,Ack,Expected,Unknown,Possible,urgency_label,Expected
+wildfire,Exercise,Ack,Expected,Unknown,Possible,severity_label,Unknown
+wildfire,Exercise,Ack,Expected,Unknown,Possible,certainty_label,Possible
+wildfire,Exercise,Ack,Expected,Unknown,Possible,reference_check,required
+wildfire,Exercise,Ack,Expected,Unknown,Possible,display_lane,exercise
