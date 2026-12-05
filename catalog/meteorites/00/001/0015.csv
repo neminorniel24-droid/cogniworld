@@ -40,3 +40,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148789,Phillips County (stone),18808,Valid,L6,"57,900",Fell,1901,40.000000,-99.250000,"(40.0, -99.25)"
 148790,Phu Hong,18809,Valid,H4,500,Fell,1887,11.250000,108.583330,"(11.25, 108.58333)"
 148791,Phum Sambo,18811,Valid,H4,"7,800",Fell,1933,12.000000,105.483330,"(12.0, 105.48333)"
+148792,Phuoc-Binh,18812,Valid,L5,"11,000",Fell,1941,15.716670,108.100000,"(15.71667, 108.1)"
