@@ -21,3 +21,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 176970,Northwest Africa 4818,45742,Valid,CV3,388,Found,2006,0.000000,0.000000,"(0.0, 0.0)"
 176971,Northwest Africa 4819,45743,Valid,Lunar,234,Found,2007,,,
 176972,Northwest Africa 482,17750,Valid,Lunar (anorth),"1,015",Found,2000,,,
+176973,Northwest Africa 4820,45744,Valid,CK5,168,Found,2006,,,
