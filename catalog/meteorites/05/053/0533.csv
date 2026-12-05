@@ -11,3 +11,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174660,Northwest Africa 138,17232,Valid,H5,848,Found,2000,,,
 174661,Northwest Africa 139,17233,Valid,H6,21.4,Found,2000,,,
 174662,Northwest Africa 1390,30771,Valid,H3.8,270,Found,2000,,,
+174663,Northwest Africa 2023,32832,Valid,L4/5,"14,400",Found,2002,0.000000,0.000000,"(0.0, 0.0)"
