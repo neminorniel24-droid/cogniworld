@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148304,Forest City,10119,Valid,H5,"152,000",Fell,1890,43.250000,-93.666670,"(43.25, -93.66667)"
 148305,Forest Vale,10120,Valid,H4,"26,000",Fell,1942,-33.350000,146.858330,"(-33.35, 146.85833)"
 148306,Forksville,10123,Valid,L6,"6,067",Fell,1924,36.783330,-78.083330,"(36.78333, -78.08333)"
+148307,Forsbach,10163,Valid,H6,240,Fell,1900,50.950000,7.316670,"(50.95, 7.31667)"
