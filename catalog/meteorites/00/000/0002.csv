@@ -46,3 +46,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148145,Brient,5140,Valid,Eucrite-pmict,219,Fell,1933,52.133330,59.316670,"(52.13333, 59.31667)"
 148146,Bruderheim,5156,Valid,L6,"303,000",Fell,1960,53.900000,-112.883330,"(53.9, -112.88333)"
 148147,Bukhara,30448,Valid,CV3,"5,300",Fell,2001,39.779780,64.600350,"(39.77978, 64.60035)"
+148148,Bulls Run,5163,Valid,Iron?,"2,250",Fell,1964,,,
