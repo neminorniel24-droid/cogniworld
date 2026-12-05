@@ -42,3 +42,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148541,Lichtenberg,14646,Valid,H6,"4,000",Fell,1973,-26.150000,26.183330,"(-26.15, 26.18333)"
 148542,Lillaverke,14650,Valid,H5,"6,862",Fell,1930,56.650000,15.866670,"(56.65, 15.86667)"
 148543,Limerick,14652,Valid,H5,"50,000",Fell,1813,52.566670,-8.783330,"(52.56667, -8.78333)"
+148544,Linum,14655,Valid,L6,"1,862",Fell,1854,52.750000,12.900000,"(52.75, 12.9)"
