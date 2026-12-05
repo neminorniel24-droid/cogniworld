@@ -7,3 +7,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 155956,Dhofar 580,7341,Valid,LL6,812,Found,2001,18.715050,54.196820,"(18.71505, 54.19682)"
 155957,Dhofar 582,7342,Valid,H5-6,473,Found,2001,18.723470,54.191850,"(18.72347, 54.19185)"
 155958,Dhofar 583,7343,Valid,H6,"1,378",Found,2001,18.724950,54.187200,"(18.72495, 54.1872)"
+155959,Dhofar 587,7344,Valid,H5,537,Found,2001,18.724600,54.191620,"(18.7246, 54.19162)"
