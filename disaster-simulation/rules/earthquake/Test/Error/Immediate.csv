@@ -39,3 +39,13 @@ earthquake,Test,Error,Immediate,Extreme,Unlikely,severity_label,Extreme
 earthquake,Test,Error,Immediate,Extreme,Unlikely,certainty_label,Unlikely
 earthquake,Test,Error,Immediate,Extreme,Unlikely,reference_check,required
 earthquake,Test,Error,Immediate,Extreme,Unlikely,display_lane,test
+earthquake,Test,Error,Immediate,Extreme,Unknown,delivery,offline_only
+earthquake,Test,Error,Immediate,Extreme,Unknown,authority_verification,unverified
+earthquake,Test,Error,Immediate,Extreme,Unknown,human_review,required
+earthquake,Test,Error,Immediate,Extreme,Unknown,status_label,Test
+earthquake,Test,Error,Immediate,Extreme,Unknown,message_label,Error
+earthquake,Test,Error,Immediate,Extreme,Unknown,urgency_label,Immediate
+earthquake,Test,Error,Immediate,Extreme,Unknown,severity_label,Extreme
+earthquake,Test,Error,Immediate,Extreme,Unknown,certainty_label,Unknown
+earthquake,Test,Error,Immediate,Extreme,Unknown,reference_check,required
+earthquake,Test,Error,Immediate,Extreme,Unknown,display_lane,test
