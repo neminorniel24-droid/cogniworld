@@ -12,3 +12,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 159211,Elephant Moraine 96006,9600,Valid,CM2,42.2,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
 159212,Elephant Moraine 96007,9601,Valid,CM2,5.0999999999999996,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
 159213,Elephant Moraine 96008,9602,Valid,Lunar (basalt),52.97,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
+159214,Elephant Moraine 96009,9603,Valid,"Iron, IAB-ung",40,Found,1996,-76.183330,157.166670,"(-76.18333, 157.16667)"
