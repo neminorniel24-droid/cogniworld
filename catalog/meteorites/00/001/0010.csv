@@ -19,3 +19,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148518,Laborel,12408,Valid,H5,"3,833",Fell,1871,44.283330,5.583330,"(44.28333, 5.58333)"
 148519,Lahrauli,12433,Valid,Ureilite,900,Fell,1955,26.783330,82.716670,"(26.78333, 82.71667)"
 148520,L'Aigle,12434,Valid,L6,"37,000",Fell,1803,48.766670,0.633330,"(48.76667, 0.63333)"
+148521,Cumulus Hills 04075,32531,Valid,Pallasite,9.6,Found,2003,,,
