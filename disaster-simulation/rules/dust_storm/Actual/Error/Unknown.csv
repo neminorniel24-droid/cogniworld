@@ -89,3 +89,13 @@ dust_storm,Actual,Error,Unknown,Severe,Unlikely,severity_label,Severe
 dust_storm,Actual,Error,Unknown,Severe,Unlikely,certainty_label,Unlikely
 dust_storm,Actual,Error,Unknown,Severe,Unlikely,reference_check,required
 dust_storm,Actual,Error,Unknown,Severe,Unlikely,display_lane,simulation_inbox
+dust_storm,Actual,Error,Unknown,Severe,Unknown,delivery,offline_only
+dust_storm,Actual,Error,Unknown,Severe,Unknown,authority_verification,unverified
+dust_storm,Actual,Error,Unknown,Severe,Unknown,human_review,required
+dust_storm,Actual,Error,Unknown,Severe,Unknown,status_label,Actual
+dust_storm,Actual,Error,Unknown,Severe,Unknown,message_label,Error
+dust_storm,Actual,Error,Unknown,Severe,Unknown,urgency_label,Unknown
+dust_storm,Actual,Error,Unknown,Severe,Unknown,severity_label,Severe
+dust_storm,Actual,Error,Unknown,Severe,Unknown,certainty_label,Unknown
+dust_storm,Actual,Error,Unknown,Severe,Unknown,reference_check,required
+dust_storm,Actual,Error,Unknown,Severe,Unknown,display_lane,simulation_inbox
