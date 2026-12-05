@@ -20,3 +20,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 148319,Galkiv,10850,Valid,H4,"5,000",Fell,1995,51.683330,30.783330,"(51.68333, 30.78333)"
 148320,Gambat,10851,Valid,L6,"6,400",Fell,1897,27.350000,68.533330,"(27.35, 68.53333)"
 148321,Gao-Guenie,10854,Valid,H5,,Fell,1960,11.650000,-2.183330,"(11.65, -2.18333)"
+148322,Garhi Yasin,10860,Valid,"Iron, IIE",380,Fell,1917,27.883330,68.533330,"(27.88333, 68.53333)"
