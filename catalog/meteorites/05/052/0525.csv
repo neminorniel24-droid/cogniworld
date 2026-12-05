@@ -39,3 +39,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 174288,Muenatauray,16842,Valid,"Iron, IIAB","30,000",Found,1960,4.900000,-61.200000,"(4.9, -61.2)"
 174289,Mughsayl,45979,Valid,L6,300,Found,2005,16.924500,53.785000,"(16.9245, 53.785)"
 174290,Mühlau,16843,Valid,OC,5,Found,1877,47.283330,11.416670,"(47.28333, 11.41667)"
+174291,Muizenberg,16844,Valid,L6,"4,610",Found,1880,-34.100000,18.466670,"(-34.1, 18.46667)"
