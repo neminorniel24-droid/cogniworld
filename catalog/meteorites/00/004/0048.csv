@@ -5,3 +5,4 @@ catalog_number,name,id,nametype,recclass,mass (g),fall,year,reclat,reclong,GeoLo
 150404,Allan Hills 95101,1279,Valid,L6,12.2,Found,1995,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150405,Allan Hills 95102,1280,Valid,L6,7,Found,1995,-76.716670,159.666670,"(-76.71667, 159.66667)"
 150406,Allan Hills 95103,1281,Valid,L6,12.9,Found,1995,-76.716670,159.666670,"(-76.71667, 159.66667)"
+150407,Allan Hills 95104,1282,Valid,H5,1.5,Found,1995,-76.716670,159.666670,"(-76.71667, 159.66667)"
