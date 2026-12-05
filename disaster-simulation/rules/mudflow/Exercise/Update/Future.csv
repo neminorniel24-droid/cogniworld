@@ -189,3 +189,13 @@ mudflow,Exercise,Update,Future,Minor,Unlikely,severity_label,Minor
 mudflow,Exercise,Update,Future,Minor,Unlikely,certainty_label,Unlikely
 mudflow,Exercise,Update,Future,Minor,Unlikely,reference_check,required
 mudflow,Exercise,Update,Future,Minor,Unlikely,display_lane,exercise
+mudflow,Exercise,Update,Future,Minor,Unknown,delivery,offline_only
+mudflow,Exercise,Update,Future,Minor,Unknown,authority_verification,unverified
+mudflow,Exercise,Update,Future,Minor,Unknown,human_review,required
+mudflow,Exercise,Update,Future,Minor,Unknown,status_label,Exercise
+mudflow,Exercise,Update,Future,Minor,Unknown,message_label,Update
+mudflow,Exercise,Update,Future,Minor,Unknown,urgency_label,Future
+mudflow,Exercise,Update,Future,Minor,Unknown,severity_label,Minor
+mudflow,Exercise,Update,Future,Minor,Unknown,certainty_label,Unknown
+mudflow,Exercise,Update,Future,Minor,Unknown,reference_check,required
+mudflow,Exercise,Update,Future,Minor,Unknown,display_lane,exercise
