@@ -149,3 +149,13 @@ heatwave,Test,Ack,Future,Moderate,Unknown,severity_label,Moderate
 heatwave,Test,Ack,Future,Moderate,Unknown,certainty_label,Unknown
 heatwave,Test,Ack,Future,Moderate,Unknown,reference_check,required
 heatwave,Test,Ack,Future,Moderate,Unknown,display_lane,test
+heatwave,Test,Ack,Future,Minor,Observed,delivery,offline_only
+heatwave,Test,Ack,Future,Minor,Observed,authority_verification,unverified
+heatwave,Test,Ack,Future,Minor,Observed,human_review,required
+heatwave,Test,Ack,Future,Minor,Observed,status_label,Test
+heatwave,Test,Ack,Future,Minor,Observed,message_label,Ack
+heatwave,Test,Ack,Future,Minor,Observed,urgency_label,Future
+heatwave,Test,Ack,Future,Minor,Observed,severity_label,Minor
+heatwave,Test,Ack,Future,Minor,Observed,certainty_label,Observed
+heatwave,Test,Ack,Future,Minor,Observed,reference_check,required
+heatwave,Test,Ack,Future,Minor,Observed,display_lane,test
